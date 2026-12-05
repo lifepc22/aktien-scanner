@@ -163,8 +163,7 @@ def main():
             moves.sort()
             lines = [f"{'🔻' if m[0] < 0 else '🚀'} <a href=\"{PAGE}#{urllib.parse.quote(m[1])}\"><b>{esc(m[1])}</b></a> "
                      f"{esc(m[2])} {pct(m[0])}" for m in moves]
-            worst = max(abs(m[0]) for m in moves)
-            hits.append((2 if worst >= 15 else 1, moves[0][0] < 0, "<b>Starke Kursbewegung in der Watchlist:</b>\n" + "\n".join(lines)))
+            hits.append((0.5, moves[0][0] < 0, "<b>Starke Kursbewegung in der Watchlist:</b>\n" + "\n".join(lines)))
 
     print("Stand:", " · ".join(status) or "–")
     if test and not hits:
