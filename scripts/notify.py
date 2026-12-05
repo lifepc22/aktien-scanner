@@ -11,6 +11,7 @@ Optional: ONLY_AT_HOUR=8  -> nur senden, wenn es in Berlin gerade 8 Uhr ist
 import json
 import os
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime
@@ -85,8 +86,16 @@ def main():
     body = urllib.parse.urlencode({"chat_id": chat, "text": text, "parse_mode": "HTML",
                                    "disable_web_page_preview": "true"}).encode()
     req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=body)
-    with urllib.request.urlopen(req, timeout=20) as r:
-        res = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            res = json.load(r)
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode("utf-8", "replace")
+        hint = ""
+        if "chat not found" in detail:
+            hint = ("\nTipp: TELEGRAM_CHAT_ID prüfen (nur die Zahl, bei Gruppen mit Minus) "
+                    "und dem Bot vorher einmal selbst eine Nachricht schreiben.")
+        sys.exit(f"Telegram-Fehler {e.code}: {detail}{hint}")
     if not res.get("ok"):
         sys.exit(f"Telegram-Fehler: {res}")
     print("\nGesendet.")
