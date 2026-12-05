@@ -1,0 +1,23 @@
+name: Signale per Telegram
+
+on:
+  workflow_dispatch:            # manuell testen: sendet sofort (ohne Uhrzeit-Prüfung)
+  schedule:
+    - cron: "0 6,7 * * 2-6"     # Di–Sa, 6 und 7 UTC; das Skript sendet nur um 8 Uhr Berliner Zeit
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Signal-Zusammenfassung senden
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ONLY_AT_HOUR: ${{ github.event_name == 'schedule' && '8' || '' }}
+        run: python scripts/notify.py
