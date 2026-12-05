@@ -165,6 +165,26 @@
   .rng:hover{color:var(--txt)}
   .rng.act{background:var(--card2);color:var(--txt)}
   .rng.dis{opacity:.4}
+  .valbox{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:var(--card);border-left:4px solid var(--mut);font-size:12.5px}
+  .valbox.v-teuer{border-left-color:#ff5c5c;background:rgba(255,92,92,.08)}
+  .valbox.v-ambitioniert{border-left-color:#f5a623;background:rgba(245,166,35,.08)}
+  .valbox.v-fair,.valbox.v-guenstig{border-left-color:#2ecc71;background:rgba(46,204,113,.07)}
+  .valbox .vt{font-weight:700;font-size:13.5px}
+  .valbox .vk{color:var(--mut);font-size:11.5px;margin-top:2px}
+  .valbox ul{margin:6px 0 0;padding-left:18px}
+  .valbox .disc{font-size:10.5px;color:var(--mut);margin-top:6px}
+  .chsep{display:inline-block;width:1px;height:14px;background:var(--line,#2a3342);margin:0 6px;vertical-align:middle}
+  .chtgs{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 8px}
+  .chtg{font-size:11px;padding:3px 8px;border-radius:12px;border:1px solid var(--card2);color:var(--mut);cursor:pointer;user-select:none}
+  .chtg i{display:inline-block;width:10px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px}
+  .chtg.on{color:var(--txt);background:var(--card2)}
+  .chtg:not(.on) i{opacity:.35}
+  .chwrap{position:relative;touch-action:pan-y}
+  .chtip{display:none;position:absolute;pointer-events:none;background:var(--card2);border:1px solid rgba(128,128,128,.3);border-radius:8px;padding:6px 9px;font-size:11.5px;line-height:1.45;z-index:5;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+  .chleg{display:flex;gap:14px;font-size:11.5px;color:var(--mut);margin-top:6px;flex-wrap:wrap}
+  .chleg i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:4px}
+  .chleg i.dash{height:0;border-top:2px dashed;background:none}
+  .chev{font-size:11.5px;color:var(--mut);margin-top:6px;line-height:1.5}
   #rangenote{display:none;font-size:11px;color:var(--mut);margin-top:6px;padding:7px 9px;background:var(--card2);border-radius:8px}
   #rangenote.show{display:block}
   svg text{font-family:inherit}
@@ -1418,30 +1438,13 @@ function kpiInfo(key,s,t){
   if(key==='ups')return `Abstand des durchschnittlichen Analysten-Kursziels (${money(s.tgt.a,s.cur,s.tgt.a>=1000?0:2)}) zum aktuellen Kurs, Basis: ${s.aC} Analysten, Konsens-Rating „${s.rt}“. Kursziele sind Schätzungen, keine Garantie.`;
   return `RSI (Relative Strength Index) über 14 Handelstage misst, wie stark und wie schnell sich der Kurs zuletzt bewegt hat. Über 70 gilt als „überkauft“ (mögliche Konsolidierung), unter 30 als „überverkauft“ (mögliche Erholung), dazwischen neutral. Kein alleiniges Kauf-/Verkaufssignal.`;
 }
-function setRange(el){
-  document.querySelectorAll('.rng').forEach(x=>x.classList.remove('act'));
-  el.classList.add('act');
-  const note=document.getElementById('rangenote');
-  if(!note)return;
-  if(el.dataset.r==='3m'){note.classList.remove('show');note.textContent='';}
-  else{
-    note.classList.add('show');
-    note.textContent=`Zeitraum „${el.textContent.trim()}“: Der Chart zeigt die letzten ca. 6 Monate aus dem täglichen Update. Längere Zeiträume folgen in einer späteren Version.`;
-  }
-}
 function renderT0(s,t){
   const posHi=(t.last/t.hi-1)*100;
   document.getElementById('t0').innerHTML=
    `<div class="panel">
-      <div class="ptitle">Kurs &amp; Trend
-        <span class="ranges"><span class="rng act" data-r="3m" onclick="setRange(this)">${Math.max(1,Math.round(t.n/21))}M (ab ${t.d[0]}.)</span><span class="rng" data-r="1j" onclick="setRange(this)">1J</span><span class="rng" data-r="max" onclick="setRange(this)">Max</span></span></div>
-      <svg id="chart" width="100%" height="220" viewBox="0 0 640 220"></svg>
-      <div style="display:flex;gap:14px;font-size:11.5px;color:var(--mut);margin-top:6px;flex-wrap:wrap">
-        <span><i style="display:inline-block;width:14px;height:3px;background:var(--blu);border-radius:2px;vertical-align:middle"></i> Kurs (Tagesschluss)</span>
-        <span><i style="display:inline-block;width:14px;height:3px;background:var(--amb);border-radius:2px;vertical-align:middle"></i> SMA 20</span></div>
+      <div id="chartbox"></div>
       ${s.zone?`<div class="zone">${s.zone}</div>`:""}
-      <div id="rangenote"></div>
-      <div class="src">Quelle: ${s.liveData?"Yahoo Finance (täglich)":"stockanalysis.com"} · Tagesschlusskurse ${t.d[0]}.–${t.d[t.n-1]}.</div></div>
+      <div class="src">Quelle: ${s.liveData?"Yahoo Finance (täglich): Tageskurse 2 Jahre, Wochenkurse 5 Jahre":"stockanalysis.com"} · Markierungen, Stop-Linie und Vergleich regelbasiert, keine Anlageberatung.</div></div>
     <div class="panel"><div class="ptitle">Kennzahlen-Highlights <span class="m" style="text-transform:none;letter-spacing:0">(antippen für Erklärung)</span></div>
       <div class="kgrid">
         <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">KGV (erwartet)</div><div class="v">${s.peF!=null?de(s.peF,1):"n/v"}</div><div class="s m">ttm: ${s.peT!=null?de(s.peT,1):"n/v"}</div><div class="kpiinfo">${kpiInfo('pe',s,t)}</div></div>
@@ -1572,29 +1575,199 @@ function renderT5(s){
     ${s.fyEst?`<div class="panel"><div class="ptitle">Schätzungen Geschäftsjahr</div>${s.fyEst.map(a=>`<div class="rowline"><span>${a[0]}</span><span>${a[1]}</span></div>`).join("")}
       <div class="src">Quelle: <a href="https://stockanalysis.com/stocks/${currentTk.toLowerCase()}/forecast/" target="_blank" rel="noopener">stockanalysis.com/forecast</a></div></div>`:""}`;
 }
+// ===== Chart v2: Zeitraum, Tag/Woche, SMA, Markierungen, Stop, Details, Volumen, Nasdaq-Vergleich =====
+const CH_RANGES=[['1m','1M'],['3m','3M'],['6m','6M'],['1j','1J'],['2j','2J'],['5j','5J']];
+const CH_N={d:{'1m':21,'3m':63,'6m':126,'1j':252,'2j':504},w:{'6m':26,'1j':52,'2j':104,'5j':260}};
+const CH_COL={px:'#4c8dff',s1:'#f5a623',s2:'#b07cff',ndx:'#8b95a7',stop:'#ff5c5c',earn:'#22c3a6',up:'#2ecc71',dn:'#ff5c5c'};
+let CH=Object.assign({iv:'d',r:'6m',sma:true,ndx:true,vol:true,mk:true,stop:true},
+  (()=>{try{return JSON.parse(localStorage.getItem('chartPrefs')||'{}');}catch(e){return {};}})());
+const CH_CACHE={};let CH_VIEW=null;
+const chSave=()=>{try{localStorage.setItem('chartPrefs',JSON.stringify(CH));}catch(e){}};
+const chFile=tk=>'data/charts/'+tk.replace(/[^A-Za-z0-9]/g,'_')+'.json';
+function chLoad(tk){
+  if(!CH_CACHE[tk])CH_CACHE[tk]=fetch(chFile(tk),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  return CH_CACHE[tk];
+}
+function chSet(k,v){
+  if(k==='r'){CH.r=v;if(!CH_N[CH.iv][v])CH.iv=CH.iv==='d'?'w':'d';}
+  else if(k==='iv'){CH.iv=v;if(!CH_N[v][CH.r])CH.r=v==='w'?'1j':'6m';}
+  else CH[k]=!CH[k];
+  chSave();drawChart(STOCKS[currentTk],null);
+}
+function chDate(x,long){
+  if(!x)return '';
+  if(/^\d{4}-\d{2}-\d{2}$/.test(x)){const [y,m,d]=x.split('-');return long?`${d}.${m}.${y}`:`${d}.${m}.${y.slice(2)}`;}
+  return x;
+}
+function chSMA(c,k){const o=new Array(c.length).fill(null);let s=0;for(let i=0;i<c.length;i++){s+=c[i];if(i>=k)s-=c[i-k];if(i>=k-1)o[i]=s/k;}return o;}
+function chBizDays(from,to){let n=0;const d=new Date(from);while(d<to){d.setDate(d.getDate()+1);const w=d.getDay();if(w&&w<6)n++;}return n;}
+function chVol(v){return v>=1e9?de(v/1e9,1)+' Mrd.':v>=1e6?de(v/1e6,1)+' Mio.':v>=1e3?de(v/1e3,0)+' Tsd.':String(v);}
+
 function drawChart(s,t){
-  const svg=document.getElementById('chart');if(!svg)return;
+  const box=document.getElementById('chartbox');if(!box||!s)return;
+  const tk=currentTk;
+  const data=CH_CACHE[tk+'_d'];
+  if(data===undefined){
+    // Erst sofort mit Notfall-Daten zeichnen, dann Datei laden
+    chRender(s,null,null);
+    Promise.all([chLoad(tk),chLoad('_NDX')]).then(([d,n])=>{CH_CACHE[tk+'_d']=d;CH_CACHE['_NDX_d']=n;if(currentTk===tk)chRender(s,d,n);});
+  }else chRender(s,data,CH_CACHE['_NDX_d']);
+}
+
+function chRender(s,file,ndxFile){
+  const box=document.getElementById('chartbox');if(!box)return;
   const light=document.body.classList.contains('light');
-  const W=640,H=220,pl=52,pr=8,pt=8,pb=20,n=t.n;
-  const s20arr=t.c.map((_,i)=>i<19?null:t.c.slice(i-19,i+1).reduce((a,b)=>a+b,0)/20);
-  const all=t.c.concat(s20arr.filter(x=>x!=null));
-  const mn=Math.min(...all)*0.985,mx=Math.max(...all)*1.01;
-  const X=i=>pl+i*(W-pl-pr)/(n-1),Y=v=>pt+(H-pt-pb)*(1-(v-mn)/(mx-mn));
-  const path=a=>{let d="",st=false;a.forEach((v,i)=>{if(v==null)return;d+=(st?"L":"M")+X(i).toFixed(1)+","+Y(v).toFixed(1);st=true;});return d;};
-  const grid=light?"#dde2ea":"#242c3a",lab=light?"#5d6778":"#8b95a7";
+  const tk=currentTk,P=DATA.P&&DATA.P.stocks&&DATA.P.stocks[tk]||{};
+  let iv=CH.iv;
+  let rows;
+  if(file&&file.d&&file.d.length>20){rows=iv==='w'&&file.w&&file.w.length>10?file.w:(iv='d',file.d);}
+  else{iv='d';rows=(s.hist||[]).map(h=>[h[0],h[1],0]);}
+  const has5y=!!(file&&file.w&&file.w.length>10),hasFile=!!(file&&file.d);
+  const r=CH_N[iv][CH.r]?CH.r:(iv==='w'?'1j':'6m');
+  const cnt=CH_N[iv][r];
+  const N=rows.length,c=rows.map(x=>x[1]),v=rows.map(x=>x[2]||0);
+  const k1=iv==='w'?10:50,k2=iv==='w'?40:200;
+  const s1=chSMA(c,k1),s2=chSMA(c,k2);
+  const st=Math.max(0,N-cnt),n=N-st;
+  // Nasdaq ausrichten (letzter bekannter Wert bis zum Datum)
+  let nd=null;
+  const nrows=ndxFile&&(iv==='w'?ndxFile.w:ndxFile.d);
+  if(CH.ndx&&nrows&&nrows.length&&/^\d{4}/.test(rows[0][0])&&tk!=='_NDX'){
+    nd=new Array(N).fill(null);let j=0,last=null;
+    for(let i=0;i<N;i++){while(j<nrows.length&&nrows[j][0]<=rows[i][0]){last=nrows[j][1];j++;}nd[i]=last;}
+    const b=nd[st];if(b){const f=c[st]/b;nd=nd.map(x=>x==null?null:x*f);}else nd=null;
+  }
+  // Stop-Idee
+  const a=s.action||P.action||{},lastC=c[N-1];
+  let stop=null,stopTxt='';
+  if(a.stop){stop=a.stop;stopTxt='Stop-Idee';}
+  else if(N>20){
+    const sm50=s.sma50||chSMA(rows.map(x=>x[1]),50)[N-1];
+    if(sm50&&lastC>sm50*1.005){stop=sm50;stopTxt='Stop-Idee SMA 50';}
+    else{const lo=Math.min(...(file&&file.d?file.d.slice(-20):rows.slice(-20)).map(x=>x[1]));stop=lo*0.99;stopTxt='Stop-Idee: unter 20-Tage-Tief';}
+  }
+  // Earnings in der Zukunft -> x-Achse verlängern
+  let ext=0,earnISO=P.earn||null,earnLbl='';
+  if(earnISO&&/^\d{4}/.test(rows[N-1][0])){
+    const ed=new Date(earnISO+'T12:00:00'),ld=new Date(rows[N-1][0]+'T12:00:00');
+    if(ed>ld){const bd=chBizDays(ld,ed);const e2=iv==='w'?Math.ceil(bd/5):bd;
+      const cap=Math.max(3,Math.round(n*0.15));ext=Math.min(e2,cap);earnLbl=(e2>cap?'→ ':'')+'Zahlen '+chDate(earnISO).slice(0,6);}
+  }
+  // Ereignisse
+  const ev=[];
+  if(CH.mk){
+    const yr=iv==='w'?52:252,hs=Math.max(0,N-yr);
+    let hi=hs,lo=hs;for(let i=hs;i<N;i++){if(c[i]>c[hi])hi=i;if(c[i]<c[lo])lo=i;}
+    if(hi>=st)ev.push({i:hi,t:'52W-Hoch',k:'hi'});
+    if(lo>=st)ev.push({i:lo,t:'52W-Tief',k:'lo'});
+    for(let i=Math.max(st,1);i<N;i++){
+      if(s2[i]&&s2[i-1]){
+        if(c[i-1]>=s2[i-1]&&c[i]<s2[i])ev.push({i,t:`unter SMA ${iv==='w'?'40W':'200'}`,k:'dn2'});
+        if(c[i-1]<s2[i-1]&&c[i]>=s2[i])ev.push({i,t:`über SMA ${iv==='w'?'40W':'200'}`,k:'up2'});
+        if(s1[i]&&s1[i-1]){
+          if(s1[i-1]<=s2[i-1]&&s1[i]>s2[i])ev.push({i,t:'Golden Cross',k:'gc'});
+          if(s1[i-1]>=s2[i-1]&&s1[i]<s2[i])ev.push({i,t:'Death Cross',k:'dc'});
+        }
+      }
+      if(n<=130&&s1[i]&&s1[i-1]){
+        if(c[i-1]>=s1[i-1]&&c[i]<s1[i])ev.push({i,t:`unter SMA ${iv==='w'?'10W':'50'}`,k:'dn1'});
+        if(c[i-1]<s1[i-1]&&c[i]>=s1[i])ev.push({i,t:`über SMA ${iv==='w'?'10W':'50'}`,k:'up1'});
+      }
+    }
+    ev.sort((x,y)=>x.i-y.i);
+  }
+  // Skalen
+  const W=640,H=CH.vol?310:270,pl=54,pr=10,pt=12,ph=CH.vol?200:220,vt=pt+ph+12,vh=CH.vol?50:0,xb=H-6;
+  const vis=[];for(let i=st;i<N;i++){vis.push(c[i]);if(CH.sma){if(s1[i])vis.push(s1[i]);if(s2[i])vis.push(s2[i]);}if(nd&&nd[i])vis.push(nd[i]);}
+  if(CH.stop&&stop)vis.push(stop);
+  let mn=Math.min(...vis),mx=Math.max(...vis);const pad=(mx-mn)*0.06||mx*0.02;mn-=pad;mx+=pad;
+  const X=i=>pl+(i-st)*(W-pl-pr)/Math.max(1,n-1+ext),Y=y=>pt+ph*(1-(y-mn)/(mx-mn));
+  const path=arr=>{let d='',on=false;for(let i=st;i<N;i++){const y=arr[i];if(y==null){on=false;continue;}d+=(on?'L':'M')+X(i).toFixed(1)+','+Y(y).toFixed(1);on=true;}return d;};
+  const grid=light?'#dde2ea':'#242c3a',lab=light?'#5d6778':'#8b95a7';
   const range=mx-mn;let step=Math.pow(10,Math.floor(Math.log10(range/4)));
   for(const m of [1,2,2.5,5,10]){if(range/(step*m)<=5){step=step*m;break;}}
-  let g="";
-  for(let v=Math.ceil(mn/step)*step;v<mx;v+=step){g+=`<line x1="${pl}" y1="${Y(v)}" x2="${W-pr}" y2="${Y(v)}" stroke="${grid}" stroke-width="1"/><text x="4" y="${Y(v)+4}" font-size="10" fill="${lab}">${v>=1000?v.toLocaleString('de-DE'):de(v,step<1?2:0)}</text>`;}
-  let xt="";
-  [0,Math.round(n*0.25),Math.round(n*0.5),Math.round(n*0.75),n-1].forEach(i=>{xt+=`<text x="${X(i)}" y="${H-5}" font-size="10" fill="${lab}" text-anchor="middle">${t.d[i]}</text>`;});
-  svg.innerHTML=
-   `<defs><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c8dff" stop-opacity="0.22"/><stop offset="1" stop-color="#4c8dff" stop-opacity="0"/></linearGradient></defs>
-    ${g}
-    <path d="${path(t.c)} L${X(n-1)},${H-pb} L${X(0)},${H-pb} Z" fill="url(#gr)"/>
-    <path d="${path(s20arr)}" fill="none" stroke="#f5a623" stroke-width="1.8"/>
-    <path d="${path(t.c)}" fill="none" stroke="#4c8dff" stroke-width="2.2"/>
-    <circle cx="${X(n-1)}" cy="${Y(t.c[n-1])}" r="3.5" fill="#4c8dff"/>${xt}`;
+  let g='';
+  for(let y=Math.ceil(mn/step)*step;y<mx;y+=step)g+=`<line x1="${pl}" y1="${Y(y)}" x2="${W-pr}" y2="${Y(y)}" stroke="${grid}"/><text x="4" y="${Y(y)+4}" font-size="10" fill="${lab}">${y>=1000?Math.round(y).toLocaleString('de-DE'):de(y,step<1?2:0)}</text>`;
+  let xt='';const nt=5;
+  for(let q=0;q<nt;q++){const i=st+Math.round((n-1)*q/(nt-1));xt+=`<text x="${X(i)}" y="${xb}" font-size="10" fill="${lab}" text-anchor="${q===0?'start':q===nt-1?'end':'middle'}">${chDate(rows[i][0])}</text>`;}
+  // Volumen
+  let vb='';
+  if(CH.vol){const vm=Math.max(1,...v.slice(st));const bw=Math.max(1,(W-pl-pr)/Math.max(1,n+ext)*0.7);
+    if(vm>1){for(let i=st;i<N;i++){const hgt=vh*v[i]/vm;const up=i===0||c[i]>=c[i-1];
+      vb+=`<rect x="${(X(i)-bw/2).toFixed(1)}" y="${(vt+vh-hgt).toFixed(1)}" width="${bw.toFixed(1)}" height="${hgt.toFixed(1)}" fill="${up?CH_COL.up:CH_COL.dn}" opacity=".45"/>`;}
+      vb+=`<text x="4" y="${vt+10}" font-size="10" fill="${lab}">Vol.</text>`;}
+    else vb=`<text x="${pl}" y="${vt+vh/2}" font-size="10" fill="${lab}">Volumen folgt mit dem nächsten Update</text>`;}
+  // Markierungen
+  let mk='';
+  const evShow=ev.slice(-8),evLbl=new Set(ev.filter(e=>['hi','lo','gc','dc','dn2','up2'].includes(e.k)).slice(-4));
+  evShow.forEach(e=>{
+    const x=X(e.i),y=Y(c[e.i]);
+    const col=/hi|up|gc/.test(e.k)?CH_COL.up:CH_COL.dn;
+    const below=/lo|dn|dc/.test(e.k);
+    const sym=e.k==='hi'||e.k.startsWith('up')||e.k==='gc'?'▲':'▼';
+    const yy=below?y+14:y-8;
+    mk+=`<g><title>${chDate(rows[e.i][0],1)}: ${e.t}</title><text x="${x}" y="${yy}" font-size="${/1$/.test(e.k)?9:11}" fill="${col}" text-anchor="middle">${sym}</text>`+
+      (evLbl.has(e)?`<text x="${Math.min(W-pr-2,Math.max(pl+2,x))}" y="${below?yy+11:yy-10}" font-size="9.5" fill="${col}" text-anchor="${x>W-90?'end':x<pl+50?'start':'middle'}">${e.t}</text>`:'')+`</g>`;
+  });
+  if(earnLbl&&CH.mk){const x=X(N-1+ext);
+    mk+=`<line x1="${x}" y1="${pt}" x2="${x}" y2="${pt+ph}" stroke="${CH_COL.earn}" stroke-dasharray="3 3"/><text x="${x-3}" y="${pt+10}" font-size="10" fill="${CH_COL.earn}" text-anchor="end">${earnLbl}</text>`;}
+  let stp='';
+  if(CH.stop&&stop){const y=Y(stop),dd=(stop/lastC-1)*100;
+    stp=`<line x1="${pl}" y1="${y}" x2="${W-pr}" y2="${y}" stroke="${CH_COL.stop}" stroke-dasharray="6 4" stroke-width="1.3"/><text x="${W-pr-2}" y="${y-4}" font-size="10" fill="${CH_COL.stop}" text-anchor="end">${stopTxt} ${de(stop,stop>=1000?0:2)} (${pctS(dd)})</text>`;}
+  const svgHtml=
+   `<defs><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${CH_COL.px}" stop-opacity="0.22"/><stop offset="1" stop-color="${CH_COL.px}" stop-opacity="0"/></linearGradient></defs>
+    ${g}${vb}
+    <path d="${path(c)} L${X(N-1)},${pt+ph} L${X(st)},${pt+ph} Z" fill="url(#gr)"/>
+    ${nd?`<path d="${path(nd)}" fill="none" stroke="${CH_COL.ndx}" stroke-width="1.4" stroke-dasharray="4 3"/>`:''}
+    ${CH.sma?`<path d="${path(s2)}" fill="none" stroke="${CH_COL.s2}" stroke-width="1.6"/><path d="${path(s1)}" fill="none" stroke="${CH_COL.s1}" stroke-width="1.6"/>`:''}
+    <path d="${path(c)}" fill="none" stroke="${CH_COL.px}" stroke-width="2"/>
+    ${stp}${mk}
+    <circle cx="${X(N-1)}" cy="${Y(lastC)}" r="3.5" fill="${CH_COL.px}"/>${xt}
+    <g id="chCross" style="display:none"><line id="chCl" y1="${pt}" y2="${pt+ph+vh+12}" stroke="${lab}" stroke-dasharray="2 2"/><circle id="chCc" r="4" fill="${CH_COL.px}" stroke="#fff" stroke-width="1.5"/></g>
+    <rect id="chHit" x="${pl}" y="0" width="${W-pl-pr}" height="${H}" fill="transparent"/>`;
+  // Kopfzeile, Steuerung, Legende
+  const btn=(k,val,lbl,act,dis)=>`<span class="rng ${act?'act':''} ${dis?'dis':''}" onclick="${dis?'':`chSet('${k}','${val}')`}">${lbl}</span>`;
+  const rngHtml=CH_RANGES.map(([k,l])=>btn('r',k,l,k===r,(k==='5j'&&!has5y)||(!hasFile&&!['1m','3m','6m'].includes(k)))).join('');
+  const ivHtml=btn('iv','d','Tag',iv==='d',false)+btn('iv','w','Woche',iv==='w',!has5y);
+  const tg=(k,lbl,col)=>`<span class="chtg ${CH[k]?'on':''}" onclick="chSet('${k}')"><i style="background:${col}"></i>${lbl}</span>`;
+  const perf=(c[N-1]/c[st]-1)*100,nperf=nd?(nd[N-1]/nd[st]-1)*100:null;
+  const legend=
+    `<span><i style="background:${CH_COL.px}"></i>Kurs ${iv==='w'?'(Wochenschluss)':'(Tagesschluss)'}: <b class="${perf>=0?'g':'r'}">${pctS(perf)}</b> im Zeitraum</span>`+
+    (nd?`<span><i class="dash" style="border-color:${CH_COL.ndx}"></i>Nasdaq 100: <b class="${nperf>=0?'g':'r'}">${pctS(nperf)}</b> → ${perf>=nperf?'<span class="g">stärker als der Markt</span>':'<span class="r">schwächer als der Markt</span>'}</span>`:'');
+  const evTxt=ev.length?`<div class="chev"><b>Ereignisse im Zeitraum:</b> ${ev.slice(-6).reverse().map(e=>`<span class="${/hi|up|gc/.test(e.k)?'g':'r'}">${chDate(rows[e.i][0])} ${e.t}</span>`).join(' · ')}</div>`:'';
+  box.innerHTML=
+   `<div class="ptitle">Kurs &amp; Trend <span class="ranges">${rngHtml}<span class="chsep"></span>${ivHtml}</span></div>
+    <div class="chtgs">${tg('sma',`SMA ${k1}${iv==='w'?'W':''} / ${k2}${iv==='w'?'W':''}`,`linear-gradient(90deg,${CH_COL.s1} 50%,${CH_COL.s2} 50%)`)}${tg('ndx','Nasdaq 100',CH_COL.ndx)}${tg('vol','Volumen',CH_COL.up)}${tg('mk','Markierungen',CH_COL.earn)}${tg('stop','Stop-Linie',CH_COL.stop)}</div>
+    <div class="chwrap"><svg id="chart" width="100%" viewBox="0 0 ${W} ${H}">${svgHtml}</svg><div id="chTip" class="chtip"></div></div>
+    <div class="chleg">${legend}</div>${evTxt}
+    ${!hasFile?'<div class="m" style="font-size:11.5px;margin-top:4px">Längere Zeiträume, Wochenchart und Volumen kommen nach dem nächsten Daten-Update.</div>':''}`;
+  CH_VIEW={rows,c,v,s1,s2,nd,st,N,X,Y,iv,k1,k2,W,cur:s.cur};
+  chBindHover();
+}
+function chBindHover(){
+  const svg=document.getElementById('chart'),hit=document.getElementById('chHit'),tip=document.getElementById('chTip');
+  if(!svg||!hit)return;
+  const V=CH_VIEW;
+  const show=ev=>{
+    const rc=svg.getBoundingClientRect();const sx=(ev.clientX-rc.left)*V.W/rc.width;
+    let i=V.st,best=1e9;for(let j=V.st;j<V.N;j++){const d=Math.abs(V.X(j)-sx);if(d<best){best=d;i=j;}}
+    const x=V.X(i),y=V.Y(V.c[i]);
+    document.getElementById('chCross').style.display='';
+    const l=document.getElementById('chCl');l.setAttribute('x1',x);l.setAttribute('x2',x);
+    const cc=document.getElementById('chCc');cc.setAttribute('cx',x);cc.setAttribute('cy',y);
+    const ch=i>0?(V.c[i]/V.c[i-1]-1)*100:null,since=(V.c[V.N-1]/V.c[i]-1)*100;
+    const nd=V.nd&&V.nd[i]&&V.nd[V.N-1]?(V.nd[V.N-1]/V.nd[i]-1)*100:null;
+    tip.innerHTML=`<b>${chDate(V.rows[i][0],1)}${V.iv==='w'?' (Woche)':''}</b><br>Kurs ${money(V.c[i],V.cur,V.c[i]>=1000?0:2)} <span class="${ch>=0?'g':'r'}">${ch!=null?pctS(ch):''}</span>`+
+      (V.v[i]?`<br>Volumen ${chVol(V.v[i])}`:'')+
+      (V.s1[i]?`<br>SMA ${V.k1}${V.iv==='w'?'W':''}: ${de(V.s1[i],V.s1[i]>=1000?0:2)}`:'')+(V.s2[i]?` · ${V.k2}${V.iv==='w'?'W':''}: ${de(V.s2[i],V.s2[i]>=1000?0:2)}`:'')+
+      (i<V.N-1?`<br>Seitdem: <span class="${since>=0?'g':'r'}">${pctS(since)}</span>${nd!=null?` (Nasdaq ${pctS(nd)})`:''}`:'');
+    tip.style.display='block';
+    const px=x*rc.width/V.W;tip.style.left=(px>rc.width/2?px-tip.offsetWidth-12:px+12)+'px';tip.style.top='6px';
+  };
+  const hide=()=>{tip.style.display='none';const g=document.getElementById('chCross');if(g)g.style.display='none';};
+  hit.addEventListener('pointermove',show);hit.addEventListener('pointerdown',show);
+  hit.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')hide();});
+  document.addEventListener('pointerdown',e=>{if(!svg.contains(e.target))hide();},{once:true});
 }
 // ===== Interaktion =====
 function switchMode(el,id){
@@ -1790,7 +1963,7 @@ async function loadDailyData(){
       s.price=d.price;s.chg=d.chg;s.chgN='';s.ah=null;s.liveData=true;
       if(d.hist&&d.hist.length>20)s.hist=d.hist;
       if(d.hi52)s.hi52=d.hi52;if(d.lo52)s.lo52=d.lo52;
-      s.sma50=d.sma50;s.sma200=d.sma200;s.action=d.action||null;
+      s.sma50=d.sma50;s.sma200=d.sma200;s.action=d.action||null;s.val=d.val||null;
       if(d.earn){const [y,m,dd]=d.earn.split('-');s.earn=dd+'.'+m+'.'+y;}
       else{const ed=parseDE(s.earn);if(ed&&d.asOf&&ed<new Date(d.asOf))s.earn='noch offen';}
       // Hinweise mit inzwischen veralteten Countdowns ausblenden
@@ -1846,6 +2019,7 @@ function renderSigbar(){
     chip('buy','🚀 Chancen',c.buy,nn.buy?` <span class="nn">(${nn.buy} neu)</span>`:'')+
     chip('watch','👀 Beobachten',c.watch,'')+
     chip('earn','📅 Earnings ≤ 7 Tage',c.earn,'')+
+    chip('teuer','💰 Teuer bewertet',Object.values(STOCKS).filter(s=>s.val&&s.val.lvl==='teuer').length,'')+
     (sigFilter?`<div class="sig" onclick="setFilter(null)">✕ Filter aufheben</div>`:'');
 }
 function setFilter(k){sigFilter=sigFilter===k?null:k;renderSigbar();buildWL();
@@ -1860,7 +2034,7 @@ function spark(s){
   return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="1.6"/></svg>`;
 }
 function matchFilter(s){
-  if(!sigFilter)return true;const a=s.action;if(!a)return false;
+  if(!sigFilter)return true;if(sigFilter==='teuer')return !!(s.val&&s.val.lvl==='teuer');const a=s.action;if(!a)return false;
   if(sigFilter==='earn')return (a.why||[]).some(w=>w.includes('Quartalszahlen'));
   return a.lvl===sigFilter;
 }
@@ -1881,7 +2055,7 @@ function buildWL(){
     return `<div class="srow l-${a.lvl}${tk===currentTk?' sel':''}" data-tk="${tk}" title="${esc(a.label||'')}${a.why?' – '+esc(a.why.join(' · ')):''}">
       <div class="si">${LV_ICON[a.lvl]||''}</div>
       <div class="sn"><div class="l1"><b>${tk}</b>${a.new&&a.lvl!=='hold'?'<span class="newtag">NEU</span>':''}<span>${esc(s.n)}</span></div>
-        <div class="l2">${money(s.price,s.cur,s.price>=10000?0:2)} · <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span></div></div>
+        <div class="l2">${money(s.price,s.cur,s.price>=10000?0:2)} · <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span>${s.val&&s.val.lvl==='teuer'?' · <span class="r">💰 teuer</span>':''}</div></div>
       <div>${spark(s)}</div>
       <div class="wsc ${clsOf(s.sc.t)}">${s.sc.t}</div></div>`;}).join('')
     :'<div class="empty">Keine Treffer. Für neue Werte im Chat „analysiere …“ schreiben oder in data/watchlist.json eintragen.</div>';
@@ -1902,7 +2076,20 @@ function renderActbox(s){
     <div class="at"><span>${esc(a.label)}</span>${a.new&&a.lvl!=='hold'?'<span class="newtag" style="font-size:11px;padding:1px 7px;background:var(--blu);color:#fff;border-radius:7px">NEU seit gestern</span>':''}</div>
     <ul>${(a.why||[]).map(w=>`<li>${esc(w)}</li>`).join('')}</ul>
     ${a.idea?`<div class="idea">👉 ${esc(a.idea)}</div>`:''}
-    <div class="disc">Regelbasierte Handlungsidee aus Kursdaten (Trend, SMA 50/200, RSI, Abstand zum Hoch, Earnings). Keine Anlageberatung – eigene Prüfung und Risikomanagement nötig.</div></div>`;
+    <div class="disc">Regelbasierte Handlungsidee aus Kursdaten (Trend, SMA 50/200, RSI, Abstand zum Hoch, Earnings). Keine Anlageberatung – eigene Prüfung und Risikomanagement nötig.</div></div>`+valBox(s);
+}
+function valBox(s){
+  const v=s.val,lines=[];
+  if(v&&v.why)v.why.forEach(w=>lines.push(esc(w)));
+  // Kursziel aus der Tiefenanalyse (Stand der Analyse-Texte)
+  if(!s.stub&&s.tgt&&s.tgt.a&&s.price>s.tgt.a)lines.push(`Kurs liegt über dem Ø-Analysten-Kursziel ${money(s.tgt.a,s.cur,s.tgt.a>=1000?0:2)} (Stand ${s.adate||DEFAULT_ADATE})`);
+  if(!v&&!lines.length)return '';
+  const lvl=v&&v.lvl||'none';
+  const kpi=v?[v.pe?`KGV ${de(v.pe,1)}`:'',v.ps?`KUV ${de(v.ps,1)}`:'',v.peg?`PEG ${de(v.peg,2)}`:'',v.revG!=null?`Umsatz ${pctS(v.revG)}`:'',v.epsG!=null?`Gewinn/Aktie ${pctS(v.epsG)}`:''].filter(Boolean).join(' · '):'';
+  return `<div class="valbox v-${lvl}"><div class="vt">${v?esc(v.label):'Bewertung'}</div>
+    ${kpi?`<div class="vk">${kpi}</div>`:''}
+    <ul>${lines.map(l=>`<li>${l}</li>`).join('')}</ul>
+    <div class="disc">Bewertung regelbasiert aus Finnhub-Kennzahlen${v&&v.asOf?' vom '+isoDE(v.asOf):''} (KGV, KUV, PEG = KGV ÷ Gewinnwachstum, letzte Quartalszahlen). Teuer heißt: Wachstum rechtfertigt den Preis kaum, Rückschläge fallen oft stärker aus. Keine Anlageberatung.</div></div>`;
 }
 function clampify(root){
   (root||document).querySelectorAll('#fazitbox, #earnexpbox .fazit, .zone, .mverdict').forEach(el=>{
