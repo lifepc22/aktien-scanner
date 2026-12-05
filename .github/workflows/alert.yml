@@ -1,0 +1,46 @@
+name: Eilmeldung Markt
+
+on:
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Testmeldung senden (1 = ja)"
+        default: "1"
+  schedule:
+    - cron: "7 * * * *"       # stündlich; Indizes/Aktien nur Mo–Fr 8–23 Uhr Berlin, Bitcoin rund um die Uhr
+
+permissions:
+  contents: write
+
+concurrency:
+  group: eilmeldung
+  cancel-in-progress: false
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Märkte prüfen und ggf. melden
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ALERT_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test || '' }}
+        run: python scripts/alert.py
+
+      - name: Meldestand speichern (gegen Doppelmeldungen)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/alert_state.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            git commit -m "Eilmeldung-Status $(date -u +%Y-%m-%dT%H:%M)"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
