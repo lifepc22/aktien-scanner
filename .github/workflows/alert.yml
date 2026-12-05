@@ -4,8 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       test:
-        description: "Testmeldung senden (1 = ja)"
+        description: "Kurs-Eilmeldung testen (1 = ja)"
         default: "1"
+      news_test:
+        description: "Nachrichten-Eilmeldung testen (1 = ja)"
+        default: "0"
   schedule:
     - cron: "7 * * * *"       # stündlich; Indizes/Aktien nur Mo–Fr 8–23 Uhr Berlin, Bitcoin rund um die Uhr
 
@@ -33,11 +36,23 @@ jobs:
           ALERT_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test || '' }}
         run: python scripts/alert.py
 
+      - name: Wichtige Nachrichten prüfen (Finnhub + Claude Haiku)
+        continue-on-error: true
+        env:
+          FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NEWS_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.news_test || '' }}
+        run: |
+          if [ -n "$ANTHROPIC_API_KEY" ]; then pip install --quiet anthropic; fi
+          python scripts/news.py
+
       - name: Meldestand speichern (gegen Doppelmeldungen)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/alert_state.json
+          git add data/alert_state.json data/news_state.json 2>/dev/null || git add data/alert_state.json
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
