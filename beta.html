@@ -1610,8 +1610,8 @@ function drawChart(s,t){
   if(data===undefined){
     // Erst sofort mit Notfall-Daten zeichnen, dann Datei laden
     chRender(s,null,null);
-    Promise.all([chLoad(tk),chLoad('_NDX')]).then(([d,n])=>{CH_CACHE[tk+'_d']=d;CH_CACHE['_NDX_d']=n;if(currentTk===tk)chRender(s,d,n);});
-  }else chRender(s,data,CH_CACHE['_NDX_d']);
+    Promise.all([chLoad(tk),chLoad('INDEX_NDX')]).then(([d,n])=>{CH_CACHE[tk+'_d']=d;CH_CACHE['INDEX_NDX_d']=n;if(currentTk===tk)chRender(s,d,n);});
+  }else chRender(s,data,CH_CACHE['INDEX_NDX_d']);
 }
 
 function chRender(s,file,ndxFile){
@@ -1632,7 +1632,7 @@ function chRender(s,file,ndxFile){
   // Nasdaq ausrichten (letzter bekannter Wert bis zum Datum)
   let nd=null;
   const nrows=ndxFile&&(iv==='w'?ndxFile.w:ndxFile.d);
-  if(CH.ndx&&nrows&&nrows.length&&/^\d{4}/.test(rows[0][0])&&tk!=='_NDX'){
+  if(CH.ndx&&nrows&&nrows.length&&/^\d{4}/.test(rows[0][0])&&tk!=='INDEX_NDX'){
     nd=new Array(N).fill(null);let j=0,last=null;
     for(let i=0;i<N;i++){while(j<nrows.length&&nrows[j][0]<=rows[i][0]){last=nrows[j][1];j++;}nd[i]=last;}
     const b=nd[st];if(b){const f=c[st]/b;nd=nd.map(x=>x==null?null:x*f);}else nd=null;
@@ -1669,7 +1669,7 @@ function chRender(s,file,ndxFile){
           if(s1[i-1]>=s2[i-1]&&s1[i]<s2[i])ev.push({i,t:'Death Cross',k:'dc'});
         }
       }
-      if(n<=130&&s1[i]&&s1[i-1]){
+      if(n<=70&&s1[i]&&s1[i-1]){
         if(c[i-1]>=s1[i-1]&&c[i]<s1[i])ev.push({i,t:`unter SMA ${iv==='w'?'10W':'50'}`,k:'dn1'});
         if(c[i-1]<s1[i-1]&&c[i]>=s1[i])ev.push({i,t:`über SMA ${iv==='w'?'10W':'50'}`,k:'up1'});
       }
@@ -1705,15 +1705,15 @@ function chRender(s,file,ndxFile){
     const col=/hi|up|gc/.test(e.k)?CH_COL.up:CH_COL.dn;
     const below=/lo|dn|dc/.test(e.k);
     const sym=e.k==='hi'||e.k.startsWith('up')||e.k==='gc'?'▲':'▼';
-    const yy=below?y+14:y-8;
+    const yy=below?Math.min(pt+ph-2,y+14):Math.max(pt+10,y-8);
     mk+=`<g><title>${chDate(rows[e.i][0],1)}: ${e.t}</title><text x="${x}" y="${yy}" font-size="${/1$/.test(e.k)?9:11}" fill="${col}" text-anchor="middle">${sym}</text>`+
-      (evLbl.has(e)?`<text x="${Math.min(W-pr-2,Math.max(pl+2,x))}" y="${below?yy+11:yy-10}" font-size="9.5" fill="${col}" text-anchor="${x>W-90?'end':x<pl+50?'start':'middle'}">${e.t}</text>`:'')+`</g>`;
+      (evLbl.has(e)?`<text x="${Math.min(W-pr-2,Math.max(pl+2,x))}" y="${below?Math.min(pt+ph+8,yy+11):(yy-10<pt+8?yy+22:yy-10)}" font-size="9.5" fill="${col}" text-anchor="${x>W-90?'end':x<pl+50?'start':'middle'}">${e.t}</text>`:'')+`</g>`;
   });
   if(earnLbl&&CH.mk){const x=X(N-1+ext);
     mk+=`<line x1="${x}" y1="${pt}" x2="${x}" y2="${pt+ph}" stroke="${CH_COL.earn}" stroke-dasharray="3 3"/><text x="${x-3}" y="${pt+10}" font-size="10" fill="${CH_COL.earn}" text-anchor="end">${earnLbl}</text>`;}
   let stp='';
   if(CH.stop&&stop){const y=Y(stop),dd=(stop/lastC-1)*100;
-    stp=`<line x1="${pl}" y1="${y}" x2="${W-pr}" y2="${y}" stroke="${CH_COL.stop}" stroke-dasharray="6 4" stroke-width="1.3"/><text x="${W-pr-2}" y="${y-4}" font-size="10" fill="${CH_COL.stop}" text-anchor="end">${stopTxt} ${de(stop,stop>=1000?0:2)} (${pctS(dd)})</text>`;}
+    stp=`<line x1="${pl}" y1="${y}" x2="${W-pr}" y2="${y}" stroke="${CH_COL.stop}" stroke-dasharray="6 4" stroke-width="1.3"/><text x="${pl+4}" y="${y-4}" font-size="10" fill="${CH_COL.stop}">${stopTxt} ${de(stop,stop>=1000?0:2)} (${pctS(dd)})</text>`;}
   const svgHtml=
    `<defs><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${CH_COL.px}" stop-opacity="0.22"/><stop offset="1" stop-color="${CH_COL.px}" stop-opacity="0"/></linearGradient></defs>
     ${g}${vb}
