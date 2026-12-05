@@ -39,7 +39,7 @@ SYSTEM = (
     "Regulierung, Inflationsdaten mit großer Überraschung). Normale Analystenmeinungen, Kursziel-Änderungen, "
     "Werbung, Rückblicke, Ratgeber, Gerüchte ohne Quelle und Wiederholungen bekannter Themen höchstens 5. "
     "Sei streng: an einem normalen Tag erreicht keine oder höchstens eine Meldung 8. "
-    "Gib für jede Meldung ab 7 eine deutsche Kurzfassung (ein Satz, max. 25 Wörter) und in wenigen Wörtern, "
+    "Gib für jede Meldung eine deutsche Kurzfassung (ein Satz, max. 25 Wörter) und in wenigen Wörtern, "
     "welche Aktien oder Märkte betroffen sind. Erfinde nichts, was nicht in Schlagzeile/Zusammenfassung steht."
 )
 
@@ -119,7 +119,7 @@ def main():
     for n in sorted(news, key=lambda x: -(x.get("datetime") or 0)):
         nid = str(n.get("id") or n.get("url"))
         head = (n.get("headline") or "").strip()
-        if not head or nid in seen or head.lower() in heads or (n.get("datetime") or 0) < cutoff:
+        if not head or (nid in seen and not test) or head.lower() in heads or (n.get("datetime") or 0) < cutoff:
             continue
         heads.add(head.lower())
         cand.append(n)
@@ -178,8 +178,10 @@ def main():
     for it, n in hits[:5]:
         tk = n["_tk"]
         link = f' · <a href="{PAGE}#{urllib.parse.quote(tk)}">{esc(tk)}</a>' if tk else ""
-        parts.append(f"{'🔴' if it['score'] >= 9 else '🟠'} <b>{esc(it['de'])}</b>\n"
-                     f"<i>Betrifft: {esc(it['betrifft'])}</i>{link}\n"
+        parts.append(f"{'🔴' if it['score'] >= 9 else '🟠'} <b>{esc(it['de'] or n['headline'])}</b>\n"
+                     + (f"<i>Betrifft: {esc(it['betrifft'])}</i>" if it["betrifft"] else "") + f"{link}\n"
+                     + (f"<i>Wichtigkeit (Test): {it['score']}/10</i>\n" if test else "")
+                     +
                      f'<a href="{esc(n.get("url", ""))}">Quelle: {esc(n.get("source") or "Originalmeldung")} ↗</a>')
     head = "🧪 <b>Nachrichten-Eilmeldung (Test)</b>" if test else "📰 <b>EILMELDUNG Nachrichten</b>"
     msg = (f"{head} · {loc:%d.%m. %H:%M} Uhr\n\n" + "\n\n".join(parts)
