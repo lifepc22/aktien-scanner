@@ -4,6 +4,7 @@
 Holt Tageskurse (1 Jahr) von Yahoo Finance und Earnings-Termine von Finnhub
 und schreibt:
   data/prices.json   – Kurs, Tagesänderung, 52-Wochen-Hoch/Tief, Verlauf je Ticker
+  data/charts/*.json – Chartdaten je Ticker: 2 Jahre Tageskurse + 5 Jahre Wochenkurse mit Volumen
   data/signals.json  – kurze Signal-Liste (Setups, Trendbrüche, Earnings <= 7 Tage)
 
 Nur Standardbibliothek, keine pip-Pakete nötig.
@@ -22,6 +23,7 @@ DATA = os.path.join(ROOT, "data")
 WATCHLIST = os.path.join(DATA, "watchlist.json")
 UA = {"User-Agent": "Mozilla/5.0 (aktien-scanner; GitHub Actions)"}
 
+CHARTS = os.path.join(DATA, "charts")
 HIST_DAYS = 125         # so viele Handelstage (~6 Monate) gehen an die Webseite (Chart, RSI, SMA 20/50)
 EARN_WINDOW = 7         # Earnings-Warnung, wenn Termin in <= 7 Tagen
 SETUP_NEAR_HIGH = 0.05  # Setup: Kurs höchstens 5 % unter dem 52-Wochen-Hoch
@@ -151,22 +153,130 @@ def assess(closes, earn_days):
     }
 
 
-def yahoo_history(symbol):
+def yahoo_history(symbol, rng="2y", interval="1d", with_volume=False):
     url = ("https://query1.finance.yahoo.com/v8/finance/chart/"
-           + urllib.parse.quote(symbol) + "?range=1y&interval=1d")
+           + urllib.parse.quote(symbol) + f"?range={rng}&interval={interval}")
     j = get_json(url)
     res = j["chart"]["result"][0]
     ts = res.get("timestamp") or []
-    closes = res["indicators"]["quote"][0].get("close") or []
+    q = res["indicators"]["quote"][0]
+    closes = q.get("close") or []
+    vols = q.get("volume") or [None] * len(closes)
     meta = res.get("meta", {})
     div = 100.0 if meta.get("currency") in ("GBp", "GBX", "ZAc", "ILA") else 1.0  # Pence -> Pfund
-    rows = [(datetime.fromtimestamp(t, timezone.utc).date(), c / div)
-            for t, c in zip(ts, closes) if c is not None]
+    rows = [(datetime.fromtimestamp(t, timezone.utc).date(), c / div) + ((int(v or 0),) if with_volume else ())
+            for t, c, v in zip(ts, closes, vols) if c is not None]
     if div != 1.0:
         meta = dict(meta, currency={"GBp": "GBP", "GBX": "GBP", "ZAc": "ZAR", "ILA": "ILS"}[meta["currency"]])
     if len(rows) < 2:
         raise ValueError("zu wenige Kursdaten")
     return rows, meta
+
+
+def chart_file(tk):
+    return os.path.join(CHARTS, "".join(ch if ch.isalnum() else "_" for ch in tk) + ".json")
+
+
+def write_chart(tk, symbol, daily, cur):
+    """Chartdaten für die Webseite: 2 Jahre täglich (aus daily) + 5 Jahre wöchentlich."""
+    try:
+        weekly, _ = yahoo_history(symbol, "5y", "1wk", with_volume=True)
+    except Exception as e:  # noqa: BLE001
+        print(f"    ! Wochendaten {tk}: {e}")
+        weekly = []
+    out = {"tk": tk, "cur": cur,
+           "d": [[d.isoformat(), round(c, 4), v] for d, c, v in daily],
+           "w": [[d.isoformat(), round(c, 4), v] for d, c, v in weekly]}
+    with open(chart_file(tk), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+
+
+def _pick(m, *keys):
+    for k in keys:
+        v = m.get(k)
+        if isinstance(v, (int, float)):
+            return float(v)
+    return None
+
+
+VAL_LABELS = {"teuer": "🔴 Teuer / überbewertet", "ambitioniert": "🟠 Ambitioniert bewertet",
+              "fair": "🟢 Fair bewertet", "guenstig": "🟢 Günstig bewertet"}
+
+
+def finnhub_valuation(key, sym, debug=False):
+    """Bewertung aus Finnhub-Kennzahlen (KGV, KUV, Wachstum) und den letzten Quartalszahlen.
+    Regelbasiert, keine Anlageberatung."""
+    base = "https://finnhub.io/api/v1/"
+    m = get_json(base + "stock/metric?" + urllib.parse.urlencode({"symbol": sym, "metric": "all", "token": key})).get("metric") or {}
+    time.sleep(1.05)
+    try:
+        earn = get_json(base + "stock/earnings?" + urllib.parse.urlencode({"symbol": sym, "token": key})) or []
+    except Exception:  # noqa: BLE001
+        earn = []
+    time.sleep(1.05)
+    if debug:
+        print("    Finnhub-Kennzahlen (Auszug):", {k: m[k] for k in sorted(m) if any(x in k.lower() for x in ("pe", "ps", "growth"))})
+    if not m:
+        return None
+    pe = _pick(m, "peTTM", "peExclExtraTTM", "peBasicExclExtraTTM", "peNormalizedAnnual")
+    ps = _pick(m, "psTTM", "psAnnual")
+    rev_g = _pick(m, "revenueGrowthTTMYoy", "revenueGrowthQuarterlyYoy", "revenueGrowth3Y")
+    eps_g = _pick(m, "epsGrowthTTMYoy", "epsGrowthQuarterlyYoy", "epsGrowth3Y", "epsGrowth5Y")
+    peg = _pick(m, "pegTTM", "pegRatio")
+    if peg is None and pe and pe > 0 and eps_g and eps_g > 0:
+        peg = pe / eps_g
+    grow = max([g for g in (rev_g, eps_g) if g is not None], default=None)
+    why, lvl = [], None
+    # 🔴 teuer
+    if pe and pe > 0 and peg and peg > 3 and eps_g and eps_g > 0:
+        why.append(f"PEG {fmt(peg, 1)}: KGV {fmt(pe, 0)} deutlich über dem Gewinnwachstum ({fmt(eps_g, 0)} %)")
+    if pe and pe > 60 and (rev_g is None or rev_g < 25):
+        why.append(f"KGV {fmt(pe, 0)} bei nur {fmt(rev_g or 0, 0)} % Umsatzwachstum")
+    if (pe is None or pe <= 0) and ps and ps > 10:
+        why.append(f"Verlust und Kurs-Umsatz-Verhältnis {fmt(ps, 1)}")
+    if ps and ps > 20 and (rev_g is None or rev_g < 40):
+        why.append(f"Kurs-Umsatz-Verhältnis {fmt(ps, 1)} sehr hoch")
+    if why:
+        lvl = "teuer"
+    else:
+        if pe and pe > 0 and peg and 2 <= peg <= 3:
+            why.append(f"PEG {fmt(peg, 1)}: Wachstum ist eingepreist")
+        if pe and 35 <= pe <= 60 and (grow is None or grow < 15):
+            why.append(f"KGV {fmt(pe, 0)} bei mäßigem Wachstum")
+        if ps and 8 <= ps <= 20 and (rev_g is None or rev_g < 20):
+            why.append(f"Kurs-Umsatz-Verhältnis {fmt(ps, 1)}")
+        if why:
+            lvl = "ambitioniert"
+        elif pe and pe > 0:
+            if pe < 15 and (peg is None or peg < 1) and (grow is None or grow > 0):
+                lvl = "guenstig"
+                why.append(f"KGV {fmt(pe, 0)}" + (f", PEG {fmt(peg, 1)}" if peg else ""))
+            elif peg is not None and peg < 1.5 or pe < 25:
+                lvl = "fair"
+                why.append(f"KGV {fmt(pe, 0)}" + (f", PEG {fmt(peg, 1)}" if peg else "") + (f", Wachstum {fmt(grow, 0)} %" if grow is not None else ""))
+    # Letzte Quartalszahlen: über oder unter der Erwartung?
+    last = None
+    q = [e for e in earn if isinstance(e.get("actual"), (int, float)) and isinstance(e.get("estimate"), (int, float))][:4]
+    if q:
+        e = q[0]
+        sp = e.get("surprisePercent")
+        if not isinstance(sp, (int, float)):
+            sp = (e["actual"] / e["estimate"] - 1) * 100 if e["estimate"] else 0
+        beats = sum(x["actual"] >= x["estimate"] for x in q)
+        last = {"period": e.get("period"), "actual": e["actual"], "estimate": e["estimate"],
+                "surprise": round(sp, 1), "beats": beats, "of": len(q)}
+        if e["actual"] < e["estimate"]:
+            pd = e.get("period") or ""
+            why.append(f"Letzte Zahlen{(' (Quartal ' + pd[5:7] + '/' + pd[:4] + ')') if len(pd) >= 7 else ''} unter Erwartung ({fmt(sp, 1)} %)")
+        else:
+            why.append(f"Letzte Zahlen über Erwartung (+{fmt(abs(sp), 1)} %), {beats} von {len(q)} Quartalen übertroffen")
+    if not lvl and not last:
+        return None
+    return {"lvl": lvl, "label": VAL_LABELS.get(lvl, "Bewertung: keine klare Einstufung"), "why": why,
+            "pe": round(pe, 1) if pe else None, "ps": round(ps, 1) if ps else None,
+            "peg": round(peg, 2) if peg else None, "revG": round(rev_g, 1) if rev_g is not None else None,
+            "epsG": round(eps_g, 1) if eps_g is not None else None, "last": last,
+            "asOf": date.today().isoformat()}
 
 
 def finnhub_earnings(key, start, end):
@@ -207,13 +317,17 @@ def main():
     except Exception:  # noqa: BLE001
         pass
 
+    os.makedirs(CHARTS, exist_ok=True)
     market = {}
     for sym, label in MARKET:
         try:
-            rows, meta = yahoo_history(sym)
-            c = [x for _, x in rows]
+            rows, meta = yahoo_history(sym, with_volume=True)
+            c = [r[1] for r in rows]
+            if sym == "^NDX":   # Vergleichslinie im Chart
+                write_chart("_NDX", sym, rows, meta.get("currency"))
             market[label] = {"price": round(c[-1], 2), "chg": round((c[-1] / c[-2] - 1) * 100, 2),
                              "asOf": rows[-1][0].isoformat()}
+            rows = [r[:2] for r in rows]
             print(f"  ✓ Markt {label}: {c[-1]:.2f}")
         except Exception as e:  # noqa: BLE001
             print(f"  ✗ Markt {label}: {e}")
@@ -222,11 +336,16 @@ def main():
     for item in wl:
         tk, ysym = item["tk"], item.get("yahoo", item["tk"])
         try:
-            rows, meta = yahoo_history(ysym)
+            vrows, meta = yahoo_history(ysym, with_volume=True)
         except Exception as e:  # noqa: BLE001
             print(f"  ✗ {tk} ({ysym}): {e}")
             failed.append(tk)
             continue
+        try:
+            write_chart(tk, ysym, vrows, meta.get("currency"))
+        except Exception as e:  # noqa: BLE001
+            print(f"    ! Chartdatei {tk}: {e}")
+        rows = [r[:2] for r in vrows][-252:]   # Kennzahlen auf Basis von 1 Jahr (52 Wochen, reicht für SMA 200)
         closes = [c for _, c in rows]
         last, prev = closes[-1], closes[-2]
         s50, s200 = sma(closes, 50), sma(closes, 200)
@@ -236,6 +355,17 @@ def main():
         earn = earnings.get(item.get("finnhub", tk))
         earn_days = (date.fromisoformat(earn) - today).days if earn else None
         act = assess(closes, earn_days)
+        val = None
+        if key:
+            try:
+                val = finnhub_valuation(key, item.get("finnhub", tk), debug=not prices)
+            except Exception as e:  # noqa: BLE001
+                print(f"    ! Bewertung {tk}: {e}")
+        if val and val["lvl"] == "teuer":
+            if act["lvl"] == "buy":
+                act["why"].append("Achtung: hoch bewertet – Rückschlagrisiko größer")
+            elif act["lvl"] in ("danger", "warn"):
+                act["why"].append("Dazu: hoch bewertet")
         # "neu" = Stufe anders als am vorherigen Handelstag (Wiederholungslauf am selben Tag behält den Vergleich)
         o = old_stocks.get(tk) or {}
         oa = o.get("action") or {}
@@ -254,6 +384,7 @@ def main():
             "currency": meta.get("currency"),
             "earn": earn,
             "action": act,
+            "val": val,
             "hist": [[d.strftime("%d.%m"), round(c, 4)] for d, c in rows[-HIST_DAYS:]],
         }
         print(f"  ✓ {tk:6} {ysym:10} Yahoo {rows[-1][0]}  {last:.2f} ({chg:+.2f} %)")
@@ -276,7 +407,8 @@ def main():
                 signals.append({"tk": tk, "name": name, "type": "earnings",
                                 "text": f"Earnings am {date.fromisoformat(earn).strftime('%d.%m.%Y')} (in {days} Tagen)"})
         if act["lvl"] != "hold":
-            actions.append({"tk": tk, "name": name, **{k: act[k] for k in ("lvl", "label", "why", "idea", "stop", "new")}})
+            actions.append({"tk": tk, "name": name, **{k: act[k] for k in ("lvl", "label", "why", "idea", "stop", "new")},
+                            "val": val["lvl"] if val else None})
         time.sleep(0.3)
 
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")

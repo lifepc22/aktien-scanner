@@ -97,7 +97,11 @@ def build_messages(data, prices, market, now):
         nn = sum(a["lvl"] == lvl and a.get("new") for a in acts)
         if n:
             counts.append(f"{ICON[lvl]} {n}" + (f" ({nn} neu)" if nn else ""))
-    out += [" · ".join(counts), ""]
+    exp = sorted(tk for tk, p in prices.items() if (p.get("val") or {}).get("lvl") == "teuer")
+    out += [" · ".join(counts)]
+    if exp:
+        out.append("💰 Teuer bewertet: " + ", ".join(tk_link(tk) for tk in exp))
+    out.append("")
 
     for lvl, title in SECTIONS:
         items = [a for a in acts if a["lvl"] == lvl]
@@ -113,6 +117,9 @@ def build_messages(data, prices, market, now):
             if p:
                 out.append(f"      {price_txt(p)}")
             out.append(f"      {esc(' · '.join(a['why']))}")
+            v = (p or {}).get("val") or {}
+            if v.get("lvl") == "teuer":
+                out.append(f"      💰 <b>Teuer bewertet:</b> {esc((v.get('why') or [''])[0])}")
             if a.get("idea"):
                 out.append(f"      👉 <i>{esc(a['idea'])}</i>")
         if old:
