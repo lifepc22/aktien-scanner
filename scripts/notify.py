@@ -126,6 +126,20 @@ def build_messages(data, prices, market, now):
             out.append(("Weiterhin: " if fresh else "Unverändert: ") + ", ".join(tk_link(a["tk"]) for a in old))
         out.append("")
 
+    # Neue KI-Einordnungen nach frischen Quartalszahlen
+    try:
+        with open(os.path.join(ROOT, "data", "texts.json"), encoding="utf-8") as f:
+            texts = json.load(f)
+    except Exception:  # noqa: BLE001
+        texts = {}
+    fresh_t = [(tk, t) for tk, t in sorted(texts.items())
+               if t.get("asOf") and (now.date() - datetime.fromisoformat(t["asOf"]).date()).days <= 1]
+    if fresh_t:
+        out.append("📝 <b>NEUE QUARTALSZAHLEN</b> <i>– kurz eingeordnet</i>")
+        for tk, t in fresh_t:
+            out.append(f"{tk_link(tk)}: {esc(t['text'])}")
+        out.append("")
+
     out.append(f'👉 <a href="{PAGE}">Scanner öffnen</a>')
     out.append("<i>Regelbasierte Signale aus Kursdaten, keine Anlageberatung.</i>")
 
@@ -182,6 +196,12 @@ def main():
 
     acts = data.get("actions", [])
     relevant = [a for a in acts if a["lvl"] in ("danger", "warn", "buy") and (a.get("new") or is_earn(a))]
+    try:
+        with open(os.path.join(ROOT, "data", "texts.json"), encoding="utf-8") as f:
+            if any((now.date() - datetime.fromisoformat(t["asOf"]).date()).days <= 1 for t in json.load(f).values()):
+                relevant.append("texte")
+    except Exception:  # noqa: BLE001
+        pass
     if not relevant and only:
         print("Nichts Neues (keine neuen Warnungen/Chancen, keine Earnings) – keine Nachricht.")
         return
