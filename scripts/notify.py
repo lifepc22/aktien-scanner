@@ -41,7 +41,98 @@ except Exception:  # noqa: BLE001  (z. B. Windows ohne tzdata): MEZ/MESZ von Han
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGE = "https://lifepc22.github.io/aktien-scanner/"
-GROUPS = [("earnings", "📅 Earnings ≤ 7 Tage"), ("setup", "🚀 Setups"), ("trendbruch", "⚠️ Trendbrüche")]
+CUR = {"USD": "$", "EUR": "€", "GBP": "£", "KRW": "₩", "JPY": "¥", "CHF": "CHF", "HKD": "HK$"}
+WD = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+
+
+def de(x, nd=2):
+    """Zahl im deutschen Format, z. B. 1.234,56"""
+    return f"{x:,.{nd}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def pct(x, nd=1):
+    return ("+" if x >= 0 else "−") + de(abs(x), nd) + " %"
+
+
+def esc(t):
+    return str(t).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def price_txt(p):
+    cur = CUR.get(p.get("currency") or "", p.get("currency") or "")
+    nd = 0 if p["price"] >= 10000 else 2
+    dot = "🟢" if p["chg"] >= 0 else "🔴"
+    return f"{de(p['price'], nd)} {cur}  {dot} {pct(p['chg'])}"
+
+
+def build_message(data, prices, now):
+    sig = data.get("signals", [])
+    earn, setup, trend = [], [], {}
+    for s in sig:
+        if s["type"] == "trendbruch":
+            t = trend.setdefault(s["tk"], {"name": s["name"], "sma": set()})
+            t["sma"].add(200 if "SMA 200" in s["text"] else 50)
+        elif s["type"] == "earnings":
+            earn.append(s)
+        elif s["type"] == "setup":
+            setup.append(s)
+
+    as_of = max((p.get("asOf", "") for p in prices.values()), default="")
+    out = [f"📊 <b>Aktien-Scanner</b> · {WD[now.weekday()]} {now:%d.%m.}"]
+    if as_of:
+        d = datetime.fromisoformat(as_of)
+        out.append(f"<i>Schlusskurse vom {WD[d.weekday()]} {d:%d.%m.}</i>")
+    counts = []
+    if earn:
+        counts.append(f"📅 {len(earn)} Earnings")
+    if setup:
+        counts.append(f"🚀 {len(setup)} Setups")
+    if trend:
+        counts.append(f"⚠️ {len(trend)} Trendbrüche")
+    out += [" · ".join(counts), ""]
+
+    def line(tk, name, extra):
+        p = prices.get(tk)
+        second = (price_txt(p) + "  ·  " if p else "") + extra
+        return f"<b>{esc(tk)}</b> · {esc(name)}\n      {second}"
+
+    if earn:
+        out.append("📅 <b>EARNINGS IN ≤ 7 TAGEN</b>")
+        for s in sorted(earn, key=lambda s: (prices.get(s["tk"]) or {}).get("earn") or ""):
+            e = (prices.get(s["tk"]) or {}).get("earn")
+            if e:
+                d = datetime.fromisoformat(e)
+                days = (d.date() - now.date()).days
+                when = "heute" if days == 0 else "morgen" if days == 1 else f"in {days} Tagen"
+                extra = f"<b>{WD[d.weekday()]} {d:%d.%m.}</b> ({when})"
+            else:
+                extra = esc(s["text"])
+            out.append(line(s["tk"], s["name"], extra))
+        out.append("")
+
+    if setup:
+        out.append("🚀 <b>SETUPS</b> <i>– Aufwärtstrend, nahe 52W-Hoch</i>")
+
+        def dist(s):
+            p = prices.get(s["tk"]) or {}
+            return (p["price"] / p["hi52"] - 1) * 100 if p.get("hi52") else -99
+
+        for s in sorted(setup, key=dist, reverse=True):
+            d = dist(s)
+            extra = "🏁 <b>Hoch</b>" if d > -0.05 else f"{de(abs(d), 1)} % unter Hoch"
+            out.append(line(s["tk"], s["name"], extra))
+        out.append("")
+
+    if trend:
+        out.append("⚠️ <b>TRENDBRÜCHE</b> <i>– Schluss unter gleitendem Schnitt</i>")
+        for tk, v in sorted(trend.items(), key=lambda kv: -len(kv[1]["sma"])):
+            smas = " + ".join(f"SMA {x}" for x in sorted(v["sma"]))
+            mark = "‼️ " if len(v["sma"]) > 1 else ""
+            out.append(line(tk, v["name"], f"{mark}unter {smas}"))
+        out.append("")
+
+    out.append(f'👉 <a href="{PAGE}">Scanner öffnen</a>')
+    return "\n".join(out)
 
 
 def main():
@@ -63,18 +154,12 @@ def main():
         print("Keine Signale – keine Nachricht.")
         return
 
-    upd = datetime.fromisoformat(data["updated"]).astimezone(BERLIN)
-    lines = [f"<b>Aktien-Scanner</b> · {now:%d.%m.%Y}", f"<i>Daten vom {upd:%d.%m. %H:%M} Uhr</i>", ""]
-    for key, title in GROUPS:
-        items = [s for s in sig if s["type"] == key]
-        if not items:
-            continue
-        lines.append(f"<b>{title}</b>")
-        for s in items:
-            lines.append(f"• <b>{s['tk']}</b> ({s['name']}): {s['text']}")
-        lines.append("")
-    lines.append(f'<a href="{PAGE}">Zum Scanner</a>')
-    text = "\n".join(lines)
+    prices = {}
+    pp = os.path.join(ROOT, "data", "prices.json")
+    if os.path.exists(pp):
+        with open(pp, encoding="utf-8") as f:
+            prices = json.load(f).get("stocks", {})
+    text = build_message(data, prices, now)
     print(text)
 
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
