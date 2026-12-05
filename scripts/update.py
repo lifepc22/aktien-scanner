@@ -229,31 +229,41 @@ def finnhub_valuation(key, sym, debug=False):
     why, lvl = [], None
     # 🔴 teuer
     if pe and pe > 0 and peg and peg > 3 and eps_g and eps_g > 0:
-        why.append(f"PEG {fmt(peg, 1)}: KGV {fmt(pe, 0)} deutlich über dem Gewinnwachstum ({fmt(eps_g, 0)} %)")
+        why.append(f"PEG {fmt(peg, 2 if peg < 1 else 1)}: KGV {fmt(pe, 0)} deutlich über dem Gewinnwachstum ({fmt(eps_g, 0)} %)")
     if pe and pe > 60 and (rev_g is None or rev_g < 25):
         why.append(f"KGV {fmt(pe, 0)} bei nur {fmt(rev_g or 0, 0)} % Umsatzwachstum")
     if (pe is None or pe <= 0) and ps and ps > 10:
         why.append(f"Verlust und Kurs-Umsatz-Verhältnis {fmt(ps, 1)}")
     if ps and ps > 20 and (rev_g is None or rev_g < 40):
         why.append(f"Kurs-Umsatz-Verhältnis {fmt(ps, 1)} sehr hoch")
+    if pe and pe > 40 and eps_g is not None and eps_g < 0:
+        why.append(f"KGV {fmt(pe, 0)} bei schrumpfendem Gewinn ({fmt(eps_g, 0)} %)")
     if why:
         lvl = "teuer"
     else:
         if pe and pe > 0 and peg and 2 <= peg <= 3:
-            why.append(f"PEG {fmt(peg, 1)}: Wachstum ist eingepreist")
+            why.append(f"PEG {fmt(peg, 2 if peg < 1 else 1)}: Wachstum ist eingepreist")
         if pe and 35 <= pe <= 60 and (grow is None or grow < 15):
             why.append(f"KGV {fmt(pe, 0)} bei mäßigem Wachstum")
         if ps and 8 <= ps <= 20 and (rev_g is None or rev_g < 20):
             why.append(f"Kurs-Umsatz-Verhältnis {fmt(ps, 1)}")
+        if ps and ps > 20:
+            why.append(f"Kurs-Umsatz-Verhältnis {fmt(ps, 1)} – nur durch sehr hohes Wachstum ({fmt(rev_g or 0, 0)} %) gedeckt")
+        if pe and pe > 25 and eps_g is not None and eps_g < 0:
+            why.append(f"KGV {fmt(pe, 0)} bei schrumpfendem Gewinn ({fmt(eps_g, 0)} %)")
+        if not why and pe and pe >= 25 and not (peg is not None and 0 < peg < 1.5):
+            why.append(f"KGV {fmt(pe, 0)}" + (f", PEG {fmt(peg, 2 if peg < 1 else 1)}" if peg else "") + " – Wachstum muss weiter liefern")
         if why:
             lvl = "ambitioniert"
         elif pe and pe > 0:
             if pe < 15 and (peg is None or peg < 1) and (grow is None or grow > 0):
                 lvl = "guenstig"
-                why.append(f"KGV {fmt(pe, 0)}" + (f", PEG {fmt(peg, 1)}" if peg else ""))
-            elif peg is not None and peg < 1.5 or pe < 25:
+                why.append(f"KGV {fmt(pe, 0)}" + (f", PEG {fmt(peg, 2 if peg < 1 else 1)}" if peg else ""))
+            elif (peg is not None and 0 < peg < 1.5) or pe < 25:
                 lvl = "fair"
-                why.append(f"KGV {fmt(pe, 0)}" + (f", PEG {fmt(peg, 1)}" if peg else "") + (f", Wachstum {fmt(grow, 0)} %" if grow is not None else ""))
+                why.append(f"KGV {fmt(pe, 0)}" + (f", PEG {fmt(peg, 2 if peg < 1 else 1)}" if peg else "") + (f", Wachstum {fmt(grow, 0)} %" if grow is not None else ""))
+    if not lvl and (pe is None or pe <= 0):
+        why.append("Verlust – KGV nicht aussagekräftig" + (f", Kurs-Umsatz-Verhältnis {fmt(ps, 1)}" if ps else ""))
     # Letzte Quartalszahlen: über oder unter der Erwartung?
     last = None
     q = [e for e in earn if isinstance(e.get("actual"), (int, float)) and isinstance(e.get("estimate"), (int, float))][:4]
@@ -270,9 +280,9 @@ def finnhub_valuation(key, sym, debug=False):
             why.append(f"Letzte Zahlen{(' (Quartal ' + pd[5:7] + '/' + pd[:4] + ')') if len(pd) >= 7 else ''} unter Erwartung ({fmt(sp, 1)} %)")
         else:
             why.append(f"Letzte Zahlen über Erwartung (+{fmt(abs(sp), 1)} %), {beats} von {len(q)} Quartalen übertroffen")
-    if not lvl and not last:
+    if not lvl and not last and not why:
         return None
-    return {"lvl": lvl, "label": VAL_LABELS.get(lvl, "Bewertung: keine klare Einstufung"), "why": why,
+    return {"lvl": lvl, "label": VAL_LABELS.get(lvl, "⚪ Bewertung: keine klare Einstufung"), "why": why,
             "pe": round(pe, 1) if pe else None, "ps": round(ps, 1) if ps else None,
             "peg": round(peg, 2) if peg else None, "revG": round(rev_g, 1) if rev_g is not None else None,
             "epsG": round(eps_g, 1) if eps_g is not None else None, "last": last,
@@ -324,7 +334,7 @@ def main():
             rows, meta = yahoo_history(sym, with_volume=True)
             c = [r[1] for r in rows]
             if sym == "^NDX":   # Vergleichslinie im Chart
-                write_chart("_NDX", sym, rows, meta.get("currency"))
+                write_chart("INDEX_NDX", sym, rows, meta.get("currency"))
             market[label] = {"price": round(c[-1], 2), "chg": round((c[-1] / c[-2] - 1) * 100, 2),
                              "asOf": rows[-1][0].isoformat()}
             rows = [r[:2] for r in rows]
