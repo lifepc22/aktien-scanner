@@ -1699,7 +1699,8 @@ function chRender(s,file,ndxFile){
     else vb=`<text x="${pl}" y="${vt+vh/2}" font-size="10" fill="${lab}">Volumen folgt mit dem nächsten Update</text>`;}
   // Markierungen
   let mk='';
-  const evShow=ev.slice(-8),evLbl=new Set(ev.filter(e=>['hi','lo','gc','dc','dn2','up2'].includes(e.k)).slice(-4));
+  const evM=[];ev.forEach(e=>{const p=evM[evM.length-1];if(p&&Math.abs(p.i-e.i)<=Math.max(1,n/60)){p.t+=' · '+e.t;if(['hi','lo','gc','dc','dn2','up2'].includes(e.k)&&!['hi','lo','gc','dc','dn2','up2'].includes(p.k))p.k=e.k;}else evM.push(Object.assign({},e));});
+  const evShow=evM.slice(-8),evLbl=new Set(evM.filter(e=>['hi','lo','gc','dc','dn2','up2'].includes(e.k)).slice(-4));
   evShow.forEach(e=>{
     const x=X(e.i),y=Y(c[e.i]);
     const col=/hi|up|gc/.test(e.k)?CH_COL.up:CH_COL.dn;
