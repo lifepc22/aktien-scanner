@@ -48,3 +48,10 @@ Neue Ticker bekommen Kurse und Signale; eine Tiefenanalyse auf der Seite gibt es
 4. Settings → Pages → Branch `main`, Ordner `/ (root)`.
 
 Lokal testen: `python scripts/update.py` (danach die Seite über einen kleinen Webserver öffnen, z. B. `python -m http.server`).
+
+## Chart, Bewertung, KI-Texte, Eilmeldungen
+
+- **Chart:** `data/charts/<TICKER>.json` (2 Jahre Tageskurse, 5 Jahre Wochenkurse, Volumen), Nasdaq-Vergleich aus `INDEX_NDX.json`. Zeitraum, Tag/Woche, SMA, Markierungen, Stop-Linie und Volumen sind auf der Seite umschaltbar.
+- **Bewertung:** `update.py` holt KGV, KUV, Wachstum und die letzten Quartalszahlen von Finnhub und stuft regelbasiert ein (günstig / fair / ambitioniert / teuer). Keine Anlageberatung.
+- **KI-Einordnung (optional):** `scripts/texts.py` schreibt nach neuen Quartalszahlen 2–3 Sätze mit Claude Haiku (`data/texts.json`). Braucht das Secret `ANTHROPIC_API_KEY`; ohne Key wird der Schritt übersprungen.
+- **Eilmeldung:** Workflow „Eilmeldung Markt“ (`scripts/alert.py`) prüft stündlich Bitcoin (24/7), Nasdaq 100, S&P 500, DAX, VIX und die Watchlist. Schwellen stehen oben im Skript. Jede Schwelle wird pro Tag einmal gemeldet, bei Verschärfung erneut; nachts nur große Ausschläge.

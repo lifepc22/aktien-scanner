@@ -172,6 +172,7 @@
   .valbox .vt{font-weight:700;font-size:13.5px}
   .valbox .vk{color:var(--mut);font-size:11.5px;margin-top:2px}
   .valbox ul{margin:6px 0 0;padding-left:18px}
+  .valbox .vai{margin-top:8px;padding-top:8px;border-top:1px solid rgba(128,128,128,.25);line-height:1.5}
   .valbox .disc{font-size:10.5px;color:var(--mut);margin-top:6px}
   .chsep{display:inline-block;width:1px;height:14px;background:var(--line,#2a3342);margin:0 6px;vertical-align:middle}
   .chtgs{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 8px}
@@ -1951,9 +1952,9 @@ function makeStub(tk,w,d){
 async function loadDailyData(){
   try{
     const q=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
-    const [P,W,S]=await Promise.all([q('data/prices.json'),q('data/watchlist.json'),q('data/signals.json')]);
+    const [P,W,S,T]=await Promise.all([q('data/prices.json'),q('data/watchlist.json'),q('data/signals.json'),q('data/texts.json')]);
     if(!P)throw new Error('keine prices.json');
-    DATA={P,S,W};
+    DATA={P,S,W,T:T||{}};
     const wl=(W&&W.tickers)||[];
     const keep=new Set(wl.map(x=>x.tk));
     if(keep.size)Object.keys(STOCKS).forEach(tk=>{if(!keep.has(tk))delete STOCKS[tk];});
@@ -1964,7 +1965,7 @@ async function loadDailyData(){
       s.price=d.price;s.chg=d.chg;s.chgN='';s.ah=null;s.liveData=true;
       if(d.hist&&d.hist.length>20)s.hist=d.hist;
       if(d.hi52)s.hi52=d.hi52;if(d.lo52)s.lo52=d.lo52;
-      s.sma50=d.sma50;s.sma200=d.sma200;s.action=d.action||null;s.val=d.val||null;
+      s.sma50=d.sma50;s.sma200=d.sma200;s.action=d.action||null;s.val=d.val||null;s.aiText=(T&&T[tk])||null;
       if(d.earn){const [y,m,dd]=d.earn.split('-');s.earn=dd+'.'+m+'.'+y;}
       else{const ed=parseDE(s.earn);if(ed&&d.asOf&&ed<new Date(d.asOf))s.earn='noch offen';}
       // Hinweise mit inzwischen veralteten Countdowns ausblenden
@@ -2084,12 +2085,14 @@ function valBox(s){
   if(v&&v.why)v.why.forEach(w=>lines.push(esc(w)));
   // Kursziel aus der Tiefenanalyse (Stand der Analyse-Texte)
   if(!s.stub&&s.tgt&&s.tgt.a&&s.price>s.tgt.a)lines.push(`Kurs liegt über dem Ø-Analysten-Kursziel ${money(s.tgt.a,s.cur,s.tgt.a>=1000?0:2)} (Stand ${s.adate||DEFAULT_ADATE})`);
-  if(!v&&!lines.length)return '';
+  const ai=s.aiText;
+  if(!v&&!lines.length&&!ai)return '';
   const lvl=v&&v.lvl||'none';
   const kpi=v?[v.pe?`KGV ${de(v.pe,1)}`:'',v.ps?`KUV ${de(v.ps,1)}`:'',v.peg?`PEG ${de(v.peg,2)}`:'',v.revG!=null?`Umsatz ${pctS(v.revG)}`:'',v.epsG!=null?`Gewinn/Aktie ${pctS(v.epsG)}`:''].filter(Boolean).join(' · '):'';
   return `<div class="valbox v-${lvl}"><div class="vt">${v?esc(v.label):'Bewertung'}</div>
     ${kpi?`<div class="vk">${kpi}</div>`:''}
     <ul>${lines.map(l=>`<li>${l}</li>`).join('')}</ul>
+    ${ai?`<div class="vai"><b>🤖 Einordnung nach den Zahlen</b> <span class="m">(Quartal bis ${isoDE(ai.period)}, KI-Text vom ${isoDE(ai.asOf)})</span><br>${esc(ai.text)}</div>`:''}
     <div class="disc">Bewertung regelbasiert aus Finnhub-Kennzahlen${v&&v.asOf?' vom '+isoDE(v.asOf):''} (KGV, KUV, PEG = KGV ÷ Gewinnwachstum, letzte Quartalszahlen). Teuer heißt: Wachstum rechtfertigt den Preis kaum, Rückschläge fallen oft stärker aus. Keine Anlageberatung.</div></div>`;
 }
 function clampify(root){
