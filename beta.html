@@ -198,7 +198,7 @@
   .srow .sn .l1{display:flex;gap:6px;align-items:baseline;min-width:0}
   .srow .sn .l2{font-size:11.5px;color:var(--mut)}
   .srow .wsc{width:30px;height:30px;font-size:11px}
-  .srow .newtag{font-size:9.5px;font-weight:700;color:#fff;background:var(--blu);border-radius:6px;padding:0 4px}
+  .srow .sn .newtag{font-size:9.5px;font-weight:700;color:#fff;background:var(--blu);border-radius:6px;padding:0 4px;flex:none;overflow:visible}
   .slist .empty{font-size:12px;color:var(--mut);padding:10px}
   .sigbar{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
   .sig{font-size:12.5px;padding:6px 12px;border-radius:20px;border:1px solid var(--line);background:var(--card);cursor:pointer;user-select:none;white-space:nowrap}
@@ -1792,6 +1792,9 @@ async function loadDailyData(){
       if(d.hi52)s.hi52=d.hi52;if(d.lo52)s.lo52=d.lo52;
       s.sma50=d.sma50;s.sma200=d.sma200;s.action=d.action||null;
       if(d.earn){const [y,m,dd]=d.earn.split('-');s.earn=dd+'.'+m+'.'+y;}
+      else{const ed=parseDE(s.earn);if(ed&&d.asOf&&ed<new Date(d.asOf))s.earn='noch offen';}
+      // Hinweise mit inzwischen veralteten Countdowns ausblenden
+      if(Array.isArray(s.flags))s.flags=s.flags.filter(f=>!/in \d+ Tagen|Zahlen am \d{2}\.\d{2}|Earnings am|Zahlen in \d+|Nächste Zahlen|unter 52-Wochen-Hoch|Kurs & Score korrigiert/.test(f[1]));
       if(!s.stub&&s.adate===undefined)s.adate=DEFAULT_ADATE;
       const mo=liveMomentum(s);
       if(mo!=null){s.sc.mo=mo;s.liveMo=true;
