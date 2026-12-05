@@ -65,74 +65,91 @@ def price_txt(p):
     return f"{de(p['price'], nd)} {cur}  {dot} {pct(p['chg'])}"
 
 
-def build_message(data, prices, now):
-    sig = data.get("signals", [])
-    earn, setup, trend = [], [], {}
-    for s in sig:
-        if s["type"] == "trendbruch":
-            t = trend.setdefault(s["tk"], {"name": s["name"], "sma": set()})
-            t["sma"].add(200 if "SMA 200" in s["text"] else 50)
-        elif s["type"] == "earnings":
-            earn.append(s)
-        elif s["type"] == "setup":
-            setup.append(s)
+SECTIONS = [
+    ("danger", "🚨 <b>DRINGEND PRÜFEN</b> <i>– Verkauf / Stop</i>"),
+    ("warn", "⚠️ <b>WARNUNGEN</b> <i>– absichern</i>"),
+    ("buy", "🚀 <b>CHANCEN</b> <i>– Einstieg prüfen</i>"),
+    ("watch", "👀 <b>BEOBACHTEN</b>"),
+]
+ICON = {"danger": "🚨", "warn": "⚠️", "buy": "🚀", "watch": "👀"}
 
+
+def tk_link(tk):
+    return f'<a href="{PAGE}#{urllib.parse.quote(tk)}"><b>{esc(tk)}</b></a>'
+
+
+def is_earn(a):
+    return any("Quartalszahlen" in w for w in a.get("why", []))
+
+
+def build_messages(data, prices, market, now):
+    acts = data.get("actions", [])
     as_of = max((p.get("asOf", "") for p in prices.values()), default="")
     out = [f"📊 <b>Aktien-Scanner</b> · {WD[now.weekday()]} {now:%d.%m.}"]
     if as_of:
         d = datetime.fromisoformat(as_of)
         out.append(f"<i>Schlusskurse vom {WD[d.weekday()]} {d:%d.%m.}</i>")
+    if market:
+        out.append(" · ".join(f"{k} {pct(v['chg'])}" for k, v in market.items()))
     counts = []
-    if earn:
-        counts.append(f"📅 {len(earn)} Earnings")
-    if setup:
-        counts.append(f"🚀 {len(setup)} Setups")
-    if trend:
-        counts.append(f"⚠️ {len(trend)} Trendbrüche")
+    for lvl, _ in SECTIONS:
+        n = sum(a["lvl"] == lvl for a in acts)
+        nn = sum(a["lvl"] == lvl and a.get("new") for a in acts)
+        if n:
+            counts.append(f"{ICON[lvl]} {n}" + (f" ({nn} neu)" if nn else ""))
     out += [" · ".join(counts), ""]
 
-    def line(tk, name, extra):
-        p = prices.get(tk)
-        second = (price_txt(p) + "  ·  " if p else "") + extra
-        return f"<b>{esc(tk)}</b> · {esc(name)}\n      {second}"
-
-    if earn:
-        out.append("📅 <b>EARNINGS IN ≤ 7 TAGEN</b>")
-        for s in sorted(earn, key=lambda s: (prices.get(s["tk"]) or {}).get("earn") or ""):
-            e = (prices.get(s["tk"]) or {}).get("earn")
-            if e:
-                d = datetime.fromisoformat(e)
-                days = (d.date() - now.date()).days
-                when = "heute" if days == 0 else "morgen" if days == 1 else f"in {days} Tagen"
-                extra = f"<b>{WD[d.weekday()]} {d:%d.%m.}</b> ({when})"
-            else:
-                extra = esc(s["text"])
-            out.append(line(s["tk"], s["name"], extra))
-        out.append("")
-
-    if setup:
-        out.append("🚀 <b>SETUPS</b> <i>– Aufwärtstrend, nahe 52W-Hoch</i>")
-
-        def dist(s):
-            p = prices.get(s["tk"]) or {}
-            return (p["price"] / p["hi52"] - 1) * 100 if p.get("hi52") else -99
-
-        for s in sorted(setup, key=dist, reverse=True):
-            d = dist(s)
-            extra = "🏁 <b>Hoch</b>" if d > -0.05 else f"{de(abs(d), 1)} % unter Hoch"
-            out.append(line(s["tk"], s["name"], extra))
-        out.append("")
-
-    if trend:
-        out.append("⚠️ <b>TRENDBRÜCHE</b> <i>– Schluss unter gleitendem Schnitt</i>")
-        for tk, v in sorted(trend.items(), key=lambda kv: -len(kv[1]["sma"])):
-            smas = " + ".join(f"SMA {x}" for x in sorted(v["sma"]))
-            mark = "‼️ " if len(v["sma"]) > 1 else ""
-            out.append(line(tk, v["name"], f"{mark}unter {smas}"))
+    for lvl, title in SECTIONS:
+        items = [a for a in acts if a["lvl"] == lvl]
+        if not items:
+            continue
+        fresh = [a for a in items if a.get("new") or is_earn(a)]
+        old = [a for a in items if a not in fresh]
+        out.append(title)
+        for a in fresh:
+            p = prices.get(a["tk"])
+            tag = " 🆕" if a.get("new") else ""
+            out.append(f"{tk_link(a['tk'])} · {esc(a['name'])}{tag}")
+            if p:
+                out.append(f"      {price_txt(p)}")
+            out.append(f"      {esc(' · '.join(a['why']))}")
+            if a.get("idea"):
+                out.append(f"      👉 <i>{esc(a['idea'])}</i>")
+        if old:
+            out.append(("Weiterhin: " if fresh else "Unverändert: ") + ", ".join(tk_link(a["tk"]) for a in old))
         out.append("")
 
     out.append(f'👉 <a href="{PAGE}">Scanner öffnen</a>')
-    return "\n".join(out)
+    out.append("<i>Regelbasierte Signale aus Kursdaten, keine Anlageberatung.</i>")
+
+    # Telegram erlaubt max. 4096 Zeichen pro Nachricht -> an Abschnittsgrenzen teilen
+    msgs, cur = [], ""
+    for ln in out:
+        if len(cur) + len(ln) + 1 > 3900:
+            msgs.append(cur.rstrip())
+            cur = ""
+        cur += ln + "\n"
+    if cur.strip():
+        msgs.append(cur.rstrip())
+    return msgs
+
+
+def send(token, chat, text):
+    body = urllib.parse.urlencode({"chat_id": chat, "text": text, "parse_mode": "HTML",
+                                   "disable_web_page_preview": "true"}).encode()
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=body)
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            res = json.load(r)
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode("utf-8", "replace")
+        hint = ""
+        if "chat not found" in detail:
+            hint = ("\nTipp: TELEGRAM_CHAT_ID prüfen (nur die Zahl, bei Gruppen mit Minus) "
+                    "und dem Bot vorher einmal selbst eine Nachricht schreiben.")
+        sys.exit(f"Telegram-Fehler {e.code}: {detail}{hint}")
+    if not res.get("ok"):
+        sys.exit(f"Telegram-Fehler: {res}")
 
 
 def main():
@@ -149,41 +166,31 @@ def main():
 
     with open(os.path.join(ROOT, "data", "signals.json"), encoding="utf-8") as f:
         data = json.load(f)
-    sig = data.get("signals", [])
-    if not sig:
-        print("Keine Signale – keine Nachricht.")
-        return
-
-    prices = {}
+    prices, market = {}, {}
     pp = os.path.join(ROOT, "data", "prices.json")
     if os.path.exists(pp):
         with open(pp, encoding="utf-8") as f:
-            prices = json.load(f).get("stocks", {})
-    text = build_message(data, prices, now)
-    print(text)
+            pj = json.load(f)
+        prices, market = pj.get("stocks", {}), pj.get("market", {})
+
+    acts = data.get("actions", [])
+    relevant = [a for a in acts if a["lvl"] in ("danger", "warn", "buy") and (a.get("new") or is_earn(a))]
+    if not relevant and only:
+        print("Nichts Neues (keine neuen Warnungen/Chancen, keine Earnings) – keine Nachricht.")
+        return
+
+    msgs = build_messages(data, prices, market, now)
+    for m in msgs:
+        print(m + "\n-----")
 
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     if not token or not chat:
         print("\nTELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID fehlen – nicht gesendet.")
         return
-
-    body = urllib.parse.urlencode({"chat_id": chat, "text": text, "parse_mode": "HTML",
-                                   "disable_web_page_preview": "true"}).encode()
-    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=body)
-    try:
-        with urllib.request.urlopen(req, timeout=20) as r:
-            res = json.load(r)
-    except urllib.error.HTTPError as e:
-        detail = e.read().decode("utf-8", "replace")
-        hint = ""
-        if "chat not found" in detail:
-            hint = ("\nTipp: TELEGRAM_CHAT_ID prüfen (nur die Zahl, bei Gruppen mit Minus) "
-                    "und dem Bot vorher einmal selbst eine Nachricht schreiben.")
-        sys.exit(f"Telegram-Fehler {e.code}: {detail}{hint}")
-    if not res.get("ok"):
-        sys.exit(f"Telegram-Fehler: {res}")
-    print("\nGesendet.")
+    for m in msgs:
+        send(token, chat, m)
+    print(f"\nGesendet ({len(msgs)} Nachricht(en)).")
 
 
 if __name__ == "__main__":
