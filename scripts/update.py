@@ -173,6 +173,33 @@ def yahoo_history(symbol, rng="2y", interval="1d", with_volume=False):
     return rows, meta
 
 
+VOL_HIGH = 2.0   # Handelsvolumen ab 2x des 50-Tage-Schnitts gilt als ungewöhnlich
+
+
+def volume_info(vrows):
+    """Tagesvolumen im Vergleich zum Schnitt der 50 Handelstage davor (RVOL)."""
+    vols = [r[2] for r in vrows]
+    base = [v for v in vols[-51:-1] if v]
+    if not vols or not vols[-1] or len(base) < 20:
+        return None
+    avg = sum(base) / len(base)
+    last5 = [v for v in vols[-5:] if v]
+    return {"v": vols[-1], "avg": int(avg), "rvol": round(vols[-1] / avg, 2),
+            "rvol5": round(sum(last5) / len(last5) / avg, 2) if last5 else None}
+
+
+def volume_note(vi, chg):
+    """Kurze Einordnung für die Begründung, oder None."""
+    if not vi or vi["rvol"] < VOL_HIGH:
+        return None
+    x = fmt(vi["rvol"], 1)
+    if chg >= 1:
+        return f"Handelsvolumen {x}× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
+    if chg <= -1:
+        return f"Handelsvolumen {x}× über dem Schnitt bei Kursminus – starker Verkaufsdruck"
+    return f"Handelsvolumen {x}× über dem Schnitt – ungewöhnlich viel Bewegung"
+
+
 def chart_file(tk):
     return os.path.join(CHARTS, "".join(ch if ch.isalnum() else "_" for ch in tk) + ".json")
 
@@ -365,6 +392,14 @@ def main():
         earn = earnings.get(item.get("finnhub", tk))
         earn_days = (date.fromisoformat(earn) - today).days if earn else None
         act = assess(closes, earn_days)
+        vi = volume_info(vrows)
+        vnote = volume_note(vi, chg)
+        if vnote:
+            if act["lvl"] == "hold":
+                act.update(lvl="watch", label=LABELS["watch"], why=[vnote],
+                           idea="Nachrichtenlage prüfen – hohes Volumen kündigt oft größere Bewegungen an")
+            else:
+                act["why"].append(vnote)
         val = None
         if key:
             try:
@@ -395,6 +430,7 @@ def main():
             "earn": earn,
             "action": act,
             "val": val,
+            "vol": vi,
             "hist": [[d.strftime("%d.%m"), round(c, 4)] for d, c in rows[-HIST_DAYS:]],
         }
         print(f"  ✓ {tk:6} {ysym:10} Yahoo {rows[-1][0]}  {last:.2f} ({chg:+.2f} %)")
@@ -416,9 +452,11 @@ def main():
             if 0 <= days <= EARN_WINDOW:
                 signals.append({"tk": tk, "name": name, "type": "earnings",
                                 "text": f"Earnings am {date.fromisoformat(earn).strftime('%d.%m.%Y')} (in {days} Tagen)"})
+        if vnote:
+            signals.append({"tk": tk, "name": name, "type": "volumen", "text": vnote})
         if act["lvl"] != "hold":
             actions.append({"tk": tk, "name": name, **{k: act[k] for k in ("lvl", "label", "why", "idea", "stop", "new")},
-                            "val": val["lvl"] if val else None})
+                            "val": val["lvl"] if val else None, "rvol": vi["rvol"] if vi else None})
         time.sleep(0.3)
 
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")

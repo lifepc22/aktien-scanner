@@ -82,6 +82,14 @@ def is_earn(a):
     return any("Quartalszahlen" in w for w in a.get("why", []))
 
 
+def load_discover():
+    try:
+        with open(os.path.join(ROOT, "data", "discover.json"), encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:  # noqa: BLE001
+        return {}
+
+
 def build_messages(data, prices, market, now):
     acts = data.get("actions", [])
     as_of = max((p.get("asOf", "") for p in prices.values()), default="")
@@ -138,6 +146,32 @@ def build_messages(data, prices, market, now):
         out.append("📝 <b>NEUE QUARTALSZAHLEN</b> <i>– kurz eingeordnet</i>")
         for tk, t in fresh_t:
             out.append(f"{tk_link(tk)}: {esc(t['text'])}")
+        out.append("")
+
+    # Ungewöhnliches Handelsvolumen in der Watchlist
+    vols = sorted(((p["vol"]["rvol"], tk, p) for tk, p in prices.items()
+                   if (p.get("vol") or {}).get("rvol", 0) >= 2), reverse=True)
+    if vols:
+        out.append("📊 <b>UNGEWÖHNLICHES VOLUMEN</b> <i>– Tagesvolumen vs. 50-Tage-Schnitt</i>")
+        for r, tk, p in vols:
+            out.append(f"{tk_link(tk)} {de(r, 1)}× · {price_txt(p)}")
+        out.append("")
+
+    # Neu entdeckt im Nasdaq 100 (nicht in der Watchlist)
+    disc = load_discover()
+    new_d = [d for d in disc.get("items", []) if d.get("new")]
+    if new_d:
+        out.append("🔎 <b>NEU ENTDECKT</b> <i>– Nasdaq 100, nicht in deiner Watchlist</i>")
+        for d in new_d:
+            cur = CUR.get(d.get("cur") or "", d.get("cur") or "")
+            out.append(f"{tk_link(d['tk'])} · {esc(d['name'])}")
+            out.append(f"      {de(d['price'])} {cur}  {'🟢' if d['chg'] >= 0 else '🔴'} {pct(d['chg'])}")
+            out.append(f"      {esc(' · '.join(d['why']))}")
+            if (d.get("val") or {}).get("lvl") == "teuer":
+                out.append("      💰 <b>Teuer bewertet</b>")
+        rest = [d["tk"] for d in disc.get("items", []) if not d.get("new")]
+        if rest:
+            out.append("Weiterhin auffällig: " + ", ".join(tk_link(t) for t in rest))
         out.append("")
 
     out.append(f'👉 <a href="{PAGE}">Scanner öffnen</a>')
@@ -215,6 +249,10 @@ def main():
                 relevant.append("texte")
     except Exception:  # noqa: BLE001
         pass
+    if any(d.get("new") for d in load_discover().get("items", [])):
+        relevant.append("entdeckt")
+    if any((p.get("vol") or {}).get("rvol", 0) >= 2 for p in prices.values()):
+        relevant.append("volumen")
     if not relevant and only:
         print("Nichts Neues (keine neuen Warnungen/Chancen, keine Earnings) – keine Nachricht.")
         return
