@@ -210,6 +210,11 @@
   .sidetools{display:none}
   .srow{display:grid;grid-template-columns:22px 1fr 64px 34px;gap:6px;align-items:center;padding:6px;border-radius:9px;cursor:pointer;border-left:3px solid transparent}
   .srow:hover{background:var(--card2)}
+  .stamp{display:inline-block;font-size:10.5px;font-weight:600;text-transform:none;letter-spacing:0;padding:1px 7px;border-radius:7px;white-space:nowrap;margin-right:4px}
+  .stamp.ok{color:var(--grn);background:rgba(60,190,110,.12)} .stamp.old{color:#ff8a5c;background:rgba(255,120,80,.14)}
+  .stline{margin-top:8px;font-size:11px;color:var(--mut)}
+  .health{margin-top:6px;padding:8px 10px;border-radius:9px;font-size:12px} .health.bad{background:rgba(255,92,92,.12)} .health.ok{background:rgba(60,190,110,.10)}
+  .health li{margin-left:16px}
   .dhead{margin:12px 4px 4px;padding-top:8px;border-top:1px solid var(--line,#2a3140);font-size:12px;font-weight:700}
   .dhead span{font-weight:400;color:var(--mut);font-size:11px;margin-left:4px}
   .vtag{color:var(--blu);font-weight:600}
@@ -1413,10 +1418,11 @@ function renderAll(tk){
   // Chips
   document.getElementById('chipsbox').innerHTML=s.flags.map(f=>`<div class="chip ${f[0]}">${f[1]}</div>`).join("");
   // Fazit
-  document.getElementById('fazitbox').innerHTML=s.fazit;
+  document.getElementById('fazitbox').innerHTML=s.fazit+(s.stub?'':`<div class="stline">${aStamp(s)} Einschätzung aus der Tiefenanalyse – Kurse, Technik und Signale darüber/daneben sind tagesaktuell</div>`);
   // Termin-Radar
   const dt=daysTo(s.earn);
-  document.getElementById('terminbox').innerHTML=
+  const pe=DATA.P&&DATA.P.stocks&&DATA.P.stocks[tk];
+  document.getElementById('terminbox').innerHTML=`<div class="stline" style="margin:0 0 6px">${pe&&pe.earn?stamp(DATA.P.updated,3,'Finnhub-Terminkalender, täglich'):s.stub?'<span class="stamp old">kein Termin bekannt</span>':aStamp(s)}</div>`+
    `<div class="tl"><div class="d a">${s.earn}</div><div class="e">Nächste Quartalszahlen${dt!=null?` · in ${dt} Tagen`:""}</div></div>`+
    (s.exDiv?`<div class="tl"><div class="d">${s.exDiv}</div><div class="e">Ex-Dividende</div></div>`:"")+
    (s.dv!=null?`<div class="tl"><div class="d">${de(s.dv,2)} %</div><div class="e">Dividendenrendite p.a.</div></div>`:"");
@@ -1424,7 +1430,7 @@ function renderAll(tk){
   const up=Math.round((s.tgt.a/s.price-1)*100);
   const mood=s.rt==="Strong Buy"?["Klar positiv","g"]:s.rt==="Buy"?["Überwiegend positiv","g"]:["Neutral / abwartend","a"];
   document.getElementById('earnexpbox').innerHTML=
-   `<div class="ptitle">Earnings-Erwartung (${s.earn.split(" ")[0]})</div>
+   `<div class="ptitle">Earnings-Erwartung (${s.earn.split(" ")[0]}) ${s.recAsOf?stamp(s.recAsOf,35,'Finnhub Analysten'):aStamp(s)}</div>
     <div class="rowline"><span>Analystenstimmung</span><span class="${mood[1]}">${mood[0]} · ${s.aC}× ${s.rt}</span></div>
     <div class="rowline"><span>Ø-Kursziel</span><span>${money(s.tgt.a,s.cur,s.tgt.a>=1000?0:2)} · <span class="${up>=0?'g':'r'}">${up>0?"+":""}${up} %</span></span></div>
     ${s.quarter.gui?`<div class="rowline"><span>Zuletzt kommuniziert</span><span style="font-weight:400;max-width:60%">${s.quarter.gui}</span></div>`:""}
@@ -1450,21 +1456,32 @@ function renderT0(s,t){
    `<div class="panel">
       <div id="chartbox"></div>
       ${s.zone?`<div class="zone">${s.zone}</div>`:""}
-      <div class="src">Quelle: ${s.liveData?"Yahoo Finance (täglich): Tageskurse 2 Jahre, Wochenkurse 5 Jahre":"stockanalysis.com"} · Markierungen, Stop-Linie und Vergleich regelbasiert, keine Anlageberatung.</div></div>
-    <div class="panel"><div class="ptitle">Kennzahlen-Highlights <span class="m" style="text-transform:none;letter-spacing:0">(antippen für Erklärung)</span></div>
+      <div class="src">${pxStamp()} Quelle: ${s.liveData?"Yahoo Finance (täglich): Tageskurse 2 Jahre, Wochenkurse 5 Jahre":"stockanalysis.com"} · Markierungen, Stop-Linie und Vergleich regelbasiert, keine Anlageberatung.</div></div>
+    <div class="panel"><div class="ptitle"><span>Kennzahlen-Highlights <span class="m" style="text-transform:none;letter-spacing:0">(antippen für Erklärung)</span></span>${s.fundAsOf?stamp(s.fundAsOf,5,'Finnhub, täglich (KGV erwartet, Bilanz, Kursziel: Tiefenanalyse)'):aStamp(s)}</div>
       <div class="kgrid">
         <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">KGV (erwartet)</div><div class="v">${s.peF!=null?de(s.peF,1):"n/v"}</div><div class="s m">ttm: ${s.peT!=null?de(s.peT,1):"n/v"}</div><div class="kpiinfo">${kpiInfo('pe',s,t)}</div></div>
-        <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">Umsatzwachstum</div><div class="v">${pctS(s.quarter.yoy!=null?s.quarter.yoy:s.g)}</div><div class="s m">letztes Quartal YoY</div><div class="kpiinfo">${kpiInfo('rev',s,t)}</div></div>
+        <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">Umsatzwachstum</div><div class="v">${pctS(s.revQ!=null?s.revQ:s.quarter.yoy!=null?s.quarter.yoy:s.g)}</div><div class="s m">letztes Quartal YoY${s.revQ!=null?' · live':''}</div><div class="kpiinfo">${kpiInfo('rev',s,t)}</div></div>
         <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">Marge</div><div class="v">${s.quarter.gm!=null?de(s.quarter.gm,1)+" %":(s.marg!=null?de(s.marg,1)+" %":"n/v")}</div><div class="s m">${s.quarter.gm!=null?"brutto (Quartal)":"netto (ttm)"}</div><div class="kpiinfo">${kpiInfo('marg',s,t)}</div></div>
         <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">Bilanz</div><div class="v" style="font-size:13px">${s.balance||"n/v"}</div><div class="s ${s.balCls}">${s.balCls==='g'?"solide":s.balCls==='a'?"beobachten":"angespannt"}</div><div class="kpiinfo">${kpiInfo('bal',s,t)}</div></div>
         <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">Konsens-Upside</div><div class="v">${pctS((s.tgt.a/s.price-1)*100)}</div><div class="s m">${s.aC} Analysten · ${s.rt}</div><div class="kpiinfo">${kpiInfo('ups',s,t)}</div></div>
         <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">RSI (14)</div><div class="v">${de(t.rsi,0)}</div><div class="s m">${t.rsi>=70?"überkauft":t.rsi<=30?"überverkauft":"neutral"} · ${de(posHi,0)} % vs. Hoch</div><div class="kpiinfo">${kpiInfo('rsi',s,t)}</div></div>
       </div></div>`;
 }
+function liveQuarter(s){
+  const v=s.val,l=v&&v.last,f=v&&v.fund;if(!l&&!f)return '';
+  const per=l&&l.period?isoDE(l.period):'';
+  return `<div class="panel"><div class="ptitle"><span>Letzte Quartalszahlen${per?' (Quartal bis '+per+')':''}</span>${stamp(v.asOf,5,'Finnhub, täglich')}</div>
+    ${l?`<div class="rowline"><span>Gewinn je Aktie</span><span>${de(l.actual,2)} vs. erwartet ${de(l.estimate,2)} · <span class="${l.surprise>=0?'g':'r'}">${pctS(l.surprise)}</span></span></div>
+    <div class="rowline"><span>Erwartungen übertroffen</span><span>${l.beats} von ${l.of} Quartalen</span></div>`:''}
+    ${f&&f.revQ!=null?`<div class="rowline"><span>Umsatz vs. Vorjahresquartal</span><span class="${f.revQ>=0?'g':'r'}">${pctS(f.revQ)}</span></div>`:''}
+    ${f&&f.epsQ!=null?`<div class="rowline"><span>Gewinn je Aktie vs. Vorjahresquartal</span><span class="${f.epsQ>=0?'g':'r'}">${pctS(f.epsQ)}</span></div>`:''}
+    ${s.aiText?`<div class="vai" style="margin-top:8px"><b>🤖 Einordnung</b> <span class="m">(KI-Text vom ${isoDE(s.aiText.asOf)})</span><br>${esc(s.aiText.text)}</div>`:''}
+    <div class="src">Quelle: Finnhub (täglich aktualisiert)</div></div>`;
+}
 function renderT1(s){
   const q=s.quarter;
   document.getElementById('t1').innerHTML=
-   `<div class="panel"><div class="ptitle">Letzter Quartalsbericht: ${q.per}</div>
+   `${liveQuarter(s)}<div class="panel"><div class="ptitle"><span>${s.val&&s.val.last?'Quartalsbericht laut Tiefenanalyse':'Letzter Quartalsbericht'}: ${q.per}</span>${aStamp(s)}</div>
       <div class="rowline"><span>Berichtsdatum</span><span>${q.rep}</span></div>
       <div class="rowline"><span>Umsatz</span><span>${q.rev}${q.yoy!=null?` · <span class="${q.yoy>=0?'g':'r'}">${pctS(q.yoy)}</span>`:""}</span></div>
       ${q.eps?`<div class="rowline"><span>EPS</span><span>${q.eps}</span></div>`:""}
@@ -1472,14 +1489,16 @@ function renderT1(s){
       ${q.gui?`<div class="rowline"><span>Guidance / Marktreaktion</span><span style="font-weight:400;max-width:60%">${q.gui}</span></div>`:""}
     </div>
     ${s.segments?`<div class="panel"><div class="ptitle">Segmente (Quartalsumsatz)</div>${s.segments.map(x=>`<div class="rowline"><span>${x[0]}</span><span>${x[1]}</span></div>`).join("")}</div>`:""}
-    <div class="panel"><div class="ptitle">Bewertung &amp; Bilanz</div>
+    <div class="panel"><div class="ptitle"><span>Bewertung &amp; Bilanz</span>${s.fundAsOf?stamp(s.fundAsOf,5,'Finnhub, täglich'):aStamp(s)}</div>
       <div class="rowline"><span>Marktkapitalisierung</span><span>${s.mc}</span></div>
       <div class="rowline"><span>KGV ttm / erwartet</span><span>${s.peT!=null?de(s.peT,1):"n/v"} / ${s.peF!=null?`<b class="${s.peF<15?'g':s.peF<35?'':'a'}">${de(s.peF,1)}</b>`:"n/v"}</span></div>
       ${s.marg!=null?`<div class="rowline"><span>Nettomarge (ttm)</span><span class="${s.marg<0?'r':s.marg>20?'g':''}">${de(s.marg,1)} %</span></div>`:""}
       <div class="rowline"><span>Bilanz</span><span class="${s.balCls}">${s.balance||"n/v"}</span></div>
       <div class="rowline"><span>Dividende</span><span>${s.dv!=null?de(s.dv,2)+" %":"–"}</span></div>
       <div class="rowline"><span>Analysten (${s.aC})</span><span class="${s.rt.includes('Strong')?'g':''}">${s.rt} · Ziel Ø ${money(s.tgt.a,s.cur,s.tgt.a>=1000?0:2)}</span></div>
-      <div class="src">Quellen: stockanalysis.com, Unternehmens-IR · Stand 14.08.2026</div></div>`;
+      ${s.gmLive!=null?`<div class="rowline"><span>Bruttomarge (ttm)</span><span>${de(s.gmLive,1)} %</span></div>`:''}
+      ${s.val&&s.val.fund&&s.val.fund.debtEq!=null?`<div class="rowline"><span>Verschuldung (Schulden/Eigenkapital)</span><span class="${s.val.fund.debtEq>2?'r':s.val.fund.debtEq>1?'a':'g'}">${de(s.val.fund.debtEq,2)}</span></div>`:''}
+      <div class="src">Quellen: ${s.fundAsOf?'Finnhub (täglich): Marktwert, KGV ttm, Margen, Dividende, Verschuldung · ':''}${s.recAsOf?'Analysten: Finnhub ('+isoDE(s.recAsOf)+') · ':''}Bilanz-Einschätzung &amp; KGV erwartet: Tiefenanalyse vom ${s.adate||DEFAULT_ADATE}</div></div>`;
 }
 function renderT2(s,t){
   const okHiLo=t.rangeLbl==="52 Wochen";
@@ -1499,7 +1518,7 @@ function renderT2(s,t){
   const wyAuto=`<b>Wyckoff-Einordnung (automatisch): ${phase}.</b> Größter Rückgang im Fenster: ${de(t.mdd,1)} % (${t.mddFrom}.→${t.mddTo}.). Konfidenz: ${conf} – Volumenanalyse folgt in einer späteren Version.`;
   const ey=s.peF?100/s.peF:null;
   document.getElementById('t2').innerHTML=
-   `<div class="panel"><div class="ptitle">Analysten-Brille wählen</div>
+   `<div class="panel"><div class="ptitle"><span>Analysten-Brille wählen</span>${pxStamp()}</div>
      <div class="modes">
        <div class="mode act" onclick="switchMode(this,'m0')">Minervini</div>
        <div class="mode" onclick="switchMode(this,'m1')">Wyckoff</div>
@@ -1535,18 +1554,19 @@ function renderT3(s,t){
       <div class="riskhead"><div class="riskring" style="background:conic-gradient(${rCol} 0 ${s.riskS*3.6}deg,var(--track) ${s.riskS*3.6}deg 360deg)"><b>${s.riskS}</b></div>
         <div><div style="font-weight:700">Risiko-Score: ${s.riskS}/100 – <span style="color:${rCol}">${s.riskL}</span></div>
         <div class="m" style="font-size:12.5px">0 = sehr ruhig · 100 = hochspekulativ</div></div></div>
-      <div class="ptitle" style="margin-top:12px">Kurzfristig (Wochen)</div>
+      <div class="ptitle" style="margin-top:12px"><span>Kurzfristig (Wochen)</span>${pxStamp()}</div>
       <div class="rowline"><span>Volatilität (ann.) / Beta</span><span class="${t.vola>60?'r':t.vola>35?'a':'g'}">${t.vola} % / ${de(s.be,2)}</span></div>
       <div class="rowline"><span>Größter Rückgang (Fenster)</span><span class="${t.mdd<-25?'r':t.mdd<-12?'a':'g'}">${de(t.mdd,1)} % (${t.mddFrom}.→${t.mddTo}.)</span></div>
       <div class="rowline"><span>Nächste Quartalszahlen</span><span class="a">${s.earn}${dt!=null?` (in ${dt} Tagen)`:""}</span></div>
-      <div class="ptitle" style="margin-top:12px">Strukturell (Jahre)</div>
+      <div class="ptitle" style="margin-top:12px"><span>Strukturell (Jahre)</span>${aStamp(s)}</div>
       <div class="rowline"><span>Bilanz</span><span class="${s.balCls}">${s.balance||"n/v"}</span></div>
       <div class="rowline"><span>Spezielle Risiken</span><span style="font-weight:400;max-width:62%">${s.riskNote}</span></div>
     </div>`;
 }
 function renderT4(s){
   document.getElementById('t4').innerHTML=
-   `<div class="panel"><div class="ptitle">News &amp; Einordnung <span class="m" style="text-transform:none;letter-spacing:0">Stand 14.08.26, 15:22 MESZ</span></div>
+   `<div class="panel"><div class="ptitle"><span>News &amp; Einordnung ${s.newsLive?'<span class="m" style="text-transform:none;letter-spacing:0">letzte 14 Tage · Yahoo Finance, deutsch zusammengefasst</span>':''}</span>${s.newsLive?stamp(s.newsAsOf,1,'Yahoo Finance, alle 4 Stunden'):s.stub?'<span class="stamp old">⚠ keine News geladen</span>':aStamp(s)}</div>
+    ${s.newsLive&&!s.news.length?'<div class="m" style="font-size:12.5px">Keine relevanten Meldungen in den letzten 14 Tagen.</div>':''}
     ${s.news.map(nw=>`<div class="news"><div class="sent ${nw[0]}">${nw[0]==='p'?'+':nw[0]==='n'?'−':'○'}</div>
       <div><div class="t"><a href="${nw[2]}" target="_blank" rel="noopener">${nw[1]} ↗</a></div><div class="meta">${nw[3]}</div></div></div>`).join("")}</div>`;
 }
@@ -1558,7 +1578,7 @@ function renderT5(s){
   const spread=s.tgt.h/s.tgt.l;
   const einord=spread>3?"Die riesige Spanne zeigt fundamentale Uneinigkeit – typisch für Zykliker oder Story-Aktien. Kursziele hier nur als grobe Landkarte nutzen.":spread>1.8?"Moderate Spanne – die Analysten sind sich über die Richtung einig, streiten aber über das Tempo.":"Enge Spanne – ungewöhnlich hoher Konsens unter den Analysten.";
   document.getElementById('t5').innerHTML=
-   `<div class="panel"><div class="ptitle">Analysten-Konsens <span class="m" style="text-transform:none;letter-spacing:0">${s.aC} Analysten · Stand 13./14.08.26</span></div>
+   `<div class="panel"><div class="ptitle"><span>Analysten-Konsens <span class="m" style="text-transform:none;letter-spacing:0">${s.aC} Analysten${s.recPeriod?' · Erhebung '+isoDE(s.recPeriod):''}</span></span>${s.recAsOf?stamp(s.recAsOf,35,'Finnhub, täglich'):aStamp(s)}</div>
       <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap">
         <span class="badge" style="color:${s.rt.includes('Strong')?'var(--grn)':s.rt==='Hold'?'var(--amb)':'var(--grn)'};border-color:currentColor;font-size:13px;padding:4px 14px">${s.rt}</span>
         <span style="font-size:13px">Ø <b>${fm(s.tgt.a)}</b> <span class="${up(s.tgt.a)>=0?'g':'r'}">(${up(s.tgt.a)>0?"+":""}${up(s.tgt.a)} %)</span> · Median <b>${fm(s.tgt.md)}</b></span></div>
@@ -1567,7 +1587,8 @@ function renderT5(s){
         <div style="width:${s.dist.b/(s.dist.sb+s.dist.b+s.dist.h+s.dist.s)*100}%;background:#7ed49b"></div>
         <div style="width:${s.dist.h/(s.dist.sb+s.dist.b+s.dist.h+s.dist.s)*100}%;background:var(--amb)"></div></div>
       <div style="display:flex;gap:12px;font-size:11.5px;color:var(--mut);flex-wrap:wrap;margin-bottom:4px"><span><b class="g">${s.dist.sb}</b> Strong Buy</span><span><b style="color:#7ed49b">${s.dist.b}</b> Buy</span><span><b class="a">${s.dist.h}</b> Hold</span><span><b>${s.dist.s}</b> Sell</span></div>`:""}</div>
-    <div class="panel"><div class="ptitle">Kursziel-Spanne vs. aktueller Kurs</div>
+    <div class="panel"><div class="ptitle"><span>Kursziel-Spanne vs. aktueller Kurs</span>${s.tgtAsOf?stamp(s.tgtAsOf,35,'Finnhub'):aStamp(s)}</div>
+      ${!s.tgtAsOf&&!s.stub?'<div class="m" style="font-size:12px;margin-bottom:6px">Kursziele gibt es nicht kostenlos tagesaktuell – diese Werte stammen aus der Tiefenanalyse. Für neue Kursziele im Chat „analysiere …“ schreiben.</div>':''}
       <div style="position:relative;height:64px;margin:6px 4px 0">
         <div style="position:absolute;top:26px;left:0;right:0;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--red),var(--amb),var(--grn))"></div>
         <div style="position:absolute;top:20px;left:${posPrice}%;width:3px;height:20px;background:var(--blu);border-radius:2px"></div>
@@ -1577,7 +1598,7 @@ function renderT5(s){
         <div style="position:absolute;top:44px;left:0;font-size:11px;color:var(--mut)">Tief ${fm(s.tgt.l)}</div>
         <div style="position:absolute;top:44px;right:0;font-size:11px;color:var(--mut)">Hoch ${fm(s.tgt.h)}</div></div>
       <div class="fazit warn" style="margin:14px 0 0;font-size:12.5px"><b>Einordnung:</b> ${einord}</div></div>
-    ${s.actions?`<div class="panel"><div class="ptitle">Jüngste Analysten-Aktionen</div>${s.actions.map(a=>`<div class="rowline"><span>${a[0]}</span><span class="${a[2]}">${a[1]}</span></div>`).join("")}</div>`:""}
+    ${s.actions?`<div class="panel"><div class="ptitle"><span>Analysten-Aktionen laut Tiefenanalyse</span>${aStamp(s)}</div>${s.actions.map(a=>`<div class="rowline"><span>${a[0]}</span><span class="${a[2]}">${a[1]}</span></div>`).join("")}</div>`:""}
     ${s.fyEst?`<div class="panel"><div class="ptitle">Schätzungen Geschäftsjahr</div>${s.fyEst.map(a=>`<div class="rowline"><span>${a[0]}</span><span>${a[1]}</span></div>`).join("")}
       <div class="src">Quelle: <a href="https://stockanalysis.com/stocks/${currentTk.toLowerCase()}/forecast/" target="_blank" rel="noopener">stockanalysis.com/forecast</a></div></div>`:""}`;
 }
@@ -1954,12 +1975,43 @@ function makeStub(tk,w,d){
     riskS:50,riskL:'unbekannt',riskNote:'Noch keine Analyse.',wnote:'Basiskarte',stub:true,adate:null};
 }
 
+// ===== Aktualität: Live-Daten übernehmen und jeden Kasten mit Stand versehen =====
+function toDate(x){if(!x)return null;if(x instanceof Date)return x;const m=/^(\d{2})\.(\d{2})\.(\d{4})$/.exec(x);if(m)return new Date(+m[3],+m[2]-1,+m[1]);
+  const t=new Date(/^\d{4}-\d{2}-\d{2}$/.test(x)?x+'T12:00:00':x);return isNaN(t)?null:t;}
+function stamp(x,maxD,src){const d=toDate(x);
+  if(!d)return `<span class="stamp old" title="${esc(src||'')}">⚠ Stand unbekannt</span>`;
+  const a=Math.floor((Date.now()-d)/864e5),old=a>maxD;
+  return `<span class="stamp ${old?'old':'ok'}" title="${esc((src?src+' · ':'')+(old?'älter als '+maxD+' Tage':'aktuell'))}">${old?'⚠ veraltet · ':''}Stand ${d.toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit',year:'2-digit'})}${a>=1?' ('+a+' T.)':''}</span>`;}
+function aStamp(s){return s.stub?'':stamp(s.adate||DEFAULT_ADATE,30,'Tiefenanalyse (Text)');}
+function pxStamp(){return stamp(DATA.latest,4,'Yahoo Finance, täglich');}
+function mcTxt(m,cur){if(m==null)return null;const sym=cur||'$';return m>=1e6?de(m/1e6,2)+' Bio. '+sym:m>=1e3?de(m/1e3,1)+' Mrd. '+sym:de(m,0)+' Mio. '+sym;}
+function applyLive(P,X){
+  const XS=(X&&X.stocks)||{};
+  Object.entries(STOCKS).forEach(([tk,s])=>{
+    const v=s.val,f=v&&v.fund;
+    if(f){s.fundAsOf=v.asOf;
+      if(f.mc!=null)s.mc=mcTxt(f.mc,s.cur);if(f.nm!=null)s.marg=f.nm;if(f.beta!=null)s.be=f.beta;
+      s.dv=f.dy!=null&&f.dy>0?f.dy:(f.dy===0?null:s.dv);if(v.pe!=null)s.peT=v.pe;
+      if(f.gm!=null)s.gmLive=f.gm;if(f.revQ!=null)s.revQ=f.revQ;}
+    const x=XS[tk];if(!x)return;
+    if(x.news&&x.news.length){s.news=x.news.map(n=>{const d=new Date(n.ts*1000);
+      return [n.s||'o',esc(n.de||n.t),n.url,`${d.toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit'})}. · ${esc(n.src||'')}${n.de?'':' · englisch'}`];});
+      s.newsAsOf=x.newsAsOf;s.newsLive=true;}
+    else if(x.newsAsOf){s.news=[];s.newsAsOf=x.newsAsOf;s.newsLive=true;}
+    if(x.rec){const r=x.rec,ss=(r.sell||0)+(r.strongSell||0),n=(r.strongBuy||0)+(r.buy||0)+(r.hold||0)+ss;
+      if(n){const sc=(2*(r.strongBuy||0)+(r.buy||0)-(r.sell||0)-2*(r.strongSell||0))/n;
+        s.dist={sb:r.strongBuy||0,b:r.buy||0,h:r.hold||0,s:ss};s.aC=n;
+        s.rt=sc>=1.2?'Strong Buy':sc>=0.5?'Buy':sc>=-0.3?'Hold':'Sell';s.recAsOf=r.asOf;s.recPeriod=r.period;}}
+    if(x.tgt&&x.tgt.a){s.tgt={a:x.tgt.a,md:x.tgt.md||x.tgt.a,h:x.tgt.h||x.tgt.a*1.01,l:x.tgt.l||x.tgt.a*0.99};s.tgtAsOf=x.tgt.upd||x.tgt.asOf;}
+  });
+}
+
 async function loadDailyData(){
   try{
     const q=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
-    const [P,W,S,T,D]=await Promise.all([q('data/prices.json'),q('data/watchlist.json'),q('data/signals.json'),q('data/texts.json'),q('data/discover.json')]);
+    const [P,W,S,T,D,X,H]=await Promise.all([q('data/prices.json'),q('data/watchlist.json'),q('data/signals.json'),q('data/texts.json'),q('data/discover.json'),q('data/details.json'),q('data/health.json')]);
     if(!P)throw new Error('keine prices.json');
-    DATA={P,S,W,T:T||{},D:D||{}};
+    DATA={P,S,W,T:T||{},D:D||{},X:X||null,H:H||null};
     const wl=(W&&W.tickers)||[];
     const keep=new Set(wl.map(x=>x.tk));
     if(keep.size)Object.keys(STOCKS).forEach(tk=>{if(!keep.has(tk))delete STOCKS[tk];});
@@ -1990,6 +2042,7 @@ async function loadDailyData(){
       s.val=x.val||null;s.vol=x.vol||null;s.sma50=x.sma50;s.sma200=x.sma200;s.liveData=true;
       const mo=liveMomentum(s);if(mo!=null){s.sc.mo=mo;s.liveMo=true;s.sc.t=Math.round((150+mo)/4);}
       STOCKS[x.tk]=s;});
+    applyLive(P,X);
     if(latest){const [y,m,dd]=latest.split('-');ANALYSIS_DATE=new Date(+y,+m-1,+dd);}
     DATA.latest=latest;
   }catch(e){DATA.err=String(e);}
@@ -2000,6 +2053,15 @@ async function loadDailyData(){
   buildWL();renderAll(currentTk);
 }
 
+function hAge(iso){return iso?(Date.now()-new Date(iso))/36e5:1e9;}
+function healthBox(){
+  const H=DATA.H;if(!H)return '<div class="health bad">🩺 Systemcheck noch nicht gelaufen.</div>';
+  const t=new Date(H.checked).toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'});
+  const bad=(H.items||[]).filter(i=>i.status!=='ok');
+  const stale=hAge(H.checked)>3;
+  if(!bad.length&&!stale)return `<div class="health ok">🩺 Systemcheck ${t}: alle Daten aktuell, alle Abläufe pünktlich ✓</div>`;
+  return `<div class="health bad">🩺 <b>Systemcheck ${t}${stale?' – Check selbst ist überfällig!':''}</b><ul>${bad.map(i=>`<li>${i.status==='bad'?'🔴':'🟠'} <b>${esc(i.area)}</b>: ${esc(i.text)}</li>`).join('')}</ul></div>`;
+}
 function renderFresh(){
   const box=document.getElementById('freshbox');if(!box)return;
   const P=DATA.P;
@@ -2010,7 +2072,9 @@ function renderFresh(){
   const nA=(DATA.S&&DATA.S.actions||[]).length;
   box.innerHTML=
    `<div class="fr"><span class="dot gr"></span>Kurse &amp; Chart: Schluss ${d?WDN[d.getDay()]+' '+isoDE(DATA.latest):'?'} · Yahoo Finance · aktualisiert ${up.toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})}</div>
-    <div class="fr"><span class="dot ${age>60?'ye':'gr'}"></span>Texte, Fundamentaldaten, News, Kursziele: Analyse vom ${DEFAULT_ADATE} (${age} Tage alt)</div>
+    <div class="fr"><span class="dot ${DATA.X&&hAge(DATA.X.updated)<10?'gr':'re'}"></span>News (deutsch), Analysten, Fundamentaldaten: ${DATA.X?'aktualisiert '+new Date(DATA.X.updated).toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'}):'noch nicht geladen'} · Yahoo/Finnhub</div>
+    <div class="fr"><span class="dot ${age>30?'ye':'gr'}"></span>Texte (Fazit, Risiken, Bilanz-Einschätzung, Kursziele): Tiefenanalyse vom ${DEFAULT_ADATE} (${age} Tage alt) – jeder Kasten zeigt seinen Stand</div>
+    ${healthBox()}
     <div class="fr"><span class="dot gr"></span>${Object.keys(STOCKS).length} Werte · ${nA} mit Handlungsidee · regelbasiert, keine Anlageberatung</div>`;
 }
 function renderMarket(){
