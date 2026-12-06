@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T21:24:06+00:00",
- "count": 15,
+ "updated": "2026-12-06T19:45:40+00:00",
+ "count": 18,
  "signals": [
   {
    "tk": "AAPL",
@@ -31,6 +31,12 @@
    "name": "SentinelOne",
    "type": "setup",
    "text": "Setup: +0.0 % zum 52W-Hoch, über SMA 50/200"
+  },
+  {
+   "tk": "S",
+   "name": "SentinelOne",
+   "type": "volumen",
+   "text": "Handelsvolumen 3,8× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
   },
   {
    "tk": "NET",
@@ -69,6 +75,12 @@
    "text": "Trendbruch: Schluss unter SMA 50 (32.54)"
   },
   {
+   "tk": "IONQ",
+   "name": "IonQ",
+   "type": "volumen",
+   "text": "Handelsvolumen 3,0× über dem Schnitt bei Kursminus – starker Verkaufsdruck"
+  },
+  {
    "tk": "RKLB",
    "name": "Rocket Lab",
    "type": "trendbruch",
@@ -79,6 +91,12 @@
    "name": "Ulta Beauty",
    "type": "setup",
    "text": "Setup: -4.7 % zum 52W-Hoch, über SMA 50/200"
+  },
+  {
+   "tk": "ULTA",
+   "name": "Ulta Beauty",
+   "type": "volumen",
+   "text": "Handelsvolumen 2,5× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
   },
   {
    "tk": "RIOT",
@@ -106,7 +124,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "fair"
+   "val": "guenstig",
+   "rvol": 1.59
   },
   {
    "tk": "AMD",
@@ -119,7 +138,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "ambitioniert"
+   "val": "ambitioniert",
+   "rvol": 1.11
   },
   {
    "tk": "NFLX",
@@ -132,7 +152,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "fair"
+   "val": "fair",
+   "rvol": 0.99
   },
   {
    "tk": "ORCL",
@@ -146,7 +167,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "fair"
+   "val": "fair",
+   "rvol": 1.62
   },
   {
    "tk": "INTC",
@@ -160,7 +182,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": null
+   "val": null,
+   "rvol": 0.89
   },
   {
    "tk": "RHM",
@@ -173,7 +196,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": null
+   "val": null,
+   "rvol": 1.05
   },
   {
    "tk": "SNDK",
@@ -186,7 +210,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "guenstig"
+   "val": "guenstig",
+   "rvol": 1.69
   },
   {
    "tk": "TTD",
@@ -199,7 +224,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "fair"
+   "val": "fair",
+   "rvol": 1.82
   },
   {
    "tk": "HOOD",
@@ -213,7 +239,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "ambitioniert"
+   "val": "ambitioniert",
+   "rvol": 0.97
   },
   {
    "tk": "LRCX",
@@ -226,7 +253,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "fair"
+   "val": "fair",
+   "rvol": 0.91
   },
   {
    "tk": "COIN",
@@ -239,7 +267,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "fair"
+   "val": "fair",
+   "rvol": 1.78
   },
   {
    "tk": "RDDT",
@@ -252,7 +281,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "fair"
+   "val": "fair",
+   "rvol": 0.74
   },
   {
    "tk": "SOFI",
@@ -265,7 +295,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "fair"
+   "val": "fair",
+   "rvol": 1.21
   },
   {
    "tk": "AXON",
@@ -279,7 +310,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "teuer"
+   "val": "teuer",
+   "rvol": 0.82
   },
   {
    "tk": "IREN",
@@ -293,7 +325,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "ambitioniert"
+   "val": "ambitioniert",
+   "rvol": 1.14
   },
   {
    "tk": "DELL",
@@ -306,7 +339,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "guenstig"
+   "val": "guenstig",
+   "rvol": 0.83
   },
   {
    "tk": "ALAB",
@@ -319,7 +353,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "ambitioniert"
+   "val": "ambitioniert",
+   "rvol": 1.18
   },
   {
    "tk": "STRL",
@@ -333,7 +368,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "fair"
+   "val": "fair",
+   "rvol": 1.05
   },
   {
    "tk": "BE",
@@ -347,7 +383,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "fair"
+   "val": "fair",
+   "rvol": 0.89
   },
   {
    "tk": "IONQ",
@@ -357,12 +394,14 @@
    "why": [
     "Kurssturz -10,5 % unter SMA 50",
     "Abwärtstrend, 57 % unter 52W-Hoch",
-    "Schluss unter SMA 50 – kurzfristiger Trend gebrochen"
+    "Schluss unter SMA 50 – kurzfristiger Trend gebrochen",
+    "Handelsvolumen 3,0× über dem Schnitt bei Kursminus – starker Verkaufsdruck"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "ambitioniert"
+   "val": "ambitioniert",
+   "rvol": 2.95
   },
   {
    "tk": "GLXY",
@@ -377,7 +416,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "teuer"
+   "val": "teuer",
+   "rvol": 1.47
   },
   {
    "tk": "DOCN",
@@ -391,7 +431,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "teuer"
+   "val": "teuer",
+   "rvol": 0.41
   },
   {
    "tk": "RKLB",
@@ -406,7 +447,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "teuer"
+   "val": "teuer",
+   "rvol": 0.6
   },
   {
    "tk": "CRWV",
@@ -420,7 +462,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": null
+   "val": null,
+   "rvol": 0.9
   },
   {
    "tk": "APLD",
@@ -434,7 +477,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": null
+   "val": null,
+   "rvol": 0.96
   },
   {
    "tk": "AMAT",
@@ -447,7 +491,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "fair"
+   "val": "fair",
+   "rvol": 0.89
   },
   {
    "tk": "MARA",
@@ -461,7 +506,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": null
+   "val": null,
+   "rvol": 0.87
   },
   {
    "tk": "CLSK",
@@ -475,7 +521,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": null
+   "val": null,
+   "rvol": 0.98
   },
   {
    "tk": "RIOT",
@@ -490,7 +537,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "teuer"
+   "val": "teuer",
+   "rvol": 1.02
   },
   {
    "tk": "HIVE",
@@ -504,7 +552,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": null
+   "val": null,
+   "rvol": 0.76
   },
   {
    "tk": "CORZ",
@@ -518,7 +567,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": null
+   "val": null,
+   "rvol": 0.81
   },
   {
    "tk": "BABA",
@@ -531,7 +581,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "guenstig"
+   "val": "guenstig",
+   "rvol": 0.72
   },
   {
    "tk": "HYNIX",
@@ -544,7 +595,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": null
+   "val": null,
+   "rvol": 1.54
   },
   {
    "tk": "KTOS",
@@ -558,7 +610,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "teuer"
+   "val": "teuer",
+   "rvol": 0.5
   },
   {
    "tk": "NBIS",
@@ -573,7 +626,8 @@
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "teuer"
+   "val": "teuer",
+   "rvol": 1.07
   },
   {
    "tk": "ASML",
@@ -586,7 +640,8 @@
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": true,
-   "val": "ambitioniert"
+   "val": "ambitioniert",
+   "rvol": 1.19
   },
   {
    "tk": "AMZN",
@@ -599,7 +654,8 @@
    "idea": "Stop nachziehen, nächste Unterstützung SMA 200 (247,47)",
    "stop": null,
    "new": true,
-   "val": "fair"
+   "val": "fair",
+   "rvol": 0.85
   },
   {
    "tk": "GOOGL",
@@ -612,7 +668,8 @@
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": true,
-   "val": "guenstig"
+   "val": "guenstig",
+   "rvol": 0.82
   },
   {
    "tk": "S",
@@ -621,12 +678,14 @@
    "label": "⚠️ Warnung: absichern",
    "why": [
     "RSI 81: stark überkauft",
+    "Handelsvolumen 3,8× über dem Schnitt bei Kursplus – starkes Kaufinteresse",
     "Dazu: hoch bewertet"
    ],
    "idea": "Teilgewinne oder Stop nachziehen prüfen",
    "stop": null,
    "new": true,
-   "val": "teuer"
+   "val": "teuer",
+   "rvol": 3.76
   },
   {
    "tk": "FTNT",
@@ -639,7 +698,8 @@
    "idea": "Teilgewinne oder Stop nachziehen prüfen",
    "stop": null,
    "new": true,
-   "val": "ambitioniert"
+   "val": "ambitioniert",
+   "rvol": 1.93
   },
   {
    "tk": "AKAM",
@@ -647,12 +707,14 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Unter SMA 200 im Abwärtstrend"
+    "Unter SMA 200 im Abwärtstrend",
+    "Dazu: hoch bewertet"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": true,
-   "val": "ambitioniert"
+   "val": "teuer",
+   "rvol": 1.36
   },
   {
    "tk": "AAPL",
@@ -667,7 +729,8 @@
    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 344,70 (-0,3 %)",
    "stop": 344.6972,
    "new": true,
-   "val": "teuer"
+   "val": "teuer",
+   "rvol": 0.79
   },
   {
    "tk": "ALV",
@@ -680,7 +743,8 @@
    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 443,47 (-5,1 %)",
    "stop": 443.472,
    "new": true,
-   "val": "fair"
+   "val": "fair",
+   "rvol": 0.81
   },
   {
    "tk": "FROG",
@@ -694,7 +758,8 @@
    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 110,49 (-8,0 %)",
    "stop": 110.492,
    "new": true,
-   "val": "teuer"
+   "val": "teuer",
+   "rvol": 0.65
   },
   {
    "tk": "NET",
@@ -708,7 +773,8 @@
    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 353,29 (-8,0 %)",
    "stop": 353.2892,
    "new": true,
-   "val": "teuer"
+   "val": "teuer",
+   "rvol": 1.67
   },
   {
    "tk": "PTC",
@@ -721,7 +787,8 @@
    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 188,49 (-4,1 %)",
    "stop": 188.4886,
    "new": true,
-   "val": "ambitioniert"
+   "val": "ambitioniert",
+   "rvol": 0.38
   },
   {
    "tk": "ULTA",
@@ -729,12 +796,14 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 4,7 % unter 52W-Hoch"
+    "Aufwärtstrend, 4,7 % unter 52W-Hoch",
+    "Handelsvolumen 2,5× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
    ],
    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 619,98 (-8,0 %)",
    "stop": 619.9788,
    "new": true,
-   "val": "fair"
+   "val": "fair",
+   "rvol": 2.46
   },
   {
    "tk": "EZJ",
@@ -748,7 +817,8 @@
    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,84 (-1,4 %)",
    "stop": 6.8402,
    "new": true,
-   "val": null
+   "val": null,
+   "rvol": 0.64
   }
  ],
  "note": "Regelbasierte Signale aus Kursdaten, keine Anlageberatung.",
