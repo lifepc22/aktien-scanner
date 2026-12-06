@@ -57,6 +57,7 @@ jobs:
         env:
           FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DETAILS_FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.test || '' }}
         run: python scripts/details.py
 
       - name: Gesundheitscheck (sind alle Daten aktuell?)
