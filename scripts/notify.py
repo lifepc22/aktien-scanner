@@ -5,7 +5,7 @@ Liest data/signals.json und schickt eine Nachricht – aber nur, wenn es
 Setups, Trendbrüche oder Earnings in <= 7 Tagen gibt.
 
 Umgebungsvariablen: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
-Optional: ONLY_AT_HOUR=8  -> nur senden, wenn es in Berlin gerade 8 Uhr ist
+Optional: ONLY_AT_HOUR=8  -> einmal pro Tag senden, beim ersten Lauf zwischen 8 und 12 Uhr Berlin
           (der Zeitplan läuft um 6 und 7 UTC, damit Sommer- und Winterzeit passen)
 """
 import json
@@ -181,9 +181,22 @@ def main():
 
     now = datetime.now(BERLIN)
     only = os.environ.get("ONLY_AT_HOUR", "").strip()
-    if only and now.hour != int(only):
-        print(f"Berlin {now:%H:%M} – nicht {only} Uhr, nichts zu tun.")
-        return
+    state_file = os.path.join(ROOT, "data", "telegram_state.json")
+    if only:
+        # GitHub startet geplante Läufe oft verspätet oder gar nicht. Darum gibt es mehrere
+        # Startzeiten: gesendet wird einmal pro Tag, beim ersten Lauf ab 8 Uhr (bis 12 Uhr).
+        if not int(only) <= now.hour < int(only) + 4:
+            print(f"Berlin {now:%H:%M} – außerhalb {only}–{int(only) + 4} Uhr, nichts zu tun.")
+            return
+        try:
+            with open(state_file, encoding="utf-8") as f:
+                if json.load(f).get("last") == now.strftime("%Y-%m-%d"):
+                    print("Heute schon erledigt – nichts zu tun.")
+                    return
+        except Exception:  # noqa: BLE001
+            pass
+        with open(state_file, "w", encoding="utf-8") as f:
+            json.dump({"last": now.strftime("%Y-%m-%d"), "at": now.strftime("%H:%M")}, f)
 
     with open(os.path.join(ROOT, "data", "signals.json"), encoding="utf-8") as f:
         data = json.load(f)
