@@ -3,7 +3,13 @@ name: Kursdaten aktualisieren
 on:
   workflow_dispatch:          # manuell starten: Actions → "Kursdaten aktualisieren" → Run workflow
   schedule:
-    - cron: "30 22 * * 1-5"   # Mo–Fr 22:30 UTC (nach US-Börsenschluss)
+    # Nach US-Börsenschluss. GitHub lässt geplante Läufe manchmal ausfallen, darum
+    # Ersatz-Startzeiten in der Nacht (ein zweiter Lauf ändert nichts, wenn alles aktuell ist).
+    - cron: "37 22 * * 1-5"
+    - cron: "11 0 * * 2-6"
+    - cron: "43 2 * * 2-6"
+    - cron: "17 4 * * 2-6"
+    - cron: "29 5 * * 2-6"
 
 permissions:
   contents: write

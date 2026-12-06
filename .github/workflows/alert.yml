@@ -10,7 +10,10 @@ on:
         description: "Nachrichten-Eilmeldung testen (1 = ja)"
         default: "0"
   schedule:
-    - cron: "7 * * * *"       # stündlich; Indizes/Aktien nur Mo–Fr 8–23 Uhr Berlin, Bitcoin rund um die Uhr
+    # stündlich, zur Sicherheit zweimal (GitHub lässt geplante Läufe oft ausfallen);
+    # doppelte Meldungen verhindert alert_state.json. Indizes/Aktien nur Mo–Fr 8–23 Uhr Berlin.
+    - cron: "7 * * * *"
+    - cron: "38 * * * *"
 
 permissions:
   contents: write
