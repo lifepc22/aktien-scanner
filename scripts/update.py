@@ -307,9 +307,20 @@ def finnhub_valuation(key, sym, debug=False):
             why.append(f"Letzte Zahlen{(' (Quartal ' + pd[5:7] + '/' + pd[:4] + ')') if len(pd) >= 7 else ''} unter Erwartung ({fmt(sp, 1)} %)")
         else:
             why.append(f"Letzte Zahlen über Erwartung (+{fmt(abs(sp), 1)} %), {beats} von {len(q)} Quartalen übertroffen")
-    if not lvl and not last and not why:
+    r1 = lambda x: round(x, 2) if x is not None else None  # noqa: E731
+    fund = {"mc": r1(_pick(m, "marketCapitalization")),           # Mio. in Handelswährung
+            "gm": r1(_pick(m, "grossMarginTTM", "grossMarginAnnual")),
+            "nm": r1(_pick(m, "netProfitMarginTTM", "netProfitMarginAnnual")),
+            "om": r1(_pick(m, "operatingMarginTTM", "operatingMarginAnnual")),
+            "dy": r1(_pick(m, "dividendYieldIndicatedAnnual", "currentDividendYieldTTM")),
+            "beta": r1(_pick(m, "beta")),
+            "revQ": r1(_pick(m, "revenueGrowthQuarterlyYoy")),
+            "epsQ": r1(_pick(m, "epsGrowthQuarterlyYoy")),
+            "debtEq": r1(_pick(m, "totalDebt/totalEquityQuarterly", "totalDebt/totalEquityAnnual")),
+            "cur": r1(_pick(m, "currentRatioQuarterly", "currentRatioAnnual"))}
+    if not lvl and not last and not why and not any(v is not None for v in fund.values()):
         return None
-    return {"lvl": lvl, "label": VAL_LABELS.get(lvl, "⚪ Bewertung: keine klare Einstufung"), "why": why,
+    return {"fund": fund, "lvl": lvl, "label": VAL_LABELS.get(lvl, "⚪ Bewertung: keine klare Einstufung"), "why": why,
             "pe": round(pe, 1) if pe else None, "ps": round(ps, 1) if ps else None,
             "peg": round(peg, 2) if peg else None, "revG": round(rev_g, 1) if rev_g is not None else None,
             "epsG": round(eps_g, 1) if eps_g is not None else None, "last": last,
