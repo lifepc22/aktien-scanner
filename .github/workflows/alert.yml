@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: eilmeldung
@@ -51,11 +52,27 @@ jobs:
           if [ -n "$ANTHROPIC_API_KEY" ]; then pip install --quiet anthropic; fi
           python scripts/news.py
 
+      - name: News und Analystendaten für die Detail-Tabs (höchstens alle 4 Stunden)
+        continue-on-error: true
+        env:
+          FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/details.py
+
+      - name: Gesundheitscheck (sind alle Daten aktuell?)
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          HEALTH_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test || '' }}
+        run: python scripts/health.py
+
       - name: Meldestand speichern (gegen Doppelmeldungen)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/alert_state.json data/news_state.json 2>/dev/null || git add data/alert_state.json
+          for f in data/alert_state.json data/news_state.json data/details.json data/health.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
