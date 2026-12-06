@@ -2,6 +2,10 @@ name: Signale per Telegram
 
 on:
   workflow_dispatch:            # manuell testen: sendet sofort (ohne Uhrzeit-Prüfung)
+    inputs:
+      auto:
+        description: "1 = wie geplanter Lauf (externer Wecker): nur einmal am Tag ab 8 Uhr"
+        default: "0"
   schedule:
     # GitHub lässt geplante Läufe manchmal ausfallen. Darum mehrere Startzeiten (6–9 UTC);
     # das Skript sendet nur einmal pro Tag, beim ersten Lauf ab 8 Uhr Berliner Zeit.
@@ -33,11 +37,11 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          ONLY_AT_HOUR: ${{ github.event_name == 'schedule' && '8' || '' }}
+          ONLY_AT_HOUR: ${{ (github.event_name == 'schedule' || inputs.auto == '1') && '8' || '' }}
         run: python scripts/notify.py
 
       - name: Merken, dass heute gesendet wurde
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.auto == '1'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
