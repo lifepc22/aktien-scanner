@@ -210,6 +210,11 @@
   .sidetools{display:none}
   .srow{display:grid;grid-template-columns:22px 1fr 64px 34px;gap:6px;align-items:center;padding:6px;border-radius:9px;cursor:pointer;border-left:3px solid transparent}
   .srow:hover{background:var(--card2)}
+  .dhead{margin:12px 4px 4px;padding-top:8px;border-top:1px solid var(--line,#2a3140);font-size:12px;font-weight:700}
+  .dhead span{font-weight:400;color:var(--mut);font-size:11px;margin-left:4px}
+  .vtag{color:var(--blu);font-weight:600}
+  .volline{margin:8px 0 2px;font-size:12.5px;color:var(--mut)} .volline.hi{color:var(--txt,inherit)} .volline.hi b{color:var(--blu)}
+  .dhint{margin:8px 0;padding:8px 10px;border-radius:8px;background:rgba(80,140,255,.10);font-size:12.5px}
   .srow.sel{background:var(--card2);outline:1px solid var(--blu)}
   .srow.l-danger{border-left-color:var(--red)} .srow.l-warn{border-left-color:var(--amb)} .srow.l-buy{border-left-color:var(--grn)} .srow.l-watch{border-left-color:var(--blu)}
   .srow .si{font-size:14px;text-align:center}
@@ -1952,9 +1957,9 @@ function makeStub(tk,w,d){
 async function loadDailyData(){
   try{
     const q=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
-    const [P,W,S,T]=await Promise.all([q('data/prices.json'),q('data/watchlist.json'),q('data/signals.json'),q('data/texts.json')]);
+    const [P,W,S,T,D]=await Promise.all([q('data/prices.json'),q('data/watchlist.json'),q('data/signals.json'),q('data/texts.json'),q('data/discover.json')]);
     if(!P)throw new Error('keine prices.json');
-    DATA={P,S,W,T:T||{}};
+    DATA={P,S,W,T:T||{},D:D||{}};
     const wl=(W&&W.tickers)||[];
     const keep=new Set(wl.map(x=>x.tk));
     if(keep.size)Object.keys(STOCKS).forEach(tk=>{if(!keep.has(tk))delete STOCKS[tk];});
@@ -1965,7 +1970,7 @@ async function loadDailyData(){
       s.price=d.price;s.chg=d.chg;s.chgN='';s.ah=null;s.liveData=true;
       if(d.hist&&d.hist.length>20)s.hist=d.hist;
       if(d.hi52)s.hi52=d.hi52;if(d.lo52)s.lo52=d.lo52;
-      s.sma50=d.sma50;s.sma200=d.sma200;s.action=d.action||null;s.val=d.val||null;s.aiText=(T&&T[tk])||null;
+      s.sma50=d.sma50;s.sma200=d.sma200;s.action=d.action||null;s.val=d.val||null;s.vol=d.vol||null;s.aiText=(T&&T[tk])||null;
       if(d.earn){const [y,m,dd]=d.earn.split('-');s.earn=dd+'.'+m+'.'+y;}
       else{const ed=parseDE(s.earn);if(ed&&d.asOf&&ed<new Date(d.asOf))s.earn='noch offen';}
       // Hinweise mit inzwischen veralteten Countdowns ausblenden
@@ -1976,6 +1981,15 @@ async function loadDailyData(){
         if(!s.stub)s.sc.t=Math.round(.3*s.sc.q+.25*s.sc.b+.25*s.sc.si+.2*mo);else s.sc.t=Math.round((150+mo)/4);}
       if(!latest||d.asOf>latest)latest=d.asOf;
     }
+    // Neu entdeckt im Nasdaq 100 (nicht in der Watchlist)
+    ((D&&D.items)||[]).forEach(x=>{if(STOCKS[x.tk])return;
+      const s=makeStub(x.tk,{name:x.name},{currency:x.cur,price:x.price,chg:x.chg,hist:x.hist,hi52:x.hi52,lo52:x.lo52});
+      s.disc=true;s.sub=`${x.tk} · Nasdaq 100 · nicht in deiner Watchlist · auffällig seit ${isoDE(x.since)}`;
+      s.flags=[["info","🔎 Vom Nasdaq-Entdecker gefunden – nur Kursdaten, keine Tiefenanalyse"]];
+      s.action={lvl:x.lvl,label:x.label,why:x.why,idea:x.idea,stop:x.stop,new:x.new};
+      s.val=x.val||null;s.vol=x.vol||null;s.sma50=x.sma50;s.sma200=x.sma200;s.liveData=true;
+      const mo=liveMomentum(s);if(mo!=null){s.sc.mo=mo;s.liveMo=true;s.sc.t=Math.round((150+mo)/4);}
+      STOCKS[x.tk]=s;});
     if(latest){const [y,m,dd]=latest.split('-');ANALYSIS_DATE=new Date(+y,+m-1,+dd);}
     DATA.latest=latest;
   }catch(e){DATA.err=String(e);}
@@ -2007,7 +2021,7 @@ function renderMarket(){
 }
 function counts(){
   const c={danger:0,warn:0,buy:0,watch:0,earn:0},nn={danger:0,warn:0,buy:0,watch:0};
-  Object.values(STOCKS).forEach(s=>{const a=s.action;if(!a)return;if(c[a.lvl]!=null){c[a.lvl]++;if(a.new)nn[a.lvl]++;}
+  Object.values(STOCKS).forEach(s=>{const a=s.action;if(!a||s.disc)return;if(c[a.lvl]!=null){c[a.lvl]++;if(a.new)nn[a.lvl]++;}
     if((a.why||[]).some(w=>w.includes('Quartalszahlen')))c.earn++;});
   return {c,nn};
 }
@@ -2021,7 +2035,9 @@ function renderSigbar(){
     chip('buy','🚀 Chancen',c.buy,nn.buy?` <span class="nn">(${nn.buy} neu)</span>`:'')+
     chip('watch','👀 Beobachten',c.watch,'')+
     chip('earn','📅 Earnings ≤ 7 Tage',c.earn,'')+
-    chip('teuer','💰 Teuer bewertet',Object.values(STOCKS).filter(s=>s.val&&s.val.lvl==='teuer').length,'')+
+    chip('teuer','💰 Teuer bewertet',Object.values(STOCKS).filter(s=>!s.disc&&s.val&&s.val.lvl==='teuer').length,'')+
+    chip('vol','📊 Hohes Volumen',Object.values(STOCKS).filter(s=>s.vol&&s.vol.rvol>=2).length,'')+
+    chip('disc','🔎 Neu entdeckt',Object.values(STOCKS).filter(s=>s.disc).length,(()=>{const n=Object.values(STOCKS).filter(s=>s.disc&&s.action&&s.action.new).length;return n?` <span class="nn">(${n} neu)</span>`:'';})())+
     (sigFilter?`<div class="sig" onclick="setFilter(null)">✕ Filter aufheben</div>`:'');
 }
 function setFilter(k){sigFilter=sigFilter===k?null:k;renderSigbar();buildWL();
@@ -2036,7 +2052,8 @@ function spark(s){
   return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="1.6"/></svg>`;
 }
 function matchFilter(s){
-  if(!sigFilter)return true;if(sigFilter==='teuer')return !!(s.val&&s.val.lvl==='teuer');const a=s.action;if(!a)return false;
+  if(sigFilter==='disc')return !!s.disc;if(sigFilter==='vol')return !!(s.vol&&s.vol.rvol>=2);
+  if(!sigFilter)return true;if(s.disc)return false;if(sigFilter==='teuer')return !!(s.val&&s.val.lvl==='teuer');const a=s.action;if(!a)return false;
   if(sigFilter==='earn')return (a.why||[]).some(w=>w.includes('Quartalszahlen'));
   return a.lvl===sigFilter;
 }
@@ -2052,15 +2069,26 @@ function buildWL(){
     score:(a,b)=>STOCKS[b].sc.t-STOCKS[a].sc.t, chg:(a,b)=>STOCKS[b].chg-STOCKS[a].chg,
     hi:(a,b)=>hiD(STOCKS[b])-hiD(STOCKS[a]), az:(a,b)=>a.localeCompare(b)};
   tks.sort(sorters[mode]||sorters.act);
-  document.getElementById('scount').textContent=`(${tks.length}${tks.length!==Object.keys(STOCKS).length?' von '+Object.keys(STOCKS).length:''})`;
+  // Entdeckte Nasdaq-Werte immer unten in eigenem Abschnitt
+  const dTks=tks.filter(tk=>STOCKS[tk].disc);tks=tks.filter(tk=>!STOCKS[tk].disc);
+  const nW=Object.values(STOCKS).filter(x=>!x.disc).length;
+  document.getElementById('scount').textContent=`(${tks.length}${tks.length!==nW?' von '+nW:''})`;
+
   list.innerHTML=tks.length?tks.map(tk=>{const s=STOCKS[tk],a=s.action||{lvl:'hold'};
     return `<div class="srow l-${a.lvl}${tk===currentTk?' sel':''}" data-tk="${tk}" title="${esc(a.label||'')}${a.why?' – '+esc(a.why.join(' · ')):''}">
       <div class="si">${LV_ICON[a.lvl]||''}</div>
       <div class="sn"><div class="l1"><b>${tk}</b>${a.new&&a.lvl!=='hold'?'<span class="newtag">NEU</span>':''}<span>${esc(s.n)}</span></div>
-        <div class="l2">${money(s.price,s.cur,s.price>=10000?0:2)} · <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span>${s.val&&s.val.lvl==='teuer'?' · <span class="r">💰 teuer</span>':''}</div></div>
+        <div class="l2">${money(s.price,s.cur,s.price>=10000?0:2)} · <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span>${s.val&&s.val.lvl==='teuer'?' · <span class="r">💰 teuer</span>':''}${s.vol&&s.vol.rvol>=2?` · <span class="vtag" title="Handelsvolumen ${de(s.vol.rvol,1)}× über dem 50-Tage-Schnitt">📊 ${de(s.vol.rvol,1)}×</span>`:''}</div></div>
       <div>${spark(s)}</div>
       <div class="wsc ${clsOf(s.sc.t)}">${s.sc.t}</div></div>`;}).join('')
-    :'<div class="empty">Keine Treffer. Für neue Werte im Chat „analysiere …“ schreiben oder in data/watchlist.json eintragen.</div>';
+    :(dTks.length?'':'<div class="empty">Keine Treffer. Für neue Werte im Chat „analysiere …“ schreiben oder in data/watchlist.json eintragen.</div>');
+  if(dTks.length){const row=list.innerHTML;tks=dTks;list.innerHTML=row+`<div class="dhead">🔎 Neu entdeckt · Nasdaq 100 <span>nicht in deiner Watchlist</span></div>`+dTks.map(tk=>{const s=STOCKS[tk],a=s.action||{lvl:'hold'};
+    return `<div class="srow l-${a.lvl} dsc${tk===currentTk?' sel':''}" data-tk="${tk}" title="${esc(a.label||'')}${a.why?' – '+esc(a.why.join(' · ')):''}">
+      <div class="si">🔎</div>
+      <div class="sn"><div class="l1"><b>${tk}</b>${a.new?'<span class="newtag">NEU</span>':''}<span>${esc(s.n)}</span></div>
+        <div class="l2">${money(s.price,s.cur,2)} · <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span>${s.vol&&s.vol.rvol>=2?` · <span class="vtag">📊 ${de(s.vol.rvol,1)}×</span>`:''}${s.val&&s.val.lvl==='teuer'?' · <span class="r">💰 teuer</span>':''}</div></div>
+      <div>${spark(s)}</div>
+      <div class="wsc ${clsOf(s.sc.t)}">${s.sc.t}</div></div>`;}).join('');}
   list.querySelectorAll('.srow').forEach(r=>r.addEventListener('click',()=>{
     selectTk(r.dataset.tk);
     if(innerWidth<1000){document.getElementById('side').classList.remove('open');document.getElementById('shead').scrollIntoView({behavior:'smooth',block:'start'});}
@@ -2078,7 +2106,14 @@ function renderActbox(s){
     <div class="at"><span>${esc(a.label)}</span>${a.new&&a.lvl!=='hold'?'<span class="newtag" style="font-size:11px;padding:1px 7px;background:var(--blu);color:#fff;border-radius:7px">NEU seit gestern</span>':''}</div>
     <ul>${(a.why||[]).map(w=>`<li>${esc(w)}</li>`).join('')}</ul>
     ${a.idea?`<div class="idea">👉 ${esc(a.idea)}</div>`:''}
+    ${volLine(s)}
+    ${s.disc?`<div class="dhint">🔎 <b>Vom Nasdaq-Entdecker gefunden</b> – steht nicht in deiner Watchlist. Gefällt sie dir, im Chat „nimm ${esc(s.n)} (${esc(currentTk)}) in die Watchlist auf“ schreiben oder in <code>data/watchlist.json</code> eintragen.</div>`:''}
     <div class="disc">Regelbasierte Handlungsidee aus Kursdaten (Trend, SMA 50/200, RSI, Abstand zum Hoch, Earnings). Keine Anlageberatung – eigene Prüfung und Risikomanagement nötig.</div></div>`+valBox(s);
+}
+function volLine(s){
+  const v=s.vol;if(!v||!v.avg)return '';
+  const big=v.rvol>=2,M=x=>x>=1e6?de(x/1e6,1)+' Mio.':de(x/1e3,0)+' Tsd.';
+  return `<div class="volline${big?' hi':''}">📊 Handelsvolumen: ${M(v.v)} Aktien = <b>${de(v.rvol,1)}×</b> der üblichen Menge (Ø 50 Tage ${M(v.avg)})${v.rvol5!=null?` · 5-Tage-Schnitt ${de(v.rvol5,1)}×`:''}${big?' – ungewöhnlich hoch':''}</div>`;
 }
 function valBox(s){
   const v=s.val,lines=[];

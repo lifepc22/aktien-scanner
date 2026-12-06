@@ -2071,7 +2071,9 @@ function buildWL(){
   tks.sort(sorters[mode]||sorters.act);
   // Entdeckte Nasdaq-Werte immer unten in eigenem Abschnitt
   const dTks=tks.filter(tk=>STOCKS[tk].disc);tks=tks.filter(tk=>!STOCKS[tk].disc);
-  document.getElementById('scount').textContent=`(${tks.length}${tks.length!==Object.keys(STOCKS).length?' von '+Object.keys(STOCKS).length:''})`;
+  const nW=Object.values(STOCKS).filter(x=>!x.disc).length;
+  document.getElementById('scount').textContent=`(${tks.length}${tks.length!==nW?' von '+nW:''})`;
+
   list.innerHTML=tks.length?tks.map(tk=>{const s=STOCKS[tk],a=s.action||{lvl:'hold'};
     return `<div class="srow l-${a.lvl}${tk===currentTk?' sel':''}" data-tk="${tk}" title="${esc(a.label||'')}${a.why?' – '+esc(a.why.join(' · ')):''}">
       <div class="si">${LV_ICON[a.lvl]||''}</div>
