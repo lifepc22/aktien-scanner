@@ -111,8 +111,21 @@ def main():
         time.sleep(0.15)
 
     cand.sort(key=lambda x: -x["score"])
-    top = cand[:TOP]
     key = os.environ.get("FINNHUB_KEY", "").strip()
+    # Bewertung für die besten Kandidaten: teure Werte rutschen nach hinten, faire nach vorn
+    for c in cand[:TOP + 8]:
+        c["val"] = None
+        if key:
+            try:
+                c["val"] = finnhub_valuation(key, c["tk"])
+            except Exception as e:  # noqa: BLE001
+                print(f"    ! Bewertung {c['tk']}: {e}")
+        lvl = (c["val"] or {}).get("lvl")
+        c["score"] = round(c["score"] + {"teuer": -2, "ambitioniert": -0.5, "fair": 1, "guenstig": 1.5}.get(lvl, 0), 2)
+        if lvl == "teuer":
+            c["why"].append("Achtung: hoch bewertet – Rückschlagrisiko größer")
+    cand.sort(key=lambda x: -x["score"])
+    top = cand[:TOP]
     today = datetime.now(timezone.utc).date().isoformat()
     os.makedirs(os.path.join(DATA, "charts"), exist_ok=True)
     for c in top:
@@ -121,14 +134,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"    ! Chartdatei {c['tk']}: {e}")
         c.pop("_sym", None)
-        c["val"] = None
-        if key:
-            try:
-                c["val"] = finnhub_valuation(key, c["tk"])
-            except Exception as e:  # noqa: BLE001
-                print(f"    ! Bewertung {c['tk']}: {e}")
-        if c["val"] and c["val"]["lvl"] == "teuer":
-            c["why"].append("Achtung: hoch bewertet – Rückschlagrisiko größer")
+        c.setdefault("val", None)
         o = old.get(c["tk"])
         c["since"] = o.get("since", today) if o else today
         # neu = gestern noch nicht dabei (Wiederholungslauf am selben Handelstag behält die Markierung)
