@@ -355,8 +355,12 @@ def main():
 
     today = date.today()
     key = os.environ.get("FINNHUB_KEY", "").strip()
-    earnings = finnhub_earnings(key, today, today + timedelta(days=30))
-    print(f"Finnhub: {'Key gesetzt' if key else 'kein Key'}, {len(earnings)} Earnings-Termine in 30 Tagen")
+    earnings = {}
+    for k in range(4):   # in 4 Blöcken à 25 Tage (große Zeiträume liefert Finnhub evtl. unvollständig)
+        for sym, d in finnhub_earnings(key, today + timedelta(days=25 * k), today + timedelta(days=25 * k + 24)).items():
+            if sym not in earnings or d < earnings[sym]:
+                earnings[sym] = d
+    print(f"Finnhub: {'Key gesetzt' if key else 'kein Key'}, {len(earnings)} Earnings-Termine in 100 Tagen")
 
     old_stocks = {}
     try:

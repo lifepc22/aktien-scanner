@@ -27,7 +27,7 @@ DISCOVER = os.path.join(ROOT, "data", "discover.json")
 MODEL = "claude-haiku-5-5"
 FH = "https://finnhub.io/api/v1/"
 MAX_AGE_D = 14
-KEEP = 6
+KEEP = 8
 
 SYSTEM = (
     "Du bereitest Börsen-Schlagzeilen für einen deutschen Privatanleger auf. Für jede Meldung: "
@@ -137,7 +137,21 @@ def main():
             got = yahoo_news(name if item.get("yahoo") else tk, syms)
             if not got:   # z. B. GOOGL (Yahoo verknüpft GOOG) oder Auslandswerte: nach Name suchen
                 got = yahoo_news(name, set())[:4]
-            got = sorted(got, key=lambda n: -n["ts"])[:10]
+            if key and not item.get("yahoo"):   # zusätzlich Finnhub-Firmennachrichten (US-Werte)
+                try:
+                    fn = fh("company-news", key, symbol=item.get("finnhub", tk),
+                            **{"from": (now - timedelta(days=7)).date().isoformat(), "to": now.date().isoformat()}) or []
+                    heads = {n["t"].lower() for n in got}
+                    for x in fn:
+                        h = (x.get("headline") or "").strip()
+                        if h and h.lower() not in heads:
+                            heads.add(h.lower())
+                            got.append({"id": f"fh{x.get('id')}", "t": h, "src": x.get("source", ""),
+                                        "url": x.get("url", ""), "ts": int(x.get("datetime") or 0)})
+                except Exception as e:  # noqa: BLE001
+                    print(f"  ! Finnhub-News {tk}: {e}")
+                time.sleep(1.05)
+            got = sorted(got, key=lambda n: -n["ts"])[:12]
             news = []
             for n in got:
                 if n["ts"] < cutoff or not n["t"]:
