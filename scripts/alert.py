@@ -36,6 +36,26 @@ BTC_1H = -4.0                                   # Absturz innerhalb einer Stunde
 VIX_LEVELS = [30, 40, 50]                       # Angstbarometer
 VIX_JUMP = 30.0                                 # VIX steigt an einem Tag um mehr als 30 %
 STOCK_DOWN, STOCK_UP, STOCK_STEP = -10.0, 15.0, 5.0
+VOL_ALERT = 3.0        # Handelsvolumen: hochgerechnet mindestens 3x des 50-Tage-Schnitts ...
+VOL_MIN_DONE = 0.25    # ... und schon mindestens 25 % der Handelszeit vorbei
+VOL_MIN_REAL = 1.5     # ... und tatsächlich schon 1,5x eines normalen ganzen Tages gehandelt
+PRICES = os.path.join(ROOT, "data", "prices.json")
+DISCOVER = os.path.join(ROOT, "data", "discover.json")
+
+
+def volume_today(meta, avg):
+    """(bisheriges Tagesvolumen / Schnitt, hochgerechnet / Schnitt, Anteil der Handelszeit) oder None."""
+    vol = meta.get("regularMarketVolume")
+    per = (meta.get("currentTradingPeriod") or {}).get("regular") or {}
+    start, end = per.get("start"), per.get("end")
+    if not vol or not avg or not start or not end or end <= start:
+        return None
+    if time.time() - start > 16 * 3600:   # Handelstag von gestern – nicht noch einmal melden
+        return None
+    done = (min(time.time(), end) - start) / (end - start)
+    if done <= 0:
+        return None
+    return vol / avg, vol / avg / done, done
 
 
 def quote(sym, rng="1d", interval="5m"):
@@ -141,8 +161,22 @@ def main():
                 wl = json.load(f)["tickers"]
         except Exception:  # noqa: BLE001
             wl = []
-        moves = []
-        for item in wl:
+        try:
+            with open(PRICES, encoding="utf-8") as f:
+                pstocks = json.load(f).get("stocks", {})
+        except Exception:  # noqa: BLE001
+            pstocks = {}
+        avgs = {tk: (p.get("vol") or {}).get("avg") for tk, p in pstocks.items()}
+        try:
+            with open(DISCOVER, encoding="utf-8") as f:
+                disc = json.load(f).get("items", [])
+        except Exception:  # noqa: BLE001
+            disc = []
+        for d in disc:
+            avgs.setdefault(d["tk"], (d.get("vol") or {}).get("avg"))
+        known = {x["tk"] for x in wl}
+        moves, vols = [], []
+        for item in wl + [{"tk": d["tk"], "name": d["name"], "_disc": True} for d in disc if d["tk"] not in known]:
             tk, ysym = item["tk"], item.get("yahoo", item["tk"])
             try:
                 meta, c = quote(ysym)
@@ -150,6 +184,16 @@ def main():
                 if not last or not pc:
                     continue
                 chg = (last / pc - 1) * 100
+                vt = volume_today(meta, avgs.get(tk))
+                if vt and vt[2] >= VOL_MIN_DONE and vt[0] >= VOL_MIN_REAL and vt[1] >= VOL_ALERT:
+                    vtier = 1 + int((vt[1] - VOL_ALERT) // 3)   # 3x, 6x, 9x ...
+                    before = len(hits)
+                    check(f"{tk}:vol", vtier, "")
+                    if len(hits) > before:
+                        hits.pop()
+                        vols.append((vt[1], tk, item.get("name", tk), chg, vt[0], item.get("_disc")))
+                if item.get("_disc"):
+                    continue
                 t = tier(chg, STOCK_DOWN, STOCK_UP, STOCK_STEP)
                 before = len(hits)
                 check(f"{tk}:{'dn' if t < 0 else 'up'}", t, "")
@@ -164,6 +208,13 @@ def main():
             lines = [f"{'🔻' if m[0] < 0 else '🚀'} <a href=\"{PAGE}#{urllib.parse.quote(m[1])}\"><b>{esc(m[1])}</b></a> "
                      f"{esc(m[2])} {pct(m[0])}" for m in moves]
             hits.append((0.5, moves[0][0] < 0, "<b>Starke Kursbewegung in der Watchlist:</b>\n" + "\n".join(lines)))
+        if vols:
+            vols.sort(reverse=True)
+            lines = [f"📊 <a href=\"{PAGE}#{urllib.parse.quote(v[1])}\"><b>{esc(v[1])}</b></a> {esc(v[2])}"
+                     f"{' 🔎' if v[5] else ''}: hochgerechnet <b>{de(v[0], 1)}×</b> das übliche Volumen "
+                     f"(bisher {de(v[4], 1)}×), Kurs {pct(v[3])}" for v in vols]
+            hits.append((0.4, False, "<b>Ungewöhnlich hohes Handelsvolumen:</b>\n" + "\n".join(lines)
+                         + "\n<i>Oft ein Zeichen für Nachrichten oder große Käufer/Verkäufer. 🔎 = Nasdaq-Entdecker</i>"))
 
     print("Stand:", " · ".join(status) or "–")
     if test and not hits:
