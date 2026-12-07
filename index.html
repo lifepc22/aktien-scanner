@@ -215,6 +215,12 @@
   .stline{margin-top:8px;font-size:11px;color:var(--mut)}
   .health{margin-top:6px;padding:8px 10px;border-radius:9px;font-size:12px} .health.bad{background:rgba(255,92,92,.12)} .health.ok{background:rgba(60,190,110,.10)}
   .health li{margin-left:16px}
+  .amp{margin-top:6px;padding:7px 10px;border-radius:9px;font-size:12px;background:var(--card2,rgba(127,127,127,.08))}
+  .amp summary{cursor:pointer;list-style:none} .amp summary::-webkit-details-marker{display:none}
+  .amp .ai{display:flex;gap:8px;align-items:baseline;padding:3px 0;border-top:1px solid rgba(127,127,127,.15)}
+  .amp .ai:first-of-type{border-top:0;margin-top:6px} .amp .ai .m{font-size:11px}
+  .lamp{display:inline-block;width:9px;height:9px;border-radius:50%;flex:none} .lamp.g{background:var(--grn)} .lamp.a{background:var(--amb)} .lamp.r{background:var(--red)}
+  .bar2{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:6px 0 4px}
   .dhead{margin:12px 4px 4px;padding-top:8px;border-top:1px solid var(--line,#2a3140);font-size:12px;font-weight:700}
   .dhead span{font-weight:400;color:var(--mut);font-size:11px;margin-left:4px}
   .vtag{color:var(--blu);font-weight:600}
@@ -338,6 +344,7 @@
       <div class="tab" data-t="t3">Risiko</div>
       <div class="tab" data-t="t4">News</div>
       <div class="tab" data-t="t5">Kursziele</div>
+      <div class="tab" data-t="t6">Insider &amp; Stimmung</div>
     </div>
 
     <div class="tc act" id="t0"></div>
@@ -346,6 +353,7 @@
     <div class="tc" id="t3"></div>
     <div class="tc" id="t4"></div>
     <div class="tc" id="t5"></div>
+    <div class="tc" id="t6"></div>
 
   </div>
   </div>
@@ -1436,7 +1444,7 @@ function renderAll(tk){
     ${s.quarter.gui?`<div class="rowline"><span>Zuletzt kommuniziert</span><span style="font-weight:400;max-width:60%">${s.quarter.gui}</span></div>`:""}
     ${s.earnTxt?`<div class="fazit" style="margin:10px 0 0;border-left-color:var(--grn);font-size:12.5px"><b>Einordnung:</b> ${s.earnTxt}</div>`:""}`;
   // Tabs
-  renderT0(s,t);renderT1(s);renderT2(s,t);renderT3(s,t);renderT4(s);renderT5(s);
+  renderT0(s,t);renderT1(s);renderT2(s,t);renderT3(s,t);renderT4(s);renderT5(s);renderT6(s);
   drawChart(s,t);
   // Watchlist-Markierung + Notiz
   document.querySelectorAll('#wl .wcard').forEach(c=>c.classList.toggle('sel',c.dataset.tk===tk));
@@ -1565,7 +1573,7 @@ function renderT3(s,t){
 }
 function renderT4(s){
   document.getElementById('t4').innerHTML=
-   `<div class="panel"><div class="ptitle"><span>News &amp; Einordnung ${s.newsLive?'<span class="m" style="text-transform:none;letter-spacing:0">letzte 14 Tage · Yahoo Finance, deutsch zusammengefasst</span>':''}</span>${s.newsLive?stamp(s.newsAsOf,1,'Yahoo Finance, alle 4 Stunden'):s.stub?'<span class="stamp old">⚠ keine News geladen</span>':aStamp(s)}</div>
+   `<div class="panel"><div class="ptitle"><span>News &amp; Einordnung ${s.newsLive?'<span class="m" style="text-transform:none;letter-spacing:0">letzte 14 Tage · Yahoo, Finnhub, Alpha Vantage · deutsch zusammengefasst</span>':''}</span>${s.newsLive?stamp(s.newsAsOf,1,'Yahoo Finance + Finnhub + Alpha Vantage, etwa alle 3 Stunden'):s.stub?'<span class="stamp old">⚠ keine News geladen</span>':aStamp(s)}</div>
     ${s.newsLive&&!s.news.length?'<div class="m" style="font-size:12.5px">Keine relevanten Meldungen in den letzten 14 Tagen.</div>':''}
     ${s.news.map(nw=>`<div class="news"><div class="sent ${nw[0]}">${nw[0]==='p'?'+':nw[0]==='n'?'−':'○'}</div>
       <div><div class="t"><a href="${nw[2]}" target="_blank" rel="noopener">${nw[1]} ↗</a></div><div class="meta">${nw[3]}</div></div></div>`).join("")}</div>`;
@@ -2009,6 +2017,7 @@ function applyLive(P,X){
     if(yf){if(yf.pf!=null&&yf.pf>0)s.peF=yf.pf;s.yfAsOf=yf.asOf;
       if(!f){if(yf.mc)s.mc=mcTxt(yf.mc/1e6,s.cur);if(yf.nm!=null)s.marg=yf.nm;if(yf.beta!=null)s.be=yf.beta;if(yf.pe!=null)s.peT=yf.pe;
         if(yf.gm!=null)s.gmLive=yf.gm;if(yf.rg!=null)s.revQ=yf.rg;s.fundAsOf=yf.asOf;s.fundSrc='Yahoo';}}
+    s.ins=x.ins||null;s.short=x.short||null;s.pc=x.pc||null;s.rd=x.rd||null;s.avs=x.avs||null;
     if(!x.rec&&x.yrec&&x.yrec.key&&x.yrec.n){const k=x.yrec.key;s.rt=k==='strong_buy'?'Strong Buy':k==='buy'?'Buy':k==='hold'?'Hold':'Sell';s.aC=x.yrec.n;s.dist=null;s.recAsOf=yf&&yf.asOf;s.recSrc='Yahoo';}
   });
 }
@@ -2019,14 +2028,20 @@ function applyAnalysis(A){
     if(Array.isArray(a.chips)&&a.chips.length)s.flags=a.chips.map(c=>[c.typ==='ok'?'ok':c.typ==='bad'?'bad':'warn',(c.typ==='ok'?'✓ ':'⚠ ')+esc(c.text)]);
     s.anaAsOf=a.asOf;s.anaBasis=a.basis;});
 }
+function liveFlags(X){const XS=(X&&X.stocks)||{};
+  Object.entries(STOCKS).forEach(([tk,s])=>{const x=XS[tk];if(!x)return;const fl=Array.isArray(s.flags)?s.flags:(s.flags=[]);
+    if(x.ins&&x.ins.last&&x.ins.last.some(t=>t.c==='P'&&(Date.now()-new Date(t.d))/864e5<=30))fl.unshift(['ok','👤 Insider-Kauf in den letzten 30 Tagen']);
+    if(x.short&&x.short.pf>=15)fl.push(['warn','🩳 Hohe Leerverkaufsquote: '+de(x.short.pf,1)+' %']);
+    if(x.rd&&x.rd.m>=10&&x.rd.m>=2*Math.max(x.rd.m24||0,4))fl.push(['info','💬 Reddit-Hype: '+x.rd.m+' Erwähnungen in 24 h']);});
+}
 function anaStamp(s){return s.anaAsOf?stamp(s.anaAsOf,4,'KI-Text (Claude Haiku) aus Kursen, Kennzahlen, Kurszielen und News vom '+(s.anaBasis?isoDE(s.anaBasis):'')):aStamp(s);}
 
 async function loadDailyData(){
   try{
     const q=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
-    const [P,W,S,T,D,X,H,A]=await Promise.all([q('data/prices.json'),q('data/watchlist.json'),q('data/signals.json'),q('data/texts.json'),q('data/discover.json'),q('data/details.json'),q('data/health.json'),q('data/analysis.json')]);
+    const [P,W,S,T,D,X,H,A,M]=await Promise.all([q('data/prices.json'),q('data/watchlist.json'),q('data/signals.json'),q('data/texts.json'),q('data/discover.json'),q('data/details.json'),q('data/health.json'),q('data/analysis.json'),q('data/market.json')]);
     if(!P)throw new Error('keine prices.json');
-    DATA={P,S,W,T:T||{},D:D||{},X:X||null,H:H||null,A:A||{}};
+    DATA={P,S,W,T:T||{},D:D||{},X:X||null,H:H||null,A:A||{},M:M||null};
     const wl=(W&&W.tickers)||[];
     const keep=new Set(wl.map(x=>x.tk));
     if(keep.size)Object.keys(STOCKS).forEach(tk=>{if(!keep.has(tk))delete STOCKS[tk];});
@@ -2057,7 +2072,7 @@ async function loadDailyData(){
       s.val=x.val||null;s.vol=x.vol||null;s.sma50=x.sma50;s.sma200=x.sma200;s.liveData=true;
       const mo=liveMomentum(s);if(mo!=null){s.sc.mo=mo;s.liveMo=true;s.sc.t=Math.round((150+mo)/4);}
       STOCKS[x.tk]=s;});
-    applyLive(P,X);applyAnalysis(A||{});
+    applyLive(P,X);applyAnalysis(A||{});liveFlags(X);
     if(latest){const [y,m,dd]=latest.split('-');ANALYSIS_DATE=new Date(+y,+m-1,+dd);}
     DATA.latest=latest;
   }catch(e){DATA.err=String(e);}
@@ -2077,6 +2092,51 @@ function healthBox(){
   if(!bad.length&&!stale)return `<div class="health ok">🩺 Systemcheck ${t}: alle Daten aktuell, alle Abläufe pünktlich ✓</div>`;
   return `<div class="health bad">🩺 <b>Systemcheck ${t}${stale?' – Check selbst ist überfällig!':''}</b><ul>${bad.map(i=>`<li>${i.status==='bad'?'🔴':'🟠'} <b>${esc(i.area)}</b>: ${esc(i.text)}</li>`).join('')}</ul></div>`;
 }
+function ampBox(){
+  const M=DATA.M;if(!M)return '';
+  const t=new Date(M.updated).toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'});
+  const ic={g:'🟢',a:'🟡',r:'🔴'}[M.st];
+  return `<details class="amp"><summary>${ic} <b>Marktumfeld: ${esc(M.label)}</b> <span class="m">· ${M.items.filter(i=>i.st==='g').length} grün, ${M.items.filter(i=>i.st==='a').length} gelb, ${M.items.filter(i=>i.st==='r').length} rot · berechnet ${t}${hAge(M.updated)>3?' ⚠ veraltet':''} · antippen für Details</span></summary>
+    ${M.items.map(i=>`<div class="ai"><span class="lamp ${i.st}"></span><span style="flex:1"><b>${esc(i.label)}</b>: ${esc(i.val)} <span class="m">– ${esc(i.note)}</span></span>${stamp(i.asOf,{unrate:70,cpi:75,claims:14}[i.k]||5,i.src)}</div>`).join('')}
+    <div class="m" style="font-size:11px;margin-top:6px">Quellen: Yahoo Finance (VIX, Indizes, Zinsen) und FRED/US-Notenbank St. Louis (Zinskurve, Kreditaufschläge, Arbeitsmarkt, Inflation, Leitzins). Monatsdaten wie Inflation erscheinen mit 4–6 Wochen Verzug. Regelbasiert, keine Anlageberatung.</div></details>`;
+}
+function usd(v){return v>=1e6?de(v/1e6,2)+' Mio. $':v>=1e3?de(v/1e3,0)+' Tsd. $':de(v,0)+' $';}
+function renderT6(s){
+  const el=document.getElementById('t6');if(!el)return;
+  const i=s.ins,sh=s.short,pc=s.pc,rd=s.rd,av=s.avs,R=(DATA.X&&DATA.X.reddit)||{};
+  const none=t=>`<div class="m" style="font-size:12.5px">${t}</div>`;
+  let h=`<div class="panel"><div class="ptitle"><span>Insider-Käufe &amp; -Verkäufe <span class="m" style="text-transform:none;letter-spacing:0">letzte 90 Tage · offener Markt</span></span>${i?stamp(i.asOf,2,'Finnhub (SEC-Formular 4)'):''}</div>`;
+  if(!i)h+=none('Insider-Daten gibt es nur für US-Aktien (SEC-Meldungen) – bei US-Werten kommen sie mit dem nächsten Durchlauf.');
+  else if(!i.bN&&!i.sN)h+=none('Keine Käufe oder Verkäufe am offenen Markt gemeldet (Aktienzuteilungen und Optionsausübungen sind nicht mitgezählt).');
+  else{const tot=i.bV+i.sV||1;
+    h+=`<div class="rowline"><span>Käufe</span><span class="${i.bN?'g':''}">${i.bN} von ${i.bP} Personen · ${usd(i.bV)}</span></div>
+      <div class="rowline"><span>Verkäufe</span><span class="${i.sN?'r':''}">${i.sN} von ${i.sP} Personen · ${usd(i.sV)}</span></div>
+      <div class="bar2"><div style="width:${i.bV/tot*100}%;background:var(--grn)"></div><div style="width:${i.sV/tot*100}%;background:var(--red)"></div></div>
+      ${i.last.map(t=>`<div class="rowline"><span>${isoDE(t.d)} · ${esc(t.n)}</span><span class="${t.c==='P'?'g':'r'}">${t.c==='P'?'Kauf':'Verkauf'} ${de(Math.abs(t.sh),0)} Stk.${t.p?' à '+de(t.p,2)+' $':''}</span></div>`).join('')}
+      <div class="fazit ${i.bN?'ok':'warn'}" style="margin:10px 0 0;font-size:12.5px"><b>Einordnung:</b> ${i.bN?'Insider kaufen selten ohne Grund mit eigenem Geld – Käufe gelten als eines der stärkeren Signale, besonders wenn mehrere Personen kaufen.':'Nur Verkäufe: Das ist häufig normal (Steuern, Diversifizierung, vorab geplante Verkaufspläne) und allein kein Warnsignal.'}</div>`;}
+  h+='</div>';
+  h+=`<div class="panel"><div class="ptitle"><span>Leerverkäufe &amp; Optionen</span>${sh?stamp(sh.asOf,2,'Yahoo Finance; Leerverkaufszahlen werden 2× im Monat von der Börse gemeldet'):''}</div>`;
+  if(sh&&sh.pf!=null){const ch=sh.prev?((sh.sh/sh.prev-1)*100):null;
+    h+=`<div class="rowline"><span>Leerverkaufsquote (Streubesitz)</span><span class="${sh.pf>=15?'r':sh.pf>=7?'a':'g'}">${de(sh.pf,1)} %</span></div>
+      <div class="rowline"><span>Tage zum Eindecken</span><span class="${sh.ratio>=7?'r':sh.ratio>=3?'a':'g'}">${sh.ratio!=null?de(sh.ratio,1):'–'}</span></div>
+      ${ch!=null?`<div class="rowline"><span>Veränderung zum Vormonat</span><span class="${ch>10?'r':ch<-10?'g':''}">${pctS(ch)}</span></div>`:''}
+      <div class="rowline"><span>Meldestichtag</span><span>${sh.date?isoDE(sh.date):'–'}</span></div>`;}
+  else h+=none('Keine Leerverkaufsdaten für diesen Wert.');
+  if(pc){const v=pc.vol!=null?pc.vol:pc.oi;
+    h+=`<div class="rowline" style="margin-top:6px"><span>Put/Call-Verhältnis (${pc.vol!=null?'Volumen':'offene Kontrakte'}, ${pc.exp} Fälligkeiten)</span><span class="${v>1.2?'r':v>0.9?'a':'g'}">${v!=null?de(v,2):'–'}</span></div>
+      <div class="m" style="font-size:11.5px">${de(pc.pv,0)} Puts / ${de(pc.cv,0)} Calls gehandelt · ${stamp(pc.asOf,2,'Yahoo-Optionsdaten')}</div>`;}
+  h+=`<div class="fazit warn" style="margin:10px 0 0;font-size:12.5px"><b>So liest du das:</b> Eine hohe Leerverkaufsquote (über 10–15 %) heißt, viele wetten auf fallende Kurse. Das ist ein Warnsignal, kann bei guten Nachrichten aber einen Short-Squeeze auslösen. Ein Put/Call-Verhältnis über 1 zeigt Absicherung oder Pessimismus, unter 0,7 Optimismus.</div></div>`;
+  h+=`<div class="panel"><div class="ptitle"><span>Stimmung im Netz</span>${rd?stamp(rd.asOf,1,'ApeWisdom (Reddit), stündlich'):''}</div>`;
+  if(rd){const sp=rd.m>=10&&rd.m>=2*Math.max(rd.m24||0,4);
+    h+=`<div class="rowline"><span>Reddit-Erwähnungen (24 h)</span><span class="${sp?'a':''}">${rd.m}${rd.m24!=null?' (Vortag '+rd.m24+')':''}${sp?' 🔥':''}</span></div>
+      <div class="rowline"><span>Rang unter allen Aktien</span><span>${rd.rank?rd.rank+'. von '+(R.n||'?'):'kaum erwähnt'}</span></div>`;}
+  else h+=none('Reddit-Daten gibt es nur für US-Aktien.');
+  if(av&&av.n)h+=`<div class="rowline"><span>Nachrichten-Stimmung (${av.n} Artikel)</span><span class="${av.score>=0.15?'g':av.score<=-0.15?'r':'a'}">${esc(av.label)} (${av.pos} positiv, ${av.neg} negativ)</span></div><div class="m" style="font-size:11.5px">${stamp(av.asOf,4,'Alpha Vantage, kostenlos 25 Abrufe/Tag, rotierend')}</div>`;
+  h+=`<div class="m" style="font-size:11.5px;margin-top:6px">StockTwits sperrt automatische Abfragen, daher nur Reddit. Viele Erwähnungen heißen Aufmerksamkeit, nicht Qualität.</div>`;
+  if((R.hot||[]).length)h+=`<div class="ptitle" style="margin-top:12px"><span>Gerade auffällig auf Reddit</span></div>${R.hot.map(x=>`<div class="rowline"><span>${STOCKS[x.tk]?`<a href="#${x.tk}" onclick="renderAll('${x.tk}');return false">${x.tk}</a>`:x.tk} · ${esc(x.name||'')}</span><span>${x.m} Erwähnungen (Vortag ${x.m24})</span></div>`).join('')}`;
+  h+='</div>';
+  el.innerHTML=h;
+}
 function renderFresh(){
   const box=document.getElementById('freshbox');if(!box)return;
   const P=DATA.P;
@@ -2087,7 +2147,8 @@ function renderFresh(){
   const nA=(DATA.S&&DATA.S.actions||[]).length;
   box.innerHTML=
    `<div class="fr"><span class="dot gr"></span>Kurse &amp; Chart: Schluss ${d?WDN[d.getDay()]+' '+isoDE(DATA.latest):'?'} · Yahoo Finance · aktualisiert ${up.toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})}</div>
-    <div class="fr"><span class="dot ${DATA.X&&hAge(DATA.X.updated)<10?'gr':'re'}"></span>News (deutsch), Analysten, Fundamentaldaten: ${DATA.X?'aktualisiert '+new Date(DATA.X.updated).toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'}):'noch nicht geladen'} · Yahoo/Finnhub</div>
+    <div class="fr"><span class="dot ${DATA.X&&hAge(DATA.X.updated)<10?'gr':'re'}"></span>News (deutsch), Analysten, Insider, Leerverkäufe, Optionen: ${DATA.X?'letzter Abruf '+new Date(DATA.X.updated).toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})+' · rotierend, jede Aktie etwa alle 3 Stunden':'noch nicht geladen'} · Yahoo/Finnhub/Alpha Vantage/Reddit</div>
+    ${ampBox()}
     <div class="fr"><span class="dot ${Object.keys(DATA.A||{}).length?'gr':'ye'}"></span>Einschätzungstexte (Fazit, Risiken, Bilanz): ${Object.keys(DATA.A||{}).length?'automatisch aus aktuellen Daten, '+Object.keys(DATA.A).length+' Werte':'Tiefenanalyse vom '+DEFAULT_ADATE+' ('+age+' Tage alt)'} – jeder Kasten zeigt seinen Stand</div>
     ${healthBox()}
     <div class="fr"><span class="dot gr"></span>${Object.keys(STOCKS).length} Werte · ${nA} mit Handlungsidee · regelbasiert, keine Anlageberatung</div>`;
