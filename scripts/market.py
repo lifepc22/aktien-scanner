@@ -24,18 +24,24 @@ def de(x, nd=2):
     return f"{x:,.{nd}f}".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
+FRED_DOWN = []
+
+
 def fred(sid):
+    if FRED_DOWN:
+        raise RuntimeError("FRED antwortet gerade nicht – letzter Stand bleibt")
     req = urllib.request.Request(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}",
                                  headers={"User-Agent": "aktien-scanner/1.0"})
-    for i in range(3):
+    for i in range(2):
         try:
-            with urllib.request.urlopen(req, timeout=25) as r:
+            with urllib.request.urlopen(req, timeout=12) as r:
                 rows = list(csv.reader(io.StringIO(r.read().decode("utf-8"))))[1:]
             break
         except Exception:  # noqa: BLE001
-            if i == 2:
+            if i == 1:
+                FRED_DOWN.append(sid)     # nicht jede weitere Reihe warten lassen
                 raise
-            time.sleep(3 * (i + 1))
+            time.sleep(3)
     out = []
     for d, v in rows:
         try:
