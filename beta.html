@@ -1418,7 +1418,7 @@ function renderAll(tk){
   // Chips
   document.getElementById('chipsbox').innerHTML=s.flags.map(f=>`<div class="chip ${f[0]}">${f[1]}</div>`).join("");
   // Fazit
-  document.getElementById('fazitbox').innerHTML=s.fazit+(s.stub?'':`<div class="stline">${aStamp(s)} Einschätzung aus der Tiefenanalyse – Kurse, Technik und Signale darüber/daneben sind tagesaktuell</div>`);
+  document.getElementById('fazitbox').innerHTML=s.fazit+(s.anaAsOf?`<div class="stline">${anaStamp(s)} automatisch aus aktuellen Kursen, Kennzahlen, Kurszielen und News geschrieben (Claude Haiku), keine Anlageberatung</div>`:s.stub?'':`<div class="stline">${aStamp(s)} Einschätzung aus der Tiefenanalyse – Kurse, Technik und Signale darüber/daneben sind tagesaktuell</div>`);
   // Termin-Radar
   const dt=daysTo(s.earn);
   const pe=DATA.P&&DATA.P.stocks&&DATA.P.stocks[tk];
@@ -1463,7 +1463,7 @@ function renderT0(s,t){
         <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">Umsatzwachstum</div><div class="v">${pctS(s.revQ!=null?s.revQ:s.quarter.yoy!=null?s.quarter.yoy:s.g)}</div><div class="s m">letztes Quartal YoY${s.revQ!=null?' · live':''}</div><div class="kpiinfo">${kpiInfo('rev',s,t)}</div></div>
         <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">Marge</div><div class="v">${s.quarter.gm!=null?de(s.quarter.gm,1)+" %":(s.marg!=null?de(s.marg,1)+" %":"n/v")}</div><div class="s m">${s.quarter.gm!=null?"brutto (Quartal)":"netto (ttm)"}</div><div class="kpiinfo">${kpiInfo('marg',s,t)}</div></div>
         <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">Bilanz</div><div class="v" style="font-size:13px">${s.balance||"n/v"}</div><div class="s ${s.balCls}">${s.balCls==='g'?"solide":s.balCls==='a'?"beobachten":"angespannt"}</div><div class="kpiinfo">${kpiInfo('bal',s,t)}</div></div>
-        <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">Konsens-Upside</div><div class="v">${tgtStale(s)?'<span class="m" style="font-size:13px">veraltet</span>':pctS((s.tgt.a/s.price-1)*100)}</div><div class="s m">${s.aC} Analysten · ${s.rt}</div><div class="kpiinfo">${kpiInfo('ups',s,t)}</div></div>
+        <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">Konsens-Upside</div><div class="v">${tgtStale(s)?'<span class="m" style="font-size:13px">veraltet</span>':pctS((s.tgt.a/s.price-1)*100)}</div><div class="s m">${s.aC} Analysten · ${s.rt}${s.tgtSrc?' · '+s.tgtSrc:''}</div><div class="kpiinfo">${kpiInfo('ups',s,t)}</div></div>
         <div class="kpi" onclick="this.classList.toggle('open')"><div class="k">RSI (14)</div><div class="v">${de(t.rsi,0)}</div><div class="s m">${t.rsi>=70?"überkauft":t.rsi<=30?"überverkauft":"neutral"} · ${de(posHi,0)} % vs. Hoch</div><div class="kpiinfo">${kpiInfo('rsi',s,t)}</div></div>
       </div></div>`;
 }
@@ -1498,7 +1498,7 @@ function renderT1(s){
       <div class="rowline"><span>Analysten (${s.aC})</span><span class="${s.rt.includes('Strong')?'g':''}">${s.rt} · Ziel Ø ${money(s.tgt.a,s.cur,s.tgt.a>=1000?0:2)}</span></div>
       ${s.gmLive!=null?`<div class="rowline"><span>Bruttomarge (ttm)</span><span>${de(s.gmLive,1)} %</span></div>`:''}
       ${s.val&&s.val.fund&&s.val.fund.debtEq!=null?`<div class="rowline"><span>Verschuldung (Schulden/Eigenkapital)</span><span class="${s.val.fund.debtEq>2?'r':s.val.fund.debtEq>1?'a':'g'}">${de(s.val.fund.debtEq,2)}</span></div>`:''}
-      <div class="src">Quellen: ${s.fundAsOf?'Finnhub (täglich): Marktwert, KGV ttm, Margen, Dividende, Verschuldung · ':''}${s.recAsOf?'Analysten: Finnhub ('+isoDE(s.recAsOf)+') · ':''}Bilanz-Einschätzung &amp; KGV erwartet: Tiefenanalyse vom ${s.adate||DEFAULT_ADATE}</div></div>`;
+      <div class="src">Quellen: ${s.fundAsOf?'Finnhub (täglich): Marktwert, KGV ttm, Margen, Dividende, Verschuldung · ':''}${s.recAsOf?'Analysten: Finnhub ('+isoDE(s.recAsOf)+') · ':''}${s.yfAsOf?'KGV erwartet &amp; Kursziele: Yahoo Finance ('+isoDE(s.yfAsOf)+') · ':''}Bilanz-Einschätzung: ${s.anaAsOf?'KI-Text vom '+new Date(s.anaAsOf).toLocaleDateString('de-DE'):'Tiefenanalyse vom '+(s.adate||DEFAULT_ADATE)}</div></div>`;
 }
 function renderT2(s,t){
   const okHiLo=t.rangeLbl==="52 Wochen";
@@ -1558,7 +1558,7 @@ function renderT3(s,t){
       <div class="rowline"><span>Volatilität (ann.) / Beta</span><span class="${t.vola>60?'r':t.vola>35?'a':'g'}">${t.vola} % / ${de(s.be,2)}</span></div>
       <div class="rowline"><span>Größter Rückgang (Fenster)</span><span class="${t.mdd<-25?'r':t.mdd<-12?'a':'g'}">${de(t.mdd,1)} % (${t.mddFrom}.→${t.mddTo}.)</span></div>
       <div class="rowline"><span>Nächste Quartalszahlen</span><span class="a">${s.earn}${dt!=null?` (in ${dt} Tagen)`:""}</span></div>
-      <div class="ptitle" style="margin-top:12px"><span>Strukturell (Jahre)</span>${aStamp(s)}</div>
+      <div class="ptitle" style="margin-top:12px"><span>Strukturell (Jahre)</span>${anaStamp(s)}</div>
       <div class="rowline"><span>Bilanz</span><span class="${s.balCls}">${s.balance||"n/v"}</span></div>
       <div class="rowline"><span>Spezielle Risiken</span><span style="font-weight:400;max-width:62%">${s.riskNote}</span></div>
     </div>`;
@@ -1587,8 +1587,9 @@ function renderT5(s){
         <div style="width:${s.dist.b/(s.dist.sb+s.dist.b+s.dist.h+s.dist.s)*100}%;background:#7ed49b"></div>
         <div style="width:${s.dist.h/(s.dist.sb+s.dist.b+s.dist.h+s.dist.s)*100}%;background:var(--amb)"></div></div>
       <div style="display:flex;gap:12px;font-size:11.5px;color:var(--mut);flex-wrap:wrap;margin-bottom:4px"><span><b class="g">${s.dist.sb}</b> Strong Buy</span><span><b style="color:#7ed49b">${s.dist.b}</b> Buy</span><span><b class="a">${s.dist.h}</b> Hold</span><span><b>${s.dist.s}</b> Sell</span></div>`:""}</div>
-    <div class="panel"><div class="ptitle"><span>Kursziel-Spanne vs. aktueller Kurs</span>${s.tgtAsOf?stamp(s.tgtAsOf,35,'Finnhub'):aStamp(s)}</div>
-      ${!s.tgtAsOf&&!s.stub?'<div class="m" style="font-size:12px;margin-bottom:6px">Kursziele gibt es nicht kostenlos tagesaktuell – diese Werte stammen aus der Tiefenanalyse. Für neue Kursziele im Chat „analysiere …“ schreiben.</div>':''}
+    <div class="panel"><div class="ptitle"><span>Kursziel-Spanne vs. aktueller Kurs${s.tgtSrc?' <span class="m" style="text-transform:none;letter-spacing:0">'+esc(s.tgtSrc)+(s.tgtN?' · '+s.tgtN+' Analysten':'')+'</span>':''}</span>${s.tgtAsOf?stamp(s.tgtAsOf,2,s.tgtSrc||''):aStamp(s)}</div>
+      ${s.tgtAsOf&&!s.tgtRange?'<div class="m" style="font-size:12px;margin-bottom:6px">Diese Quelle liefert nur den Durchschnitt, keine Spanne.</div>':''}
+      ${!s.tgtAsOf&&!s.stub?'<div class="m" style="font-size:12px;margin-bottom:6px">Für diesen Wert liefern Yahoo und Alpha Vantage gerade kein Kursziel – diese Werte stammen aus der Tiefenanalyse.</div>':''}
       <div style="position:relative;height:64px;margin:6px 4px 0">
         <div style="position:absolute;top:26px;left:0;right:0;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--red),var(--amb),var(--grn))"></div>
         <div style="position:absolute;top:20px;left:${posPrice}%;width:3px;height:20px;background:var(--blu);border-radius:2px"></div>
@@ -2003,16 +2004,29 @@ function applyLive(P,X){
       if(n){const sc=(2*(r.strongBuy||0)+(r.buy||0)-(r.sell||0)-2*(r.strongSell||0))/n;
         s.dist={sb:r.strongBuy||0,b:r.buy||0,h:r.hold||0,s:ss};s.aC=n;
         s.rt=sc>=1.2?'Strong Buy':sc>=0.5?'Buy':sc>=-0.3?'Hold':'Sell';s.recAsOf=r.asOf;s.recPeriod=r.period;}}
-    if(x.tgt&&x.tgt.a){s.tgt={a:x.tgt.a,md:x.tgt.md||x.tgt.a,h:x.tgt.h||x.tgt.a*1.01,l:x.tgt.l||x.tgt.a*0.99};s.tgtAsOf=x.tgt.upd||x.tgt.asOf;}
+    if(x.tgt&&x.tgt.a){s.tgt={a:x.tgt.a,md:x.tgt.md||x.tgt.a,h:x.tgt.h||x.tgt.a*1.01,l:x.tgt.l||x.tgt.a*0.99};s.tgtAsOf=x.tgt.asOf;s.tgtSrc=x.tgt.src;s.tgtN=x.tgt.n;s.tgtRange=!!(x.tgt.h&&x.tgt.l);}
+    const yf=x.yfund;
+    if(yf){if(yf.pf!=null&&yf.pf>0)s.peF=yf.pf;s.yfAsOf=yf.asOf;
+      if(!f){if(yf.mc)s.mc=mcTxt(yf.mc/1e6,s.cur);if(yf.nm!=null)s.marg=yf.nm;if(yf.beta!=null)s.be=yf.beta;if(yf.pe!=null)s.peT=yf.pe;
+        if(yf.gm!=null)s.gmLive=yf.gm;if(yf.rg!=null)s.revQ=yf.rg;s.fundAsOf=yf.asOf;s.fundSrc='Yahoo';}}
+    if(!x.rec&&x.yrec&&x.yrec.key&&x.yrec.n){const k=x.yrec.key;s.rt=k==='strong_buy'?'Strong Buy':k==='buy'?'Buy':k==='hold'?'Hold':'Sell';s.aC=x.yrec.n;s.dist=null;s.recAsOf=yf&&yf.asOf;s.recSrc='Yahoo';}
   });
 }
+
+function applyAnalysis(A){
+  Object.entries(A).forEach(([tk,a])=>{const s=STOCKS[tk];if(!s||!a||!a.fazit)return;
+    s.fazit=`<b>Einschätzung:</b> ${esc(a.fazit)}`;s.riskNote=esc(a.risiken);s.balance=esc(a.bilanz);s.balCls=a.bilanzKlasse||'a';
+    if(Array.isArray(a.chips)&&a.chips.length)s.flags=a.chips.map(c=>[c.typ==='ok'?'ok':c.typ==='bad'?'bad':'warn',(c.typ==='ok'?'✓ ':'⚠ ')+esc(c.text)]);
+    s.anaAsOf=a.asOf;s.anaBasis=a.basis;});
+}
+function anaStamp(s){return s.anaAsOf?stamp(s.anaAsOf,4,'KI-Text (Claude Haiku) aus Kursen, Kennzahlen, Kurszielen und News vom '+(s.anaBasis?isoDE(s.anaBasis):'')):aStamp(s);}
 
 async function loadDailyData(){
   try{
     const q=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
-    const [P,W,S,T,D,X,H]=await Promise.all([q('data/prices.json'),q('data/watchlist.json'),q('data/signals.json'),q('data/texts.json'),q('data/discover.json'),q('data/details.json'),q('data/health.json')]);
+    const [P,W,S,T,D,X,H,A]=await Promise.all([q('data/prices.json'),q('data/watchlist.json'),q('data/signals.json'),q('data/texts.json'),q('data/discover.json'),q('data/details.json'),q('data/health.json'),q('data/analysis.json')]);
     if(!P)throw new Error('keine prices.json');
-    DATA={P,S,W,T:T||{},D:D||{},X:X||null,H:H||null};
+    DATA={P,S,W,T:T||{},D:D||{},X:X||null,H:H||null,A:A||{}};
     const wl=(W&&W.tickers)||[];
     const keep=new Set(wl.map(x=>x.tk));
     if(keep.size)Object.keys(STOCKS).forEach(tk=>{if(!keep.has(tk))delete STOCKS[tk];});
@@ -2043,7 +2057,7 @@ async function loadDailyData(){
       s.val=x.val||null;s.vol=x.vol||null;s.sma50=x.sma50;s.sma200=x.sma200;s.liveData=true;
       const mo=liveMomentum(s);if(mo!=null){s.sc.mo=mo;s.liveMo=true;s.sc.t=Math.round((150+mo)/4);}
       STOCKS[x.tk]=s;});
-    applyLive(P,X);
+    applyLive(P,X);applyAnalysis(A||{});
     if(latest){const [y,m,dd]=latest.split('-');ANALYSIS_DATE=new Date(+y,+m-1,+dd);}
     DATA.latest=latest;
   }catch(e){DATA.err=String(e);}
@@ -2074,7 +2088,7 @@ function renderFresh(){
   box.innerHTML=
    `<div class="fr"><span class="dot gr"></span>Kurse &amp; Chart: Schluss ${d?WDN[d.getDay()]+' '+isoDE(DATA.latest):'?'} · Yahoo Finance · aktualisiert ${up.toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})}</div>
     <div class="fr"><span class="dot ${DATA.X&&hAge(DATA.X.updated)<10?'gr':'re'}"></span>News (deutsch), Analysten, Fundamentaldaten: ${DATA.X?'aktualisiert '+new Date(DATA.X.updated).toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'}):'noch nicht geladen'} · Yahoo/Finnhub</div>
-    <div class="fr"><span class="dot ${age>30?'ye':'gr'}"></span>Texte (Fazit, Risiken, Bilanz-Einschätzung, Kursziele): Tiefenanalyse vom ${DEFAULT_ADATE} (${age} Tage alt) – jeder Kasten zeigt seinen Stand</div>
+    <div class="fr"><span class="dot ${Object.keys(DATA.A||{}).length?'gr':'ye'}"></span>Einschätzungstexte (Fazit, Risiken, Bilanz): ${Object.keys(DATA.A||{}).length?'automatisch aus aktuellen Daten, '+Object.keys(DATA.A).length+' Werte':'Tiefenanalyse vom '+DEFAULT_ADATE+' ('+age+' Tage alt)'} – jeder Kasten zeigt seinen Stand</div>
     ${healthBox()}
     <div class="fr"><span class="dot gr"></span>${Object.keys(STOCKS).length} Werte · ${nA} mit Handlungsidee · regelbasiert, keine Anlageberatung</div>`;
 }
