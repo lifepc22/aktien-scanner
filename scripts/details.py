@@ -7,7 +7,8 @@ und ordnet sie ein (positiv/negativ/neutral, Relevanz) – nur neue, das kostet 
 Analysten: Finnhub (US-Werte) – Empfehlungen (monatlich) und, falls der Zugang es erlaubt,
 Kursziele. Ergebnis: data/details.json  {updated, stocks: {tk: {news, newsAsOf, rec, tgt}}}
 
-Läuft im Eilmeldungs-Ablauf, aber höchstens alle DETAILS_EVERY_H Stunden (Standard 4).
+Läuft im Eilmeldungs-Ablauf, aber höchstens alle DETAILS_EVERY_H Stunden (Standard 2,5 = rund 9x am Tag).
+Kursziele/Konsens/Kennzahlen: Yahoo Finance (yfinance), Ersatz Alpha Vantage (ALPHAVANTAGE_KEY, max. 22/Tag).
 Umgebung: FINNHUB_KEY (optional), ANTHROPIC_API_KEY (optional, sonst englische Schlagzeilen).
 """
 import json
@@ -67,6 +68,33 @@ def yahoo_news(query, symbols):
     return out
 
 
+AV_PER_DAY = 22   # Alpha Vantage kostenlos: 25 Abfragen/Tag – etwas Puffer
+
+
+def yahoo_info(ysym):
+    """Kursziele, Analysten-Konsens und Kennzahlen über yfinance (inoffiziell, kann ausfallen)."""
+    try:
+        import yfinance as yf
+        i = yf.Ticker(ysym).info or {}
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! Yahoo-Daten {ysym}: {e}")
+        return None
+    div = 100.0 if i.get("currency") in ("GBp", "GBX", "ZAc", "ILA") else 1.0   # Pence -> Pfund
+    num = lambda k, f=1.0: round(i[k] * f, 4) if isinstance(i.get(k), (int, float)) else None  # noqa: E731
+    out = {}
+    if num("targetMeanPrice"):
+        out["tgt"] = {"a": num("targetMeanPrice", 1 / div), "md": num("targetMedianPrice", 1 / div) or num("targetMeanPrice", 1 / div),
+                      "h": num("targetHighPrice", 1 / div), "l": num("targetLowPrice", 1 / div),
+                      "n": i.get("numberOfAnalystOpinions"), "src": "Yahoo",
+                      "asOf": datetime.now(timezone.utc).date().isoformat()}
+    out["yrec"] = {"key": i.get("recommendationKey"), "mean": num("recommendationMean"), "n": i.get("numberOfAnalystOpinions")}
+    out["yfund"] = {"pf": num("forwardPE"), "pe": num("trailingPE"), "mc": num("marketCap"),
+                    "nm": num("profitMargins", 100), "gm": num("grossMargins", 100), "rg": num("revenueGrowth", 100),
+                    "beta": num("beta"), "de": num("debtToEquity"), "cur": i.get("financialCurrency") or i.get("currency"),
+                    "asOf": datetime.now(timezone.utc).date().isoformat()}
+    return out if (out.get("tgt") or out["yfund"]["mc"]) else None
+
+
 def translate(items):
     """items: [(tk, name, news)] -> setzt news['de'], ['s'], ['r']."""
     if not items or not os.environ.get("ANTHROPIC_API_KEY", "").strip():
@@ -106,7 +134,7 @@ def main():
             old = json.load(f)
     except Exception:  # noqa: BLE001
         old = {}
-    every = float(os.environ.get("DETAILS_EVERY_H", "") or 4)
+    every = float(os.environ.get("DETAILS_EVERY_H", "") or 2.5)
     if old.get("updated") and os.environ.get("DETAILS_FORCE") != "1":
         age = (now - datetime.fromisoformat(old["updated"])).total_seconds() / 3600
         if age < every:
@@ -124,7 +152,7 @@ def main():
     ostocks = old.get("stocks", {})
     stocks, todo = {}, []
     cutoff = (now - timedelta(days=MAX_AGE_D)).timestamp()
-    tgt_ok = None   # wird beim ersten Versuch festgestellt (Kursziele sind bei Finnhub evtl. kostenpflichtig)
+    need_av = []
     for item in wl:
         tk, name = item["tk"], item.get("name", item["tk"])
         ysym = item.get("yahoo", tk)
@@ -187,33 +215,50 @@ def main():
             except Exception as e:  # noqa: BLE001
                 print(f"  ! Empfehlungen {tk}: {e}")
             time.sleep(1.05)
-            if tgt_ok is not False:
-                try:
-                    t = fh("stock/price-target", key, symbol=sym)
-                    if t and t.get("targetMean"):
-                        rec["tgt"] = {"a": t["targetMean"], "md": t.get("targetMedian") or t["targetMean"],
-                                      "h": t.get("targetHigh"), "l": t.get("targetLow"),
-                                      "n": t.get("numberAnalysts"), "upd": t.get("lastUpdated"),
-                                      "asOf": now.date().isoformat()}
-                        tgt_ok = True
-                    elif tgt_ok is None:
-                        tgt_ok = False
-                except Exception as e:  # noqa: BLE001
-                    if tgt_ok is None:
-                        print(f"  ! Kursziele bei Finnhub nicht verfügbar ({e}) – werden übersprungen.")
-                        tgt_ok = False
-                time.sleep(1.05)
+        # --- Kursziele, Konsens und Kennzahlen von Yahoo Finance (alle Börsen) ---
+        yi = yahoo_info(ysym)
+        if yi:
+            rec.update(yi)
+        elif o.get("tgt") and o["tgt"].get("src") == "Yahoo":
+            rec["tgt"] = o["tgt"]          # letzter Yahoo-Stand bleibt (mit altem Datum) stehen
+            rec["yfund"] = o.get("yfund")
+        need_av.append((tk, item, rec))
         stocks[tk] = rec
+    # --- Ersatzquelle Alpha Vantage (max. AV_PER_DAY Abfragen pro Tag, nur US-Werte ohne aktuelles Yahoo-Kursziel) ---
+    av = old.get("av") or {}
+    if av.get("date") != now.date().isoformat():
+        av = {"date": now.date().isoformat(), "used": 0}
+    av_key = os.environ.get("ALPHAVANTAGE_KEY", "").strip()
+    today = now.date().isoformat()
+    for tk, item, rec in need_av:
+        t = rec.get("tgt") or {}
+        if t.get("asOf") == today or item.get("yahoo") or not av_key or av["used"] >= AV_PER_DAY:
+            continue
+        av["used"] += 1
+        try:
+            ov = get_json("https://www.alphavantage.co/query?" + urllib.parse.urlencode(
+                {"function": "OVERVIEW", "symbol": item.get("finnhub", tk), "apikey": av_key}), tries=1)
+            v = float(ov.get("AnalystTargetPrice") or 0)
+            if v > 0:
+                rec["tgt"] = {"a": v, "md": v, "h": None, "l": None, "n": None, "src": "Alpha Vantage", "asOf": today}
+                print(f"  Alpha Vantage: {tk} Kursziel {v}")
+            elif ov.get("Note") or ov.get("Information"):
+                print(f"  ! Alpha Vantage Limit: {(ov.get('Note') or ov.get('Information'))[:120]}")
+                break
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! Alpha Vantage {tk}: {e}")
+        time.sleep(1.5)
     n_tr = translate(todo)
     for rec in stocks.values():
         good = [n for n in rec["news"] if (n.get("r") or 3) >= 2]
         rec["news"] = sorted(good, key=lambda n: -n["ts"])[:KEEP]
     with open(OUT, "w", encoding="utf-8") as f:
-        json.dump({"updated": now.isoformat(timespec="seconds"), "tgtSource": "Finnhub" if tgt_ok else None,
+        json.dump({"updated": now.isoformat(timespec="seconds"), "av": av,
                    "stocks": stocks}, f, ensure_ascii=False, indent=0)
     print(f"Fertig: {len(stocks)} Werte, {sum(len(r['news']) for r in stocks.values())} News "
           f"({len(todo)} neu, {n_tr} übersetzt), Empfehlungen für {sum(1 for r in stocks.values() if r.get('rec'))}, "
-          f"Kursziele {'ja' if tgt_ok else 'nein'}.")
+          f"Kursziele für {sum(1 for r in stocks.values() if (r.get('tgt') or {}).get('asOf') == today)} (Yahoo/Alpha Vantage), "
+          f"Alpha Vantage heute {av['used']}/{AV_PER_DAY}.")
 
 
 if __name__ == "__main__":

@@ -136,6 +136,17 @@ def main():
             add("News", "warn", f"Keine aktuellen News für {len(no_news)} Werte: " + ", ".join(no_news[:15]), X.get("updated"))
         else:
             add("News", "ok", f"Aktualisiert vor {h:.1f} h" + (f", ohne News: {', '.join(no_news)}" if no_news else ""), X.get("updated"))
+        today = now_u.date().isoformat()
+        tg = [tk for tk in stocks if ((st.get(tk) or {}).get("tgt") or {}).get("asOf") == today]
+        tmiss = sorted(tk for tk in stocks if tk not in tg)
+        if not tg:
+            add("Kursziele", "bad", "Heute keine Kursziele geladen (Yahoo und Alpha Vantage ausgefallen?)")
+        elif len(tmiss) > len(stocks) // 5:
+            add("Kursziele", "warn", f"Ohne aktuelles Kursziel ({len(tmiss)}): " + ", ".join(tmiss[:15]))
+        else:
+            src = {((st.get(tk) or {}).get("tgt") or {}).get("src") for tk in tg}
+            add("Kursziele", "ok", f"{len(tg)} Werte aktuell ({', '.join(sorted(x for x in src if x))})"
+                + (f", ohne: {', '.join(tmiss)}" if tmiss else ""), today)
         recs = [r["rec"] for r in st.values() if r.get("rec")]
         rold = [r for r in recs if r.get("asOf", "") < (now.date() - timedelta(days=3)).isoformat()]
         if not recs:
@@ -143,9 +154,7 @@ def main():
         elif rold:
             add("Analysten", "warn", f"{len(rold)} Empfehlungen älter als 3 Tage")
         else:
-            tg = sum(1 for r in st.values() if r.get("tgt"))
-            add("Analysten", "ok", f"Empfehlungen für {len(recs)} Werte" + (f", Kursziele für {tg}" if tg else
-                ", Kursziele: keine kostenlose Quelle (Werte aus Analyse vom 14.08.2026)"),
+            add("Analysten", "ok", f"Empfehlungen für {len(recs)} US-Werte (Finnhub), übrige über Yahoo",
                 max(r.get("asOf", "") for r in recs))
 
     # --- Abläufe (GitHub Actions) ---
