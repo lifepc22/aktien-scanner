@@ -290,6 +290,7 @@
     <div class="logo">📊 Aktien-<span>Scanner</span></div>
     <div class="search">🔍<input id="q" placeholder="Watchlist filtern…" oninput="filterWL(this.value)"></div>
     <div class="iconbtn star" title="Watchlist">★</div>
+    <div class="iconbtn" id="curBtn" onclick="toggleCur()" title="Kurse in Euro oder Originalwährung anzeigen" style="font-weight:700">$</div>
     <div class="iconbtn" id="themeBtn" onclick="toggleTheme()" title="Hell/Dunkel">🌙</div>
   </div>
 
@@ -385,7 +386,10 @@
 <script>
 // ===== Hilfsfunktionen =====
 const de=(x,dec)=>x==null?"n/v":x.toLocaleString('de-DE',{minimumFractionDigits:dec??2,maximumFractionDigits:dec??2});
-function money(v,cur,dec){if(v==null)return"n/v";if(cur==='¥')return v.toLocaleString('de-DE')+" ¥";if(cur==='€')return de(v,dec)+" €";if(cur==='£')return de(v,dec)+" £";if(cur==='₩')return v.toLocaleString('de-DE')+" ₩";if(cur==='HK$')return de(v,dec)+" HK$";return de(v,dec)+" $";}
+let CURMODE=localStorage.getItem('curMode')||'orig';let FXR=(()=>{try{return JSON.parse(localStorage.getItem('fxRates')||'null');}catch(e){return null;}})();
+const FX_CODE={'$':'USD','£':'GBP','¥':'JPY','₩':'KRW','HK$':'HKD','CHF':'CHF'};
+function money(v,cur,dec){if(v==null)return"n/v";if(CURMODE==='EUR'&&cur!=='€'&&FXR&&FXR.rates){const r=FXR.rates[FX_CODE[cur]||'USD'];if(r>0){const e=v/r;return de(e,e>=10000?0:(dec==null?2:Math.min(dec,2)))+" €";}}return moneyRaw(v,cur,dec);}
+function moneyRaw(v,cur,dec){if(v==null)return"n/v";if(cur==='¥')return v.toLocaleString('de-DE')+" ¥";if(cur==='€')return de(v,dec)+" €";if(cur==='£')return de(v,dec)+" £";if(cur==='₩')return v.toLocaleString('de-DE')+" ₩";if(cur==='HK$')return de(v,dec)+" HK$";return de(v,dec)+" $";}
 const pctS=x=>x==null?"n/v":(x>0?"+":"")+de(x,1)+" %";
 const colOf=v=>v>=75?'var(--grn)':v>=45?'var(--amb)':'var(--red)';
 const clsOf=v=>v>=75?'':v>=45?'y':'r';
@@ -1848,7 +1852,7 @@ function chBindHover(){
     const cc=document.getElementById('chCc');cc.setAttribute('cx',x);cc.setAttribute('cy',y);
     const ch=i>0?(V.c[i]/V.c[i-1]-1)*100:null,since=(V.c[V.N-1]/V.c[i]-1)*100;
     const nd=V.nd&&V.nd[i]&&V.nd[V.N-1]?(V.nd[V.N-1]/V.nd[i]-1)*100:null;
-    tip.innerHTML=`<b>${chDate(V.rows[i][0],1)}${V.iv==='w'?' (Woche)':''}</b><br>Kurs ${money(V.c[i],V.cur,V.c[i]>=1000?0:2)} <span class="${ch>=0?'g':'r'}">${ch!=null?pctS(ch):''}</span>`+
+    tip.innerHTML=`<b>${chDate(V.rows[i][0],1)}${V.iv==='w'?' (Woche)':''}</b><br>Kurs ${moneyRaw(V.c[i],V.cur,V.c[i]>=1000?0:2)} <span class="${ch>=0?'g':'r'}">${ch!=null?pctS(ch):''}</span>`+
       (V.v[i]?`<br>Volumen ${chVol(V.v[i])}`:'')+
       (V.s1[i]?`<br>SMA ${V.k1}${V.iv==='w'?'W':''}: ${de(V.s1[i],V.s1[i]>=1000?0:2)}`:'')+(V.s2[i]?` · ${V.k2}${V.iv==='w'?'W':''}: ${de(V.s2[i],V.s2[i]>=1000?0:2)}`:'')+
       (i<V.N-1?`<br>Seitdem: <span class="${since>=0?'g':'r'}">${pctS(since)}</span>${nd!=null?` (Nasdaq ${pctS(nd)})`:''}`:'');
@@ -2495,6 +2499,18 @@ function liveSaveKey(){const v=(document.getElementById('liveKey').value||'').tr
 document.addEventListener('visibilitychange',()=>{if(!LIVE.key)return;
   if(!document.hidden&&(!LIVE.ws||LIVE.ws.readyState>1))liveConnect();});
 (function waitData(n){if(DATA&&(DATA.P||DATA.err)){liveStatus();if(LIVE.key)liveStart();}else if(n<120)setTimeout(()=>waitData(n+1),500);})(0);
+</script>
+<script>
+// ===== Umschalter Originalwährung / Euro (Wechselkurse: Frankfurter/EZB, kostenlos) =====
+function curBtnUpd(){const b=document.getElementById('curBtn');if(b){b.textContent=CURMODE==='EUR'?'€':'$';b.title=CURMODE==='EUR'?'Kurse in Euro (EZB-Kurs'+(FXR&&FXR.date?' vom '+isoDE(FXR.date):'')+') – antippen für Originalwährung':'Kurse in Originalwährung – antippen für Euro';}}
+function curRerender(){try{buildWL();renderAll(currentTk);renderMinibar();}catch(e){}}
+async function loadFx(){try{const r=await fetch('https://api.frankfurter.dev/v1/latest?from=EUR');if(!r.ok)return;const j=await r.json();
+  if(j&&j.rates&&j.rates.USD){FXR={date:j.date,rates:j.rates};localStorage.setItem('fxRates',JSON.stringify(FXR));curBtnUpd();if(CURMODE==='EUR')curRerender();}}catch(e){}}
+function toggleCur(){
+  if(CURMODE!=='EUR'&&!(FXR&&FXR.rates)){alertCur();return;}
+  CURMODE=CURMODE==='EUR'?'orig':'EUR';localStorage.setItem('curMode',CURMODE);curBtnUpd();curRerender();}
+function alertCur(){const n=document.getElementById('mklive');if(n){n.className='mklive warn';n.textContent='⚠ Wechselkurs konnte nicht geladen werden – Euro-Anzeige gerade nicht möglich.';}loadFx();}
+curBtnUpd();loadFx();setInterval(loadFx,3600000);
 </script>
 </body>
 </html>
