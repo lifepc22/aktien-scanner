@@ -165,6 +165,33 @@ def build_messages(data, prices, market, now):
             out.append(f"{tk_link(tk)} {de(r, 1)}× · {price_txt(p)}")
         out.append("")
 
+    # Gesamtscore: beste Werte und größte Veränderungen
+    try:
+        with open(os.path.join(ROOT, "data", "score.json"), encoding="utf-8") as f:
+            Z = json.load(f).get("stocks", {})
+    except Exception:  # noqa: BLE001
+        Z = {}
+    if Z:
+        top = sorted(((v["t"], tk) for tk, v in Z.items() if tk in prices), reverse=True)[:5]
+        out.append("⭐ <b>GESAMTSCORE TOP 5</b> <i>– Technik, Fundamentaldaten, Analysten, Insider, Stimmung, Markt</i>")
+        out.append(", ".join(f"{tk_link(tk)} {t}" for t, tk in top))
+        mv = sorted(((v["chg"], tk, v["t"]) for tk, v in Z.items() if v.get("chg") and abs(v["chg"]) >= 7), reverse=True)
+        if mv:
+            out.append("Stark verändert seit gestern: " + ", ".join(f"{tk_link(tk)} {'+' if c > 0 else ''}{c} → {t}" for c, tk, t in mv[:8]))
+        out.append("")
+    try:
+        with open(os.path.join(ROOT, "data", "congress.json"), encoding="utf-8") as f:
+            CG = json.load(f).get("trades", [])
+    except Exception:  # noqa: BLE001
+        CG = []
+    wl_syms = set(prices)
+    cbuy = [t for t in CG if t["t"] == "P" and t["tk"] in wl_syms and (now.date() - datetime.fromisoformat(t["filed"]).date()).days <= 3]
+    if cbuy:
+        out.append("🏛️ <b>US-ABGEORDNETE KAUFEN</b> <i>– neu gemeldet (Geschäft bis zu 45 Tage alt)</i>")
+        for t in cbuy[:6]:
+            out.append(f"{tk_link(t['tk'])} · {esc(t['who'])} · {de(t['lo'], 0)}–{de(t['hi'], 0)} $ am {t['tx'][8:10]}.{t['tx'][5:7]}.")
+        out.append("")
+
     # Insider-Käufe, Leerverkäufe, Reddit (aus details.json)
     try:
         with open(os.path.join(ROOT, "data", "details.json"), encoding="utf-8") as f:

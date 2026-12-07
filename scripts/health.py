@@ -196,6 +196,36 @@ def main():
             add("Analysten", "ok", f"Empfehlungen für {len(recs)} US-Werte (Finnhub), übrige über Yahoo",
                 max(r.get("asOf", "") for r in recs))
 
+    # --- SEC, Abgeordnete, Gesamtscore ---
+    SE = load("sec.json")
+    us_wl = [x["tk"] for x in wl if not x.get("yahoo")]
+    if not SE:
+        add("SEC-Quartalszahlen", "warn", "Noch nicht geladen")
+    else:
+        lim = (now_u.date() - timedelta(days=2)).isoformat()
+        ok_ = [tk for tk in us_wl if ((SE.get("stocks") or {}).get(tk) or {}).get("asOf", "") >= lim]
+        errs = [tk for tk in us_wl if ((SE.get("stocks") or {}).get(tk) or {}).get("err")]
+        add("SEC-Quartalszahlen", "ok" if len(ok_) >= len(us_wl) * 0.8 else "warn",
+            f"{len(ok_)} von {len(us_wl)} US-Werten in den letzten 2 Tagen geprüft" + (f", ohne SEC-Zahlen: {', '.join(errs)}" if errs else ""),
+            SE.get("updated"))
+    CG = load("congress.json")
+    if not CG:
+        add("US-Abgeordnete", "warn", "Noch nicht geladen")
+    else:
+        h = hours_since(CG.get("indexAt"), now_u)
+        left = (CG.get("read") or {}).get("left", 0)
+        add("US-Abgeordnete", "ok" if h is not None and h < 8 else "warn",
+            (f"Meldungsliste vor {h:.1f} h geprüft" if h is not None else "Meldungsliste nie geprüft")
+            + f", {len(CG.get('trades', []))} Geschäfte (180 T.)" + (f", {left} Meldungen in der Warteschlange" if left else ""),
+            CG.get("updated"))
+    Z = load("score.json")
+    if not Z:
+        add("Gesamtscore", "warn", "Noch nicht berechnet")
+    else:
+        h = hours_since(Z.get("updated"), now_u)
+        add("Gesamtscore", "ok" if h is not None and h < 2 else "warn",
+            f"Für {len(Z.get('stocks', {}))} Werte, berechnet vor {h:.1f} h" if h is not None else "nie berechnet", Z.get("updated"))
+
     # --- Marktumfeld ---
     M = load("market.json")
     if not M:

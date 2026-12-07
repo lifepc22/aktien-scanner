@@ -58,6 +58,7 @@ def load(name, default):
 
 
 MARKET = {}
+SEC, CONG, SCORE = {}, {}, {}
 
 
 def facts(tk, name, p, x):
@@ -112,6 +113,18 @@ def facts(tk, name, p, x):
     avs = (x or {}).get("avs")
     if avs and avs.get("n"):
         L.append(f"Nachrichten-Stimmung (Alpha Vantage, {avs['n']} Artikel): {avs['label']}")
+    se = SEC.get(tk) or {}
+    if se.get("q"):
+        L.append(f"Offizielle SEC-Zahlen ({'Jahr' if se.get('per') == 'FY' else 'Quartal'} bis {se.get('end')}): Umsatz {se.get('revYoY')} % zum Vorjahr"
+                 + (f" (davor {se['revYoYPrev']} %)" if se.get("revYoYPrev") is not None else "")
+                 + f", Gewinn {se.get('niYoY')} %, Free-Cashflow-Marge {se.get('fcfM')} %, Netto-Cash {round((se.get('netCash') or 0) / 1e9, 1)} Mrd. {se.get('cur') or 'USD'}"
+                 + (f", Aktienanzahl {se['shYoY']} % zum Vorjahr" if se.get("shYoY") is not None else ""))
+    cg = CONG.get(tk)
+    if cg and (cg.get("bN") or cg.get("sN")):
+        L.append(f"US-Abgeordnete (90 Tage, gemeldet mit bis zu 45 Tagen Verzug): {cg['bN']} Käufe, {cg['sN']} Verkäufe von {len(cg.get('who', []))} Personen")
+    z = SCORE.get(tk)
+    if z:
+        L.append(f"Gesamtscore des Scanners: {z['t']}/100 ({z['lbl']}); Bausteine: " + ", ".join(f"{k} {v}" for k, v in z["parts"].items() if v is not None))
     if MARKET:
         L.append(f"Marktumfeld allgemein: {MARKET.get('label')} – " + "; ".join(f"{i['label']} {i['val']}" for i in MARKET.get("items", [])[:6]))
     news = [n for n in (x or {}).get("news", []) if n.get("de")][:6]
@@ -136,6 +149,9 @@ def main():
     names = {w["tk"]: w.get("name", w["tk"]) for w in load("watchlist.json", {}).get("tickers", [])}
     out = load("analysis.json", {})
     MARKET.update(load("market.json", {}))
+    SEC.update(load("sec.json", {}).get("stocks", {}))
+    CONG.update(load("congress.json", {}).get("byTk", {}))
+    SCORE.update(load("score.json", {}).get("stocks", {}))
     force = os.environ.get("ANALYSIS_FORCE", "").strip() == "1"
     now = datetime.now(timezone.utc)
     todo = []

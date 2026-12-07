@@ -1,0 +1,217 @@
+#!/usr/bin/env python3
+"""Aktien-Scanner: Gesamtscore 0–100 je Aktie aus allen Datenquellen.
+
+Sieben Bausteine (je 0–100, 50 = neutral), fehlende Bausteine werden weggelassen und die Gewichte neu verteilt:
+  Technik 25 %        Signal-Stufe, Trend (SMA 50/200), RSI, 20-Tage-Momentum, Volumen
+  Fundamental 20 %    Bewertung (KGV/PEG-Regel), SEC-Zahlen: Wachstum, Free-Cashflow-Marge, Netto-Cash, Rückkäufe
+  Analysten 15 %      Empfehlungen, Kursziel-Abstand
+  Insider/Politik 10 % Insider-Käufe/-Verkäufe (90 T.), Käufe/Verkäufe von US-Abgeordneten (90 T.)
+  Positionierung 10 % Leerverkaufsquote, Put/Call-Verhältnis
+  Stimmung 10 %       Einordnung der News (7 T.), Alpha-Vantage-Stimmung, Reddit-Aufmerksamkeit
+  Marktumfeld 10 %    Marktampel (gleich für alle Aktien)
+Ergebnis: data/score.json {updated, weights, stocks: {tk: {t, lbl, parts, why, cov}}, hist: {tk: {datum: t}}}
+Regelbasiert und erklärbar – keine Anlageberatung.
+"""
+import json
+import os
+import re
+import sys
+from datetime import datetime, timedelta, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "data")
+OUT = os.path.join(DATA, "score.json")
+W = {"tech": 25, "fund": 20, "ana": 15, "ins": 10, "pos": 10, "sent": 10, "mkt": 10}
+NAMES = {"tech": "Technik", "fund": "Fundamental", "ana": "Analysten", "ins": "Insider & Politik",
+         "pos": "Positionierung", "sent": "Stimmung", "mkt": "Marktumfeld"}
+
+
+def load(n, d):
+    try:
+        with open(os.path.join(DATA, n), encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:  # noqa: BLE001
+        return d
+
+
+def clamp(x):
+    return max(0, min(100, round(x)))
+
+
+def label(t):
+    return "stark" if t >= 70 else "positiv" if t >= 57 else "neutral" if t >= 43 else "schwach" if t >= 30 else "sehr schwach"
+
+
+def tech(p, why):
+    a = p.get("action") or {}
+    base = {"buy": 75, "watch": 58, "hold": 50, "warn": 32, "danger": 18}.get(a.get("lvl"))
+    if base is None:
+        return None
+    s = base
+    px, s50, s200 = p.get("price"), p.get("sma50"), p.get("sma200")
+    if px and s50 and s200:
+        s += 8 if px > s50 > s200 else 4 if px > s200 else -4 if px > s50 else -8
+    rsi = a.get("rsi")
+    if rsi is not None:
+        s += -6 if rsi >= 78 else 4 if rsi <= 28 and a.get("lvl") != "danger" else 0
+    p20 = a.get("p20")
+    if p20 is not None:
+        s += max(-8, min(8, p20 / 2.5))
+    rv = (p.get("vol") or {}).get("rvol")
+    if rv and rv >= 2:
+        s += 4 if (p.get("chg") or 0) > 0 else -4
+    why.append(f"Technik: {re.sub(r'^[^A-Za-zÄÖÜäöü]+', '', a.get('label', '').split(':')[0]).strip()}" + (f", RSI {round(rsi)}" if rsi is not None else ""))
+    return clamp(s)
+
+
+def fund(p, sec, why):
+    v = p.get("val") or {}
+    parts = []
+    lv = {"guenstig": 72, "fair": 62, "ambitioniert": 45, "teuer": 30}.get(v.get("lvl"))
+    if lv is not None:
+        parts.append(lv)
+        why.append(f"Bewertung: {v.get('lvl')}")
+    last = v.get("last") or {}
+    if last.get("of"):
+        parts.append(40 + 20 * last.get("beats", 0) / last["of"])
+    if sec and (sec.get("revYoY") is not None or sec.get("fcfM") is not None):
+        s = 50
+        g = sec.get("revYoY")
+        if g is not None:
+            s += max(-15, min(18, g / 2))
+            if sec.get("revYoYPrev") is not None:
+                s += 4 if g > sec["revYoYPrev"] + 3 else -4 if g < sec["revYoYPrev"] - 3 else 0
+        fm = sec.get("fcfM")
+        if fm is not None:
+            s += max(-12, min(12, fm / 2.5))
+        nc = sec.get("netCash")
+        if nc is not None and sec.get("revTTM"):
+            s += max(-8, min(8, nc / sec["revTTM"] * 10))
+        sh = sec.get("shYoY")
+        if sh is not None:
+            s += 4 if sh <= -1 else -5 if sh >= 3 else 0
+        parts.append(clamp(s))
+        why.append("SEC: Umsatz " + (f"{g:+.0f} %" if g is not None else "–") + (f", FCF-Marge {fm:.0f} %" if fm is not None else ""))
+    return clamp(sum(parts) / len(parts)) if parts else None
+
+
+def ana(p, x, why):
+    parts = []
+    r = x.get("rec")
+    if r:
+        n = sum(r.get(k, 0) for k in ("strongBuy", "buy", "hold", "sell", "strongSell"))
+        if n:
+            sc = (2 * r.get("strongBuy", 0) + r.get("buy", 0) - r.get("sell", 0) - 2 * r.get("strongSell", 0)) / n
+            parts.append(50 + sc * 22)
+    elif (x.get("yrec") or {}).get("mean"):
+        parts.append(50 + (3 - x["yrec"]["mean"]) * 22)       # Yahoo: 1 = stark kaufen … 5 = verkaufen
+    t = x.get("tgt") or {}
+    if t.get("a") and p.get("price"):
+        up = (t["a"] / p["price"] - 1) * 100
+        parts.append(50 + max(-30, min(30, up)))
+        why.append(f"Kursziel {up:+.0f} %")
+    return clamp(sum(parts) / len(parts)) if parts else None
+
+
+def insider(x, cg, why):
+    i, s, has = x.get("ins"), 50, False
+    if i:
+        has = True
+        if i.get("bP"):
+            s += min(25, 10 + 5 * i["bP"])
+            why.append(f"Insider kaufen ({i['bP']} Pers.)")
+        elif i.get("sP", 0) >= 3 and i.get("sV", 0) > 5e7:
+            s -= 8
+    if cg:
+        has = True
+        net = cg.get("bN", 0) - cg.get("sN", 0)
+        s += max(-10, min(15, net * 4))
+        if cg.get("bN"):
+            why.append(f"Abgeordnete: {cg['bN']} Käufe/{cg.get('sN', 0)} Verkäufe")
+    return clamp(s) if has else None
+
+
+def position(x, why):
+    parts = []
+    sh = x.get("short") or {}
+    if sh.get("pf") is not None:
+        parts.append(62 if sh["pf"] < 2 else 55 if sh["pf"] < 5 else 45 if sh["pf"] < 10 else 35 if sh["pf"] < 20 else 25)
+        if sh["pf"] >= 10:
+            why.append(f"Leerverkauf {sh['pf']:.0f} %")
+    pc = x.get("pc") or {}
+    v = pc.get("vol") if pc.get("vol") is not None else pc.get("oi")
+    if v is not None:
+        parts.append(clamp(50 + (0.9 - v) * 40))
+    return clamp(sum(parts) / len(parts)) if parts else None
+
+
+def sentiment(x, now, why):
+    parts = []
+    cut = (now - timedelta(days=7)).timestamp()
+    w = sum((n.get("r") or 2) * (1 if n.get("s") == "p" else -1 if n.get("s") == "n" else 0)
+            for n in x.get("news", []) if n.get("ts", 0) >= cut and n.get("de"))
+    tot = sum((n.get("r") or 2) for n in x.get("news", []) if n.get("ts", 0) >= cut and n.get("de"))
+    if tot:
+        parts.append(50 + 35 * w / tot)
+        if abs(w / tot) >= 0.3:
+            why.append("News überwiegend " + ("positiv" if w > 0 else "negativ"))
+    av = x.get("avs") or {}
+    if av.get("n"):
+        parts.append(50 + av["score"] * 80)
+    rd = x.get("rd") or {}
+    if rd.get("m", 0) >= 10 and rd["m"] >= 2 * max(rd.get("m24") or 0, 4):
+        parts.append(58)
+    return clamp(sum(parts) / len(parts)) if parts else None
+
+
+def main():
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+    except Exception:  # noqa: BLE001
+        pass
+    now = datetime.now(timezone.utc)
+    P = load("prices.json", {}).get("stocks", {})
+    X = load("details.json", {}).get("stocks", {})
+    S = load("sec.json", {}).get("stocks", {})
+    C = load("congress.json", {}).get("byTk", {})
+    M = load("market.json", {})
+    wl = {w["tk"]: w for w in load("watchlist.json", {}).get("tickers", [])}
+    old = load("score.json", {})
+    hist = old.get("hist", {})
+    disc = {d["tk"]: {"price": d["price"], "chg": d["chg"], "sma50": d.get("sma50"), "sma200": d.get("sma200"),
+                      "vol": d.get("vol"), "val": d.get("val"),
+                      "action": {"lvl": d.get("lvl"), "label": d.get("label"), "rsi": d.get("rsi"), "p20": d.get("p20")}}
+            for d in load("discover.json", {}).get("items", []) if d["tk"] not in P}
+    mkt = clamp(M["score"] / 2 * 100) if M.get("score") is not None else None
+    out = {}
+    today = now.date().isoformat()
+    for tk, p in list(P.items()) + list(disc.items()):
+        x = X.get(tk) or {}
+        sym = (wl.get(tk) or {}).get("finnhub", tk)
+        why = []
+        parts = {"tech": tech(p, why), "fund": fund(p, S.get(tk), why), "ana": ana(p, x, why),
+                 "ins": insider(x, C.get(sym), why), "pos": position(x, why), "sent": sentiment(x, now, why), "mkt": mkt}
+        have = {k: v for k, v in parts.items() if v is not None}
+        if not have or parts["tech"] is None:
+            continue
+        wsum = sum(W[k] for k in have)
+        t = clamp(sum(W[k] * v for k, v in have.items()) / wsum)
+        h = hist.setdefault(tk, {})
+        h[today] = t
+        for d in sorted(h)[:-30]:
+            del h[d]
+        prev = [v for d, v in sorted(h.items()) if d < today]
+        out[tk] = {"t": t, "lbl": label(t), "parts": parts, "cov": round(wsum / sum(W.values()) * 100),
+                   "chg": t - prev[-1] if prev else None, "why": why[:6]}
+    hist = {k: v for k, v in hist.items() if k in out}
+    res = {"updated": now.isoformat(timespec="minutes"), "weights": W, "names": NAMES, "market": M.get("label"),
+           "stocks": out, "hist": hist}
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump(res, f, ensure_ascii=False, indent=0)
+    top = sorted(out.items(), key=lambda z: -z[1]["t"])
+    print(f"Gesamtscore für {len(out)} Werte. Oben: " + ", ".join(f"{k} {v['t']}" for k, v in top[:6])
+          + " · unten: " + ", ".join(f"{k} {v['t']}" for k, v in top[-4:]))
+
+
+if __name__ == "__main__":
+    main()
