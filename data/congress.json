@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T09:56+00:00",
+"updated": "2026-12-07T10:02+00:00",
 "indexAt": "2026-12-07T09:56+00:00",
 "src": "Clerk of the House (Pflichtmeldungen)",
 "done": [
@@ -7,13 +7,31 @@
 "20035014",
 "20035340",
 "20035484",
+"20035487",
+"20035490",
 "20035525",
+"20035539",
 "20035551",
+"20035553",
+"20035562",
 "20035563",
+"20035580",
+"20035585",
+"20035588",
+"20035590",
 "20035591",
 "20035601",
+"20035622",
+"20035627",
+"20035635",
+"20035637",
+"20035648",
+"20035651",
+"20035652",
+"20035660",
 "20035662",
 "20035669",
+"20035671",
 "20035687",
 "20035689",
 "20035691",
@@ -58,6 +76,8 @@
 "20037954",
 "20037956",
 "20037958",
+"9116376",
+"9116378",
 "9116389",
 "9116390",
 "9116391",
@@ -65,146 +85,6 @@
 "9116403"
 ],
 "pending": [
-{
-"id": "20035671",
-"y": 2026,
-"filed": "2026-10-19",
-"who": "Michael Rulli",
-"st": "OH06"
-},
-{
-"id": "20035490",
-"y": 2026,
-"filed": "2026-10-16",
-"who": "Laurel Lee",
-"st": "FL15"
-},
-{
-"id": "20035637",
-"y": 2026,
-"filed": "2026-10-15",
-"who": "Scott H. Peters",
-"st": "CA50"
-},
-{
-"id": "20035660",
-"y": 2026,
-"filed": "2026-10-15",
-"who": "David J. Taylor",
-"st": "OH02"
-},
-{
-"id": "20035648",
-"y": 2026,
-"filed": "2026-10-14",
-"who": "Richard W. Allen",
-"st": "GA12"
-},
-{
-"id": "20035627",
-"y": 2026,
-"filed": "2026-10-14",
-"who": "Suzan K. DelBene",
-"st": "WA01"
-},
-{
-"id": "20035652",
-"y": 2026,
-"filed": "2026-10-14",
-"who": "Mike Kelly",
-"st": "PA16"
-},
-{
-"id": "9116378",
-"y": 2026,
-"filed": "2026-10-14",
-"who": "Michael T. McCaul",
-"st": "TX10"
-},
-{
-"id": "20035651",
-"y": 2026,
-"filed": "2026-10-14",
-"who": "Richard Dean Dr McCormick",
-"st": "GA06"
-},
-{
-"id": "20035487",
-"y": 2026,
-"filed": "2026-10-14",
-"who": "Daniel Meuser",
-"st": "PA09"
-},
-{
-"id": "20035588",
-"y": 2026,
-"filed": "2026-10-13",
-"who": "Kevin Hern",
-"st": "OK01"
-},
-{
-"id": "20035622",
-"y": 2026,
-"filed": "2026-10-12",
-"who": "Gilbert Cisneros",
-"st": "CA31"
-},
-{
-"id": "20035635",
-"y": 2026,
-"filed": "2026-10-12",
-"who": "Rick Larsen",
-"st": "WA02"
-},
-{
-"id": "20035585",
-"y": 2026,
-"filed": "2026-10-12",
-"who": "Lisa McClain",
-"st": "MI09"
-},
-{
-"id": "20035590",
-"y": 2026,
-"filed": "2026-10-07",
-"who": "Josh Gottheimer",
-"st": "NJ05"
-},
-{
-"id": "9116376",
-"y": 2026,
-"filed": "2026-10-07",
-"who": "Rohit Khanna",
-"st": "CA17"
-},
-{
-"id": "20035562",
-"y": 2026,
-"filed": "2026-10-07",
-"who": "Maria Elvira Salazar",
-"st": "FL27"
-},
-{
-"id": "20035580",
-"y": 2026,
-"filed": "2026-10-05",
-"who": "Lloyd Doggett",
-"st": "TX37"
-},
-{
-"id": "20035539",
-"y": 2026,
-"filed": "2026-10-05",
-"who": "Vince Fong",
-"st": "CA20"
-},
-{
-"id": "20035553",
-"y": 2026,
-"filed": "2026-10-02",
-"who": "Nancy Pelosi",
-"st": "CA11"
-},
 {
 "id": "20035558",
 "y": 2026,
@@ -3064,6 +2944,28 @@
 "doc": "20035788"
 },
 {
+"tk": "GOOG",
+"t": "S",
+"tx": "2026-10-16",
+"lo": 50001,
+"hi": 100000,
+"who": "Michael Rulli",
+"st": "OH06",
+"filed": "2026-10-19",
+"doc": "20035671"
+},
+{
+"tk": "WSBC",
+"t": "S",
+"tx": "2026-10-16",
+"lo": 1001,
+"hi": 15000,
+"who": "Michael Rulli",
+"st": "OH06",
+"filed": "2026-10-19",
+"doc": "20035671"
+},
+{
 "tk": "ARGX",
 "t": "P",
 "tx": "2026-10-15",
@@ -3614,6 +3516,17 @@
 "doc": "20035757"
 },
 {
+"tk": "PG",
+"t": "S",
+"tx": "2026-10-12",
+"lo": 1001,
+"hi": 15000,
+"who": "David J. Taylor",
+"st": "OH02",
+"filed": "2026-10-15",
+"doc": "20035660"
+},
+{
 "tk": "SHW",
 "t": "S",
 "tx": "2026-10-09",
@@ -3658,6 +3571,39 @@
 "doc": "20035669"
 },
 {
+"tk": "T",
+"t": "P",
+"tx": "2026-10-09",
+"lo": 1001,
+"hi": 15000,
+"who": "David J. Taylor",
+"st": "OH02",
+"filed": "2026-10-15",
+"doc": "20035660"
+},
+{
+"tk": "FITB",
+"t": "P",
+"tx": "2026-10-09",
+"lo": 1001,
+"hi": 15000,
+"who": "David J. Taylor",
+"st": "OH02",
+"filed": "2026-10-15",
+"doc": "20035660"
+},
+{
+"tk": "RPM",
+"t": "P",
+"tx": "2026-10-09",
+"lo": 1001,
+"hi": 15000,
+"who": "David J. Taylor",
+"st": "OH02",
+"filed": "2026-10-15",
+"doc": "20035660"
+},
+{
 "tk": "MRAAF",
 "t": "P",
 "tx": "2026-10-08",
@@ -3667,6 +3613,50 @@
 "st": "CA31",
 "filed": "2026-11-10",
 "doc": "20035788"
+},
+{
+"tk": "ADI",
+"t": "P",
+"tx": "2026-10-08",
+"lo": 1001,
+"hi": 15000,
+"who": "Rick Larsen",
+"st": "WA02",
+"filed": "2026-10-12",
+"doc": "20035635"
+},
+{
+"tk": "FDX",
+"t": "S",
+"tx": "2026-10-08",
+"lo": 1001,
+"hi": 15000,
+"who": "Rick Larsen",
+"st": "WA02",
+"filed": "2026-10-12",
+"doc": "20035635"
+},
+{
+"tk": "HD",
+"t": "S",
+"tx": "2026-10-08",
+"lo": 1001,
+"hi": 15000,
+"who": "Rick Larsen",
+"st": "WA02",
+"filed": "2026-10-12",
+"doc": "20035635"
+},
+{
+"tk": "WSM",
+"t": "P",
+"tx": "2026-10-08",
+"lo": 1001,
+"hi": 15000,
+"who": "Rick Larsen",
+"st": "WA02",
+"filed": "2026-10-12",
+"doc": "20035635"
 },
 {
 "tk": "PG",
@@ -3810,6 +3800,17 @@
 "st": "FL19",
 "filed": "2026-11-16",
 "doc": "20035811"
+},
+{
+"tk": "NEE",
+"t": "S",
+"tx": "2026-10-02",
+"lo": 15001,
+"hi": 50000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
 },
 {
 "tk": "ABT",
@@ -4021,6 +4022,28 @@
 "doc": "20035669"
 },
 {
+"tk": "BHE",
+"t": "P",
+"tx": "2026-10-01",
+"lo": 15001,
+"hi": 50000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "THR",
+"t": "E",
+"tx": "2026-10-01",
+"lo": 15001,
+"hi": 50000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
 "tk": "HON",
 "t": "S",
 "tx": "2026-10-01",
@@ -4065,6 +4088,39 @@
 "doc": "20035591"
 },
 {
+"tk": "IBRX",
+"t": "P",
+"tx": "2026-09-30",
+"lo": 1001,
+"hi": 15000,
+"who": "Lisa McClain",
+"st": "MI09",
+"filed": "2026-10-12",
+"doc": "20035585"
+},
+{
+"tk": "MSFT",
+"t": "P",
+"tx": "2026-09-30",
+"lo": 1001,
+"hi": 15000,
+"who": "Lisa McClain",
+"st": "MI09",
+"filed": "2026-10-12",
+"doc": "20035585"
+},
+{
+"tk": "STX",
+"t": "S",
+"tx": "2026-09-30",
+"lo": 15001,
+"hi": 50000,
+"who": "Lisa McClain",
+"st": "MI09",
+"filed": "2026-10-12",
+"doc": "20035585"
+},
+{
 "tk": "HONA",
 "t": "S",
 "tx": "2026-09-29",
@@ -4076,6 +4132,182 @@
 "doc": "20035734"
 },
 {
+"tk": "AEIS",
+"t": "P",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "ALKS",
+"t": "P",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "ALGM",
+"t": "P",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "ATRC",
+"t": "S",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "BBIO",
+"t": "S",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "CYTK",
+"t": "P",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "GTES",
+"t": "P",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "HALO",
+"t": "S",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "ITT",
+"t": "S",
+"tx": "2026-09-29",
+"lo": 15001,
+"hi": 50000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "MTSI",
+"t": "S",
+"tx": "2026-09-29",
+"lo": 15001,
+"hi": 50000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "OXM",
+"t": "S",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "PRAX",
+"t": "P",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "SMTC",
+"t": "S",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "TNDM",
+"t": "P",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "RARE",
+"t": "P",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "YETI",
+"t": "P",
+"tx": "2026-09-29",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
 "tk": "ESAB",
 "t": "P",
 "tx": "2026-09-29",
@@ -4085,6 +4317,39 @@
 "st": "NJ07",
 "filed": "2026-10-30",
 "doc": "20035591"
+},
+{
+"tk": "ON",
+"t": "P",
+"tx": "2026-09-28",
+"lo": 15001,
+"hi": 50000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "CAT",
+"t": "P",
+"tx": "2026-09-28",
+"lo": 1001,
+"hi": 15000,
+"who": "Lisa McClain",
+"st": "MI09",
+"filed": "2026-10-12",
+"doc": "20035585"
+},
+{
+"tk": "IBRX",
+"t": "P",
+"tx": "2026-09-28",
+"lo": 1001,
+"hi": 15000,
+"who": "Lisa McClain",
+"st": "MI09",
+"filed": "2026-10-12",
+"doc": "20035585"
 },
 {
 "tk": "DDOG",
@@ -4153,6 +4418,17 @@
 "doc": "20035662"
 },
 {
+"tk": "MCD",
+"t": "S",
+"tx": "2026-09-25",
+"lo": 1001,
+"hi": 15000,
+"who": "Josh Gottheimer",
+"st": "NJ05",
+"filed": "2026-10-07",
+"doc": "20035590"
+},
+{
 "tk": "MU",
 "t": "P",
 "tx": "2026-09-25",
@@ -4162,6 +4438,314 @@
 "st": "VA05",
 "filed": "2026-11-01",
 "doc": "20035484"
+},
+{
+"tk": "BRK.B",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "BIIB",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "BA",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "BEP",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "CB",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "CSCO",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 15001,
+"hi": 50000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "CSCO",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "C",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "GLW",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "DDOG",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "FDX",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "GE",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "GS",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "HONA",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "HON",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "MRVL",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "MRK",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "META",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "MSFT",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "MRNA",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "OKTA",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "PTON",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "RH",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "CRM",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "SNOW",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "SPCX",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "URI",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "UNH",
+"t": "S",
+"tx": "2026-09-24",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
 },
 {
 "tk": "AVGO",
@@ -4197,6 +4781,435 @@
 "doc": "20035591"
 },
 {
+"tk": "CVX",
+"t": "S",
+"tx": "2026-09-23",
+"lo": 15001,
+"hi": 50000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "CB",
+"t": "S",
+"tx": "2026-09-23",
+"lo": 1001,
+"hi": 15000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "DVN",
+"t": "S",
+"tx": "2026-09-23",
+"lo": 50001,
+"hi": 100000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "DVN",
+"t": "S",
+"tx": "2026-09-23",
+"lo": 15001,
+"hi": 50000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "HD",
+"t": "S",
+"tx": "2026-09-23",
+"lo": 1001,
+"hi": 15000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "LMT",
+"t": "S",
+"tx": "2026-09-23",
+"lo": 15001,
+"hi": 50000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "MRSH",
+"t": "S",
+"tx": "2026-09-23",
+"lo": 50001,
+"hi": 100000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "SBUX",
+"t": "S",
+"tx": "2026-09-23",
+"lo": 15001,
+"hi": 50000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "UNH",
+"t": "S",
+"tx": "2026-09-23",
+"lo": 15001,
+"hi": 50000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "AZO",
+"t": "S",
+"tx": "2026-09-22",
+"lo": 15001,
+"hi": 50000,
+"who": "Richard W. Allen",
+"st": "GA12",
+"filed": "2026-10-14",
+"doc": "20035648"
+},
+{
+"tk": "TSM",
+"t": "P",
+"tx": "2026-09-22",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "META",
+"t": "P",
+"tx": "2026-09-22",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "EPAC",
+"t": "P",
+"tx": "2026-09-21",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "FSS",
+"t": "P",
+"tx": "2026-09-21",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "ITT",
+"t": "S",
+"tx": "2026-09-21",
+"lo": 15001,
+"hi": 50000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "MTSI",
+"t": "S",
+"tx": "2026-09-21",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "BRK.B",
+"t": "P",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Richard Dean Dr McCormick",
+"st": "GA06",
+"filed": "2026-10-14",
+"doc": "20035651"
+},
+{
+"tk": "COST",
+"t": "S",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Richard W. Allen",
+"st": "GA12",
+"filed": "2026-10-14",
+"doc": "20035648"
+},
+{
+"tk": "ABT",
+"t": "P",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "APP",
+"t": "P",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "CINF",
+"t": "P",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "DECK",
+"t": "S",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "DPZ",
+"t": "S",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "FIS",
+"t": "S",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "PODD",
+"t": "S",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "INTU",
+"t": "S",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "TTD",
+"t": "S",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "VZ",
+"t": "P",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "WDC",
+"t": "S",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "WUXIF",
+"t": "P",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "ZTS",
+"t": "P",
+"tx": "2026-09-18",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "NOKBF",
+"t": "P",
+"tx": "2026-09-18",
+"lo": 15001,
+"hi": 50000,
+"who": "Laurel Lee",
+"st": "FL15",
+"filed": "2026-10-16",
+"doc": "20035490"
+},
+{
+"tk": "BCPC",
+"t": "P",
+"tx": "2026-09-17",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "CTVA",
+"t": "S",
+"tx": "2026-09-17",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "MOG.A",
+"t": "P",
+"tx": "2026-09-17",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "NXPI",
+"t": "P",
+"tx": "2026-09-17",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "PTC",
+"t": "S",
+"tx": "2026-09-17",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "STAG",
+"t": "P",
+"tx": "2026-09-17",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "COCO",
+"t": "P",
+"tx": "2026-09-17",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
 "tk": "ABT",
 "t": "S",
 "tx": "2026-09-17",
@@ -4217,6 +5230,83 @@
 "st": "NJ07",
 "filed": "2026-10-30",
 "doc": "20035591"
+},
+{
+"tk": "EMR",
+"t": "S",
+"tx": "2026-09-17",
+"lo": 15001,
+"hi": 50000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "LIN",
+"t": "S",
+"tx": "2026-09-17",
+"lo": 15001,
+"hi": 50000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "LMT",
+"t": "S",
+"tx": "2026-09-17",
+"lo": 15001,
+"hi": 50000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "LOW",
+"t": "S",
+"tx": "2026-09-17",
+"lo": 1001,
+"hi": 15000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "MRSH",
+"t": "S",
+"tx": "2026-09-17",
+"lo": 50001,
+"hi": 100000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "ROK",
+"t": "S",
+"tx": "2026-09-17",
+"lo": 15001,
+"hi": 50000,
+"who": "Kevin Hern",
+"st": "OK01",
+"filed": "2026-10-13",
+"doc": "20035588"
+},
+{
+"tk": "HD",
+"t": "P",
+"tx": "2026-09-17",
+"lo": 1001,
+"hi": 15000,
+"who": "Lloyd Doggett",
+"st": "TX37",
+"filed": "2026-10-05",
+"doc": "20035580"
 },
 {
 "tk": "AZN",
@@ -4285,6 +5375,138 @@
 "doc": "20035776"
 },
 {
+"tk": "AVGO",
+"t": "S",
+"tx": "2026-09-16",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "MCHP",
+"t": "S",
+"tx": "2026-09-16",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "AMAT",
+"t": "S",
+"tx": "2026-09-15",
+"lo": 1001,
+"hi": 15000,
+"who": "Josh Gottheimer",
+"st": "NJ05",
+"filed": "2026-10-07",
+"doc": "20035590"
+},
+{
+"tk": "RBC",
+"t": "S",
+"tx": "2026-09-14",
+"lo": 15001,
+"hi": 50000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "CACI",
+"t": "P",
+"tx": "2026-09-14",
+"lo": 15001,
+"hi": 50000,
+"who": "Lisa McClain",
+"st": "MI09",
+"filed": "2026-10-12",
+"doc": "20035585"
+},
+{
+"tk": "NG",
+"t": "P",
+"tx": "2026-09-14",
+"lo": 1001,
+"hi": 15000,
+"who": "Lisa McClain",
+"st": "MI09",
+"filed": "2026-10-12",
+"doc": "20035585"
+},
+{
+"tk": "OLN",
+"t": "P",
+"tx": "2026-09-14",
+"lo": 15001,
+"hi": 50000,
+"who": "Lisa McClain",
+"st": "MI09",
+"filed": "2026-10-12",
+"doc": "20035585"
+},
+{
+"tk": "RIG",
+"t": "P",
+"tx": "2026-09-14",
+"lo": 15001,
+"hi": 50000,
+"who": "Lisa McClain",
+"st": "MI09",
+"filed": "2026-10-12",
+"doc": "20035585"
+},
+{
+"tk": "PPG",
+"t": "P",
+"tx": "2026-09-11",
+"lo": 1001,
+"hi": 15000,
+"who": "Lloyd Doggett",
+"st": "TX37",
+"filed": "2026-10-05",
+"doc": "20035580"
+},
+{
+"tk": "IBM",
+"t": "P",
+"tx": "2026-09-10",
+"lo": 1001,
+"hi": 15000,
+"who": "Lloyd Doggett",
+"st": "TX37",
+"filed": "2026-10-05",
+"doc": "20035580"
+},
+{
+"tk": "NXPI",
+"t": "P",
+"tx": "2026-09-09",
+"lo": 15001,
+"hi": 50000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "RVTY",
+"t": "S",
+"tx": "2026-09-09",
+"lo": 15001,
+"hi": 50000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
 "tk": "ABT",
 "t": "P",
 "tx": "2026-09-08",
@@ -4307,6 +5529,105 @@
 "doc": "20035776"
 },
 {
+"tk": "JNJ",
+"t": "P",
+"tx": "2026-09-08",
+"lo": 1001,
+"hi": 15000,
+"who": "Lloyd Doggett",
+"st": "TX37",
+"filed": "2026-10-05",
+"doc": "20035580"
+},
+{
+"tk": "CSCO",
+"t": "S",
+"tx": "2026-09-08",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "GLW",
+"t": "P",
+"tx": "2026-09-08",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "RVTY",
+"t": "S",
+"tx": "2026-09-04",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "GLW",
+"t": "S",
+"tx": "2026-09-04",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "IBM",
+"t": "S",
+"tx": "2026-09-04",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "OKTA",
+"t": "P",
+"tx": "2026-09-04",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "SNOW",
+"t": "P",
+"tx": "2026-09-04",
+"lo": 15001,
+"hi": 50000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "SNOW",
+"t": "P",
+"tx": "2026-09-04",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
 "tk": "TYG",
 "t": "S",
 "tx": "2026-09-04",
@@ -4318,6 +5639,50 @@
 "doc": "20035551"
 },
 {
+"tk": "GMED",
+"t": "P",
+"tx": "2026-09-03",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "RVTY",
+"t": "S",
+"tx": "2026-09-03",
+"lo": 1001,
+"hi": 15000,
+"who": "Gilbert Cisneros",
+"st": "CA31",
+"filed": "2026-10-12",
+"doc": "20035622"
+},
+{
+"tk": "CVX",
+"t": "P",
+"tx": "2026-09-02",
+"lo": 1001,
+"hi": 15000,
+"who": "Maria Elvira Salazar",
+"st": "FL27",
+"filed": "2026-10-07",
+"doc": "20035562"
+},
+{
+"tk": "NVDA",
+"t": "S",
+"tx": "2026-08-31",
+"lo": 1001,
+"hi": 15000,
+"who": "Daniel Meuser",
+"st": "PA09",
+"filed": "2026-10-14",
+"doc": "20035487"
+},
+{
 "tk": "BAC",
 "t": "S",
 "tx": "2026-08-27",
@@ -4525,6 +5890,17 @@
 "st": "WY00",
 "filed": "2026-11-23",
 "doc": "20035776"
+},
+{
+"tk": "BAC",
+"t": "S",
+"tx": "2026-08-24",
+"lo": 50001,
+"hi": 100000,
+"who": "Laurel Lee",
+"st": "FL15",
+"filed": "2026-10-16",
+"doc": "20035490"
 },
 {
 "tk": "ABNB",
@@ -4629,11 +6005,11 @@
 "byTk": {
 "CSCO": {
 "bN": 1,
-"sN": 3,
+"sN": 6,
 "bLo": 1001,
 "bHi": 15000,
-"sLo": 3003,
-"sHi": 45000,
+"sLo": 20006,
+"sHi": 125000,
 "who": [
 "Harriet Hageman",
 "Maria Elvira Salazar",
@@ -4678,16 +6054,19 @@
 "last": "2026-11-24"
 },
 "HD": {
-"bN": 0,
-"sN": 4,
-"bLo": 0,
-"bHi": 0,
-"sLo": 4004,
-"sHi": 60000,
+"bN": 1,
+"sN": 6,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 6006,
+"sHi": 90000,
 "who": [
 "David J. Taylor",
 "Pete Sessions",
-"Gilbert Cisneros"
+"Rick Larsen",
+"Gilbert Cisneros",
+"Kevin Hern",
+"Lloyd Doggett"
 ],
 "last": "2026-11-24"
 },
@@ -4705,11 +6084,11 @@
 },
 "PG": {
 "bN": 1,
-"sN": 5,
+"sN": 6,
 "bLo": 1001,
 "bHi": 15000,
-"sLo": 19005,
-"sHi": 110000,
+"sLo": 20006,
+"sHi": 125000,
 "who": [
 "David J. Taylor",
 "William R. Keating",
@@ -4734,16 +6113,17 @@
 "last": "2026-11-23"
 },
 "VZ": {
-"bN": 0,
+"bN": 1,
 "sN": 3,
-"bLo": 0,
-"bHi": 0,
+"bLo": 1001,
+"bHi": 15000,
 "sLo": 66003,
 "sHi": 165000,
 "who": [
 "Jennifer McClellan",
 "Robert For Onder",
-"Pete Sessions"
+"Pete Sessions",
+"Gilbert Cisneros"
 ],
 "last": "2026-11-19"
 },
@@ -4764,23 +6144,24 @@
 },
 "MRVL": {
 "bN": 1,
-"sN": 1,
+"sN": 2,
 "bLo": 1001,
 "bHi": 15000,
-"sLo": 1001,
-"sHi": 15000,
+"sLo": 2002,
+"sHi": 30000,
 "who": [
-"Harriet Hageman"
+"Harriet Hageman",
+"Maria Elvira Salazar"
 ],
 "last": "2026-11-17"
 },
 "ROK": {
 "bN": 0,
-"sN": 2,
+"sN": 3,
 "bLo": 0,
 "bHi": 0,
-"sLo": 150002,
-"sHi": 350000,
+"sLo": 165003,
+"sHi": 400000,
 "who": [
 "Kevin Hern"
 ],
@@ -4814,14 +6195,15 @@
 },
 "COST": {
 "bN": 0,
-"sN": 3,
+"sN": 4,
 "bLo": 0,
 "bHi": 0,
-"sLo": 351003,
-"sHi": 765000,
+"sLo": 352004,
+"sHi": 780000,
 "who": [
 "Michael Rulli",
-"Pete Sessions"
+"Pete Sessions",
+"Richard W. Allen"
 ],
 "last": "2026-11-12"
 },
@@ -4864,13 +6246,14 @@
 },
 "STX": {
 "bN": 0,
-"sN": 2,
+"sN": 3,
 "bLo": 0,
 "bHi": 0,
-"sLo": 30002,
-"sHi": 100000,
+"sLo": 45003,
+"sHi": 150000,
 "who": [
-"Kevin Hern"
+"Kevin Hern",
+"Lisa McClain"
 ],
 "last": "2026-11-10"
 },
@@ -5014,13 +6397,14 @@
 },
 "AZO": {
 "bN": 0,
-"sN": 1,
+"sN": 2,
 "bLo": 0,
 "bHi": 0,
-"sLo": 1001,
-"sHi": 15000,
+"sLo": 16002,
+"sHi": 65000,
 "who": [
-"William R. Keating"
+"William R. Keating",
+"Richard W. Allen"
 ],
 "last": "2026-11-06"
 },
@@ -5037,14 +6421,15 @@
 "last": "2026-11-06"
 },
 "CACI": {
-"bN": 0,
+"bN": 1,
 "sN": 1,
-"bLo": 0,
-"bHi": 0,
+"bLo": 15001,
+"bHi": 50000,
 "sLo": 1001,
 "sHi": 15000,
 "who": [
-"William R. Keating"
+"William R. Keating",
+"Lisa McClain"
 ],
 "last": "2026-11-06"
 },
@@ -5098,13 +6483,14 @@
 },
 "INTU": {
 "bN": 0,
-"sN": 1,
+"sN": 2,
 "bLo": 0,
 "bHi": 0,
-"sLo": 1001,
-"sHi": 15000,
+"sLo": 2002,
+"sHi": 30000,
 "who": [
-"William R. Keating"
+"William R. Keating",
+"Gilbert Cisneros"
 ],
 "last": "2026-11-06"
 },
@@ -5171,18 +6557,6 @@
 },
 "LIN": {
 "bN": 0,
-"sN": 1,
-"bLo": 0,
-"bHi": 0,
-"sLo": 1001,
-"sHi": 15000,
-"who": [
-"William R. Keating"
-],
-"last": "2026-11-06"
-},
-"LOW": {
-"bN": 0,
 "sN": 2,
 "bLo": 0,
 "bHi": 0,
@@ -5190,7 +6564,21 @@
 "sHi": 65000,
 "who": [
 "William R. Keating",
-"Pete Sessions"
+"Kevin Hern"
+],
+"last": "2026-11-06"
+},
+"LOW": {
+"bN": 0,
+"sN": 3,
+"bLo": 0,
+"bHi": 0,
+"sLo": 17003,
+"sHi": 80000,
+"who": [
+"William R. Keating",
+"Pete Sessions",
+"Kevin Hern"
 ],
 "last": "2026-11-06"
 },
@@ -5221,30 +6609,33 @@
 },
 "MRK": {
 "bN": 0,
-"sN": 2,
+"sN": 3,
 "bLo": 0,
 "bHi": 0,
-"sLo": 2002,
-"sHi": 30000,
+"sLo": 3003,
+"sHi": 45000,
 "who": [
 "William R. Keating",
-"Harriet Hageman"
+"Harriet Hageman",
+"Maria Elvira Salazar"
 ],
 "last": "2026-11-06"
 },
 "MSFT": {
-"bN": 1,
-"sN": 4,
-"bLo": 1001,
-"bHi": 15000,
-"sLo": 281004,
-"sHi": 615000,
+"bN": 2,
+"sN": 5,
+"bLo": 2002,
+"bHi": 30000,
+"sLo": 282005,
+"sHi": 630000,
 "who": [
 "William R. Keating",
 "Michael Rulli",
 "Thomas H. Kean",
 "Harriet Hageman",
-"Pete Sessions"
+"Pete Sessions",
+"Lisa McClain",
+"Maria Elvira Salazar"
 ],
 "last": "2026-11-06"
 },
@@ -5362,25 +6753,28 @@
 },
 "URI": {
 "bN": 0,
-"sN": 1,
+"sN": 2,
 "bLo": 0,
 "bHi": 0,
-"sLo": 1001,
-"sHi": 15000,
+"sLo": 2002,
+"sHi": 30000,
 "who": [
-"William R. Keating"
+"William R. Keating",
+"Maria Elvira Salazar"
 ],
 "last": "2026-11-06"
 },
 "UNH": {
 "bN": 0,
-"sN": 1,
+"sN": 3,
 "bLo": 0,
 "bHi": 0,
-"sLo": 1001,
-"sHi": 15000,
+"sLo": 17003,
+"sHi": 80000,
 "who": [
-"William R. Keating"
+"William R. Keating",
+"Maria Elvira Salazar",
+"Kevin Hern"
 ],
 "last": "2026-11-06"
 },
@@ -5410,15 +6804,16 @@
 },
 "AVGO": {
 "bN": 1,
-"sN": 2,
+"sN": 3,
 "bLo": 1001,
 "bHi": 15000,
-"sLo": 2002,
-"sHi": 30000,
+"sLo": 3003,
+"sHi": 45000,
 "who": [
 "David J. Taylor",
 "John J Mr McGuire",
-"Harriet Hageman"
+"Harriet Hageman",
+"Gilbert Cisneros"
 ],
 "last": "2026-11-05"
 },
@@ -5449,10 +6844,10 @@
 "last": "2026-11-03"
 },
 "T": {
-"bN": 2,
+"bN": 3,
 "sN": 0,
-"bLo": 2002,
-"bHi": 30000,
+"bLo": 3003,
+"bHi": 45000,
 "sLo": 0,
 "sHi": 0,
 "who": [
@@ -5499,11 +6894,11 @@
 },
 "BBIO": {
 "bN": 2,
-"sN": 0,
+"sN": 1,
 "bLo": 2002,
 "bHi": 30000,
-"sLo": 0,
-"sHi": 0,
+"sLo": 1001,
+"sHi": 15000,
 "who": [
 "Gilbert Cisneros"
 ],
@@ -5639,14 +7034,15 @@
 "last": "2026-10-28"
 },
 "JNJ": {
-"bN": 0,
+"bN": 1,
 "sN": 2,
-"bLo": 0,
-"bHi": 0,
+"bLo": 1001,
+"bHi": 15000,
 "sLo": 2002,
 "sHi": 30000,
 "who": [
-"Thomas H. Kean"
+"Thomas H. Kean",
+"Lloyd Doggett"
 ],
 "last": "2026-10-27"
 },
@@ -5688,11 +7084,11 @@
 },
 "MTSI": {
 "bN": 1,
-"sN": 0,
+"sN": 2,
 "bLo": 1001,
 "bHi": 15000,
-"sLo": 0,
-"sHi": 0,
+"sLo": 16002,
+"sHi": 65000,
 "who": [
 "Gilbert Cisneros"
 ],
@@ -5700,11 +7096,11 @@
 },
 "PTC": {
 "bN": 0,
-"sN": 1,
+"sN": 2,
 "bLo": 0,
 "bHi": 0,
-"sLo": 15001,
-"sHi": 50000,
+"sLo": 16002,
+"sHi": 65000,
 "who": [
 "Gilbert Cisneros"
 ],
@@ -5712,11 +7108,11 @@
 },
 "RVTY": {
 "bN": 0,
-"sN": 1,
+"sN": 2,
 "bLo": 0,
 "bHi": 0,
-"sLo": 1001,
-"sHi": 15000,
+"sLo": 16002,
+"sHi": 65000,
 "who": [
 "Gilbert Cisneros"
 ],
@@ -5724,23 +7120,24 @@
 },
 "MCD": {
 "bN": 0,
-"sN": 2,
+"sN": 3,
 "bLo": 0,
 "bHi": 0,
-"sLo": 16002,
-"sHi": 65000,
+"sLo": 17003,
+"sHi": 80000,
 "who": [
-"Pete Sessions"
+"Pete Sessions",
+"Josh Gottheimer"
 ],
 "last": "2026-10-27"
 },
 "AMAT": {
 "bN": 1,
-"sN": 0,
+"sN": 1,
 "bLo": 1001,
 "bHi": 15000,
-"sLo": 0,
-"sHi": 0,
+"sLo": 1001,
+"sHi": 15000,
 "who": [
 "Josh Gottheimer"
 ],
@@ -5748,13 +7145,14 @@
 },
 "DDOG": {
 "bN": 2,
-"sN": 0,
+"sN": 1,
 "bLo": 51002,
 "bHi": 115000,
-"sLo": 0,
-"sHi": 0,
+"sLo": 1001,
+"sHi": 15000,
 "who": [
-"Jonathan Jackson"
+"Jonathan Jackson",
+"Maria Elvira Salazar"
 ],
 "last": "2026-10-22"
 },
@@ -5831,10 +7229,10 @@
 "last": "2026-10-20"
 },
 "APP": {
-"bN": 0,
+"bN": 1,
 "sN": 2,
-"bLo": 0,
-"bHi": 0,
+"bLo": 1001,
+"bHi": 15000,
 "sLo": 16002,
 "sHi": 65000,
 "who": [
@@ -5868,10 +7266,10 @@
 "last": "2026-10-20"
 },
 "CINF": {
-"bN": 0,
+"bN": 1,
 "sN": 1,
-"bLo": 0,
-"bHi": 0,
+"bLo": 1001,
+"bHi": 15000,
 "sLo": 1001,
 "sHi": 15000,
 "who": [
@@ -5905,11 +7303,11 @@
 },
 "FIS": {
 "bN": 1,
-"sN": 0,
+"sN": 1,
 "bLo": 1001,
 "bHi": 15000,
-"sLo": 0,
-"sHi": 0,
+"sLo": 1001,
+"sHi": 15000,
 "who": [
 "Gilbert Cisneros"
 ],
@@ -5941,11 +7339,11 @@
 },
 "PODD": {
 "bN": 1,
-"sN": 0,
+"sN": 1,
 "bLo": 1001,
 "bHi": 15000,
-"sLo": 0,
-"sHi": 0,
+"sLo": 1001,
+"sHi": 15000,
 "who": [
 "Gilbert Cisneros"
 ],
@@ -5953,13 +7351,14 @@
 },
 "MRNA": {
 "bN": 1,
-"sN": 0,
+"sN": 1,
 "bLo": 1001,
 "bHi": 15000,
-"sLo": 0,
-"sHi": 0,
+"sLo": 1001,
+"sHi": 15000,
 "who": [
-"Gilbert Cisneros"
+"Gilbert Cisneros",
+"Maria Elvira Salazar"
 ],
 "last": "2026-10-20"
 },
@@ -5989,11 +7388,11 @@
 },
 "TTD": {
 "bN": 0,
-"sN": 1,
+"sN": 2,
 "bLo": 0,
 "bHi": 0,
-"sLo": 1001,
-"sHi": 15000,
+"sLo": 2002,
+"sHi": 30000,
 "who": [
 "Gilbert Cisneros"
 ],
@@ -6048,14 +7447,15 @@
 "last": "2026-10-20"
 },
 "IBM": {
-"bN": 0,
+"bN": 1,
 "sN": 1,
-"bLo": 0,
-"bHi": 0,
+"bLo": 1001,
+"bHi": 15000,
 "sLo": 1001,
 "sHi": 15000,
 "who": [
-"Pete Sessions"
+"Pete Sessions",
+"Lloyd Doggett"
 ],
 "last": "2026-10-20"
 },
@@ -6068,6 +7468,31 @@
 "sHi": 0,
 "who": [
 "Gilbert Cisneros"
+],
+"last": "2026-10-16"
+},
+"GOOG": {
+"bN": 0,
+"sN": 2,
+"bLo": 0,
+"bHi": 0,
+"sLo": 150002,
+"sHi": 350000,
+"who": [
+"Michael Rulli",
+"Pete Sessions"
+],
+"last": "2026-10-16"
+},
+"WSBC": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Michael Rulli"
 ],
 "last": "2026-10-16"
 },
@@ -6109,13 +7534,14 @@
 },
 "WDC": {
 "bN": 0,
-"sN": 1,
+"sN": 2,
 "bLo": 0,
 "bHi": 0,
-"sLo": 1001,
-"sHi": 15000,
+"sLo": 2002,
+"sHi": 30000,
 "who": [
-"John J Mr McGuire"
+"John J Mr McGuire",
+"Gilbert Cisneros"
 ],
 "last": "2026-10-15"
 },
@@ -6156,10 +7582,10 @@
 "last": "2026-10-15"
 },
 "RPM": {
-"bN": 1,
+"bN": 2,
 "sN": 0,
-"bLo": 1001,
-"bHi": 15000,
+"bLo": 2002,
+"bHi": 30000,
 "sLo": 0,
 "sHi": 0,
 "who": [
@@ -6168,34 +7594,36 @@
 "last": "2026-10-15"
 },
 "BRK.B": {
-"bN": 0,
-"sN": 1,
-"bLo": 0,
-"bHi": 0,
-"sLo": 15001,
-"sHi": 50000,
+"bN": 1,
+"sN": 2,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 16002,
+"sHi": 65000,
 "who": [
-"Pete Sessions"
+"Pete Sessions",
+"Maria Elvira Salazar",
+"Richard Dean Dr McCormick"
 ],
 "last": "2026-10-15"
 },
 "CTVA": {
 "bN": 0,
-"sN": 1,
+"sN": 2,
 "bLo": 0,
 "bHi": 0,
-"sLo": 1001,
-"sHi": 15000,
+"sLo": 2002,
+"sHi": 30000,
 "who": [
 "Gilbert Cisneros"
 ],
 "last": "2026-10-14"
 },
 "ON": {
-"bN": 1,
+"bN": 2,
 "sN": 0,
-"bLo": 1001,
-"bHi": 15000,
+"bLo": 16002,
+"bHi": 65000,
 "sLo": 0,
 "sHi": 0,
 "who": [
@@ -6290,13 +7718,14 @@
 },
 "SNOW": {
 "bN": 0,
-"sN": 1,
+"sN": 2,
 "bLo": 0,
 "bHi": 0,
-"sLo": 1001,
-"sHi": 15000,
+"sLo": 2002,
+"sHi": 30000,
 "who": [
-"Harriet Hageman"
+"Harriet Hageman",
+"Maria Elvira Salazar"
 ],
 "last": "2026-10-14"
 },
@@ -6316,13 +7745,14 @@
 },
 "CVX": {
 "bN": 0,
-"sN": 1,
+"sN": 2,
 "bLo": 0,
 "bHi": 0,
-"sLo": 15001,
-"sHi": 50000,
+"sLo": 30002,
+"sHi": 100000,
 "who": [
-"Pete Sessions"
+"Pete Sessions",
+"Kevin Hern"
 ],
 "last": "2026-10-14"
 },
@@ -6351,14 +7781,15 @@
 "last": "2026-10-13"
 },
 "BHE": {
-"bN": 1,
+"bN": 2,
 "sN": 0,
-"bLo": 1001,
-"bHi": 15000,
+"bLo": 16002,
+"bHi": 65000,
 "sLo": 0,
 "sHi": 0,
 "who": [
-"Josh Gottheimer"
+"Josh Gottheimer",
+"Gilbert Cisneros"
 ],
 "last": "2026-10-12"
 },
@@ -6411,18 +7842,32 @@
 "last": "2026-10-09"
 },
 "META": {
-"bN": 1,
-"sN": 0,
-"bLo": 1001,
-"bHi": 15000,
-"sLo": 0,
-"sHi": 0,
+"bN": 2,
+"sN": 1,
+"bLo": 2002,
+"bHi": 30000,
+"sLo": 1001,
+"sHi": 15000,
 "who": [
-"Gilbert Cisneros"
+"Gilbert Cisneros",
+"Maria Elvira Salazar"
 ],
 "last": "2026-10-09"
 },
 "TSM": {
+"bN": 2,
+"sN": 0,
+"bLo": 2002,
+"bHi": 30000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Cleo Fields",
+"Gilbert Cisneros"
+],
+"last": "2026-10-09"
+},
+"FITB": {
 "bN": 1,
 "sN": 0,
 "bLo": 1001,
@@ -6430,7 +7875,7 @@
 "sLo": 0,
 "sHi": 0,
 "who": [
-"Cleo Fields"
+"David J. Taylor"
 ],
 "last": "2026-10-09"
 },
@@ -6443,6 +7888,43 @@
 "sHi": 0,
 "who": [
 "Gilbert Cisneros"
+],
+"last": "2026-10-08"
+},
+"ADI": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Rick Larsen"
+],
+"last": "2026-10-08"
+},
+"FDX": {
+"bN": 0,
+"sN": 2,
+"bLo": 0,
+"bHi": 0,
+"sLo": 2002,
+"sHi": 30000,
+"who": [
+"Rick Larsen",
+"Maria Elvira Salazar"
+],
+"last": "2026-10-08"
+},
+"WSM": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Rick Larsen"
 ],
 "last": "2026-10-08"
 },
@@ -6512,44 +7994,19 @@
 "last": "2026-10-02"
 },
 "ZTS": {
-"bN": 0,
+"bN": 1,
 "sN": 1,
-"bLo": 0,
-"bHi": 0,
+"bLo": 1001,
+"bHi": 15000,
 "sLo": 1001,
 "sHi": 15000,
 "who": [
-"Byron Donalds"
+"Byron Donalds",
+"Gilbert Cisneros"
 ],
 "last": "2026-10-02"
 },
-"ABT": {
-"bN": 1,
-"sN": 2,
-"bLo": 1001,
-"bHi": 15000,
-"sLo": 51002,
-"sHi": 115000,
-"who": [
-"Pete Sessions",
-"Thomas H. Kean",
-"Harriet Hageman"
-],
-"last": "2026-10-02"
-},
-"GOOG": {
-"bN": 0,
-"sN": 1,
-"bLo": 0,
-"bHi": 0,
-"sLo": 100001,
-"sHi": 250000,
-"who": [
-"Pete Sessions"
-],
-"last": "2026-10-02"
-},
-"SBUX": {
+"NEE": {
 "bN": 0,
 "sN": 1,
 "bLo": 0,
@@ -6557,7 +8014,35 @@
 "sLo": 15001,
 "sHi": 50000,
 "who": [
-"Pete Sessions"
+"Kevin Hern"
+],
+"last": "2026-10-02"
+},
+"ABT": {
+"bN": 2,
+"sN": 2,
+"bLo": 2002,
+"bHi": 30000,
+"sLo": 51002,
+"sHi": 115000,
+"who": [
+"Pete Sessions",
+"Gilbert Cisneros",
+"Thomas H. Kean",
+"Harriet Hageman"
+],
+"last": "2026-10-02"
+},
+"SBUX": {
+"bN": 0,
+"sN": 2,
+"bLo": 0,
+"bHi": 0,
+"sLo": 30002,
+"sHi": 100000,
+"who": [
+"Pete Sessions",
+"Kevin Hern"
 ],
 "last": "2026-10-02"
 },
@@ -6600,13 +8085,14 @@
 },
 "HON": {
 "bN": 0,
-"sN": 1,
+"sN": 2,
 "bLo": 0,
 "bHi": 0,
-"sLo": 1001,
-"sHi": 15000,
+"sLo": 2002,
+"sHi": 30000,
 "who": [
-"Pete Sessions"
+"Pete Sessions",
+"Maria Elvira Salazar"
 ],
 "last": "2026-10-01"
 },
@@ -6622,16 +8108,197 @@
 ],
 "last": "2026-10-01"
 },
+"IBRX": {
+"bN": 2,
+"sN": 0,
+"bLo": 2002,
+"bHi": 30000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Lisa McClain"
+],
+"last": "2026-09-30"
+},
 "HONA": {
+"bN": 0,
+"sN": 3,
+"bLo": 0,
+"bHi": 0,
+"sLo": 2712,
+"sHi": 30710,
+"who": [
+"Carol Devine Miller",
+"Maria Elvira Salazar",
+"Harriet Hageman"
+],
+"last": "2026-09-29"
+},
+"AEIS": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-29"
+},
+"ALKS": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-29"
+},
+"ALGM": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-29"
+},
+"ATRC": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-29"
+},
+"CYTK": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-29"
+},
+"GTES": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-29"
+},
+"HALO": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-29"
+},
+"ITT": {
 "bN": 0,
 "sN": 2,
 "bLo": 0,
 "bHi": 0,
-"sLo": 1711,
-"sHi": 15710,
+"sLo": 30002,
+"sHi": 100000,
 "who": [
-"Carol Devine Miller",
-"Harriet Hageman"
+"Gilbert Cisneros"
+],
+"last": "2026-09-29"
+},
+"OXM": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-29"
+},
+"PRAX": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-29"
+},
+"SMTC": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-29"
+},
+"TNDM": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-29"
+},
+"RARE": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-29"
+},
+"YETI": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
 ],
 "last": "2026-09-29"
 },
@@ -6646,6 +8313,18 @@
 "Thomas H. Kean"
 ],
 "last": "2026-09-29"
+},
+"CAT": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Lisa McClain"
+],
+"last": "2026-09-28"
 },
 "GH": {
 "bN": 1,
@@ -6670,6 +8349,343 @@
 "Jonathan Jackson"
 ],
 "last": "2026-09-28"
+},
+"BIIB": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Maria Elvira Salazar"
+],
+"last": "2026-09-24"
+},
+"BA": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Maria Elvira Salazar"
+],
+"last": "2026-09-24"
+},
+"BEP": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Maria Elvira Salazar"
+],
+"last": "2026-09-24"
+},
+"CB": {
+"bN": 0,
+"sN": 2,
+"bLo": 0,
+"bHi": 0,
+"sLo": 2002,
+"sHi": 30000,
+"who": [
+"Maria Elvira Salazar",
+"Kevin Hern"
+],
+"last": "2026-09-24"
+},
+"C": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Maria Elvira Salazar"
+],
+"last": "2026-09-24"
+},
+"GLW": {
+"bN": 1,
+"sN": 1,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Maria Elvira Salazar"
+],
+"last": "2026-09-24"
+},
+"GE": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Maria Elvira Salazar"
+],
+"last": "2026-09-24"
+},
+"GS": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Maria Elvira Salazar"
+],
+"last": "2026-09-24"
+},
+"OKTA": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Maria Elvira Salazar"
+],
+"last": "2026-09-24"
+},
+"PTON": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Maria Elvira Salazar"
+],
+"last": "2026-09-24"
+},
+"RH": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Maria Elvira Salazar"
+],
+"last": "2026-09-24"
+},
+"CRM": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Maria Elvira Salazar"
+],
+"last": "2026-09-24"
+},
+"SPCX": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Maria Elvira Salazar"
+],
+"last": "2026-09-24"
+},
+"DVN": {
+"bN": 0,
+"sN": 2,
+"bLo": 0,
+"bHi": 0,
+"sLo": 65002,
+"sHi": 150000,
+"who": [
+"Kevin Hern"
+],
+"last": "2026-09-23"
+},
+"LMT": {
+"bN": 0,
+"sN": 2,
+"bLo": 0,
+"bHi": 0,
+"sLo": 30002,
+"sHi": 100000,
+"who": [
+"Kevin Hern"
+],
+"last": "2026-09-23"
+},
+"MRSH": {
+"bN": 0,
+"sN": 2,
+"bLo": 0,
+"bHi": 0,
+"sLo": 100002,
+"sHi": 200000,
+"who": [
+"Kevin Hern"
+],
+"last": "2026-09-23"
+},
+"EPAC": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-21"
+},
+"FSS": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-21"
+},
+"DECK": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-18"
+},
+"DPZ": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-18"
+},
+"WUXIF": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-18"
+},
+"NOKBF": {
+"bN": 1,
+"sN": 0,
+"bLo": 15001,
+"bHi": 50000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Laurel Lee"
+],
+"last": "2026-09-18"
+},
+"BCPC": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-17"
+},
+"MOG.A": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-17"
+},
+"NXPI": {
+"bN": 2,
+"sN": 0,
+"bLo": 16002,
+"bHi": 65000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-17"
+},
+"STAG": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-17"
+},
+"COCO": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-17"
+},
+"EMR": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 15001,
+"sHi": 50000,
+"who": [
+"Kevin Hern"
+],
+"last": "2026-09-17"
 },
 "AZN": {
 "bN": 0,
@@ -6706,11 +8722,83 @@
 "Harriet Hageman"
 ],
 "last": "2026-09-16"
+},
+"MCHP": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-16"
+},
+"RBC": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 15001,
+"sHi": 50000,
+"who": [
+"Gilbert Cisneros"
+],
+"last": "2026-09-14"
+},
+"NG": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Lisa McClain"
+],
+"last": "2026-09-14"
+},
+"OLN": {
+"bN": 1,
+"sN": 0,
+"bLo": 15001,
+"bHi": 50000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Lisa McClain"
+],
+"last": "2026-09-14"
+},
+"RIG": {
+"bN": 1,
+"sN": 0,
+"bLo": 15001,
+"bHi": 50000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Lisa McClain"
+],
+"last": "2026-09-14"
+},
+"PPG": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Lloyd Doggett"
+],
+"last": "2026-09-11"
 }
 },
 "read": {
-"run": 60,
-"scanned": 5,
-"left": 186
+"run": 20,
+"scanned": 2,
+"left": 166
 }
 }
