@@ -1510,10 +1510,24 @@ function secPanel(s){const x=s.sec;if(!x)return '';
     <div style="overflow-x:auto;margin-top:8px"><table style="width:100%;font-size:11.5px;border-collapse:collapse"><tr class="m"><td>${x.per==='FY'?'Jahr bis':'Quartal bis'}</td><td style="text-align:right">Umsatz</td><td style="text-align:right">Gewinn</td><td style="text-align:right">Op. Cashflow</td></tr>
       ${x.q.slice().reverse().map(r=>`<tr><td>${isoDE(r.end)}</td><td style="text-align:right">${bn(r.rev,cur)}</td><td style="text-align:right" class="${(r.ni||0)>=0?'':'r'}">${bn(r.ni,cur)}</td><td style="text-align:right">${bn(r.ocf,cur)}</td></tr>`).join('')}</table></div>
     <div class="src">Quelle: SEC EDGAR (XBRL-Pflichtangaben der Firma). Einzelne Quartale teils aus Halbjahres-/Jahressummen errechnet.</div></div>`;}
+function profPanel(s){const p=s.prof;if(!p)return '';const d=p.de;
+  const emp=p.emp?de(p.emp,0)+' Mitarbeiter':'';const sitz=[p.city,p.ctry].filter(Boolean).join(', ');
+  const meta=[p.sec&&p.ind?p.sec+' · '+p.ind:(p.sec||p.ind||''),sitz?'Sitz: '+sitz:'',emp].filter(Boolean).map(esc).join(' · ');
+  const segs=d&&d.segs&&d.segs.length?d.segs:null,withP=segs&&segs.some(x=>x.p>0);
+  const web=p.web&&/^https?:\/\//.test(p.web)?` · <a href="${esc(p.web)}" target="_blank" rel="noopener">Webseite</a>`:'';
+  return `<div class="panel"><div class="ptitle"><span>🏢 Firmenvorstellung</span>${stamp(p.asOf,120,'Yahoo-Firmenprofil'+(d?', zusammengefasst von Claude Haiku':''))}</div>
+    ${meta?`<div class="m" style="font-size:12px;margin-bottom:8px">${meta}${web}</div>`:''}
+    ${d?`<div style="line-height:1.55;font-size:13px"><b>Was macht die Firma?</b><br>${esc(d.was)}</div>
+      <div style="line-height:1.55;font-size:13px;margin-top:8px"><b>Womit verdient sie ihr Geld?</b><br>${esc(d.geld)}</div>
+      ${segs?`<div style="margin-top:8px"><b style="font-size:13px">Geschäftsbereiche${withP?' (ca. Anteil am Umsatz'+(d.jahr?', Geschäftsjahr '+esc(d.jahr):'')+')':''}</b>
+        ${segs.map(x=>`<div class="rowline"><span>${esc(x.n)}<br><span class="m" style="font-size:11.5px;font-weight:400">${esc(x.d)}</span></span><span>${x.p>0?'ca. '+x.p+' %':''}${x.p>0?`<div style="width:80px;height:5px;background:rgba(128,128,128,.25);border-radius:3px;margin-top:4px"><div style="width:${Math.min(100,x.p)}%;height:100%;background:var(--acc,#4c8bf5);border-radius:3px"></div></div>`:''}</span></div>`).join('')}</div>`:''}
+      ${d.kunden?`<div class="m" style="font-size:12px;margin-top:8px">👥 ${esc(d.kunden)}</div>`:''}`
+    :`<div class="m" style="font-size:12.5px;line-height:1.5">${esc(p.src||'')}</div>`}
+    <div class="src">Quelle: Firmenprofil Yahoo Finance${d?'; deutsche Zusammenfassung und Umsatzanteile von Claude Haiku (KI, Anteile gerundet nach letztem bekannten Geschäftsbericht – ohne Gewähr)':''}. Wird alle 90 Tage erneuert.</div></div>`;}
 function renderT1(s){
   const q=s.quarter;
   document.getElementById('t1').innerHTML=
-   `${secPanel(s)}${liveQuarter(s)}<div class="panel"><div class="ptitle"><span>${s.val&&s.val.last?'Quartalsbericht laut Tiefenanalyse':'Letzter Quartalsbericht'}: ${q.per}</span>${aStamp(s)}</div>
+   `${profPanel(s)}${secPanel(s)}${liveQuarter(s)}<div class="panel"><div class="ptitle"><span>${s.val&&s.val.last?'Quartalsbericht laut Tiefenanalyse':'Letzter Quartalsbericht'}: ${q.per}</span>${aStamp(s)}</div>
       <div class="rowline"><span>Berichtsdatum</span><span>${q.rep}</span></div>
       <div class="rowline"><span>Umsatz</span><span>${q.rev}${q.yoy!=null?` · <span class="${q.yoy>=0?'g':'r'}">${pctS(q.yoy)}</span>`:""}</span></div>
       ${q.eps?`<div class="rowline"><span>EPS</span><span>${q.eps}</span></div>`:""}
@@ -2073,7 +2087,7 @@ function anaStamp(s){return s.anaAsOf?stamp(s.anaAsOf,4,'KI-Text (Claude Haiku) 
 async function loadDailyData(){
   try{
     const q=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
-    const [P,W,S,T,D,X,H,A,M,Z,SE,CG]=await Promise.all([q('data/prices.json'),q('data/watchlist.json'),q('data/signals.json'),q('data/texts.json'),q('data/discover.json'),q('data/details.json'),q('data/health.json'),q('data/analysis.json'),q('data/market.json'),q('data/score.json'),q('data/sec.json'),q('data/congress.json')]);
+    const [P,W,S,T,D,X,H,A,M,Z,SE,CG,PR]=await Promise.all([q('data/prices.json'),q('data/watchlist.json'),q('data/signals.json'),q('data/texts.json'),q('data/discover.json'),q('data/details.json'),q('data/health.json'),q('data/analysis.json'),q('data/market.json'),q('data/score.json'),q('data/sec.json'),q('data/congress.json'),q('data/profile.json')]);
     if(!P)throw new Error('keine prices.json');
     DATA={P,S,W,T:T||{},D:D||{},X:X||null,H:H||null,A:A||{},M:M||null,Z:Z||null,SE:SE||null,CG:CG||null};
     const wl=(W&&W.tickers)||[];
@@ -2106,6 +2120,7 @@ async function loadDailyData(){
       s.val=x.val||null;s.vol=x.vol||null;s.sma50=x.sma50;s.sma200=x.sma200;s.liveData=true;
       const mo=liveMomentum(s);if(mo!=null){s.sc.mo=mo;s.liveMo=true;s.sc.t=Math.round((150+mo)/4);}
       STOCKS[x.tk]=s;});
+    if(PR)Object.entries(STOCKS).forEach(([tk,s])=>{if(PR[tk])s.prof=PR[tk];});
     applyLive(P,X);applyAnalysis(A||{});liveFlags(X);applyScore(Z,SE,CG,W);
     if(latest){const [y,m,dd]=latest.split('-');ANALYSIS_DATE=new Date(+y,+m-1,+dd);}
     DATA.latest=latest;
@@ -2358,7 +2373,7 @@ renderAll=function(tk){
   renderActbox(s);
   if(s.stub){
     const msg=`<div class="panel"><div class="ptitle">Noch keine Tiefenanalyse</div><div class="m" style="font-size:13px">Für ${esc(s.n)} liegen nur Kursdaten vor. Schreib im Chat „analysiere ${esc(tk)}“, dann ergänze ich Fundamentaldaten, News und Kursziele.</div></div>`;
-    ['t1','t4','t5'].forEach(id=>document.getElementById(id).innerHTML=msg);
+    ['t1','t4','t5'].forEach(id=>document.getElementById(id).innerHTML=(id==='t1'?profPanel(s):'')+msg);
     document.getElementById('earnexpbox').innerHTML='<div class="ptitle">Earnings-Erwartung</div><div class="m" style="font-size:12.5px">Noch keine Analyse.</div>';
   }
   clampify();

@@ -63,6 +63,15 @@ jobs:
           pip install --quiet yfinance
           python scripts/details.py
 
+      - name: Firmenvorstellung (Yahoo-Profil + Claude Haiku, je Aktie alle 90 Tage)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          pip install --quiet yfinance
+          if [ -n "$ANTHROPIC_API_KEY" ]; then pip install --quiet anthropic; fi
+          python scripts/profile.py
+
       - name: Marktumfeld-Ampel (VIX, Indizes, Zinsen, FRED-Konjunkturdaten)
         continue-on-error: true
         env:
@@ -106,7 +115,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/score.json data/health.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/profile.json data/score.json data/health.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
