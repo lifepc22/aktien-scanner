@@ -127,26 +127,64 @@ def main():
     if not X:
         add("News & Analysten", "bad", "details.json fehlt – News/Kursziele zeigen alte Daten")
     else:
-        h = hours_since(X.get("updated"), now_u)
         st = X.get("stocks", {})
+        us = {x["tk"] for x in wl if not x.get("yahoo")}
+        # Rotation: jede Aktie sollte spätestens alle ~3 h frisch sein -> ältester Stand zählt
+        ats = {tk: hours_since((st.get(tk) or {}).get("at") or (st.get(tk) or {}).get("newsAsOf"), now_u) for tk in stocks}
+        oldest = max((v for v in ats.values() if v is not None), default=None)
+        late = sorted(tk for tk, v in ats.items() if v is None or v > 8)
         no_news = sorted(tk for tk in stocks if not (st.get(tk) or {}).get("news"))
-        if h is None or h > 10:
-            add("News", "bad", f"News seit {h:.0f} h nicht aktualisiert" if h else "News nie aktualisiert", X.get("updated"))
+        if oldest is None or len(late) > len(stocks) // 2:
+            add("News", "bad", f"News seit über 8 h nicht abgerufen für {len(late)} Werte", X.get("updated"))
+        elif late:
+            add("News", "warn", f"Länger als 8 h ohne Abruf: " + ", ".join(late[:15]), X.get("updated"))
         elif len(no_news) > len(stocks) // 4:
             add("News", "warn", f"Keine aktuellen News für {len(no_news)} Werte: " + ", ".join(no_news[:15]), X.get("updated"))
         else:
-            add("News", "ok", f"Aktualisiert vor {h:.1f} h" + (f", ohne News: {', '.join(no_news)}" if no_news else ""), X.get("updated"))
+            add("News", "ok", f"Jede Aktie zuletzt vor höchstens {oldest:.1f} h abgerufen (Yahoo, Finnhub, Alpha Vantage)"
+                + (f", ohne News: {', '.join(no_news)}" if no_news else ""), X.get("updated"))
         today = now_u.date().isoformat()
-        tg = [tk for tk in stocks if ((st.get(tk) or {}).get("tgt") or {}).get("asOf") == today]
+        yday = (now_u.date() - timedelta(days=1)).isoformat()
+        tg = [tk for tk in stocks if (((st.get(tk) or {}).get("tgt") or {}).get("asOf") or "") >= yday]
         tmiss = sorted(tk for tk in stocks if tk not in tg)
         if not tg:
-            add("Kursziele", "bad", "Heute keine Kursziele geladen (Yahoo und Alpha Vantage ausgefallen?)")
+            add("Kursziele", "bad", "Seit gestern keine Kursziele geladen (Yahoo ausgefallen?)")
         elif len(tmiss) > len(stocks) // 5:
             add("Kursziele", "warn", f"Ohne aktuelles Kursziel ({len(tmiss)}): " + ", ".join(tmiss[:15]))
         else:
             src = {((st.get(tk) or {}).get("tgt") or {}).get("src") for tk in tg}
             add("Kursziele", "ok", f"{len(tg)} Werte aktuell ({', '.join(sorted(x for x in src if x))})"
                 + (f", ohne: {', '.join(tmiss)}" if tmiss else ""), today)
+
+        def fresh(area, keyname, pool, label, max_d=2, min_share=0.6):
+            have = [tk for tk in pool if (((st.get(tk) or {}).get(keyname) or {}).get("asOf") or "")[:10]
+                    >= (now_u.date() - timedelta(days=max_d)).isoformat()]
+            if not pool:
+                return
+            if not have:
+                add(area, "bad", f"Keine aktuellen Daten ({label})")
+            elif len(have) < len(pool) * min_share:
+                add(area, "warn", f"Nur {len(have)} von {len(pool)} Werten aktuell ({label})")
+            else:
+                add(area, "ok", f"{len(have)} von {len(pool)} Werten aktuell ({label})", today)
+        pool_us = [tk for tk in stocks if tk in us]
+        fresh("Insider-Käufe/-Verkäufe", "ins", pool_us, "Finnhub / SEC, nur US")
+        fresh("Leerverkaufsquote", "short", list(stocks), "Yahoo", min_share=0.5)
+        fresh("Put/Call-Verhältnis", "pc", pool_us, "Yahoo-Optionsdaten, nur US", min_share=0.5)
+        R = X.get("reddit") or {}
+        rh = hours_since(R.get("asOf"), now_u)
+        add("Reddit-Stimmung", "ok" if rh is not None and rh < 3 else "warn",
+            f"Abgerufen vor {rh:.1f} h, {R.get('n', 0)} Aktien erwähnt (ApeWisdom)" if rh is not None else "Noch nie abgerufen",
+            R.get("asOf"))
+        av = X.get("av") or {}
+        if av.get("key"):
+            prem = av.get("prem") or []
+            if "NEWS_SENTIMENT" in prem and "OVERVIEW" in prem:
+                add("Alpha Vantage", "warn", "Schlüssel aktiv, aber beide genutzten Abfragen sind nur im Bezahl-Zugang")
+            else:
+                add("Alpha Vantage", "ok", f"{av.get('used', 0)} von 22 Abrufen heute"
+                    + (f" · nur Bezahl-Zugang: {', '.join(prem)}" if prem else "")
+                    + (f" · {av['msg']}" if av.get("msg") and "Bezahl" not in av.get("msg", "") else ""), av.get("last"))
         recs = [r["rec"] for r in st.values() if r.get("rec")]
         rold = [r for r in recs if r.get("asOf", "") < (now.date() - timedelta(days=3)).isoformat()]
         if not recs:
@@ -156,6 +194,22 @@ def main():
         else:
             add("Analysten", "ok", f"Empfehlungen für {len(recs)} US-Werte (Finnhub), übrige über Yahoo",
                 max(r.get("asOf", "") for r in recs))
+
+    # --- Marktumfeld ---
+    M = load("market.json")
+    if not M:
+        add("Marktumfeld", "warn", "Noch keine Marktampel berechnet")
+    else:
+        h = hours_since(M.get("updated"), now_u)
+        lim = {"vix": 4, "spx": 4, "ndx": 4, "y10": 4, "curve": 7, "hy": 7, "fed": 7, "claims": 14, "unrate": 70, "cpi": 75}
+        stale = [i["label"] for i in M.get("items", []) if i.get("stale") or
+                 (now_u.date() - date.fromisoformat(i["asOf"][:10])).days > lim.get(i["k"], 7)]
+        if h is None or h > 3:
+            add("Marktumfeld", "warn", f"Ampel seit {h:.0f} h nicht berechnet" if h else "Ampel nie berechnet", M.get("updated"))
+        elif stale:
+            add("Marktumfeld", "warn", "Veraltete Indikatoren: " + ", ".join(stale), M.get("updated"))
+        else:
+            add("Marktumfeld", "ok", f"{M.get('label')} · {len(M.get('items', []))} Indikatoren aktuell (Yahoo, FRED)", M.get("updated"))
 
     # --- Abläufe (GitHub Actions) ---
     checks = [("alert.yml", "Eilmeldungen (alle 30 Min.)", 1.5)]

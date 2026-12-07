@@ -99,6 +99,14 @@ def build_messages(data, prices, market, now):
         out.append(f"<i>Schlusskurse vom {WD[d.weekday()]} {d:%d.%m.}</i>")
     if market:
         out.append(" · ".join(f"{k} {pct(v['chg'])}" for k, v in market.items()))
+    try:
+        with open(os.path.join(ROOT, "data", "market.json"), encoding="utf-8") as f:
+            amp = json.load(f)
+        red = [i["label"] for i in amp.get("items", []) if i["st"] == "r"]
+        out.append(f"{'🟢' if amp['st'] == 'g' else '🟡' if amp['st'] == 'a' else '🔴'} Marktumfeld: <b>{esc(amp['label'])}</b>"
+                   + (f" · rot: {esc(', '.join(red))}" if red else ""))
+    except Exception:  # noqa: BLE001
+        pass
     counts = []
     for lvl, _ in SECTIONS:
         n = sum(a["lvl"] == lvl for a in acts)
@@ -155,6 +163,33 @@ def build_messages(data, prices, market, now):
         out.append("📊 <b>UNGEWÖHNLICHES VOLUMEN</b> <i>– Tagesvolumen vs. 50-Tage-Schnitt</i>")
         for r, tk, p in vols:
             out.append(f"{tk_link(tk)} {de(r, 1)}× · {price_txt(p)}")
+        out.append("")
+
+    # Insider-Käufe, Leerverkäufe, Reddit (aus details.json)
+    try:
+        with open(os.path.join(ROOT, "data", "details.json"), encoding="utf-8") as f:
+            X = json.load(f)
+    except Exception:  # noqa: BLE001
+        X = {}
+    st = X.get("stocks", {})
+    buys = sorted(((r["ins"]["bV"], tk, r["ins"]) for tk, r in st.items() if tk in prices
+                   and (r.get("ins") or {}).get("last") and any(t["c"] == "P" and t.get("d") and
+                   (now.date() - datetime.fromisoformat(t["d"]).date()).days <= 14 for t in r["ins"]["last"])), reverse=True)
+    if buys:
+        out.append("👤 <b>INSIDER-KÄUFE</b> <i>– Vorstände/Großaktionäre kaufen selbst (letzte 14 Tage)</i>")
+        for v, tk, ins in buys[:6]:
+            out.append(f"{tk_link(tk)} · {ins['bN']} Käufe von {ins['bP']} Personen, zusammen {de(v / 1e6, 2)} Mio. $ (90 Tage)")
+        out.append("")
+    squeeze = sorted(((r["short"]["pf"], tk) for tk, r in st.items() if tk in prices
+                      and ((r.get("short") or {}).get("pf") or 0) >= 15), reverse=True)
+    if squeeze:
+        out.append("🩳 <b>HOHE LEERVERKAUFSQUOTE</b> <i>– Short-Squeeze möglich, aber auch Warnsignal</i>")
+        out.append(", ".join(f"{tk_link(tk)} {de(v, 1)} %" for v, tk in squeeze[:8]))
+        out.append("")
+    hot = [h for h in (X.get("reddit") or {}).get("hot", [])][:6]
+    if hot:
+        out.append("💬 <b>REDDIT-HYPE</b> <i>– Erwähnungen 24 h vs. Vortag</i>")
+        out.append(", ".join(f"{tk_link(h['tk']) if h['tk'] in prices else esc(h['tk'])} {h['m']} ({h['m24']})" for h in hot))
         out.append("")
 
     # Neu entdeckt im Nasdaq 100 (nicht in der Watchlist)

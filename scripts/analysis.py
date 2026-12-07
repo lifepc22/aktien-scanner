@@ -28,7 +28,7 @@ SYSTEM = (
     "erfinde keine Zahlen, Ereignisse oder Produkte, rechne nichts neu. Wenn Daten fehlen, lass das Thema weg. "
     "Keine Kauf- oder Verkaufsempfehlung, kein Markdown, keine Aufzählungszeichen.\n"
     "fazit: 3 bis 4 Sätze (max. 80 Wörter): Wie steht die Aktie gerade da (Trend/Signal), wie ist sie bewertet, "
-    "was sagen Analysten und Kursziel, was ist aktuell das wichtigste Thema aus den News.\n"
+    "was sagen Analysten und Kursziel, was ist aktuell das wichtigste Thema aus den News. Insider-Käufe, eine auffällige Leerverkaufsquote (über 10 %), ein extremes Put/Call-Verhältnis oder auffällig viele Reddit-Erwähnungen nur erwähnen, wenn sie wirklich auffallen.\n"
     "risiken: 1 bis 2 Sätze (max. 40 Wörter) zu den größten konkreten Risiken laut den Fakten.\n"
     "bilanz: höchstens 6 Wörter zur finanziellen Stärke (z. B. 'Netto-Cash, sehr profitabel' oder "
     "'hohe Verschuldung, Verluste'); bilanzKlasse: g (solide), a (beobachten) oder r (angespannt) – "
@@ -55,6 +55,9 @@ def load(name, default):
             return json.load(f)
     except Exception:  # noqa: BLE001
         return default
+
+
+MARKET = {}
 
 
 def facts(tk, name, p, x):
@@ -92,6 +95,25 @@ def facts(tk, name, p, x):
                  f"{r.get('hold')} halten, {r.get('sell')} verkaufen, {r.get('strongSell')} stark verkaufen")
     elif (x or {}).get("yrec", {}).get("key"):
         L.append(f"Analysten-Konsens: {x['yrec']['key']} ({x['yrec'].get('n')} Analysten)")
+    ins = (x or {}).get("ins")
+    if ins and (ins.get("bN") or ins.get("sN")):
+        L.append(f"Insider (letzte 90 Tage, Käufe/Verkäufe am offenen Markt): {ins['bN']} Käufe von {ins['bP']} Personen "
+                 f"für {round(ins['bV'] / 1e6, 2)} Mio., {ins['sN']} Verkäufe von {ins['sP']} Personen für {round(ins['sV'] / 1e6, 2)} Mio. "
+                 "(Verkäufe sind oft geplant/steuerlich bedingt und weniger aussagekräftig als Käufe)")
+    sh = (x or {}).get("short")
+    if sh and sh.get("pf") is not None:
+        L.append(f"Leerverkaufsquote {sh['pf']} % des Streubesitzes, {sh.get('ratio')} Tage zum Eindecken (Stand {sh.get('date')})")
+    pc = (x or {}).get("pc")
+    if pc and pc.get("vol") is not None:
+        L.append(f"Put/Call-Verhältnis (Optionsvolumen) {pc['vol']} – über 1 eher vorsichtige/bärische, unter 0,7 eher optimistische Anleger")
+    rd = (x or {}).get("rd")
+    if rd and rd.get("m"):
+        L.append(f"Reddit-Erwähnungen in 24 h: {rd['m']} (Vortag {rd.get('m24')}), Rang {rd.get('rank')}")
+    avs = (x or {}).get("avs")
+    if avs and avs.get("n"):
+        L.append(f"Nachrichten-Stimmung (Alpha Vantage, {avs['n']} Artikel): {avs['label']}")
+    if MARKET:
+        L.append(f"Marktumfeld allgemein: {MARKET.get('label')} – " + "; ".join(f"{i['label']} {i['val']}" for i in MARKET.get("items", [])[:6]))
     news = [n for n in (x or {}).get("news", []) if n.get("de")][:6]
     if news:
         L.append("Aktuelle Schlagzeilen (deutsch, mit Einordnung p/n/o):")
@@ -113,6 +135,7 @@ def main():
     D = {d["tk"]: d for d in load("discover.json", {}).get("items", [])}
     names = {w["tk"]: w.get("name", w["tk"]) for w in load("watchlist.json", {}).get("tickers", [])}
     out = load("analysis.json", {})
+    MARKET.update(load("market.json", {}))
     force = os.environ.get("ANALYSIS_FORCE", "").strip() == "1"
     now = datetime.now(timezone.utc)
     todo = []
