@@ -296,10 +296,10 @@
   <div class="fresh" id="freshbox"><div class="fr"><span class="dot ye"></span>Lade tägliche Kursdaten…</div></div>
 
   <div class="market">
+    <div class="mk mklivebtn" id="mkLive" onclick="liveToggleBox()" title="Nahezu Live-Kurse für US-Aktien (Finnhub)"><span class="m">Aktien live<span class="livedot"></span></span><b id="mkLiveTxt">…</b></div>
     <div class="mk" id="mkBtc"><span class="m">Bitcoin<span class="livedot" title="Live-Kurs (CoinGecko/Coinbase/Binance)"></span></span><b><span class="mkv">63.079 $</span> <span class="mkc"></span></b></div>
     <div class="mk" id="mkEur"><span class="m">EUR/USD<span class="livedot" title="Live-Kurs (Frankfurter/EZB)"></span></span><b><span class="mkv">1,1568</span> <span class="mkc g">+0,3 %</span></b></div>
     <div id="mkIdx" style="display:contents"></div>
-    <div class="mk mklivebtn" id="mkLive" onclick="liveToggleBox()" title="Nahezu Live-Kurse für US-Aktien (Finnhub)"><span class="m">Aktien live<span class="livedot"></span></span><b id="mkLiveTxt">…</b></div>
     <div class="mkrefresh" id="mkRefresh" title="Live-Kurse jetzt neu abrufen">🔄</div>
   </div>
   <div class="mklive" id="mklive">Live-Kurse werden geladen…</div>
@@ -2448,7 +2448,7 @@ function liveFlush(){
 function liveStatus(msg){
   const btn=document.getElementById('mkLiveTxt'),dot=document.querySelector('#mkLive .livedot'),note=document.getElementById('livenote');
   if(!btn)return;
-  if(!LIVE.key){btn.textContent='aus · einrichten';dot.classList.remove('on');if(note)note.textContent='';return;}
+  if(!LIVE.key){btn.textContent='aus · einrichten';dot.classList.remove('on');if(note)note.innerHTML='<a href="#" onclick="liveToggleBox();return false" style="color:var(--blu);font-weight:600">⚡ Live-Kurse für Aktien einschalten (hier tippen)</a>';return;}
   const st=usMarketState();const stTxt={offen:'US-Börse offen',vor:'US-Vorbörse',nach:'US-Nachbörse',zu:'US-Börse geschlossen'}[st];
   const n=Object.keys(LIVE.last).length;
   const wsOk=LIVE.ws&&LIVE.ws.readyState===1;
