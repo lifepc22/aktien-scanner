@@ -1,15 +1,18 @@
 {
-"updated": "2026-12-07T08:57:50+00:00",
+"updated": "2026-12-07T09:32:31+00:00",
 "av": {
 "date": "2026-12-07",
-"used": 3,
+"used": 4,
 "key": true,
-"last": "2026-12-07T09:02+00:00",
+"last": "2026-12-07T09:33+00:00",
 "prem": [
 "OVERVIEW",
 "NEWS_SENTIMENT"
 ],
-"msg": "NEWS_SENTIMENT: nur mit Bezahl-Zugang"
+"msg": "NEWS_SENTIMENT: nur mit Bezahl-Zugang",
+"premium": [
+"NEWS_SENTIMENT"
+]
 },
 "reddit": {
 "asOf": "2026-12-07T08:57+00:00",
@@ -175,78 +178,43 @@
 },
 "batch": [
 "AAPL",
-"ADP",
-"AFRM",
-"AKAM",
-"ALAB",
-"ALV",
-"AMAT",
 "AMD",
 "AMZN",
-"APLD",
 "ASML",
-"AXON",
-"BABA",
-"BE",
-"CCEP",
-"CLSK",
-"COIN",
-"CORZ",
-"CRWD",
-"CRWV",
 "CSCO",
-"DDOG",
-"DELL",
-"DOCN",
-"EZJ",
-"FROG",
-"FTNT",
-"GEHC",
-"GILD",
-"GLXY",
 "GOOGL",
-"HIVE",
-"HOOD",
-"HYNIX",
-"IBM",
-"IDXX",
 "INTC",
-"IONQ",
-"IREN",
-"KTOS",
-"LNVGY",
-"LRCX",
-"MARA",
-"MRVL",
 "MU",
-"NBIS",
-"NET",
 "NFLX",
 "NVDA",
 "ORCL",
-"PTC",
-"RDDT",
-"REGN",
-"RHM",
-"RIOT",
-"RKLB",
-"ROP",
-"S",
-"SATS",
-"SNDK",
-"SNOW",
-"SOFI",
-"STRL",
 "TSLA",
 "TSM",
-"TTD",
-"ULTA",
 "UNH"
 ],
 "stocks": {
 "MU": {
+"rd": {
+"rank": 5,
+"m": 36,
+"m24": 10,
+"up": 73,
+"r24": 13,
+"name": "Micron Technology",
+"asOf": "2026-12-07T08:57+00:00"
+},
 "tk": "MU",
 "news": [
+{
+"id": "0e21de0b-c5d7-3cd6-b9e2-2f3fc28d081c",
+"t": "Bernstein Slashes Micron Rating, Sees Limited Upside From New Buybacks, Pricing",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-slashes-micron-rating-sees-090754028.html",
+"ts": 1796634474,
+"de": "Bernstein senkt die Einstufung für Micron und sieht wegen neuer Rückkäufe und Preise nur begrenztes Aufwärtspotenzial.",
+"s": "n",
+"r": 5
+},
 {
 "id": "33fd4e73-c6af-38d8-8ff7-98e5b0b58f25",
 "t": "Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates",
@@ -328,27 +296,17 @@
 "r": 4
 },
 {
-"id": "e1f23ead-0aab-3791-a381-69e3f9d00cd0",
+"id": "fh144393424",
 "t": "Micron Is the Most Divisive Stock in the S&P 500. Why That Could Be Bad News.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/micron-most-divisive-stock-p-150501624.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=bc0d1fd814773e22e61d4423a91ef437d215a0cf40d9f68c28b0f74fbe8a11ae",
 "ts": 1796569501,
-"de": "Micron ist die umstrittenste Aktie im S&P 500. Warum das schlechte Nachrichten sein könnten.",
+"de": "Micron ist die umstrittenste Aktie im S&P 500. Warum das schlecht sein könnte.",
 "s": "n",
-"r": 2
-},
-{
-"id": "0169b461-208e-3f2d-a6d1-d7b0c224714a",
-"t": "Micron Technology Has Incredible News for Investors. Is This a Signal to Buy the Stock Hand Over Fist?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-incredible-news-investors-144402098.html",
-"ts": 1796568242,
-"de": "Micron hat laut Bericht großartige Neuigkeiten für Anleger. Ist das ein Signal, die Aktie massiv zu kaufen?",
-"s": "p",
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -373,23 +331,6 @@
 "n": 45,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 3.5482,
-"pe": 9.7818,
-"mc": 825188024320.0,
-"nm": 63.796,
-"gm": 80.716,
-"rg": 379.3,
-"beta": 2.46,
-"de": 3.743,
-"cur": "USD",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "strong_buy",
-"mean": 1.3265,
-"n": 45
 },
 "ins": {
 "bN": 0,
@@ -464,20 +405,57 @@
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
-"rd": {
-"rank": 5,
-"m": 36,
-"m24": 10,
-"up": 73,
-"r24": 13,
-"name": "Micron Technology",
-"asOf": "2026-12-07T08:57+00:00"
-}
+"yfund": {
+"pf": 3.5482,
+"pe": 9.7818,
+"mc": 825188024320.0,
+"nm": 63.796,
+"gm": 80.716,
+"rg": 379.3,
+"beta": 2.46,
+"de": 3.743,
+"cur": "USD",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.3265,
+"n": 45
+},
+"at": "2026-12-07T09:32+00:00"
 },
 "NVDA": {
+"rd": {
+"rank": 1,
+"m": 319,
+"m24": 184,
+"up": 2514,
+"r24": 1,
+"name": "NVIDIA",
+"asOf": "2026-12-07T08:57+00:00"
+},
 "tk": "NVDA",
 "news": [
+{
+"id": "9d15a26a-4c01-3d79-bc1f-4addd977baa4",
+"t": "Wall Street strategist who called the recent selloff reveals what happens next",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-strategist-called-recent-090747660.html",
+"ts": 1796634467,
+"de": "Wall-Street-Stratege, der die jüngste Verkaufswelle vorhersagte, verrät, was als Nächstes passiert.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144397081",
+"t": "NVIDIA CORP (NASDAQ:NVDA) Looks Like a Decent Value Stock Backed by Quality and Growth",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=b3784e35e59dddbcbbd51f72e9304a3eb2c86ab0ed6230065d0a014c73febac6",
+"ts": 1796634065,
+"de": "NVIDIA gilt als attraktive Value-Aktie mit Qualität und Wachstum.",
+"s": "p",
+"r": 2
+},
 {
 "id": "5f55342e-fc26-3d88-88f8-53794fca136c",
 "t": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
@@ -519,12 +497,12 @@
 "r": 4
 },
 {
-"id": "1986d839-3475-388a-8281-69e0d90aee42",
+"id": "fh144396833",
 "t": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=c5ffa61c9b422ffd122f8f19a5a7e5a76c3e2cfd96a45823e419038d32fab5ef",
 "ts": 1796624618,
-"de": "Taiwanesische Aktien fallen, da Nvidia Lieferungen prüft und der KI-Ausblick sich abschwächt",
+"de": "Taiwanische Aktien fallen, da Nvidia Lieferungen prüft und der KI-Ausblick sich abschwächt.",
 "s": "n",
 "r": 4
 },
@@ -539,12 +517,12 @@
 "r": 2
 },
 {
-"id": "bbf38ccc-219f-3a0a-a498-3427ad70086b",
+"id": "fh144396834",
 "t": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’",
-"src": "Benzinga",
-"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-troubles-deepen-055505851.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=390522344328c746bc0c801c298e55e38593b88523f9c1595b299d40475f5c0f",
 "ts": 1796622905,
-"de": "Nvidias China-Chipprobleme vertiefen sich, da Taiwan mit den USA mutmaßlich illegale KI-Serverlieferungen prüft",
+"de": "Nvidias China-Chip-Probleme verschärfen sich, da Taiwan mit den USA mutmaßliche illegale KI-Serverlieferungen untersucht.",
 "s": "n",
 "r": 4
 },
@@ -557,29 +535,9 @@
 "de": "Risiken eines KI-Chip-Rücksetzers: Die Aktien mit dem größten weiteren Abwärtsrisiko",
 "s": "n",
 "r": 2
-},
-{
-"id": "4237fbfc-0aec-3fec-aae6-6de29fae5ee4",
-"t": "3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-051750684.html",
-"ts": 1796620670,
-"de": "3 KI-Infrastrukturaktien, die Privatanleger beobachten könnten, während der Druck aus China auf Nvidia wächst",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144396292",
-"t": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=63cc0d5844afdb7ca48992edd3d3ed072d110e0312ab38caf8c1e603c1d81a77",
-"ts": 1796620549,
-"de": "Nvidia gegen AMD: Warum ein Analyst sieht, dass Nvidia seine KI-Chip-Dominanz behält.",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 21,
 "buy": 37,
@@ -604,23 +562,6 @@
 "n": 58,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 8.3594,
-"pe": 14.9098,
-"mc": 3351845011456.0,
-"nm": 62.535,
-"gm": 74.921,
-"rg": 103.2,
-"beta": 2.318,
-"de": 14.306,
-"cur": "USD",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "buy",
-"mean": 1.6667,
-"n": 58
 },
 "ins": {
 "bN": 0,
@@ -695,18 +636,35 @@
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
-"rd": {
-"rank": 1,
-"m": 319,
-"m24": 184,
-"up": 2514,
-"r24": 1,
-"name": "NVIDIA",
-"asOf": "2026-12-07T08:57+00:00"
-}
+"yfund": {
+"pf": 8.3594,
+"pe": 14.9098,
+"mc": 3351845011456.0,
+"nm": 62.535,
+"gm": 74.921,
+"rg": 103.2,
+"beta": 2.318,
+"de": 14.306,
+"cur": "USD",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "buy",
+"mean": 1.6667,
+"n": 58
+},
+"at": "2026-12-07T09:32+00:00"
 },
 "AMD": {
+"rd": {
+"rank": 8,
+"m": 24,
+"m24": 27,
+"up": 185,
+"r24": 6,
+"name": "AMD",
+"asOf": "2026-12-07T08:57+00:00"
+},
 "tk": "AMD",
 "news": [
 {
@@ -717,6 +675,16 @@
 "ts": 1796620549,
 "de": "NVDA gegen AMD: Warum ein Analyst sieht, dass Nvidia seine KI-Chip-Dominanz gegenüber AMD behält",
 "s": "n",
+"r": 2
+},
+{
+"id": "7c6c3b86-d435-3b25-bb4a-63789a0bb4b4",
+"t": "Chamath Says Nvidia’s “King of the Kings” Era Won’t Come Back. That’s Good News for AMD",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/chamath-says-nvidia-king-kings-032602156.html",
+"ts": 1796613962,
+"de": "Chamath sagt, Nvidias Ära als 'König der Könige' kehrt nicht zurück. Das ist gute Nachricht für AMD.",
+"s": "p",
 "r": 2
 },
 {
@@ -800,7 +768,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 34,
@@ -825,23 +793,6 @@
 "n": 49,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 25.624,
-"pe": 96.3974,
-"mc": 746666328064.0,
-"nm": 16.769,
-"gm": 56.0,
-"rg": 44.7,
-"beta": 2.573,
-"de": 13.469,
-"cur": "USD",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "strong_buy",
-"mean": 1.3518,
-"n": 49
 },
 "ins": {
 "bN": 0,
@@ -916,18 +867,35 @@
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
-"rd": {
-"rank": 8,
-"m": 24,
-"m24": 27,
-"up": 185,
-"r24": 6,
-"name": "AMD",
-"asOf": "2026-12-07T08:57+00:00"
-}
+"yfund": {
+"pf": 25.624,
+"pe": 96.3974,
+"mc": 746666328064.0,
+"nm": 16.769,
+"gm": 56.0,
+"rg": 44.7,
+"beta": 2.573,
+"de": 13.469,
+"cur": "USD",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.3518,
+"n": 49
+},
+"at": "2026-12-07T09:32+00:00"
 },
 "TSM": {
+"rd": {
+"rank": 118,
+"m": 1,
+"m24": 2,
+"up": 1,
+"r24": 74,
+"name": "TSMC",
+"asOf": "2026-12-07T08:57+00:00"
+},
 "tk": "TSM",
 "news": [
 {
@@ -1019,9 +987,19 @@
 "de": "TSMC liegt 26 % unter seinem Oktober-Hoch, doch C.C. Wei hat keine weiteren Wafer zu verteilen.",
 "s": "o",
 "r": 3
+},
+{
+"id": "589d5dd5-bcd8-3e9d-a3c2-36f8e0fb7fcd",
+"t": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-no-real-rival-133502005.html",
+"ts": 1796477702,
+"de": "Taiwan Semiconductor hat keine echte Konkurrenz und ist deshalb ein klarer Kauf.",
+"s": "p",
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -1046,23 +1024,6 @@
 "n": 20,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 15.3067,
-"pe": 23.2281,
-"mc": 1858883813376.0,
-"nm": 51.116,
-"gm": 65.846,
-"rg": 50.9,
-"beta": 1.236,
-"de": 15.188,
-"cur": "TWD",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "none",
-"mean": null,
-"n": 20
 },
 "ins": {
 "bN": 67,
@@ -1137,18 +1098,35 @@
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
+"yfund": {
+"pf": 15.3067,
+"pe": 23.2281,
+"mc": 1858883813376.0,
+"nm": 51.116,
+"gm": 65.846,
+"rg": 50.9,
+"beta": 1.236,
+"de": 15.188,
+"cur": "TWD",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "none",
+"mean": null,
+"n": 20
+},
+"at": "2026-12-07T09:32+00:00"
+},
+"ASML": {
 "rd": {
-"rank": 118,
+"rank": 202,
 "m": 1,
 "m24": 2,
 "up": 1,
-"r24": 74,
-"name": "TSMC",
+"r24": 82,
+"name": "ASML",
 "asOf": "2026-12-07T08:57+00:00"
-}
 },
-"ASML": {
 "tk": "ASML",
 "news": [
 {
@@ -1252,7 +1230,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 28,
@@ -1270,30 +1248,13 @@
 "asOf": "2026-12-07"
 },
 "tgt": {
-"a": 2076.5776,
-"md": 2153.1748,
-"h": 2854.0347,
-"l": 839.7265,
+"a": 2077.2542,
+"md": 2153.8762,
+"h": 2854.9644,
+"l": 840.0,
 "n": 16,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 20.6727,
-"pe": 32.5627,
-"mc": 510042537984.0,
-"nm": 34.135,
-"gm": 54.337,
-"rg": 55.2,
-"beta": 1.367,
-"de": 8.897,
-"cur": "EUR",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "strong_buy",
-"mean": 1.3659,
-"n": 16
 },
 "ins": {
 "bN": 0,
@@ -1325,20 +1286,57 @@
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
-"rd": {
-"rank": 202,
-"m": 1,
-"m24": 2,
-"up": 1,
-"r24": 82,
-"name": "ASML",
-"asOf": "2026-12-07T08:57+00:00"
-}
+"yfund": {
+"pf": 20.8733,
+"pe": 32.5627,
+"mc": 510042537984.0,
+"nm": 34.135,
+"gm": 54.337,
+"rg": 55.2,
+"beta": 1.367,
+"de": 8.897,
+"cur": "EUR",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.3659,
+"n": 16
+},
+"at": "2026-12-07T09:32+00:00"
 },
 "AAPL": {
+"rd": {
+"rank": 32,
+"m": 8,
+"m24": 6,
+"up": 74,
+"r24": 29,
+"name": "Apple",
+"asOf": "2026-12-07T08:57+00:00"
+},
 "tk": "AAPL",
 "news": [
+{
+"id": "aba29021-ee5e-3878-8abd-8798f25e7cae",
+"t": "Market Chatter: Apple Held Internal Talks to Create App Store for AI Agents",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apple-held-internal-090345686.html",
+"ts": 1796634225,
+"de": "Marktgerüchte: Apple führte interne Gespräche über die Schaffung eines App Stores für KI-Agenten.",
+"s": "o",
+"r": 3
+},
+{
+"id": "217b4cc7-73a2-3f36-b802-f3effd195a4e",
+"t": "Zacks Industry Outlook Highlights Dell and Apple",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-dell-072000974.html",
+"ts": 1796628000,
+"de": "Zacks-Branchenausblick hebt Dell und Apple hervor.",
+"s": "o",
+"r": 2
+},
 {
 "id": "ba65605a-92e9-3784-bb4b-12be80e070c1",
 "t": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
@@ -1400,7 +1398,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -1425,23 +1423,6 @@
 "n": 38,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 32.7134,
-"pe": 38.5156,
-"mc": 5026245771264.0,
-"nm": 27.604,
-"gm": 48.786,
-"rg": 11.7,
-"beta": 1.071,
-"de": 84.286,
-"cur": "USD",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "buy",
-"mean": 2.1591,
-"n": 38
 },
 "ins": {
 "bN": 0,
@@ -1516,18 +1497,35 @@
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
-"rd": {
-"rank": 32,
-"m": 8,
-"m24": 6,
-"up": 74,
-"r24": 29,
-"name": "Apple",
-"asOf": "2026-12-07T08:57+00:00"
-}
+"yfund": {
+"pf": 32.7134,
+"pe": 38.5156,
+"mc": 5026245771264.0,
+"nm": 27.604,
+"gm": 48.786,
+"rg": 11.7,
+"beta": 1.071,
+"de": 84.286,
+"cur": "USD",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "buy",
+"mean": 2.1591,
+"n": 38
+},
+"at": "2026-12-07T09:32+00:00"
 },
 "AMZN": {
+"rd": {
+"rank": 61,
+"m": 4,
+"m24": 2,
+"up": 11,
+"r24": 109,
+"name": "Amazon",
+"asOf": "2026-12-07T08:57+00:00"
+},
 "tk": "AMZN",
 "news": [
 {
@@ -1539,6 +1537,16 @@
 "de": "Amazon Leo und Space42 vereinbaren Satelliten-Internetdienste in den Vereinigten Arabischen Emiraten.",
 "s": "p",
 "r": 3
+},
+{
+"id": "55a37804-1f52-3b64-8335-615ce03857af",
+"t": "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-brings-prompt-security-guardrails-080914439.html",
+"ts": 1796630954,
+"de": "SentinelOne bringt Prompt-Security-Guardrails für Unternehmens-KI über AWS.",
+"s": "o",
+"r": 2
 },
 {
 "id": "ea679bd0-e37b-3a63-a7a0-5441e9bf52c0",
@@ -1611,7 +1619,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1636,23 +1644,6 @@
 "n": 60,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 23.2947,
-"pe": 20.5756,
-"mc": 2752159940608.0,
-"nm": 16.901,
-"gm": 51.374,
-"rg": 12.1,
-"beta": 1.46,
-"de": 49.681,
-"cur": "USD",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "strong_buy",
-"mean": 1.3226,
-"n": 60
 },
 "ins": {
 "bN": 0,
@@ -1727,20 +1718,57 @@
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
-"rd": {
-"rank": 61,
-"m": 4,
-"m24": 2,
-"up": 11,
-"r24": 109,
-"name": "Amazon",
-"asOf": "2026-12-07T08:57+00:00"
-}
+"yfund": {
+"pf": 23.2947,
+"pe": 20.5756,
+"mc": 2752159940608.0,
+"nm": 16.901,
+"gm": 51.374,
+"rg": 12.1,
+"beta": 1.46,
+"de": 49.681,
+"cur": "USD",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.3226,
+"n": 60
+},
+"at": "2026-12-07T09:32+00:00"
 },
 "GOOGL": {
+"rd": {
+"rank": 52,
+"m": 6,
+"m24": 3,
+"up": 13,
+"r24": 59,
+"name": "Alphabet (Google)",
+"asOf": "2026-12-07T08:57+00:00"
+},
 "tk": "GOOGL",
 "news": [
+{
+"id": "2c213363-aea2-3808-a3d3-be96798421fc",
+"t": "Market Chatter: Google, OpenAI, Anthropic Halt Sensitive AI Cryptography Work at NSA's Request",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-google-openai-anthropic-092307164.html",
+"ts": 1796635387,
+"de": "Marktgerüchte: Google, OpenAI und Anthropic stoppen auf Wunsch der NSA sensible KI-Kryptografiearbeiten.",
+"s": "o",
+"r": 2
+},
+{
+"id": "6e4eab42-c603-351d-96c9-bd495b22183d",
+"t": "Google's Chrome to Stop Trusting Certain Encryption Keys in March 2027",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/articles/google-apos-chrome-stop-trusting-092019741.html",
+"ts": 1796635219,
+"de": "Googles Chrome wird ab März 2027 bestimmten Verschlüsselungsschlüsseln nicht mehr vertrauen.",
+"s": "o",
+"r": 2
+},
 {
 "id": "2934491c-afc8-373e-a60c-c1aa020a46e2",
 "t": "Investors hope Broadcom earnings can right markets",
@@ -1812,7 +1840,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1837,23 +1865,6 @@
 "n": 54,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 18.6561,
-"pe": 14.9029,
-"mc": 3508584841216.0,
-"nm": 50.031,
-"gm": 60.857,
-"rg": 24.7,
-"beta": 1.197,
-"de": 22.187,
-"cur": "USD",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "strong_buy",
-"mean": 1.3898,
-"n": 54
 },
 "ins": {
 "bN": 0,
@@ -1914,20 +1925,47 @@
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
-"rd": {
-"rank": 52,
-"m": 6,
-"m24": 3,
-"up": 13,
-"r24": 59,
-"name": "Alphabet (Google)",
-"asOf": "2026-12-07T08:57+00:00"
-}
+"yfund": {
+"pf": 18.5232,
+"pe": 14.8024,
+"mc": 3508584841216.0,
+"nm": 50.031,
+"gm": 60.857,
+"rg": 24.7,
+"beta": 1.197,
+"de": 22.187,
+"cur": "USD",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.3898,
+"n": 54
+},
+"at": "2026-12-07T09:32+00:00"
 },
 "TSLA": {
+"rd": {
+"rank": 20,
+"m": 12,
+"m24": 12,
+"up": 228,
+"r24": 10,
+"name": "Tesla",
+"asOf": "2026-12-07T08:57+00:00"
+},
 "tk": "TSLA",
 "news": [
+{
+"id": "725e68ab-acfe-3e5a-9c0b-14ac16f45c88",
+"t": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/heres-tesla-shares-could-worth-091002624.html",
+"ts": 1796634602,
+"de": "Das könnten Tesla-Aktien nach einer SpaceX-Fusion wert sein.",
+"s": "o",
+"r": 3
+},
 {
 "id": "b1a9d145-3934-3bfd-a9d1-f2c1cc6dea22",
 "t": "Musk Says the World Makes “Around 20 Gigawatts of AI Chips” a Year. He Wants 50 Times That",
@@ -1979,6 +2017,26 @@
 "r": 2
 },
 {
+"id": "e2da0cf6-7f27-3a88-973e-1e15db15a30b",
+"t": "‘90% safety company’: Flying car CEO touts $1B in pre-orders and weighs in on Tesla’s Roadster",
+"src": "Fox Business",
+"url": "https://finance.yahoo.com/technology/articles/90-safety-company-flying-car-235253875.html",
+"ts": 1796601173,
+"de": "„90-Prozent-Sicherheitsunternehmen“: Flugauto-CEO preist 1 Mrd. $ Vorbestellungen und äußert sich zum Tesla Roadster.",
+"s": "o",
+"r": 2
+},
+{
+"id": "6cf5c329-0e27-3742-8dd4-72f2bb317319",
+"t": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/musk-says-anthropic-founders-left-210518473.html",
+"ts": 1796591118,
+"de": "Musk sagt, Anthropic-Gründer haben OpenAI verlassen, weil sie „Sam Altman aus gutem Grund nicht vertrauten“. Microsoft unterstützt OpenAI.",
+"s": "o",
+"r": 2
+},
+{
 "id": "70d39987-b8ad-370e-970e-b326308144d6",
 "t": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
 "src": "Investing.com",
@@ -1997,19 +2055,9 @@
 "de": "Warum Elektroautos wieder so beliebt geworden sind.",
 "s": "o",
 "r": 2
-},
-{
-"id": "774640e9-55b7-3c5d-a7e5-6e49afe30850",
-"t": "At 67, He’ll Buy One of Tesla’s First Cybercabs and Let It Run Rides While He Golfs. The $40,000 It Nets Him Will Cost $5,652 in Social Security and Medicare Tax, Though He Already Collects His Check",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/small-business/articles/67-ll-buy-one-tesla-180436696.html",
-"ts": 1796580276,
-"de": "Ein 67-Jähriger kauft einen der ersten Cybercabs für Fahrten, während er Golf spielt, Steuern fallen an.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 21,
@@ -2034,23 +2082,6 @@
 "n": 41,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 190.1844,
-"pe": 451.2637,
-"mc": 1623200104448.0,
-"nm": 3.107,
-"gm": 19.286,
-"rg": -0.2,
-"beta": 1.713,
-"de": 18.295,
-"cur": "USD",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "buy",
-"mean": 2.2,
-"n": 41
 },
 "ins": {
 "bN": 0,
@@ -2090,18 +2121,35 @@
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
-"rd": {
-"rank": 20,
-"m": 12,
-"m24": 12,
-"up": 228,
-"r24": 10,
-"name": "Tesla",
-"asOf": "2026-12-07T08:57+00:00"
-}
+"yfund": {
+"pf": 189.7836,
+"pe": 451.2637,
+"mc": 1623200104448.0,
+"nm": 3.107,
+"gm": 19.286,
+"rg": -0.2,
+"beta": 1.713,
+"de": 18.295,
+"cur": "USD",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "buy",
+"mean": 2.2,
+"n": 41
+},
+"at": "2026-12-07T09:32+00:00"
 },
 "NFLX": {
+"rd": {
+"rank": 39,
+"m": 7,
+"m24": 1,
+"up": 8,
+"r24": 124,
+"name": "Netflix",
+"asOf": "2026-12-07T08:57+00:00"
+},
 "tk": "NFLX",
 "news": [
 {
@@ -2185,7 +2233,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 13,
 "buy": 26,
@@ -2210,23 +2258,6 @@
 "n": 43,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 15.3841,
-"pe": 16.7572,
-"mc": 238084784128.0,
-"nm": 29.691,
-"gm": 50.685,
-"rg": 11.8,
-"beta": 1.59,
-"de": 59.857,
-"cur": "USD",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "buy",
-"mean": 1.9216,
-"n": 43
 },
 "ins": {
 "bN": 0,
@@ -2293,26 +2324,43 @@
 },
 "pc": {
 "vol": 0.58,
-"oi": 1.27,
+"oi": 1.28,
 "pv": 84468,
-"cv": 145566,
-"po": 40216,
-"co": 31557,
+"cv": 145561,
+"po": 41534,
+"co": 32450,
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
-"rd": {
-"rank": 39,
-"m": 7,
-"m24": 1,
-"up": 8,
-"r24": 124,
-"name": "Netflix",
-"asOf": "2026-12-07T08:57+00:00"
-}
+"yfund": {
+"pf": 15.3841,
+"pe": 16.7572,
+"mc": 238084784128.0,
+"nm": 29.691,
+"gm": 50.685,
+"rg": 11.8,
+"beta": 1.59,
+"de": 59.857,
+"cur": "USD",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "buy",
+"mean": 1.9216,
+"n": 43
+},
+"at": "2026-12-07T09:32+00:00"
 },
 "ORCL": {
+"rd": {
+"rank": 44,
+"m": 6,
+"m24": 6,
+"up": 26,
+"r24": 21,
+"name": "Oracle",
+"asOf": "2026-12-07T08:57+00:00"
+},
 "tk": "ORCL",
 "news": [
 {
@@ -2406,7 +2454,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 25,
@@ -2431,23 +2479,6 @@
 "n": 40,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 8.8183,
-"pe": 15.2853,
-"mc": 304038871040.0,
-"nm": 26.36,
-"gm": 63.957,
-"rg": 29.6,
-"beta": 1.813,
-"de": 251.716,
-"cur": "USD",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "strong_buy",
-"mean": 1.5,
-"n": 40
 },
 "ins": {
 "bN": 1,
@@ -2508,18 +2539,35 @@
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
-"rd": {
-"rank": 44,
-"m": 6,
-"m24": 6,
-"up": 26,
-"r24": 21,
-"name": "Oracle",
-"asOf": "2026-12-07T08:57+00:00"
-}
+"yfund": {
+"pf": 8.8183,
+"pe": 15.2853,
+"mc": 304038871040.0,
+"nm": 26.36,
+"gm": 63.957,
+"rg": 29.6,
+"beta": 1.813,
+"de": 251.716,
+"cur": "USD",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.5,
+"n": 40
+},
+"at": "2026-12-07T09:32+00:00"
 },
 "CSCO": {
+"rd": {
+"rank": 122,
+"m": 1,
+"m24": 1,
+"up": 11,
+"r24": 121,
+"name": "Cisco",
+"asOf": "2026-12-07T08:57+00:00"
+},
 "tk": "CSCO",
 "news": [
 {
@@ -2593,6 +2641,16 @@
 "r": 2
 },
 {
+"id": "86e77516-16f4-306a-a808-395c7b42c636",
+"t": "ALAB Jumps 21% in a Month: Should You Buy, Sell or Hold the Stock?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/alab-jumps-21-month-buy-133300150.html",
+"ts": 1796391180,
+"de": "ALAB steigt in einem Monat um 21 %: Kaufen, verkaufen oder halten?",
+"s": "o",
+"r": 2
+},
+{
 "id": "8663620b-f3eb-343f-928b-1995b055b5bd",
 "t": "Cisco Systems (CSCO) Just Overtook the 50-Day Moving Average",
 "src": "Zacks",
@@ -2613,7 +2671,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -2638,23 +2696,6 @@
 "n": 24,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 18.0721,
-"pe": 29.1117,
-"mc": 431540371456.0,
-"nm": 22.341,
-"gm": 64.074,
-"rg": 24.4,
-"beta": 1.014,
-"de": 60.965,
-"cur": "USD",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "none",
-"mean": null,
-"n": 24
 },
 "ins": {
 "bN": 0,
@@ -2722,25 +2763,42 @@
 "pc": {
 "vol": 0.44,
 "oi": 0.08,
-"pv": 5340,
+"pv": 5324,
 "cv": 12010,
 "po": 58,
 "co": 745,
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
-"rd": {
-"rank": 122,
-"m": 1,
-"m24": 1,
-"up": 11,
-"r24": 121,
-"name": "Cisco",
-"asOf": "2026-12-07T08:57+00:00"
-}
+"yfund": {
+"pf": 18.0945,
+"pe": 29.1117,
+"mc": 431540371456.0,
+"nm": 22.341,
+"gm": 64.074,
+"rg": 24.4,
+"beta": 1.014,
+"de": 60.965,
+"cur": "USD",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "none",
+"mean": null,
+"n": 24
+},
+"at": "2026-12-07T09:32+00:00"
 },
 "INTC": {
+"rd": {
+"rank": 34,
+"m": 8,
+"m24": 2,
+"up": 14,
+"r24": 75,
+"name": "Intel",
+"asOf": "2026-12-07T08:57+00:00"
+},
 "tk": "INTC",
 "news": [
 {
@@ -2844,7 +2902,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 13,
@@ -2869,23 +2927,6 @@
 "n": 43,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 32.7184,
-"pe": null,
-"mc": 310980640768.0,
-"nm": -20.089,
-"gm": 40.152,
-"rg": 20.9,
-"beta": 2.437,
-"de": 38.108,
-"cur": "USD",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "hold",
-"mean": 2.5102,
-"n": 43
 },
 "ins": {
 "bN": 1,
@@ -2925,18 +2966,35 @@
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
-"rd": {
-"rank": 34,
-"m": 8,
-"m24": 2,
-"up": 14,
-"r24": 75,
-"name": "Intel",
-"asOf": "2026-12-07T08:57+00:00"
-}
+"yfund": {
+"pf": 32.7184,
+"pe": null,
+"mc": 310980640768.0,
+"nm": -20.089,
+"gm": 40.152,
+"rg": 20.9,
+"beta": 2.437,
+"de": 38.108,
+"cur": "USD",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "hold",
+"mean": 2.5102,
+"n": 43
+},
+"at": "2026-12-07T09:32+00:00"
 },
 "UNH": {
+"rd": {
+"rank": 89,
+"m": 2,
+"m24": 1,
+"up": 8,
+"r24": 202,
+"name": "UnitedHealth",
+"asOf": "2026-12-07T08:57+00:00"
+},
 "tk": "UNH",
 "news": [
 {
@@ -3040,7 +3098,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-07T08:57+00:00",
+"newsAsOf": "2026-12-07T09:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 20,
@@ -3065,23 +3123,6 @@
 "n": 26,
 "src": "Yahoo",
 "asOf": "2026-12-07"
-},
-"yfund": {
-"pf": 15.4328,
-"pe": 20.6712,
-"mc": 324503535616.0,
-"nm": 3.529,
-"gm": 20.048,
-"rg": -0.4,
-"beta": 0.557,
-"de": 70.426,
-"cur": "USD",
-"asOf": "2026-12-07"
-},
-"yrec": {
-"key": "buy",
-"mean": 1.5185,
-"n": 26
 },
 "ins": {
 "bN": 0,
@@ -3113,16 +3154,24 @@
 "exp": 4,
 "asOf": "2026-12-07"
 },
-"at": "2026-12-07T08:57+00:00",
-"rd": {
-"rank": 89,
-"m": 2,
-"m24": 1,
-"up": 8,
-"r24": 202,
-"name": "UnitedHealth",
-"asOf": "2026-12-07T08:57+00:00"
-}
+"yfund": {
+"pf": 15.4328,
+"pe": 20.6712,
+"mc": 324503535616.0,
+"nm": 3.529,
+"gm": 20.048,
+"rg": -0.4,
+"beta": 0.557,
+"de": 70.426,
+"cur": "USD",
+"asOf": "2026-12-07"
+},
+"yrec": {
+"key": "buy",
+"mean": 1.5185,
+"n": 26
+},
+"at": "2026-12-07T09:32+00:00"
 },
 "ALV": {
 "tk": "ALV",
