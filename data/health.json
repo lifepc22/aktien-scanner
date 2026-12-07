@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-07T08:42+00:00",
- "ok": true,
- "bad": 0,
+ "checked": "2026-12-07T09:05+00:00",
+ "ok": false,
+ "bad": 1,
  "items": [
   {
    "area": "Kurse",
@@ -30,8 +30,8 @@
   {
    "area": "News",
    "status": "ok",
-   "text": "Aktualisiert vor 0.1 h",
-   "asOf": "2026-12-07T08:36:45+00:00"
+   "text": "Jede Aktie zuletzt vor höchstens 0.1 h abgerufen (Yahoo, Finnhub, Alpha Vantage)",
+   "asOf": "2026-12-07T08:57:50+00:00"
   },
   {
    "area": "Kursziele",
@@ -40,23 +40,61 @@
    "asOf": "2026-12-07"
   },
   {
+   "area": "Insider-Käufe/-Verkäufe",
+   "status": "ok",
+   "text": "56 von 56 Werten aktuell (Finnhub / SEC, nur US)",
+   "asOf": "2026-12-07"
+  },
+  {
+   "area": "Leerverkaufsquote",
+   "status": "ok",
+   "text": "55 von 60 Werten aktuell (Yahoo)",
+   "asOf": "2026-12-07"
+  },
+  {
+   "area": "Put/Call-Verhältnis",
+   "status": "ok",
+   "text": "55 von 56 Werten aktuell (Yahoo-Optionsdaten, nur US)",
+   "asOf": "2026-12-07"
+  },
+  {
+   "area": "Reddit-Stimmung",
+   "status": "ok",
+   "text": "Abgerufen vor 0.1 h, 616 Aktien erwähnt (ApeWisdom)",
+   "asOf": "2026-12-07T08:57+00:00"
+  },
+  {
+   "area": "Alpha Vantage",
+   "status": "warn",
+   "text": "Schlüssel aktiv, aber beide genutzten Abfragen sind nur im Bezahl-Zugang",
+   "asOf": null
+  },
+  {
    "area": "Analysten",
    "status": "ok",
    "text": "Empfehlungen für 64 US-Werte (Finnhub), übrige über Yahoo",
    "asOf": "2026-12-07"
   },
   {
+   "area": "Marktumfeld",
+   "status": "ok",
+   "text": "gemischt · 10 Indikatoren aktuell (Yahoo, FRED)",
+   "asOf": "2026-12-07T09:05+00:00"
+  },
+  {
    "area": "Ablauf: Eilmeldungen (alle 30 Min.)",
    "status": "ok",
-   "text": "Zuletzt vor 0.3 h",
-   "asOf": "2026-12-07T08:23:03Z"
+   "text": "Zuletzt vor 0.4 h",
+   "asOf": "2026-12-07T08:42:51Z"
   },
   {
    "area": "Ablauf: Kursdaten (werktags 23:40)",
    "status": "ok",
-   "text": "Zuletzt vor 9.6 h",
+   "text": "Zuletzt vor 10.0 h",
    "asOf": "2026-12-06T23:06:02Z"
   }
  ],
- "sent": {}
+ "sent": {
+  "Alpha Vantage": "2026-12-07"
+ }
 }
