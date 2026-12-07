@@ -69,6 +69,24 @@ jobs:
           MARKET_FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.test || '' }}
         run: python scripts/market.py
 
+      - name: Offizielle SEC-Quartalszahlen (8 Werte pro Lauf, je Aktie 1x täglich)
+        continue-on-error: true
+        env:
+          SEC_FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.test || '' }}
+        run: python scripts/sec.py
+
+      - name: Aktiengeschäfte von US-Abgeordneten (Repräsentantenhaus)
+        continue-on-error: true
+        env:
+          CONGRESS_FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.test || '' }}
+        run: |
+          pip install --quiet pypdf
+          python scripts/congress.py
+
+      - name: Gesamtscore aus allen Daten
+        continue-on-error: true
+        run: python scripts/score.py
+
       - name: Einschätzungstexte aus aktuellen Daten (Claude Haiku, nur bei Bedarf)
         continue-on-error: true
         env:
@@ -88,7 +106,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/health.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/score.json data/health.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
