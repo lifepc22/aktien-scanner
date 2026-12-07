@@ -42,6 +42,15 @@
   @keyframes pulse2{0%{box-shadow:0 0 0 0 rgba(52,199,89,.55)}70%{box-shadow:0 0 0 6px rgba(52,199,89,0)}100%{box-shadow:0 0 0 0 rgba(52,199,89,0)}}
   .mklive{font-size:10.5px;color:var(--mut);margin:0 0 12px 2px}
   .mklive.warn{color:var(--red);font-weight:600}
+  .mklivebtn{cursor:pointer} .mklivebtn:hover{background:var(--card2)}
+  .livebox{display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:12px}
+  .livebox.open{display:block}
+  .livebox input{width:min(320px,100%);padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card2);color:inherit;font:inherit;margin:6px 6px 6px 0}
+  .livebox button{padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card2);color:inherit;cursor:pointer;font:inherit}
+  .livebox a{color:var(--blu);text-decoration:underline}
+  .livets{font-size:10.5px;color:var(--mut);margin-top:3px}
+  @keyframes lflash{0%{background:rgba(52,199,89,.18)}100%{background:transparent}}
+  .srow.lflash{animation:lflash 1.2s ease-out}
 
   .stockhead{display:flex;justify-content:space-between;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin-bottom:12px;gap:10px}
   .sname{font-size:18px;font-weight:700}
@@ -290,9 +299,16 @@
     <div class="mk" id="mkBtc"><span class="m">Bitcoin<span class="livedot" title="Live-Kurs (CoinGecko/Coinbase/Binance)"></span></span><b><span class="mkv">63.079 $</span> <span class="mkc"></span></b></div>
     <div class="mk" id="mkEur"><span class="m">EUR/USD<span class="livedot" title="Live-Kurs (Frankfurter/EZB)"></span></span><b><span class="mkv">1,1568</span> <span class="mkc g">+0,3 %</span></b></div>
     <div id="mkIdx" style="display:contents"></div>
+    <div class="mk mklivebtn" id="mkLive" onclick="liveToggleBox()" title="Nahezu Live-Kurse für US-Aktien (Finnhub)"><span class="m">Aktien live<span class="livedot"></span></span><b id="mkLiveTxt">…</b></div>
     <div class="mkrefresh" id="mkRefresh" title="Live-Kurse jetzt neu abrufen">🔄</div>
   </div>
   <div class="mklive" id="mklive">Live-Kurse werden geladen…</div>
+  <div class="mklive" id="livenote"></div>
+  <div class="livebox" id="livebox">
+    <b>⚡ Nahezu Live-Kurse einrichten</b><br>
+    Die Kurse kommen direkt von Finnhub in deinen Browser. Dafür brauchst du einen eigenen kostenlosen Schlüssel: auf <a href="https://finnhub.io/register" target="_blank" rel="noopener">finnhub.io/register</a> anmelden und den „API Key“ vom Dashboard hier einfügen. Der Schlüssel wird nur in diesem Browser gespeichert und nirgends hochgeladen. Feld leeren und speichern schaltet Live wieder aus.<br>
+    <input id="liveKey" type="password" placeholder="Finnhub API Key" autocomplete="off"><button onclick="liveSaveKey()">Speichern</button>
+  </div>
   <div class="sigbar" id="sigbar"></div>
   <div class="minibar" id="minibar"></div>
 
@@ -2387,6 +2403,98 @@ document.getElementById('notefield')?.addEventListener('input',e=>{if(e.target.d
 // Init
 loadDailyData();
 fetchLiveMarket();
+</script>
+<script>
+// ===== Nahezu Live-Kurse (Finnhub) – Schlüssel bleibt nur im eigenen Browser (localStorage) =====
+const LIVE={key:localStorage.getItem('fhKey')||'',ws:null,syms:[],pc:{},last:{},dirty:new Set(),ticks:0,qi:0,timers:[],retry:0,on:false};
+function nyNow(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',weekday:'short',hour12:false}).formatToParts(new Date());const g=t=>(p.find(x=>x.type===t)||{}).value;return {date:`${g('year')}-${g('month')}-${g('day')}`,min:(+g('hour')%24)*60+(+g('minute')),wd:g('weekday')};}
+function usMarketState(){const n=nyNow();if(n.wd==='Sat'||n.wd==='Sun')return 'zu';if(n.min>=570&&n.min<960)return 'offen';if(n.min>=240&&n.min<570)return 'vor';if(n.min>=960&&n.min<1200)return 'nach';return 'zu';}
+function liveSymbols(){
+  const wl=(DATA.W&&DATA.W.tickers)||[];
+  const us=wl.filter(x=>STOCKS[x.tk]&&(!x.yahoo||!/\.|^\d/.test(x.yahoo))).map(x=>x.tk);
+  const cur=currentTk&&us.includes(currentTk)?[currentTk]:[];
+  return [...new Set([...cur,...us])];
+}
+function livePrevClose(tk){
+  if(LIVE.pc[tk])return LIVE.pc[tk];
+  const d=DATA.P&&DATA.P.stocks&&DATA.P.stocks[tk];if(!d||!(d.price>0))return null;
+  // prices.json enthält den letzten Tagesschluss. Ist der älter als heute (New York), ist er der Vortagesschluss.
+  return d.asOf&&d.asOf<nyNow().date?d.price:(d.chg!=null?d.price/(1+d.chg/100):null);
+}
+function liveSet(tk,price,pc){
+  const s=STOCKS[tk];if(!s||!(price>0))return;
+  if(pc>0)LIVE.pc[tk]=pc;
+  const ref=livePrevClose(tk);
+  s.price=price;if(ref)s.chg=Math.round((price/ref-1)*10000)/100;
+  s.live=Date.now();LIVE.last[tk]=Date.now();LIVE.dirty.add(tk);
+}
+function liveFlush(){
+  if(!LIVE.dirty.size)return;
+  LIVE.dirty.forEach(tk=>{
+    const s=STOCKS[tk];const row=document.querySelector(`#slist .srow[data-tk="${CSS.escape(tk)}"]`);
+    if(row){const l2=row.querySelector('.l2');if(l2&&l2.firstChild&&l2.firstChild.nodeType===3){
+      l2.firstChild.textContent=money(s.price,s.cur,s.price>=10000?0:2)+' · ';
+      const sp=l2.querySelector('span');if(sp){sp.className=s.chg>=0?'g':'r';sp.textContent=pctS(s.chg);}
+      row.classList.remove('lflash');void row.offsetWidth;row.classList.add('lflash');}}
+    if(tk===currentTk){const box=document.querySelector('#shead .sprice');
+      if(box){const p=box.querySelector('.p');if(p)p.textContent=money(s.price,s.cur,s.cur==='¥'?0:2);
+        const c=box.querySelector('.chg');if(c)c.outerHTML=chgHtml(s);
+        let t=box.querySelector('.livets');if(!t){t=document.createElement('div');t.className='livets';box.appendChild(t);}
+        t.innerHTML='<span class="livedot on"></span> live '+new Date(s.live).toLocaleTimeString('de-DE');}
+      if(typeof renderMinibar==='function')renderMinibar();}
+  });
+  LIVE.dirty.clear();liveStatus();
+}
+function liveStatus(msg){
+  const btn=document.getElementById('mkLiveTxt'),dot=document.querySelector('#mkLive .livedot'),note=document.getElementById('livenote');
+  if(!btn)return;
+  if(!LIVE.key){btn.textContent='aus · einrichten';dot.classList.remove('on');if(note)note.textContent='';return;}
+  const st=usMarketState();const stTxt={offen:'US-Börse offen',vor:'US-Vorbörse',nach:'US-Nachbörse',zu:'US-Börse geschlossen'}[st];
+  const n=Object.keys(LIVE.last).length;
+  const wsOk=LIVE.ws&&LIVE.ws.readyState===1;
+  btn.textContent=msg||(wsOk?`an · ${n}/${LIVE.syms.length} Werte`:n?`an · ${n} Werte (Abfrage)`:'verbinde…');
+  dot.classList.toggle('on',wsOk||n>0);
+  if(note)note.textContent=`⚡ Aktien live über Finnhub (${stTxt}${st==='zu'?', Kurse ändern sich erst wieder zur Handelszeit':''}). Live nur US-Werte; ${['ALV','RHM','HYNIX','EZJ'].filter(t=>STOCKS[t]).join(', ')||'Auslandswerte'} bleiben beim Tagesschluss. Signale und Score rechnen weiter mit den Tagesdaten.`;
+}
+function liveQuoteNext(){
+  // Ergänzend zum WebSocket: alle 3 s eine Abfrage für Werte ohne frischen Trade (max. 20/Min., Grenze kostenlos: 60/Min.)
+  if(!LIVE.key||document.hidden)return;
+  const maxAge=usMarketState()==='zu'?3600000:120000;
+  const cand=LIVE.syms.filter(tk=>!LIVE.last[tk]||Date.now()-LIVE.last[tk]>maxAge);
+  if(!cand.length)return;
+  const tk=cand[LIVE.qi++%cand.length];
+  fetch(`https://finnhub.io/api/v1/quote?symbol=${encodeURIComponent(tk)}&token=${encodeURIComponent(LIVE.key)}`)
+    .then(r=>{if(r.status===401||r.status===403){liveStatus('Schlüssel ungültig');LIVE.badKey=true;}return r.ok?r.json():null;})
+    .then(q=>{if(q&&q.c>0){liveSet(tk,q.c,q.pc);}}).catch(()=>{});
+}
+function liveConnect(){
+  if(!LIVE.key)return;
+  try{LIVE.ws&&LIVE.ws.close();}catch(e){}
+  const ws=new WebSocket('wss://ws.finnhub.io?token='+encodeURIComponent(LIVE.key));LIVE.ws=ws;
+  ws.onopen=()=>{LIVE.retry=0;LIVE.syms.slice(0,50).forEach(s=>ws.send(JSON.stringify({type:'subscribe',symbol:s})));liveStatus();};
+  ws.onmessage=e=>{try{const m=JSON.parse(e.data);if(m.type!=='trade'||!m.data)return;
+    const lastBy={};m.data.forEach(t=>{if(!lastBy[t.s]||t.t>=lastBy[t.s].t)lastBy[t.s]=t;});
+    Object.values(lastBy).forEach(t=>liveSet(t.s,t.p));}catch(err){}};
+  ws.onclose=()=>{liveStatus();if(!LIVE.key||LIVE.ws!==ws)return;
+    LIVE.retry++;setTimeout(()=>{if(LIVE.ws===ws)liveConnect();},Math.min(60000,3000*LIVE.retry));};
+}
+function liveStop(){LIVE.timers.forEach(clearInterval);LIVE.timers=[];const ws=LIVE.ws;LIVE.ws=null;try{ws&&ws.close();}catch(e){}LIVE.on=false;}
+function liveStart(){
+  liveStop();if(!LIVE.key||!DATA.P){liveStatus();return;}
+  LIVE.on=true;LIVE.badKey=false;LIVE.syms=liveSymbols();
+  liveConnect();
+  LIVE.timers.push(setInterval(liveFlush,1500),setInterval(liveQuoteNext,3000),setInterval(()=>liveStatus(),30000));
+  // Gewählte Aktie sofort einmal abfragen
+  LIVE.qi=0;liveQuoteNext();liveStatus();
+}
+function liveToggleBox(){const b=document.getElementById('livebox');if(!b)return;b.classList.toggle('open');
+  const i=document.getElementById('liveKey');if(i)i.value=LIVE.key;}
+function liveSaveKey(){const v=(document.getElementById('liveKey').value||'').trim();
+  LIVE.key=v;if(v)localStorage.setItem('fhKey',v);else localStorage.removeItem('fhKey');
+  document.getElementById('livebox').classList.remove('open');if(v)liveStart();else{liveStop();liveStatus();}}
+document.addEventListener('visibilitychange',()=>{if(!LIVE.key)return;
+  if(!document.hidden&&(!LIVE.ws||LIVE.ws.readyState>1))liveConnect();});
+(function waitData(n){if(DATA&&(DATA.P||DATA.err)){liveStatus();if(LIVE.key)liveStart();}else if(n<120)setTimeout(()=>waitData(n+1),500);})(0);
 </script>
 </body>
 </html>
