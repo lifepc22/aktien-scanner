@@ -52,7 +52,7 @@ jobs:
           if [ -n "$ANTHROPIC_API_KEY" ]; then pip install --quiet anthropic; fi
           python scripts/news.py
 
-      - name: News, Kursziele, Analysten und Kennzahlen (höchstens alle 2,5 Stunden)
+      - name: News, Kursziele, Insider, Leerverkäufe, Optionen, Reddit (rotierend, 14 Werte pro Lauf)
         continue-on-error: true
         env:
           FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
@@ -62,6 +62,12 @@ jobs:
         run: |
           pip install --quiet yfinance
           python scripts/details.py
+
+      - name: Marktumfeld-Ampel (VIX, Indizes, Zinsen, FRED-Konjunkturdaten)
+        continue-on-error: true
+        env:
+          MARKET_FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.test || '' }}
+        run: python scripts/market.py
 
       - name: Einschätzungstexte aus aktuellen Daten (Claude Haiku, nur bei Bedarf)
         continue-on-error: true
@@ -82,7 +88,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/health.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/health.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
