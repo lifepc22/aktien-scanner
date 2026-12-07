@@ -52,13 +52,22 @@ jobs:
           if [ -n "$ANTHROPIC_API_KEY" ]; then pip install --quiet anthropic; fi
           python scripts/news.py
 
-      - name: News und Analystendaten für die Detail-Tabs (höchstens alle 4 Stunden)
+      - name: News, Kursziele, Analysten und Kennzahlen (höchstens alle 2,5 Stunden)
         continue-on-error: true
         env:
           FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DETAILS_FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.test || '' }}
-        run: python scripts/details.py
+          ALPHAVANTAGE_KEY: ${{ secrets.ALPHAVANTAGE_KEY }}
+        run: |
+          pip install --quiet yfinance
+          python scripts/details.py
+
+      - name: Einschätzungstexte aus aktuellen Daten (Claude Haiku, nur bei Bedarf)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/analysis.py
 
       - name: Gesundheitscheck (sind alle Daten aktuell?)
         continue-on-error: true
@@ -73,7 +82,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/alert_state.json data/news_state.json data/details.json data/health.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/health.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
