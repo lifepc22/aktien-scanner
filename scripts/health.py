@@ -178,9 +178,10 @@ def main():
             R.get("asOf"))
         av = X.get("av") or {}
         if av.get("key"):
-            prem = av.get("prem") or []
+            prem = av.get("premium") or []
             if "NEWS_SENTIMENT" in prem and "OVERVIEW" in prem:
-                add("Alpha Vantage", "warn", "Schlüssel aktiv, aber beide genutzten Abfragen sind nur im Bezahl-Zugang")
+                add("Alpha Vantage", "ok", "Schlüssel aktiv, aber Kursziele und Nachrichten-Stimmung sind dort nur im Bezahl-Zugang – "
+                    "kein Problem, Yahoo und Finnhub decken alles ab", av.get("last"))
             else:
                 add("Alpha Vantage", "ok", f"{av.get('used', 0)} von 22 Abrufen heute"
                     + (f" · nur Bezahl-Zugang: {', '.join(prem)}" if prem else "")

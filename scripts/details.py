@@ -180,12 +180,16 @@ def av_call(fn, av, key, **params):
     d = get_json("https://www.alphavantage.co/query?" + urllib.parse.urlencode({"function": fn, "apikey": key, **params}), tries=1)
     msg = d.get("Note") or d.get("Information") or d.get("Error Message")
     if msg and len(d) <= 2:
-        if "premium" in msg.lower():
-            av.setdefault("prem", [])
-            if fn not in av["prem"]:
-                av["prem"].append(fn)
+        low = msg.lower()
+        if "rate limit" in low or "requests per day" in low or "call frequency" in low:
+            av["used"] = AV_PER_DAY
+            av["msg"] = "Tageslimit erreicht"
+        elif "premium endpoint" in low:
+            av.setdefault("premium", [])
+            if fn not in av["premium"]:
+                av["premium"].append(fn)
             av["msg"] = f"{fn}: nur mit Bezahl-Zugang"
-        elif "limit" in msg.lower() or "requests per day" in msg.lower():
+        elif "limit" in low:
             av["used"] = AV_PER_DAY
             av["msg"] = "Tageslimit erreicht"
         else:
@@ -406,7 +410,7 @@ def main():
     # --- Alpha Vantage: höchstens 1 Abfrage pro Lauf (Test: 3), über den Tag verteilt ---
     av = old.get("av") or {}
     if av.get("date") != today:
-        av = {"date": today, "used": 0, "prem": av.get("prem", []), "ok": av.get("ok", [])}
+        av = {"date": today, "used": 0, "ok": av.get("ok", [])}   # Premium-Sperren täglich neu prüfen
     av_key = os.environ.get("ALPHAVANTAGE_KEY", "").strip()
     av["key"] = bool(av_key)
     calls = 3 if force else 1
@@ -415,7 +419,7 @@ def main():
         miss = [(tk, item, rec) for tk, item, rec in need_av
                 if (rec.get("tgt") or {}).get("asOf") != today and not item.get("yahoo")]
         try:
-            if miss and "OVERVIEW" not in av.get("prem", []):
+            if miss and "OVERVIEW" not in av.get("premium", []):
                 tk, item, rec = miss[0]
                 ov = av_call("OVERVIEW", av, av_key, symbol=item.get("finnhub", tk))
                 v = float((ov or {}).get("AnalystTargetPrice") or 0)
@@ -425,7 +429,7 @@ def main():
                 elif ov is not None:
                     rec.setdefault("tgt", None)
                     need_av = [z for z in need_av if z[0] != tk]
-            elif "NEWS_SENTIMENT" not in av.get("prem", []):
+            elif "NEWS_SENTIMENT" not in av.get("premium", []):
                 us_tk = [it for it in wl if not it.get("yahoo") and it["tk"] in stocks]
                 it = min(us_tk, key=lambda it: (stocks[it["tk"]].get("avs") or {}).get("at") or "")
                 tk, sym = it["tk"], it.get("finnhub", it["tk"])
