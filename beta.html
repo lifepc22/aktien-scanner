@@ -2485,7 +2485,7 @@ function quoteApply(tk){
   let p=d.price,chg=d.chg,src='Tagesschluss '+isoDE(d.asOf);
   if(st==='offen'&&lp&&now-lp.t<15*60000){
     p=lp.p;const ref=livePrevClose(tk);chg=ref?(p/ref-1)*100:chg;src='live Nasdaq/NYSE '+hhmm(lp.t);
-  }else if(st!=='offen'&&CURMODE==='EUR'&&q&&window.DEQ_FX&&now-qT<4*3600000&&q.p>0){
+  }else if(st!=='offen'&&CURMODE==='EUR'&&q&&window.DEQ_FX&&now-qT<16*3600000&&q.p>0&&!(ux&&ux.s!=='reg'&&uT>qT+30*60000)){
     p=q.p*window.DEQ_FX;chg=q.pc?(q.p/q.pc-1)*100:chg;src=`${q.ex} ${hhmm(qT)} (Euro-Börsenkurs)`;
   }else if(st!=='offen'&&ux&&ux.s!=='reg'&&now-uT<6*3600000&&ux.p>0&&usClose){
     p=ux.p;chg=(p/usClose-1)*100;src=(ux.s==='pre'?'vorbörslich ':'nachbörslich ')+hhmm(uT)+' (ggü. US-Schluss)';
