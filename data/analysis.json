@@ -175,29 +175,29 @@
   "risiken": "Die Aktie hat ein hohes Beta von 1,69 und reagiert damit stark auf Marktbewegungen. Die Schlagzeilen zu Taiwan-Risiken und einer schwächeren Branche bei Lam Research betonen die Abhängigkeit von der Chipnachfrage."
  },
  "AMD": {
-  "asOf": "2026-12-07T08:21+00:00",
-  "basis": "2026-12-04",
-  "bilanz": "Niedrige Verschuldung, solide Liquidität, gute Margen",
+  "asOf": "2026-12-08T16:05+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "Netto-Cash, solide Liquidität",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatz im Quartal um 44,7 % gestiegen",
+    "text": "Umsatz im Quartal +44,7 % zum Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "Kurs 8 % unter SMA 50",
-    "typ": "bad"
+    "text": "KGV ttm 92, ambitioniert bewertet",
+    "typ": "warn"
    },
    {
-    "text": "KGV 97, hohe Bewertung",
-    "typ": "warn"
+    "text": "Kurs unter SMA 50 und 200",
+    "typ": "bad"
    }
   ],
-  "fazit": "AMD notiert mit 451,14 USD rund 30 Prozent unter dem 52-Wochen-Hoch und liegt nach einem Tagesverlust von 8 Prozent deutlich unter der 50-Tage-Linie, das Signal lautet daher Verkauf bzw. Stop prüfen. Die Bewertung gilt als ambitioniert, mit einem KGV von 97 auf Basis der letzten zwölf Monate und einem PEG von 2,0. Die Analysten sind überwiegend positiv, das Kursziel von im Schnitt 646,82 USD liegt rund 43 Prozent über dem Kurs. Das wichtigste Thema sind Vergleiche mit Nvidia im KI-Chip-Geschäft und die Warnung vor Huawei als Wettbewerber.",
-  "lvl": "danger",
+  "fazit": "AMD notiert bei 417,68 USD und damit 35,7 % unter dem 52-Wochen-Hoch; der Kurs liegt unter SMA 50 und 200, der Trend gilt als angeschlagen. Die Bewertung ist mit einem KGV von 92 (erwartet 23,9) und PEG 2,0 ambitioniert. Analysten sehen im Schnitt 646,82 USD Kursziel, rund 55 % über dem Kurs, bei 49 Analysten mit überwiegend Kauf-Empfehlungen. Aktuelles Thema sind Robotik-Deals wie Robotec.ai und Cathie Woods Zukäufe.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Aktie ist stark schwankungsanfällig mit einem Beta von 2,61 und liegt im Trend unter der 50-Tage-Linie. Die hohe Bewertung macht die Aktie anfällig, falls Wachstumserwartungen enttäuscht werden."
+  "risiken": "Der Kurs ist stark schwankungsanfällig (Beta 2,61) und das Gesamtumfeld ist gemischt, der Nasdaq 100 liegt 6,1 % unter seiner 200-Tage-Linie. Zudem sind 71 Insider-Verkäufe über 111,8 Mio. USD in den letzten 90 Tagen gemeldet."
  },
  "AMZN": {
   "asOf": "2026-12-08T07:35+00:00",
@@ -625,29 +625,29 @@
   "risiken": "Die Nettomarge ist mit 0.19 % minimal, die Schulden/Eigenkapital-Quote liegt bei 0.72 und das Beta bei 1.53 zeigt überdurchschnittliche Kursschwankungen. Die Meldung zum Marktaustritt ist ein konkretes Unternehmensrisiko."
  },
  "FROG": {
-  "asOf": "2026-12-08T07:35+00:00",
-  "basis": "2026-12-07",
-  "bilanz": "Netto-Cash, Verluste, hohe Marge",
+  "asOf": "2026-12-08T16:05+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "Netto-Cash, starke Marge",
   "bilanzKlasse": "g",
   "chips": [
-   {
-    "text": "Umsatzwachstum 30,9 % zum Vorjahr",
-    "typ": "ok"
-   },
    {
     "text": "Free-Cashflow-Marge 32,3 %, Netto-Cash 0,9 Mrd. USD",
     "typ": "ok"
    },
    {
-    "text": "Kurs-Umsatz-Verhältnis 21,8 sehr hoch",
+    "text": "Kurs-Umsatz-Verhältnis 21,8, sehr hoch",
+    "typ": "warn"
+   },
+   {
+    "text": "Insider verkauften 50,47 Mio. USD in 90 Tagen",
     "typ": "bad"
    }
   ],
-  "fazit": "JFrog notiert bei 111,31 USD, rund 7 % unter dem 52-Wochen-Hoch, der Aufwärtstrend gilt laut Scanner als intakt, ohne akute Kaufsignale. Die Bewertung ist mit einem Kurs-Umsatz-Verhältnis von 21,8 als teuer eingestuft, auch wenn die letzten vier Quartale die Erwartungen übertroffen haben. Analysten sehen im Schnitt ein Kursziel von 118,45 USD, rund 6 % über dem Kurs, bei 28 Analysten-Empfehlungen überwiegend auf Kauf. Das wichtigste Thema ist die KeyBanc-Bestätigung mit Kursziel 130 USD, während Insider in 90 Tagen 50,5 Mio. USD verkauft haben.",
-  "lvl": "hold",
+  "fazit": "JFrog steht mit 117,30 USD nahe am 52-Wochen-Hoch (-2,3 %) in einem Aufwärtstrend, das Signal lautet Einstieg prüfen, zugleich aber hohe Bewertung mit größerem Rückschlagrisiko. Das Kurs-Umsatz-Verhältnis von 21,8 ist sehr hoch. Analysten sehen mit einem Ø-Kursziel von 118,45 USD kaum Potenzial, bei 28 Empfehlungen überwiegen Kauf-Einstufungen deutlich. Das wichtigste Thema ist die Anhebung des Kursziels durch KeyBanc auf 130 Dollar nach starkem Quartal mit Gewinn je Aktie 35 % über Erwartung.",
+  "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist sehr hoch, und das Put/Call-Verhältnis von 1,79 zeigt vorsichtige Optionsmarktpositionierung. Der Nettogewinn bleibt negativ bei einer Nettomarge von -3,28 %."
+  "risiken": "Die Bewertung ist sehr hoch, der Put/Call-Verhältnis von 1,79 zeigt vorsichtige Optionspositionierung. Insider haben in den letzten 90 Tagen für 50,47 Mio. verkauft, ohne Käufe."
  },
  "FTNT": {
   "asOf": "2026-12-08T07:35+00:00",
@@ -1150,13 +1150,13 @@
   "risiken": "Verzögerungen beim Kapazitätsausbau und ein hoher Finanzierungsbedarf für 45 Milliarden Dollar. Zudem bestehen Verschuldung mit Schulden/Eigenkapital 1,15 und eine hohe Schwankungsneigung mit Beta 1,38."
  },
  "NET": {
-  "asOf": "2026-12-08T07:35+00:00",
-  "basis": "2026-12-07",
-  "bilanz": "Netto-Cash, Free-Cashflow-positiv, aber Verluste",
+  "asOf": "2026-12-08T16:05+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "Netto-Cash, starkes Umsatzwachstum",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Umsatz im Quartal um 39 % gewachsen",
+    "text": "Umsatz im Quartal plus 39 Prozent",
     "typ": "ok"
    },
    {
@@ -1164,15 +1164,15 @@
     "typ": "warn"
    },
    {
-    "text": "Put/Call-Verhältnis 2,03, bärisch",
+    "text": "Put/Call-Verhältnis 2,23, bärisch",
     "typ": "bad"
    }
   ],
-  "fazit": "Cloudflare notiert bei 362,30 USD, 5,7 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist intakt und die Scanner-Einordnung lautet Keine Aktion. Bewertet ist die Aktie als teuer mit einem Kurs-Umsatz-Verhältnis von 47,3, während die letzten Quartalszahlen über den Erwartungen lagen. Das Analystenkursziel von 346,36 USD liegt 4,4 % unter dem Kurs. Aktuelles Hauptthema sind Sorgen um IT-Budgets und teure Cybersecurity-Werte nach den Verlusten am 7. Dezember.",
-  "lvl": "hold",
+  "fazit": "Cloudflare notiert mit 377,66 USD nahe dem 52-Wochen-Hoch im Aufwärtstrend, der RSI liegt bei 64,6 und das Handelsvolumen ist gering. Die Aktie ist sehr hoch bewertet mit einem Kurs-Umsatz-Verhältnis von 47,3. Die Analysten sehen im Schnitt ein Kursziel von 346,36 USD, also 8,3 % unter dem Kurs. Aktuelles Thema sind die Kooperation mit Nebius bei KI-Bereitstellung und die Anhebung des Mizuho-Kursziels auf 415 USD.",
+  "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist mit einem Kurs-Umsatz-Verhältnis von 47,3 sehr hoch, und die Verschuldung zum Eigenkapital liegt bei 3,03. Zudem belasten Budgetfragen im Cybersecurity-Sektor und ein hohes Put/Call-Verhältnis von 2,03."
+  "risiken": "Die Bewertung ist sehr hoch, die Nettomarge ist negativ und die Verschuldung im Verhältnis zum Eigenkapital ist mit 3,03 hoch. Die Schwäche im Cybersicherheitssektor und ein Put/Call-Verhältnis von 2,23 deuten auf vorsichtige Anleger hin."
  },
  "NFLX": {
   "asOf": "2026-12-07T08:21+00:00",
@@ -1248,6 +1248,31 @@
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
   "risiken": "Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 2,01 hoch, und die Abhängigkeit von OpenAI sorgt für Unsicherheit. Die Aktie schwankt stark mit einem Beta von 1,88."
+ },
+ "ORLY": {
+  "asOf": "2026-12-08T16:05+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "hohe Verschuldung, solide Margen",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Golden Cross und Rücksetzer an SMA 50",
+    "typ": "ok"
+   },
+   {
+    "text": "Bewertung ambitioniert, PEG 2,7",
+    "typ": "warn"
+   },
+   {
+    "text": "Insider verkauften für 21,15 Mio. USD",
+    "typ": "bad"
+   }
+  ],
+  "fazit": "ORLY notiert bei 91,27 USD, etwa 10 % unter dem 52-Wochen-Hoch, und zeigt ein Golden-Cross-Signal mit Rücksetzer an der SMA 50 im Aufwärtstrend. Die Bewertung gilt als ambitioniert (KGV ttm 27,0, PEG 2,7). Die Analysten sehen im Durchschnitt ein Kursziel von 106,41 USD, also gut 16 % Potenzial, bei 30 Kaufempfehlungen gegenüber 7 Halteempfehlungen. Im Zentrum der Nachrichten stehen die starken Umsätze bei Profi-Werkstätten und die Quartalszahlen, die knapp über den Erwartungen lagen.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": "2026-09-30",
+  "risiken": "Die Bewertung ist hoch, und das Wachstum ist bereits eingepreist. Insider haben in den letzten 90 Tagen 21,15 Mio. USD verkauft, ohne Käufe gegenüberzustellen. Die Nettomarge liegt bei 14,3 %, die Verschuldung bei 17,55 Schulden/Eigenkapital, und das Put/Call-Verhältnis von 6,77 deutet auf vorsichtige Anleger hin."
  },
  "PANW": {
   "asOf": "2026-12-08T07:35+00:00",
@@ -1425,54 +1450,54 @@
   "risiken": "Die Neutron-Verzögerung belastet die Erwartungen an das Wachstum. Das letzte Quartal verfehlte die Gewinnerwartung um 12 %, zudem ist die Nettomarge mit -25,7 % deutlich negativ."
  },
  "ROP": {
-  "asOf": "2026-12-07T08:42+00:00",
-  "basis": "2026-12-04",
+  "asOf": "2026-12-08T16:05+00:00",
+  "basis": "2026-12-08",
   "bilanz": "Solide Marge, moderate Verschuldung",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Nettomarge von 30,7 %",
+    "text": "Letzte Zahlen über Erwartung, 4 von 4 Quartalen",
     "typ": "ok"
    },
    {
-    "text": "Kurs über Analysten-Kursziel",
+    "text": "Kurs über Analysten-Kursziel (Ø 469 USD)",
     "typ": "warn"
    },
    {
-    "text": "Handelsvolumen unter dem Schnitt",
+    "text": "Insider verkauften 34,19 Mio. USD, keine Käufe",
     "typ": "warn"
    }
   ],
-  "fazit": "Roper Technologies notiert am 52-Wochen-Hoch und hat laut Trend-Signal einen Ausbruch mit Kurs über SMA 50 und SMA 200 geschafft. Das KGV liegt bei 19,5 (ttm) bzw. 20,0 (erwartet). Das Analysten-Kursziel von im Schnitt 469 USD liegt rund 4,7 % unter dem aktuellen Kurs, die Empfehlungen sind überwiegend auf halten bis kaufen verteilt. Aktuelles Thema in den Schlagzeilen ist die Frage, ob die Aktie nach einem Kursanstieg von 12 % noch fair bewertet ist.",
+  "fazit": "Roper Technologies notiert mit 496,48 USD auf einem neuen 52-Wochen-Hoch, der Kurs liegt über SMA 50 und SMA 200, das Handelsvolumen ist aktuell gering. Die Bewertung wird als fair eingestuft (KGV 18,7, PEG 0,26), das letzte Quartal wurde leicht übertroffen. Das Analysten-Kursziel von 469 USD liegt rund 5,5 % unter dem Kurs, die Empfehlungen sind überwiegend Halten. Aktuelles Thema in den Schlagzeilen sind Einordnungen zur Bewertung nach dem jüngsten Kursanstieg.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
-  "period": null,
-  "risiken": "Der Kurs liegt über dem Analysten-Durchschnitt, und die Umsatzentwicklung im Quartal fällt mit 7,6 % moderat aus. Zudem ist das Handelsvolumen mit 0,66-fachem des 50-Tage-Schnitts aktuell niedrig."
+  "period": "2026-09-30",
+  "risiken": "Der Kurs liegt über dem durchschnittlichen Analysten-Kursziel, und Insider haben in den letzten 90 Tagen Aktien im Wert von rund 34 Mio. USD verkauft. Das Marktumfeld ist gemischt, der VIX liegt bei 23,2."
  },
  "S": {
-  "asOf": "2026-12-08T07:35+00:00",
-  "basis": "2026-12-07",
-  "bilanz": "Netto-Cash, aber Verluste",
+  "asOf": "2026-12-08T16:05+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "Netto-Cash 1,6 Mrd. USD, Verluste",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Umsatzwachstum etwa 21 % im Quartal",
-    "typ": "ok"
-   },
-   {
-    "text": "RSI 76,5, kurzfristig überhitzt",
+    "text": "RSI 79, stark überkauft",
     "typ": "warn"
    },
    {
-    "text": "Nettomarge -27,77 %, weiter Verluste",
+    "text": "Umsatz im Quartal plus 21,5 %",
+    "typ": "ok"
+   },
+   {
+    "text": "Nettomarge minus 27,8 %",
     "typ": "bad"
    }
   ],
-  "fazit": "SentinelOne steht bei einem neuen 52-Wochen-Hoch von 32,22 USD, der Trend ist aufwärts und das Handelsvolumen liegt deutlich über dem Schnitt. Eine klare Bewertungseinstufung fehlt, da das KGV wegen Verlusten nicht aussagekräftig ist; das Kurs-Umsatz-Verhältnis liegt bei 9,7. Analysten sehen das Kursziel im Schnitt bei 32,2 USD, also etwa auf aktuellem Kursniveau. Das wichtigste Thema ist die Zahlenvorlage: Der Gewinn je Aktie lag 16,9 % über den Erwartungen.",
-  "lvl": "buy",
+  "fazit": "SentinelOne steht am 52-Wochen-Hoch bei 33,49 USD mit Trend-Signal Warnung, der RSI liegt bei 79 und gilt als stark überkauft. Die Bewertung ist nicht klar einzustufen, da das Unternehmen Verluste schreibt und das KGV nicht aussagekräftig ist; das Kurs-Umsatz-Verhältnis liegt bei 9,7. Das Analystenkursziel von 32,2 USD liegt 3,9 % unter dem Kurs, die Empfehlungen sind gemischt. Das wichtigste Thema sind die Partnerschaften mit Ingram Micro und AWS-Produkte für KI-Sicherheit, nach einem Quartal über den Erwartungen.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Nettomarge liegt bei -27,77 %, und die Verschuldung im Verhältnis zum Eigenkapital ist mit 1,19 erhöht. Zudem ist der RSI mit 76,5 hoch, was auf einen überhitzten kurzfristigen Kursanstieg hindeutet."
+  "risiken": "Die Nettomarge liegt bei minus 27,8 %, und die Verschuldung im Verhältnis zum Eigenkapital ist mit 1,19 erhöht. Zudem ist die Leerverkaufsquote mit 8,5 % des Streubesitzes spürbar, und die Insider haben in den letzten 90 Tagen Aktien im Wert von rund 20,6 Mio. USD verkauft."
  },
  "SATS": {
   "asOf": "2026-12-07T08:32+00:00",
@@ -1600,29 +1625,29 @@
   "risiken": "Der Trend ist klar negativ, der Kurs liegt rund 70 % unter dem Hoch. Mit einem Beta von 2,09 reagiert die Aktie deutlich stärker als der Markt auf Schwankungen."
  },
  "TSLA": {
-  "asOf": "2026-12-08T07:35+00:00",
-  "basis": "2026-12-07",
+  "asOf": "2026-12-08T16:05+00:00",
+  "basis": "2026-12-08",
   "bilanz": "Netto-Cash, solide Liquidität",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Kurs unter 200-Tage-Linie, Trend gebrochen",
+    "text": "KGV 504 bei fallendem Gewinn",
     "typ": "bad"
    },
    {
-    "text": "Gewinn je Aktie im Quartal -42,9 %",
-    "typ": "bad"
+    "text": "Kurs unter SMA 50 und 200",
+    "typ": "warn"
    },
    {
-    "text": "36,2 Mrd. USD Netto-Cash",
+    "text": "Netto-Cash von 36,2 Mrd. USD",
     "typ": "ok"
    }
   ],
-  "fazit": "Tesla steht mit 368,12 USD klar im Abwärtstrend: Der Schluss liegt unter der 200-Tage-Linie, der Kurs ist 24,9 % vom 52-Wochen-Hoch entfernt, und das Volumen bei dem Tagesminus von 10,4 % war doppelt so hoch wie üblich. Bewertet ist die Aktie als teuer, das KGV liegt bei 504 bei schrumpfendem Gewinn. Analysten sehen im Schnitt ein Kursziel von 420,51 USD, also 14,2 % über dem Kurs, bei gemischten Empfehlungen. Das wichtigste Thema sind Berichte über eine gescheiterte Fusion mit SpaceX.",
-  "lvl": "danger",
+  "fazit": "Tesla notiert bei 360,27 USD und damit unter SMA 50 und 200, der Trend gilt als angeschlagen, der RSI liegt bei 41. Die Bewertung ist mit einem KGV von 504 bei schrumpfendem Gewinn klar teuer. Analysten sehen im Schnitt 16,7 % Kurspotenzial bei einem Kursziel von 420,51 USD, ihre Empfehlungen sind aber gemischt. Das wichtigste Thema sind die Berichte über den geplatzten SpaceX-Deal und die Spekulation über eine mögliche Fusion.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie ist im Quartal um 42,9 % gesunken, und der Umsatz stagniert mit -0,2 %. Zudem stieg die Aktienanzahl um 18,85 % zum Vorjahr, und die Marktlage ist mit VIX 23,3 und steigenden Zinsen angespannt."
+  "risiken": "Der Umsatz stagniert, der Gewinn je Aktie ist im Quartalsvergleich um 42,9 % gefallen, und die Aktienanzahl ist um 18,85 % gestiegen. Der Kurs liegt 26,5 % unter dem 52-Wochen-Hoch."
  },
  "TSM": {
   "asOf": "2026-12-07T08:21+00:00",
@@ -1675,29 +1700,29 @@
   "risiken": "Der Umsatz im letzten Quartal liegt leicht unter dem Vorjahr, der Gewinn je Aktie ist um 65 % gefallen. Die Analystenmehrheit empfiehlt Halten oder Verkaufen."
  },
  "ULTA": {
-  "asOf": "2026-12-08T07:35+00:00",
-  "basis": "2026-12-07",
-  "bilanz": "Solide, profitabel, moderat verschuldet",
+  "asOf": "2026-12-08T16:05+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "Netto-Cash, solide Marge",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Free-Cashflow-Marge 9,6 %, Netto-Cash 1,2 Mrd. USD",
+    "text": "Letztes Quartal über Gewinnerwartung",
     "typ": "ok"
    },
    {
-    "text": "Aktienanzahl 5,36 % zum Vorjahr gesunken",
+    "text": "Aktienanzahl um 5,36 % gesunken",
     "typ": "ok"
    },
    {
-    "text": "Umsatzwachstum zuletzt leicht abgeschwächt auf 7,8 %",
+    "text": "Put/Call-Verhältnis über 1, vorsichtig",
     "typ": "warn"
    }
   ],
-  "fazit": "Ulta Beauty steht mit 654,76 USD rund 7,4 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist intakt (RSI 55,4) und das Signal lautet keine Aktion. Mit KGV 23,5 und PEG 1,9 wird die Aktie als fair bewertet eingestuft, die letzten Zahlen lagen leicht über den Erwartungen. Analysten sehen ein Kursziel von im Schnitt 696,2 USD, rund 6,3 % über dem Kurs, bei überwiegend positiven Empfehlungen. Das wichtigste Thema aus den News sind der NFL-Deal und die angehobene Prognose für 2026.",
-  "lvl": "hold",
+  "fazit": "Ulta Beauty notiert bei 672,06 USD, rund 4,9 % unter dem 52-Wochen-Hoch, im Aufwärtstrend mit RSI 60. Die Bewertung gilt als fair (KGV 23, PEG 1,9), die letzten Zahlen lagen leicht über den Erwartungen. Analysten sind überwiegend positiv, das Durchschnittskursziel von 696 USD liegt 3,6 % über dem Kurs. Wichtigstes Thema sind die Hochstufung durch William Blair und die abgeschlossene Partnerschaft nach der Trennung von Target.",
+  "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Der Gesamtmarkt ist gemischt, der VIX liegt bei 23,3 und der Nasdaq 100 liegt 6,1 % unter seiner 200-Tage-Linie. Zudem stiegen die 10-Jahres-Zinsen auf 5,00 %, was bewertungsseitig belasten kann."
+  "risiken": "Die Leerverkaufsquote von 4,7 % und ein Put/Call-Verhältnis von 1,18 zeigen eine vorsichtige Haltung am Markt. Das schwache Marktumfeld mit hohen US-Zinsen belastet zusätzlich."
  },
  "UNH": {
   "asOf": "2026-12-07T08:21+00:00",
