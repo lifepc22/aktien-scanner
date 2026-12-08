@@ -463,10 +463,11 @@ def main():
                 earnings[sym] = d
     print(f"Finnhub: {'Key gesetzt' if key else 'kein Key'}, {len(earnings)} Earnings-Termine in 100 Tagen")
 
-    old_stocks = {}
+    old_stocks, old_spx = {}, None
     try:
         with open(os.path.join(DATA, "prices.json"), encoding="utf-8") as f:
-            old_stocks = json.load(f).get("stocks", {})
+            old_all = json.load(f)
+        old_stocks, old_spx = old_all.get("stocks", {}), old_all.get("spxRs")
     except Exception:  # noqa: BLE001
         pass
 
@@ -487,6 +488,8 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"  ✗ Markt {label}: {e}")
 
+    if spx_rs is None:
+        spx_rs = old_spx                    # S&P 500 nicht geladen: letzten Vergleichswert nehmen
     prices, signals, failed, actions = {}, [], [], []
     for item in wl:
         tk, ysym = item["tk"], item.get("yahoo", item["tk"])
@@ -495,6 +498,8 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"  ✗ {tk} ({ysym}): {e}")
             failed.append(tk)
+            if old_stocks.get(tk):          # letzten Stand behalten statt die Aktie von der Seite zu nehmen
+                prices[tk] = old_stocks[tk]
             continue
         try:
             write_chart(tk, ysym, vrows, meta.get("currency"))
@@ -592,7 +597,7 @@ def main():
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     os.makedirs(DATA, exist_ok=True)
     with open(os.path.join(DATA, "prices.json"), "w", encoding="utf-8") as f:
-        json.dump({"updated": now, "source": "Yahoo Finance", "market": market, "stocks": prices}, f, ensure_ascii=False, indent=1)
+        json.dump({"updated": now, "source": "Yahoo Finance", "market": market, "spxRs": spx_rs, "stocks": prices}, f, ensure_ascii=False, indent=1)
     with open(os.path.join(DATA, "signals.json"), "w", encoding="utf-8") as f:
         order = {k: i for i, k in enumerate(LEVELS)}
         actions.sort(key=lambda a: order[a["lvl"]])
@@ -602,7 +607,7 @@ def main():
 
     print(f"\nFertig: {len(prices)} Kurse von Yahoo, {len(failed)} Fehler {failed or ''}, {len(signals)} Signale, "
           + ", ".join(f"{sum(a['lvl'] == k for a in actions)} {k}" for k in LEVELS[:-1]))
-    if wl and not prices:
+    if wl and len(failed) >= len(wl):
         sys.exit("Keine Kurse geladen – Abbruch.")
 
 
