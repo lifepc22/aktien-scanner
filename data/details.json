@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T10:33:35+00:00",
+"updated": "2026-12-08T11:03:19+00:00",
 "av": {
 "date": "2026-12-08",
 "used": 2,
@@ -247,20 +247,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"AKAM",
-"ALAB",
-"AMZN",
-"BE",
-"DELL",
-"DOCN",
-"GLXY",
-"IBM",
-"IONQ",
-"MRVL",
-"RKLB",
-"SNOW",
-"STRL"
+"AMAT",
+"APLD",
+"BABA",
+"CLSK",
+"CORZ",
+"CRWV",
+"HIVE",
+"HYNIX",
+"MARA",
+"MU",
+"NVDA",
+"RIOT",
+"SATS",
+"ULTA"
 ],
 "stocks": {
 "MU": {
@@ -275,6 +275,26 @@
 },
 "tk": "MU",
 "news": [
+{
+"id": "be22bc5a-0a05-35a6-b722-fa16fdc7445b",
+"t": "Micron Should Buy Back Entire Company, Investor Says — Traders Eye Fresh Repurchase With Chips Act Restrictions Expiring",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/micron-buy-back-entire-company-091849451.html",
+"ts": 1796721529,
+"de": "Investor: Micron sollte das gesamte Unternehmen zurückkaufen, Chips-Act-Beschränkungen laufen aus.",
+"s": "p",
+"r": 3
+},
+{
+"id": "6f54c832-5c2b-3de7-89bf-5e2157abaa08",
+"t": "Micron Stock Is on Track to More Than Double for a 2nd Straight Year. History Says What Happened the Only Other Time.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-track-more-double-090101688.html",
+"ts": 1796720461,
+"de": "Micron-Aktie ist auf Kurs, im zweiten Jahr in Folge mehr als zu verdoppeln.",
+"s": "p",
+"r": 2
+},
 {
 "id": "225df4dc-f4b0-3113-b0d0-34858a0ddc2f",
 "t": "Is Sandisk Stock a Buy After Its Dec. 7 Plunge?",
@@ -354,29 +374,9 @@
 "de": "Micron steigt 2026 um 138 %, liegt aber 46 % unter seinem Juni-Hoch: Gewinne mitnehmen oder nachkaufen?",
 "s": "o",
 "r": 2
-},
-{
-"id": "6ac3eae5-180e-345f-b0c5-e4d0a8293c2d",
-"t": "Bernstein Says Micron’s DRAM Is Trending Less Favorably. Lam Research Got 16% of Its Fiscal 2026 Revenue From Micron",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-says-micron-dram-trending-233813117.html",
-"ts": 1796686693,
-"de": "Bernstein sagt, Micron-DRAM entwickle sich weniger günstig; Lam Research erzielte 16 % seines Umsatzes im Geschäftsjahr 2026 mit Micron",
-"s": "n",
-"r": 4
-},
-{
-"id": "e6f7677f-c8ba-3c92-ae9c-28c0a556a1df",
-"t": "Is Bernstein Wrong to Give Up on Micron? Wall Street Still Sees $1,500",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-wrong-micron-wall-street-225431391.html",
-"ts": 1796684071,
-"de": "Liegt Bernstein falsch mit seiner Abkehr von Micron? Wall Street sieht weiterhin 1.500 $ Kursziel",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-08T09:03+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -492,7 +492,7 @@
 "mean": 1.3674,
 "n": 45
 },
-"at": "2026-12-08T09:03+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "NVDA": {
 "rd": {
@@ -506,6 +506,86 @@
 },
 "tk": "NVDA",
 "news": [
+{
+"id": "6a91ed5b-11a7-3920-8369-cba3e5139a0a",
+"t": "Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips",
+"src": "Bloomberg",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-blocked-super-micro-deals-232335426.html",
+"ts": 1796725657,
+"de": "Nvidia blockierte einige Super-Micro-Geschäfte wegen Bedenken über geschmuggelte Chips.",
+"s": "n",
+"r": 4
+},
+{
+"id": "cbc38509-338f-31bb-b9f3-a8e07690a0cf",
+"t": "Nvidia Investor Accuses Board of Breaching Duties in Reinstating CEO Jensen Huang",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-investor-accuses-board-breaching-102710199.html",
+"ts": 1796725630,
+"de": "Nvidia-Investor wirft dem Verwaltungsrat Pflichtverletzung bei der Wiedereinsetzung von CEO Jensen Huang vor.",
+"s": "n",
+"r": 3
+},
+{
+"id": "8149c69c-37be-3474-be93-3933b9236656",
+"t": "Nvidia Gave China Assurances to Win Approval to Buy Israeli Firm",
+"src": "Bloomberg",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gave-china-assurances-win-234444582.html",
+"ts": 1796725433,
+"de": "Nvidia gab China Zusicherungen, um die Genehmigung für den Kauf einer israelischen Firma zu erhalten.",
+"s": "o",
+"r": 4
+},
+{
+"id": "77d5e53f-7231-3e49-b609-8b45bf851c65",
+"t": "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street",
+"src": "InvestorsHub",
+"url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-investors-101146309.html",
+"ts": 1796724706,
+"de": "US-Futures steigen, Anleger beobachten Nvidia-Filing-Unsicherheit, Fed-Entscheid und fallende Ölpreise.",
+"s": "o",
+"r": 2
+},
+{
+"id": "3620b632-f179-369f-9c4b-5e28b8d4dc06",
+"t": "Nvidia Lawyer Says Megaspeed Did Not Raise Red Flags During 2023 Due Diligence",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/articles/nvidia-lawyer-says-megaspeed-did-100920910.html",
+"ts": 1796724560,
+"de": "Nvidia-Anwalt sagt, Megaspeed habe bei der Due Diligence 2023 keine Warnsignale gezeigt.",
+"s": "o",
+"r": 2
+},
+{
+"id": "55d86973-3c97-34b6-9e46-8837368637a6",
+"t": "Why Nvidia Stock Is Finding Overnight Trading a New Catalyst",
+"src": "Barrons.com",
+"url": "https://finance.yahoo.com/m/55d86973-3c97-34b6-9e46-8837368637a6/why-nvidia-stock-is-finding.html",
+"ts": 1796724240,
+"de": "Warum die Nvidia-Aktie im nachbörslichen Handel einen neuen Katalysator findet.",
+"s": "p",
+"r": 2
+},
+{
+"id": "bf2ef977-ec89-3cac-9f11-c9aede15a284",
+"t": "Market Chatter: Nvidia AI Chips Being Smuggled to China Via New European Routes Amid US Crackdown",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-ai-chips-095448708.html",
+"ts": 1796723688,
+"de": "Marktgerücht: Nvidia-KI-Chips werden über neue europäische Routen nach China geschmuggelt.",
+"s": "n",
+"r": 4
+},
+{
+"id": "fh144414332",
+"t": "Nvidia filing uncertainty, Fed decision and oil prices - What’s moving markets",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=b404e80b99131464c93386847765a9cd41fbe1b009ab877cc0a6bbe8a786877f",
+"ts": 1796722338,
+"de": "Nvidia-Filing-Unsicherheit, Fed-Entscheid und Ölpreise: Was die Märkte bewegt.",
+"s": "o",
+"r": 2
+},
 {
 "id": "975d381f-d1a4-334c-b47e-f48dd1916d45",
 "t": "Market Chatter: Nvidia Agreed to 'Non-Public' Conditions With China in 2020 Acquisition of Israeli Tech Company",
@@ -525,89 +605,9 @@
 "de": "Aktien steigen nach zweitägigem Rückgang, KI-Sorgen bleiben bestehen.",
 "s": "o",
 "r": 2
-},
-{
-"id": "1c920a8e-9524-391c-874c-28e10718d8a5",
-"t": "Taiwan weighs tighter export controls on advanced chips",
-"src": "IntelliNews",
-"url": "https://finance.yahoo.com/technology/ai/articles/taiwan-weighs-tighter-export-controls-073618309.html",
-"ts": 1796715378,
-"de": "Taiwan erwägt strengere Exportkontrollen für fortschrittliche Chips.",
-"s": "n",
-"r": 4
-},
-{
-"id": "7707a5c9-a87d-3315-b473-f1591a85c86d",
-"t": "Nvidia Faces Wednesday Filing Deadline as Some Directors Push for More Time: Report",
-"src": "Benzinga",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-faces-wednesday-filing-deadline-055118725.html",
-"ts": 1796709078,
-"de": "Nvidia steht vor Einreichungsfrist am Mittwoch, da einige Direktoren mehr Zeit fordern: Bericht.",
-"s": "n",
-"r": 4
-},
-{
-"id": "89d91353-1c4c-34f4-802e-433fcdc98823",
-"t": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delay-board-052603867.html",
-"ts": 1796707563,
-"de": "Nvidia 10-Q-Verzögerung: Einige Vorstandsmitglieder wollen mehr Zeit vor Mittwochsfrist inmitten Investorenklage.",
-"s": "n",
-"r": 4
-},
-{
-"id": "fh144413413",
-"t": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=27627e554a36b93c20026ddc445b147f6f4e9015475f1e21f84ac6f068cfaf10",
-"ts": 1796706609,
-"de": "Asiatische Aktien uneinheitlich, nachdem Nvidia und andere KI-Werte die Wall Street belasten.",
-"s": "n",
-"r": 3
-},
-{
-"id": "fh144413406",
-"t": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=a55f22259a4751c035c54575ed91875531d6454452ab1a38d9a635b107c7a168",
-"ts": 1796706240,
-"de": "Steht die AMD-Aktie vor einem China-Problem wie Nvidia? Analysten sagen Nein.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fa0380d2-6680-380a-91d8-5680ebc0e88b",
-"t": "Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’",
-"src": "Benzinga",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-sued-over-jensen-045109515.html",
-"ts": 1796705469,
-"de": "Nvidia-Verwaltungsrat wegen Jensen Huangs Rückkehr verklagt; Investor zweifelt an CEO-Wort.",
-"s": "n",
-"r": 4
-},
-{
-"id": "905f51d2-f5e8-37dd-81a1-67bca23bd0a7",
-"t": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/prediction-dec-9-huge-day-043502855.html",
-"ts": 1796704502,
-"de": "Prognose: Der 9. Dezember wird ein großer Tag für Nvidia-Anleger.",
-"s": "o",
-"r": 2
-},
-{
-"id": "0e6c2df4-708f-335d-98a2-48117c99fe09",
-"t": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-"src": "Investor's Business Daily",
-"url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html",
-"ts": 1796703380,
-"de": "Dow-Jones-Futures: Nasdaq nähert sich bärischem Signal; Nvidia zählt zu den größten Verlierern.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-08T09:03+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "rec": {
 "strongBuy": 21,
 "buy": 37,
@@ -723,7 +723,7 @@
 "mean": 1.6719,
 "n": 58
 },
-"at": "2026-12-08T09:03+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "AMD": {
 "rd": {
@@ -9445,6 +9445,16 @@
 "tk": "CRWV",
 "news": [
 {
+"id": "72bf30c6-1148-39d2-8f8a-ee57c187d2d7",
+"t": "CoreWeave Secures Parent-Level Funding for $132.5 Billion Backlog Through 2027",
+"src": "MarketBeat",
+"url": "https://finance.yahoo.com/technology/ai/articles/coreweave-secures-parent-level-funding-101218791.html",
+"ts": 1796724738,
+"de": "CoreWeave sichert Mittel auf Muttergesellschaftsebene für einen Auftragsbestand von 132,5 Mrd. $ bis 2027.",
+"s": "p",
+"r": 5
+},
+{
 "id": "694f3626-4411-3b60-8bf2-1f3a7c19f8ff",
 "t": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
 "src": "Stocktwits",
@@ -9462,6 +9472,16 @@
 "ts": 1796698980,
 "de": "Warum CoreWeave statt Microsoft Bloombergs größten Abschlag erhält.",
 "s": "o",
+"r": 2
+},
+{
+"id": "fh144413719",
+"t": "Nebius: When Your Customers Become Your Competitors",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=304b0002d35282dc677306169a26a3952e142be8fd4e18dcb79809d6e86af0d9",
+"ts": 1796695484,
+"de": "Nebius: Wenn Ihre Kunden zu Ihren Konkurrenten werden.",
+"s": "n",
 "r": 2
 },
 {
@@ -9523,29 +9543,9 @@
 "de": "Warum ist die CoreWeave-Aktie so stark gefallen?",
 "s": "n",
 "r": 3
-},
-{
-"id": "90ffa6ad-bddd-304a-82be-7b3995b5b2ef",
-"t": "‘Nearly Every Enabling Condition Has Since Weakened,’ Says Bloomberg Intelligence’s Mandeep Singh of AI Cloud Spending. IREN Is Down 8% and Has Lost 65% This Year",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/nearly-every-enabling-condition-since-200303327.html",
-"ts": 1796673783,
-"de": "Bloomberg Intelligence: Fast jede unterstützende Bedingung für KI-Cloud-Ausgaben habe sich verschlechtert. IREN fällt 8%.",
-"s": "n",
-"r": 2
-},
-{
-"id": "238ff11b-1351-3599-819c-33a4eee7e009",
-"t": "Anthropic CEO Dario Amodei Warned Against an AI Pause Without China. The Stock Is Down 8% After a 27% Run Over the Past Week",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-dario-amodei-warned-195538049.html",
-"ts": 1796673338,
-"de": "Anthropic-CEO warnte vor KI-Pause ohne China; Aktie fällt 8% nach 27% Anstieg in einer Woche.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-08T08:33+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -9630,7 +9630,7 @@
 "ratio": 1.14,
 "sh": 87470233,
 "prev": 69779354,
-"ins": 18.364,
+"ins": 18.158,
 "date": "2026-11-13",
 "asOf": "2026-12-08"
 },
@@ -9661,7 +9661,7 @@
 "mean": 1.8372,
 "n": 40
 },
-"at": "2026-12-08T08:33+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "APLD": {
 "rd": {
@@ -9776,7 +9776,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T08:33+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 17,
@@ -9892,7 +9892,7 @@
 "mean": 1.375,
 "n": 16
 },
-"at": "2026-12-08T08:33+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "AMAT": {
 "rd": {
@@ -9906,6 +9906,26 @@
 },
 "tk": "AMAT",
 "news": [
+{
+"id": "4c83f31a-dcd1-3c35-b4ec-3b7d2ea04463",
+"t": "Why Are Chip Equipment Stocks LRCX, AMAT, KLAC Rising Overnight?",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-chip-equipment-stocks-lrcx-085659771.html",
+"ts": 1796720219,
+"de": "Warum steigen die Chipausrüster LRCX, AMAT und KLAC über Nacht?",
+"s": "p",
+"r": 2
+},
+{
+"id": "fh144414468",
+"t": "Moat Stocks Climb As Tech Sell-Off Deepens",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=49148ba225ec8a2779d9f9a07931317aea0acba3b8edf8dc06dfa4b6f8574a0d",
+"ts": 1796706300,
+"de": "Moat-Aktien steigen, während der Tech-Ausverkauf sich vertieft.",
+"s": "o",
+"r": 2
+},
 {
 "id": "98bd27dd-e7c3-3582-83e3-6d0eeb18e1de",
 "t": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
@@ -9985,29 +10005,9 @@
 "de": "Eine zusätzliche Woche erschwert das Wachstumsbild für Jim Cramers Applied-Materials-Pick",
 "s": "n",
 "r": 2
-},
-{
-"id": "b36e774e-0635-37d3-9134-05c4606d6b78",
-"t": "Lam Research Is Down 11% in a Month. TSMC’s CEO Tells Customers “I Don’t Have Any More Wafers to Share”",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-down-11-month-190632096.html",
-"ts": 1796497592,
-"de": "Lam Research verliert in einem Monat 11 %; TSMC-CEO: „Ich habe keine Wafer mehr zu teilen“",
-"s": "n",
-"r": 3
-},
-{
-"id": "e6041eca-3d2e-3db6-ba7f-38e07ac867d9",
-"t": "Applied Materials Is Up 20% in a Year. Stacy Rasgon Says Investors Price In “a Peak Capex Probably in 2027”",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-20-stacy-rasgon-115249601.html",
-"ts": 1796471569,
-"de": "Applied Materials ist in einem Jahr 20 % gestiegen; Stacy Rasgon sieht Spitzen-Capex 2027 eingepreist",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-08T08:33+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -10072,7 +10072,7 @@
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 12.601,
+"pf": 12.4809,
 "pe": 24.7274,
 "mc": 247650009088.0,
 "nm": 29.286,
@@ -10088,7 +10088,7 @@
 "mean": 1.45,
 "n": 35
 },
-"at": "2026-12-08T08:33+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "ULTA": {
 "rd": {
@@ -10203,7 +10203,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-08T08:33+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 16,
@@ -10291,7 +10291,7 @@
 "mean": 1.75,
 "n": 25
 },
-"at": "2026-12-08T08:33+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "MARA": {
 "rd": {
@@ -10406,7 +10406,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T08:33+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 10,
@@ -10491,7 +10491,7 @@
 "ratio": 2.67,
 "sh": 105845183,
 "prev": 111935490,
-"ins": 0.723,
+"ins": 0.715,
 "date": "2026-11-13",
 "asOf": "2026-12-08"
 },
@@ -10522,7 +10522,7 @@
 "mean": 2.1333,
 "n": 13
 },
-"at": "2026-12-08T08:33+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "CLSK": {
 "rd": {
@@ -10634,7 +10634,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T08:33+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 15,
@@ -10736,7 +10736,7 @@
 "mean": 1.3333,
 "n": 15
 },
-"at": "2026-12-08T08:33+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "RIOT": {
 "rd": {
@@ -10848,7 +10848,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T08:33+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -10929,7 +10929,7 @@
 "mean": 1.3636,
 "n": 22
 },
-"at": "2026-12-08T08:33+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "HIVE": {
 "rd": {
@@ -10971,7 +10971,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T08:33+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -11052,7 +11052,7 @@
 "mean": null,
 "n": 9
 },
-"at": "2026-12-08T08:33+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "CORZ": {
 "rd": {
@@ -11164,7 +11164,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T08:33+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -11280,7 +11280,7 @@
 "mean": 1.3182,
 "n": 21
 },
-"at": "2026-12-08T08:33+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "SATS": {
 "rd": {
@@ -11362,7 +11362,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-08T08:33+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 8,
@@ -11426,7 +11426,7 @@
 "mean": null,
 "n": null
 },
-"at": "2026-12-08T08:33+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "BABA": {
 "rd": {
@@ -11538,7 +11538,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-08T08:33+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11556,10 +11556,10 @@
 "asOf": "2026-12-08"
 },
 "tgt": {
-"a": 157.3844,
-"md": 160.0743,
-"h": 205.0953,
-"l": 77.9381,
+"a": 157.6395,
+"md": 160.3339,
+"h": 205.4279,
+"l": 78.0644,
 "n": 40,
 "src": "Yahoo",
 "asOf": "2026-12-08"
@@ -11640,7 +11640,7 @@
 "mean": 1.325,
 "n": 40
 },
-"at": "2026-12-08T08:33+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
@@ -11746,7 +11746,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-08T08:33+00:00",
+"newsAsOf": "2026-12-08T11:03+00:00",
 "tgt": {
 "a": 2790485.8,
 "md": 3000000.0,
@@ -11773,7 +11773,7 @@
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-08T08:33+00:00"
+"at": "2026-12-08T11:03+00:00"
 },
 "LNVGY": {
 "rd": {
