@@ -2,7 +2,7 @@
 
 Quelle: Yahoo Finance (kostenlos). Läuft im Eilmeldungs-Ablauf (etwa alle 30 Min.).
 Die Zuordnung US-Ticker -> deutsches Kürzel wird einmal gesucht und in data/de_symbols.json gemerkt.
-Geprüft wird dabei, ob der Euro-Kurs zum Dollar-Kurs passt (max. 8 % Abweichung), damit keine
+Geprüft wird dabei, ob der Euro-Kurs zum Dollar-Kurs passt (max. 12 % Abweichung), damit keine
 falsche Aktie gleichen Namens erwischt wird.
 
 Ergebnis: data/de_quotes.json
@@ -51,10 +51,10 @@ def save(name, obj):
         json.dump(obj, f, ensure_ascii=False, indent=1)
 
 
-def chart(sym, prepost=False):
+def chart(sym, prepost=False, tries=3):
     url = ("https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(sym)
            + "?range=1d&interval=5m" + ("&includePrePost=true" if prepost else ""))
-    j = get_json(url)
+    j = get_json(url, tries)
     try:
         res = j["chart"]["result"][0]
     except Exception:  # noqa: BLE001
@@ -97,11 +97,11 @@ def find_base(tk, name, usd_price, fx):
         time.sleep(0.4)
     for b in [tk] + bases:  # oft ist das Kürzel gleich dem US-Ticker
         for suf in (".DE", ".F"):
-            meta, _ = chart(b + suf)
+            meta, _ = chart(b + suf, tries=1)
             p = (meta or {}).get("regularMarketPrice")
             if not p or (meta or {}).get("currency") != "EUR":
                 continue
-            if want and abs(p / want - 1) > 0.08:
+            if want and abs(p / want - 1) > 0.12:
                 print(f"  {tk}: {b}{suf} passt nicht ({p} € vs. erwartet {want:.2f} €)")
                 break
             return b
@@ -139,7 +139,7 @@ def main():
         if isinstance(ent, str):  # altes Format
             ent = {"b": ent.rsplit(".", 1)[0]}
         if (not ent or (not ent.get("b") and ent.get("tried", "") < week_ago)) and new_lookups < 20:
-            usd = (prices.get(tk) or {}).get("price") or (meta or {}).get("regularMarketPrice")
+            usd = (meta or {}).get("regularMarketPrice") or (prices.get(tk) or {}).get("price")
             ent = {"b": find_base(tk, w.get("name") or tk, usd, fx) if usd else None, "tried": today}
             new_lookups += 1
             print(f"{tk}: deutsches Kürzel {ent['b']}")
@@ -148,7 +148,7 @@ def main():
             continue
         best = None
         for suf in (".DE", ".F"):
-            m, _ = chart(ent["b"] + suf)
+            m, _ = chart(ent["b"] + suf, tries=2)
             if not m or not m.get("regularMarketPrice") or m.get("currency") != "EUR":
                 continue
             t = m.get("regularMarketTime") or 0
