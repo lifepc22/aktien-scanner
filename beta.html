@@ -1547,7 +1547,7 @@ function profPanel(s){const p=s.prof;if(!p)return '';const d=p.de;
 function renderT1(s){
   const q=s.quarter;
   document.getElementById('t1').innerHTML=
-   `${profPanel(s)}${secPanel(s)}${liveQuarter(s)}<div class="panel"><div class="ptitle"><span>${s.val&&s.val.last?'Quartalsbericht laut Tiefenanalyse':'Letzter Quartalsbericht'}: ${q.per}</span>${aStamp(s)}</div>
+   `${profPanel(s)}${secPanel(s)}${liveQuarter(s)}<div class="panel"${s.val&&s.val.last?' style="display:none"':''}><div class="ptitle"><span>${s.val&&s.val.last?'Quartalsbericht laut Tiefenanalyse':'Letzter Quartalsbericht'}: ${q.per}</span>${aStamp(s)}</div>
       <div class="rowline"><span>Berichtsdatum</span><span>${q.rep}</span></div>
       <div class="rowline"><span>Umsatz</span><span>${q.rev}${q.yoy!=null?` · <span class="${q.yoy>=0?'g':'r'}">${pctS(q.yoy)}</span>`:""}</span></div>
       ${q.eps?`<div class="rowline"><span>EPS</span><span>${q.eps}</span></div>`:""}
@@ -1665,7 +1665,7 @@ function renderT5(s){
         <div style="position:absolute;top:44px;left:0;font-size:11px;color:var(--mut)">Tief ${fm(s.tgt.l)}</div>
         <div style="position:absolute;top:44px;right:0;font-size:11px;color:var(--mut)">Hoch ${fm(s.tgt.h)}</div></div>
       <div class="fazit warn" style="margin:14px 0 0;font-size:12.5px"><b>Einordnung:</b> ${einord}</div></div>
-    ${s.actions?`<div class="panel"><div class="ptitle"><span>Analysten-Aktionen laut Tiefenanalyse</span>${aStamp(s)}</div>${s.actions.map(a=>`<div class="rowline"><span>${a[0]}</span><span class="${a[2]}">${a[1]}</span></div>`).join("")}</div>`:""}
+    ${s.actions&&!s.anaAsOf?`<div class="panel"><div class="ptitle"><span>Analysten-Aktionen laut Tiefenanalyse</span>${aStamp(s)}</div>${s.actions.map(a=>`<div class="rowline"><span>${a[0]}</span><span class="${a[2]}">${a[1]}</span></div>`).join("")}</div>`:""}
     ${s.fyEst?`<div class="panel"><div class="ptitle">Schätzungen Geschäftsjahr</div>${s.fyEst.map(a=>`<div class="rowline"><span>${a[0]}</span><span>${a[1]}</span></div>`).join("")}
       <div class="src">Quelle: <a href="https://stockanalysis.com/stocks/${currentTk.toLowerCase()}/forecast/" target="_blank" rel="noopener">stockanalysis.com/forecast</a></div></div>`:""}`;
 }
@@ -2387,9 +2387,11 @@ renderAll=function(tk){
   if(nf&&currentTk&&nf.dataset.tk)localStorage.setItem('note_'+nf.dataset.tk,nf.value);
   _renderAll(tk);
   const sh=document.getElementById('shead');
-  if(sh){const age=s.adate?ageDays(s.adate):null;
-    sh.firstElementChild.insertAdjacentHTML('beforeend',s.stub?'<div class="agechip old">Basiskarte · keine Tiefenanalyse</div>':
-      `<div class="agechip ${age>60?'old':''}" title="Kurse, Chart, Technik und Momentum sind tagesaktuell">📝 Analyse-Texte vom ${s.adate} (${age} Tage alt)</div>`);}
+  if(sh){const ad=s.anaAsOf?toDate(s.anaAsOf):null;
+    const age=ad?Math.round((new Date().setHours(0,0,0,0)-new Date(ad).setHours(0,0,0,0))/864e5):s.adate?ageDays(s.adate):null;
+    const dTxt=ad?ad.toLocaleDateString('de-DE'):s.adate;
+    sh.firstElementChild.insertAdjacentHTML('beforeend',s.stub&&!ad?'<div class="agechip old">Basiskarte · keine Tiefenanalyse</div>':
+      `<div class="agechip ${age>(ad?7:60)?'old':''}" title="${ad?'KI-Texte (Fazit, Risiken, Bilanz) werden automatisch alle paar Tage neu geschrieben':'Kurse, Chart, Technik und Momentum sind tagesaktuell'}">📝 Analyse-Texte vom ${dTxt} (${age===0?'heute':age===1?'1 Tag alt':age+' Tage alt'})</div>`);}
   renderActbox(s);
   if(s.stub){
     const msg=`<div class="panel"><div class="ptitle">Noch keine Tiefenanalyse</div><div class="m" style="font-size:13px">Für ${esc(s.n)} liegen nur Kursdaten vor. Schreib im Chat „analysiere ${esc(tk)}“, dann ergänze ich Fundamentaldaten, News und Kursziele.</div></div>`;
