@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-08T07:31:22+00:00",
- "count": 6,
+ "updated": "2026-12-08T07:40:08+00:00",
+ "count": 11,
  "signals": [
+  {
+   "tk": "AMD",
+   "name": "AMD",
+   "type": "trendbruch",
+   "text": "Trendbruch: Schluss unter SMA 200 (441.51)"
+  },
+  {
+   "tk": "AAPL",
+   "name": "Apple",
+   "type": "setup",
+   "text": "Setup: -2.5 % zum 52W-Hoch, über SMA 50/200"
+  },
+  {
+   "tk": "TSLA",
+   "name": "Tesla",
+   "type": "trendbruch",
+   "text": "Trendbruch: Schluss unter SMA 50 (382.20)"
+  },
+  {
+   "tk": "TSLA",
+   "name": "Tesla",
+   "type": "trendbruch",
+   "text": "Trendbruch: Schluss unter SMA 200 (380.94)"
+  },
+  {
+   "tk": "TSLA",
+   "name": "Tesla",
+   "type": "volumen",
+   "text": "Handelsvolumen 2,0× über dem Schnitt bei Kursminus – starker Verkaufsdruck"
+  },
   {
    "tk": "ORCL",
    "name": "Oracle",
@@ -40,6 +70,65 @@
   }
  ],
  "actions": [
+  {
+   "tk": "NVDA",
+   "name": "Nvidia",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Abwärtstrend, 45 % unter 52W-Hoch"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": true,
+   "val": "guenstig",
+   "rvol": 1.49
+  },
+  {
+   "tk": "AMD",
+   "name": "AMD",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Schluss unter SMA 200 – langfristiger Trend gebrochen"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": true,
+   "val": "ambitioniert",
+   "rvol": 0.7
+  },
+  {
+   "tk": "TSLA",
+   "name": "Tesla",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Schluss unter SMA 200 – langfristiger Trend gebrochen",
+    "Kurssturz -10,4 % unter SMA 50",
+    "Handelsvolumen 2,0× über dem Schnitt bei Kursminus – starker Verkaufsdruck",
+    "Dazu: hoch bewertet"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": true,
+   "val": "teuer",
+   "rvol": 2.03
+  },
+  {
+   "tk": "NFLX",
+   "name": "Netflix",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Abwärtstrend, 45 % unter 52W-Hoch"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": true,
+   "val": "fair",
+   "rvol": 0.9
+  },
   {
    "tk": "ORCL",
    "name": "Oracle",
@@ -487,6 +576,34 @@
    "rvol": 0.78
   },
   {
+   "tk": "ASML",
+   "name": "ASML",
+   "lvl": "warn",
+   "label": "⚠️ Warnung: absichern",
+   "why": [
+    "Unter SMA 200 im Abwärtstrend"
+   ],
+   "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
+   "stop": null,
+   "new": true,
+   "val": "ambitioniert",
+   "rvol": 1.21
+  },
+  {
+   "tk": "GOOGL",
+   "name": "Alphabet",
+   "lvl": "warn",
+   "label": "⚠️ Warnung: absichern",
+   "why": [
+    "Unter SMA 200 im Abwärtstrend"
+   ],
+   "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
+   "stop": null,
+   "new": true,
+   "val": "fair",
+   "rvol": 0.73
+  },
+  {
    "tk": "AKAM",
    "name": "Akamai Technologies",
    "lvl": "warn",
@@ -500,6 +617,22 @@
    "new": false,
    "val": "teuer",
    "rvol": 0.78
+  },
+  {
+   "tk": "AAPL",
+   "name": "Apple",
+   "lvl": "buy",
+   "label": "🚀 Chance: Einstieg prüfen",
+   "why": [
+    "Aufwärtstrend, 2,5 % unter 52W-Hoch",
+    "Rücksetzer an SMA 50 im Aufwärtstrend",
+    "Achtung: hoch bewertet – Rückschlagrisiko größer"
+   ],
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 344,87 (-1,3 %)",
+   "stop": 344.865,
+   "new": true,
+   "val": "teuer",
+   "rvol": 0.69
   },
   {
    "tk": "ALV",
@@ -558,19 +691,22 @@
    "new": true,
    "val": null,
    "rvol": 0.64
+  },
+  {
+   "tk": "AMZN",
+   "name": "Amazon",
+   "lvl": "watch",
+   "label": "👀 Beobachten",
+   "why": [
+    "Rücksetzer an SMA 50 im Aufwärtstrend"
+   ],
+   "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
+   "stop": null,
+   "new": true,
+   "val": "fair",
+   "rvol": 0.68
   }
  ],
  "note": "Regelbasierte Signale aus Kursdaten, keine Anlageberatung.",
- "failed": [
-  "MU",
-  "NVDA",
-  "AMD",
-  "TSM",
-  "ASML",
-  "AAPL",
-  "AMZN",
-  "GOOGL",
-  "TSLA",
-  "NFLX"
- ]
+ "failed": []
 }
