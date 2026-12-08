@@ -2,7 +2,7 @@
 """Aktien-Scanner: Gesamtscore 0–100 je Aktie aus allen Datenquellen.
 
 Sieben Bausteine (je 0–100, 50 = neutral), fehlende Bausteine werden weggelassen und die Gewichte neu verteilt:
-  Technik 25 %        Signal-Stufe, Trend (SMA 50/200), RSI, 20-Tage-Momentum, Volumen
+  Technik 25 %        Signal-Stufe, Trend (SMA 50/200), RSI, 20-Tage-Momentum, Volumen, Minervini, Wyckoff
   Fundamental 20 %    Bewertung (KGV/PEG-Regel), SEC-Zahlen: Wachstum, Free-Cashflow-Marge, Netto-Cash, Rückkäufe
   Analysten 15 %      Empfehlungen, Kursziel-Abstand
   Insider/Politik 10 % Insider-Käufe/-Verkäufe (90 T.), Käufe/Verkäufe von US-Abgeordneten (90 T.)
@@ -60,7 +60,14 @@ def tech(p, why):
     rv = (p.get("vol") or {}).get("rvol")
     if rv and rv >= 2:
         s += 4 if (p.get("chg") or 0) > 0 else -4
-    why.append(f"Technik: {re.sub(r'^[^A-Za-zÄÖÜäöü]+', '', a.get('label', '').split(':')[0]).strip()}" + (f", RSI {round(rsi)}" if rsi is not None else ""))
+    mm = p.get("mm") or {}
+    if mm.get("of"):                      # Minervini Trend Template: 8/8 → +6, 0/8 → −6
+        s += (mm["n"] - mm["of"] / 2) * 12 / mm["of"]
+    wy = p.get("wyk") or {}
+    if wy.get("sc") is not None:          # Wyckoff-Phase: −2 … +2 → −4 … +4
+        s += 2 * wy["sc"]
+    why.append(f"Technik: {re.sub(r'^[^A-Za-zÄÖÜäöü]+', '', a.get('label', '').split(':')[0]).strip()}" + (f", RSI {round(rsi)}" if rsi is not None else "")
+               + (f", Minervini {mm['n']}/{mm['of']}" if mm.get("of") else ""))
     return clamp(s)
 
 
@@ -179,7 +186,7 @@ def main():
     old = load("score.json", {})
     hist = old.get("hist", {})
     disc = {d["tk"]: {"price": d["price"], "chg": d["chg"], "sma50": d.get("sma50"), "sma200": d.get("sma200"),
-                      "vol": d.get("vol"), "val": d.get("val"),
+                      "vol": d.get("vol"), "val": d.get("val"), "mm": d.get("mm"), "wyk": d.get("wyk"),
                       "action": {"lvl": d.get("lvl"), "label": d.get("label"), "rsi": d.get("rsi"), "p20": d.get("p20")}}
             for d in load("discover.json", {}).get("items", []) if d["tk"] not in P}
     mkt = clamp(M["score"] / 2 * 100) if M.get("score") is not None else None

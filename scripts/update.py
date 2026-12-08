@@ -46,17 +46,111 @@ def sma(vals, k):
     return sum(vals[-k:]) / k if len(vals) >= k else None
 
 
-def rsi14(c):
-    if len(c) < 15:
+def rsi14(c, n=14):
+    """RSI nach Wilder (Standard wie TradingView/Yahoo): geglättete Durchschnitte über die ganze Reihe."""
+    if len(c) < n + 1:
         return None
-    g = l = 0.0
-    for i in range(len(c) - 14, len(c)):
+    ag = sum(max(c[i] - c[i - 1], 0) for i in range(1, n + 1)) / n
+    al = sum(max(c[i - 1] - c[i], 0) for i in range(1, n + 1)) / n
+    for i in range(n + 1, len(c)):
         d = c[i] - c[i - 1]
-        if d > 0:
-            g += d
+        ag = (ag * (n - 1) + max(d, 0)) / n
+        al = (al * (n - 1) + max(-d, 0)) / n
+    return 100.0 if al == 0 else 100 - 100 / (1 + ag / al)
+
+
+def rs_raw(c):
+    """Relative Stärke nach IBD-Formel: 40 % letztes Quartal + je 20 % die drei Quartale davor (in %)."""
+    if len(c) < 253:
+        return None
+    r = lambda k: c[-1] / c[-1 - k] - 1  # noqa: E731
+    return round((0.4 * r(63) + 0.2 * r(126) + 0.2 * r(189) + 0.2 * r(252)) * 100, 1)
+
+
+def minervini(c, spx_rs=None):
+    """Minervini Trend Template (8 Kriterien) aus Tagesschlusskursen. c = mind. 1 Jahr, besser 2."""
+    if len(c) < 221:
+        return None
+    last = c[-1]
+    s50, s150, s200 = sma(c, 50), sma(c, 150), sma(c, 200)
+    s200m = sma(c[:-21], 200)                     # SMA 200 vor einem Monat (21 Handelstage)
+    y = c[-252:]
+    hi, lo = max(y), min(y)
+    rs = rs_raw(c)
+    crit = [
+        last > s150 and last > s200,
+        s150 > s200,
+        s200 > s200m,
+        s50 > s150 and s50 > s200,
+        last > s50,
+        last >= lo * 1.30,
+        last >= hi * 0.75,
+        (rs > spx_rs) if (rs is not None and spx_rs is not None) else None,
+    ]
+    return {"c": crit, "n": sum(1 for x in crit if x), "of": sum(1 for x in crit if x is not None),
+            "s50": round(s50, 4), "s150": round(s150, 4), "s200": round(s200, 4), "s200m": round(s200m, 4),
+            "hi": round(hi, 4), "lo": round(lo, 4), "rs": rs, "spxRs": spx_rs}
+
+
+WY_RANGE = 40   # Handelstage für die Handelsspanne (ca. 2 Monate)
+
+
+def wyckoff(c, v):
+    """Vereinfachte, regelbasierte Wyckoff-Einordnung aus Schlusskursen und Volumen.
+    Handelsspanne = Tage -40 bis -6, die letzten 5 Tage prüfen Ausbruch, Spring und Upthrust."""
+    R = WY_RANGE
+    if len(c) < R + 120 or len(v) != len(c):
+        return None
+    last = c[-1]
+    s50, s200, s200m = sma(c, 50), sma(c, 200), sma(c[:-21], 200)
+    base = c[-R:-5]
+    bh, bl = max(base), min(base)
+    width = bh / bl - 1
+    before = c[-R] / c[-R - 80] - 1                     # Bewegung in den ~4 Monaten vor der Spanne
+    up = sum(v[i] for i in range(len(c) - R, len(c)) if c[i] > c[i - 1] and v[i])
+    dn = sum(v[i] for i in range(len(c) - R, len(c)) if c[i] < c[i - 1] and v[i])
+    ud = round(up / dn, 2) if dn else None             # Volumen an Plus-Tagen / Minus-Tagen
+    va = [x for x in v[-51:-1] if x]
+    vavg = sum(va) / len(va) if va else 0
+    rv = lambda i: (v[i] / vavg) if vavg and v[i] else 0  # noqa: E731
+    last5 = range(len(c) - 5, len(c))
+    hi52 = max(c[-252:])
+    in_range = width <= 0.25 and abs(last / c[-R] - 1) <= 0.12
+    ev, evs = None, 0
+    if last > bh and any(c[i] > bh and c[i] > c[i - 1] and rv(i) >= 1.5 for i in last5):
+        ev, evs = "Ausbruch über die Spanne mit hohem Volumen (Sign of Strength)", 2
+    elif min(c[i] for i in last5) < bl and last > bl:
+        low_vol = all(rv(i) < 1.2 for i in last5 if c[i] < bl)
+        ev, evs = "Spring: kurz unter die Spanne gefallen und zurückgekehrt" + (" – bei wenig Volumen (gutes Zeichen)" if low_vol else ""), 2 if low_vol else 1
+    elif max(c[i] for i in last5) > bh and last < bh:
+        ev, evs = "Upthrust: kurz über die Spanne gestiegen und zurückgefallen", -1
+    elif last < bl and any(c[i] < bl and c[i] < c[i - 1] and rv(i) >= 1.5 for i in last5):
+        ev, evs = "Bruch unter die Spanne mit hohem Volumen (Sign of Weakness)", -2
+    dem = ud is not None and ud >= 1.15
+    sup = ud is not None and ud <= 0.85
+    if in_range:
+        if before <= -0.15 or last < s200:
+            ph, sc = ("Akkumulation – Bodenbildung, Nachfrage nimmt zu", 1) if dem else \
+                     ("Re-Distribution – Pause im Abwärtstrend, Angebot überwiegt", -2) if sup else \
+                     ("Bodenbildung möglich – Volumen noch unentschieden", 0)
+        elif before >= 0.15:
+            ph, sc = ("Re-Akkumulation – Pause im Aufwärtstrend", 1) if dem else \
+                     ("Distribution möglich – Topbildung, Angebot überwiegt", -2) if sup else \
+                     ("Seitwärts nach Anstieg – Richtung offen", 0)
         else:
-            l -= d
-    return 100.0 if l == 0 else 100 - 100 / (1 + g / l)
+            ph, sc = "Seitwärts-Range ohne klaren Vortrend", 0
+    elif last > s50 > s200 and s200 > s200m:
+        ph, sc = ("Markup – Aufwärtsphase" + (" nahe Hoch" if last >= hi52 * 0.95 else ""), 2)
+    elif last < s50 < s200:
+        ph, sc = "Markdown – Abwärtsphase", -2
+    elif last < s50 and last < s200:
+        ph, sc = "Schwächephase – Kurs unter SMA 50 und 200", -1
+    else:
+        ph, sc = "Übergang – kein eindeutiger Trend", 0
+    sc = max(-2, min(2, sc + evs))
+    conf = "mittel" if (ev and evs * (1 if dem else -1 if sup else 0) > 0) or (sc > 0 and dem) or (sc < 0 and sup) else "niedrig"
+    return {"ph": ph, "ev": ev, "sc": sc, "conf": conf, "ud": ud, "bh": round(bh, 4), "bl": round(bl, 4),
+            "w": round(width * 100, 1), "pre": round(before * 100, 1), "rng": in_range}
 
 
 def fmt(x, nd=2):
@@ -142,7 +236,9 @@ def assess(closes, earn_days):
     lvl = next((k for k in LEVELS[:-1] if why[k]), "hold")
     reasons = [w for k in LEVELS[:-1] for w in why[k]]
     if lvl == "hold":
-        reasons = ["Aufwärtstrend intakt" if up else "Abwärtstrend" if down else "Seitwärts / kein klares Signal"]
+        reasons = ["Aufwärtstrend intakt" if up else "Abwärtstrend" if down else
+                   "Kurs unter SMA 50 und 200 – Trend angeschlagen" if s50 and s200 and last < s50 and last < s200 else
+                   "Seitwärts / kein klares Signal"]
         ideas = ["Halten bzw. abwarten"]
     return {
         "lvl": lvl, "label": LABELS[lvl], "why": reasons, "idea": ideas[0] if ideas else "",
@@ -370,11 +466,13 @@ def main():
         pass
 
     os.makedirs(CHARTS, exist_ok=True)
-    market = {}
+    market, spx_rs = {}, None
     for sym, label in MARKET:
         try:
             rows, meta = yahoo_history(sym, with_volume=True)
             c = [r[1] for r in rows]
+            if sym == "^GSPC":  # Vergleichsmaßstab für die relative Stärke (Minervini)
+                spx_rs = rs_raw(c)
             if sym == "^NDX":   # Vergleichslinie im Chart
                 write_chart("INDEX_NDX", sym, rows, meta.get("currency"))
             market[label] = {"price": round(c[-1], 2), "chg": round((c[-1] / c[-2] - 1) * 100, 2),
@@ -407,6 +505,9 @@ def main():
         earn = earnings.get(item.get("finnhub", tk))
         earn_days = (date.fromisoformat(earn) - today).days if earn else None
         act = assess(closes, earn_days)
+        full_c, full_v = [r[1] for r in vrows], [r[2] for r in vrows]
+        mm = minervini(full_c, spx_rs)
+        wyk = wyckoff(full_c, full_v)
         vi = volume_info(vrows)
         vnote = volume_note(vi, chg)
         if vnote:
@@ -446,6 +547,8 @@ def main():
             "action": act,
             "val": val,
             "vol": vi,
+            "mm": mm,
+            "wyk": wyk,
             "hist": [[d.strftime("%d.%m"), round(c, 4)] for d, c in rows[-HIST_DAYS:]],
         }
         print(f"  ✓ {tk:6} {ysym:10} Yahoo {rows[-1][0]}  {last:.2f} ({chg:+.2f} %)")
@@ -473,6 +576,13 @@ def main():
             actions.append({"tk": tk, "name": name, **{k: act[k] for k in ("lvl", "label", "why", "idea", "stop", "new")},
                             "val": val["lvl"] if val else None, "rvol": vi["rvol"] if vi else None})
         time.sleep(0.3)
+
+    # Rang der relativen Stärke innerhalb der Watchlist (0–99, wie das IBD-RS-Rating, nur kleinere Vergleichsgruppe)
+    rsl = sorted(p["mm"]["rs"] for p in prices.values() if p.get("mm") and p["mm"].get("rs") is not None)
+    for p in prices.values():
+        m = p.get("mm")
+        if m and m.get("rs") is not None and len(rsl) > 1:
+            m["rsRank"] = round(99 * sum(x < m["rs"] for x in rsl) / (len(rsl) - 1))
 
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     os.makedirs(DATA, exist_ok=True)

@@ -1421,12 +1421,13 @@ let currentTk='MU';
 let ANALYSIS_DATE=new Date(2026,7,14);
 function daysTo(str){const m=/(\d{2})\.(\d{2})\.(\d{4})/.exec(str||"");if(!m)return null;const d=new Date(+m[3],+m[2]-1,+m[1]);return Math.round((d-ANALYSIS_DATE)/86400000);}
 function verdict(v){return v>=75?["Kaufenswert","var(--grn)"]:v>=60?["Aussichtsreich","var(--amb)"]:v>=45?["Neutral","var(--amb)"]:["Schwach","var(--red)"];}
+function rsiW(c,k=14){if(c.length<k+1)return null;let g=0,l=0;for(let i=1;i<=k;i++){const d=c[i]-c[i-1];if(d>0)g+=d;else l-=d;}g/=k;l/=k;
+  for(let i=k+1;i<c.length;i++){const d=c[i]-c[i-1];g=(g*(k-1)+Math.max(d,0))/k;l=(l*(k-1)+Math.max(-d,0))/k;}return l===0?100:100-100/(1+g/l);}
 function tech(s){
   const c=s.hist.map(h=>h[1]),d=s.hist.map(h=>h[0]),n=c.length,last=c[n-1];
   const smaV=k=>n>=k?c.slice(n-k).reduce((a,b)=>a+b,0)/k:null;
   const s20=smaV(20),s50=smaV(50);
-  let g=0,l=0;for(let i=n-14;i<n;i++){const df=c[i]-c[i-1];if(df>0)g+=df;else l-=df;}
-  const rsi=l===0?100:100-100/(1+(g/14)/(l/14));
+  const rsi=(s.action&&s.action.rsi!=null)?s.action.rsi:rsiW(c);
   const rets=[];for(let i=1;i<n;i++)rets.push(Math.log(c[i]/c[i-1]));
   const mean=rets.reduce((a,b)=>a+b,0)/rets.length;
   const sd=Math.sqrt(rets.reduce((a,b)=>a+(b-mean)**2,0)/(rets.length-1));
@@ -1590,19 +1591,33 @@ function renderT1(s){
 function renderT2(s,t){
   const okHiLo=t.rangeLbl==="52 Wochen";
   const overLo=(t.last/t.lo-1)*100, underHi=(t.last/t.hi-1)*100;
-  const min=[
-   [`≥ 30 % über Tief (${t.rangeLbl})`, overLo>=30?`<span class="g">✓ +${de(overLo,0)} %</span>`:`<span class="r">✗ +${de(overLo,0)} %</span>`],
-   [`Max. 25 % unter Hoch (${t.rangeLbl})`, underHi>=-25?`<span class="g">✓ ${de(underHi,1)} %</span>`:`<span class="r">✗ ${de(underHi,1)} %</span>`],
-   ["Kurs über SMA 20", t.last>t.s20?'<span class="g">✓</span>':'<span class="r">✗</span>'],
-   ["Kurs über SMA 50 (Datenfenster)", t.s50==null?'<span class="m">n/v</span>':(t.last>t.s50?'<span class="g">✓</span>':'<span class="r">✗</span>')],
-   ["Kurs über SMA 200", s.sma200==null?'<span class="m">n/v</span>':(t.last>s.sma200?`<span class="g">✓ ${money(s.sma200,s.cur,2)}</span>`:`<span class="r">✗ ${money(s.sma200,s.cur,2)}</span>`)]];
-  const passed=min.filter(x=>x[1].includes('✓')).length, failed=min.filter(x=>x[1].includes('✗')).length;
-  let phase,conf;
-  if(t.mdd<-25&&t.last<t.maxH*0.92){phase="Markdown abgeschlossen? Mögliche Bodenbildung / Re-Akkumulation";conf="niedrig";}
-  else if(t.last>=t.maxH*0.97){phase="Markup – Stärkephase nahe Hoch";conf="mittel";}
-  else if(t.mdd<-15){phase="Korrektur / Range – Richtungssuche";conf="niedrig";}
-  else{phase="Seitwärts-Range";conf="niedrig";}
-  const wyAuto=`<b>Wyckoff-Einordnung (automatisch): ${phase}.</b> Größter Rückgang im Fenster: ${de(t.mdd,1)} % (${t.mddFrom}.→${t.mddTo}.). Konfidenz: ${conf} – Volumenanalyse folgt in einer späteren Version.`;
+  const ok=v=>v==null?'<span class="m">n/v</span>':v?'<span class="g">✓</span>':'<span class="r">✗</span>';
+  const mm=s.mm, M2=v=>money(v,s.cur,2);
+  let min,mmVerdict;
+  if(mm&&mm.c){
+    const c=mm.c,rsTxt=mm.rs!=null?`${pctS(mm.rs)} vs. S&amp;P 500 ${mm.spxRs!=null?pctS(mm.spxRs):'n/v'}${mm.rsRank!=null?' · Rang '+mm.rsRank+'/99 in der Watchlist':''}`:'n/v';
+    min=[
+     ["1. Kurs über SMA 150 und SMA 200",`${ok(c[0])} <span class="m">${M2(mm.s150)} / ${M2(mm.s200)}</span>`],
+     ["2. SMA 150 über SMA 200",ok(c[1])],
+     ["3. SMA 200 steigt seit mind. 1 Monat",`${ok(c[2])} <span class="m">${pctS((mm.s200/mm.s200m-1)*100)}</span>`],
+     ["4. SMA 50 über SMA 150 und SMA 200",`${ok(c[3])} <span class="m">${M2(mm.s50)}</span>`],
+     ["5. Kurs über SMA 50",ok(c[4])],
+     ["6. Mind. 30 % über 52-Wochen-Tief",`${ok(c[5])} <span class="m">+${de((t.last/mm.lo-1)*100,0)} %</span>`],
+     ["7. Max. 25 % unter 52-Wochen-Hoch",`${ok(c[6])} <span class="m">${de((t.last/mm.hi-1)*100,1)} %</span>`],
+     ["8. Relative Stärke besser als S&amp;P 500 <span class=\"m\">(gewichtete 12-Monats-Performance)</span>",`${ok(c[7])} <span class="m">${rsTxt}</span>`]];
+    mmVerdict=`<b>Minervini Trend Template: ${mm.n} von ${mm.of} erfüllt.</b> `+(mm.n===mm.of?"Lehrbuch-Stage-2: Aufwärtstrend bestätigt – Einstieg nur bei Ausbruch aus einer engen Basis (VCP) mit Volumen.":mm.n>=6&&c[0]&&c[4]?"Fast Stage 2 – noch nicht alle Kriterien erfüllt, Minervini würde abwarten.":"Kein Stage-2-Aufwärtstrend – laut Minervini kein Kaufkandidat.");
+  }else{
+    const overLo=(t.last/t.lo-1)*100, underHi=(t.last/t.hi-1)*100;
+    min=[
+     [`Mind. 30 % über Tief (${t.rangeLbl})`, ok(overLo>=30)+` <span class="m">+${de(overLo,0)} %</span>`],
+     [`Max. 25 % unter Hoch (${t.rangeLbl})`, ok(underHi>=-25)+` <span class="m">${de(underHi,1)} %</span>`],
+     ["Kurs über SMA 50", ok(t.s50==null?null:t.last>t.s50)],
+     ["Kurs über SMA 200", ok(s.sma200==null?null:t.last>s.sma200)]];
+    mmVerdict=`<b>Minervini (Kurzcheck, ${min.filter(x=>x[1].includes('✓')).length} von ${min.length}):</b> Vollständiges Trend Template wird beim nächsten Tageslauf berechnet.`;
+  }
+  const wk=s.wyk;
+  const wyAuto=wk?`<b>Wyckoff-Einordnung (regelbasiert): ${esc(wk.ph)}.</b>${wk.ev?' '+esc(wk.ev)+'.':''} Konfidenz: ${wk.conf}.`
+    :`<b>Wyckoff-Einordnung:</b> wird beim nächsten Tageslauf berechnet (braucht mind. ca. 8 Monate Kursdaten).`;
   const ey=s.peF?100/s.peF:null;
   document.getElementById('t2').innerHTML=
    `<div class="panel"><div class="ptitle"><span>Analysten-Brille wählen</span>${pxStamp()}</div>
@@ -1612,12 +1627,14 @@ function renderT2(s,t){
        <div class="mode" onclick="switchMode(this,'m2')">Momentum</div>
        <div class="mode" onclick="switchMode(this,'m3')">Value-Brille</div></div>
      <div class="mpanel act" id="m0">${min.map(x=>`<div class="rowline"><span>${x[0]}</span><span>${x[1]}</span></div>`).join("")}
-       <div class="mverdict"><b>Minervini-Check: ${passed} ✓ · ${failed} ✗.</b> ${t.last>t.s20&&underHi>=-25?"Struktur konstruktiv – auf Ausbruch mit Volumen achten.":"Kein gültiges Stage-2-Setup – Minervini würde Bestätigung abwarten."}</div></div>
+       <div class="mverdict">${mmVerdict}</div></div>
      <div class="mpanel" id="m1">
-       <div class="rowline"><span>Hoch im Fenster</span><span>${money(t.maxH,s.cur,s.cur==='¥'?0:2)}</span></div>
-       <div class="rowline"><span>Tief im Fenster</span><span>${money(t.minH,s.cur,s.cur==='¥'?0:2)}</span></div>
-       <div class="rowline"><span>Erholung vom Tief</span><span>${de((t.last/t.minH-1)*100,1)} %</span></div>
-       <div class="mverdict">${s.wy||wyAuto}</div></div>
+       ${wk?`<div class="rowline"><span>Handelsspanne (letzte ~2 Monate)</span><span>${money(wk.bl,s.cur,s.cur==='¥'?0:2)} – ${money(wk.bh,s.cur,s.cur==='¥'?0:2)} <span class="m">(${de(wk.w,0)} % breit${wk.rng?', Seitwärtsphase':', keine enge Spanne'})</span></span></div>
+       <div class="rowline"><span>Vortrend (4 Monate davor)</span><span class="${wk.pre>=0?'g':'r'}">${pctS(wk.pre)}</span></div>
+       <div class="rowline"><span>Volumen Plus-Tage / Minus-Tage</span><span class="${wk.ud>=1.15?'g':wk.ud<=0.85?'r':''}">${wk.ud!=null?de(wk.ud,2):'n/v'} <span class="m">${wk.ud>=1.15?'Nachfrage überwiegt':wk.ud<=0.85?'Angebot überwiegt':'ausgeglichen'}</span></span></div>`
+       :`<div class="rowline"><span>Hoch / Tief im Fenster</span><span>${money(t.maxH,s.cur,2)} / ${money(t.minH,s.cur,2)}</span></div>`}
+       <div class="mverdict">${wyAuto}</div>
+       <div class="src">Vereinfachte Wyckoff-Regeln aus Schlusskursen und Volumen: Spanne, Vortrend, Volumen an Plus-/Minus-Tagen, Spring, Upthrust, Ausbruch. Keine Anlageberatung.</div></div>
      <div class="mpanel" id="m2">
        <div class="rowline"><span>RSI (14)</span><span>${de(t.rsi,1)} · ${t.rsi>=70?"überkauft":t.rsi<=30?"überverkauft":"neutral"}</span></div>
        <div class="rowline"><span>Abstand SMA 20</span><span class="${t.last>=t.s20?'g':'r'}">${pctS((t.last/t.s20-1)*100)}</span></div>
@@ -2044,8 +2061,7 @@ function liveMomentum(s){
   const c=s.hist.map(h=>h[1]),n=c.length,last=c[n-1];if(n<21)return null;
   const sma=k=>n>=k?c.slice(n-k).reduce((a,b)=>a+b,0)/k:null;
   const s50=s.sma50??sma(50),s200=s.sma200??null;
-  let g=0,l=0;for(let i=n-14;i<n;i++){const d=c[i]-c[i-1];if(d>0)g+=d;else l-=d;}
-  const rsi=l===0?100:100-100/(1+g/l);
+  const rsi=(s.action&&s.action.rsi!=null)?s.action.rsi:rsiW(c);
   const p20=(last/c[n-21]-1)*100,dd=s.hi52?(last/s.hi52-1)*100:0;
   let sc=0;
   if(s50&&last>s50)sc+=10; if(s200&&last>s200)sc+=10; if(s50&&s200&&s50>s200)sc+=10; if(dd>-10)sc+=10;
@@ -2141,7 +2157,7 @@ async function loadDailyData(){
       s.price=d.price;s.chg=d.chg;s.chgN='';s.ah=null;s.liveData=true;
       if(d.hist&&d.hist.length>20)s.hist=d.hist;
       if(d.hi52)s.hi52=d.hi52;if(d.lo52)s.lo52=d.lo52;
-      s.sma50=d.sma50;s.sma200=d.sma200;s.action=d.action||null;s.val=d.val||null;s.vol=d.vol||null;s.aiText=(T&&T[tk])||null;
+      s.sma50=d.sma50;s.sma200=d.sma200;s.mm=d.mm||null;s.wyk=d.wyk||null;s.action=d.action||null;s.val=d.val||null;s.vol=d.vol||null;s.aiText=(T&&T[tk])||null;
       if(d.earn){const [y,m,dd]=d.earn.split('-');s.earn=dd+'.'+m+'.'+y;}
       else{const ed=parseDE(s.earn);if(ed&&d.asOf&&ed<new Date(d.asOf))s.earn='noch offen';}
       // Hinweise mit inzwischen veralteten Countdowns ausblenden
@@ -2158,7 +2174,7 @@ async function loadDailyData(){
       s.disc=true;s.sub=`${x.tk} · Nasdaq 100 · nicht in deiner Watchlist · auffällig seit ${isoDE(x.since)}`;
       s.flags=[["info","🔎 Vom Nasdaq-Entdecker gefunden – nur Kursdaten, keine Tiefenanalyse"]];
       s.action={lvl:x.lvl,label:x.label,why:x.why,idea:x.idea,stop:x.stop,new:x.new};
-      s.val=x.val||null;s.vol=x.vol||null;s.sma50=x.sma50;s.sma200=x.sma200;s.liveData=true;
+      s.val=x.val||null;s.vol=x.vol||null;s.sma50=x.sma50;s.sma200=x.sma200;s.mm=x.mm||null;s.wyk=x.wyk||null;s.liveData=true;
       const mo=liveMomentum(s);if(mo!=null){s.sc.mo=mo;s.liveMo=true;s.sc.t=Math.round((150+mo)/4);}
       STOCKS[x.tk]=s;});
     if(PR)Object.entries(STOCKS).forEach(([tk,s])=>{if(PR[tk])s.prof=PR[tk];});

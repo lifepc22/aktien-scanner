@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from update import (DATA, LABELS, VOL_HIGH, assess, finnhub_valuation,  # noqa: E402
-                    sma, volume_info, volume_note, write_chart, yahoo_history)
+                    minervini, rs_raw, wyckoff, sma, volume_info, volume_note, write_chart, yahoo_history)
 
 UNIVERSE = os.path.join(DATA, "universe.json")
 OUT = os.path.join(DATA, "discover.json")
@@ -68,6 +68,11 @@ def main():
         uni = [u for u in uni if u["tk"] != "GOOG"]
     print(f"Nasdaq 100: {len(uni)} Werte außerhalb der Watchlist")
 
+    try:
+        spx_rs = rs_raw([r[1] for r in yahoo_history("^GSPC")[0]])
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! S&P 500 für relative Stärke: {e}")
+        spx_rs = None
     cand = []
     for u in uni:
         tk = u["tk"]
@@ -106,6 +111,7 @@ def main():
                      "Beobachten: Hält der Kurs das Niveau, kann ein Trend entstehen",
                      "stop": act["stop"], "rsi": act["rsi"], "p20": act["p20"], "dd": act["dd"],
                      "vol": vi, "score": round(score, 2), "hi52": round(max(closes), 4), "lo52": round(min(closes), 4),
+                     "mm": minervini([r[1] for r in vrows], spx_rs), "wyk": wyckoff([r[1] for r in vrows], [r[2] for r in vrows]),
                      "sma50": round(s50, 4) if s50 else None, "sma200": round(sma(closes, 200), 4) if sma(closes, 200) else None,
                      "hist": [[d.strftime("%d.%m"), round(c, 4)] for d, c in rows[-125:]], "_rows": vrows, "_sym": tk.replace(".", "-")})
         time.sleep(0.15)
