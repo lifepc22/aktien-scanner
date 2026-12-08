@@ -1447,9 +1447,9 @@ function subInfoAuto(s,key,t){
   if(key==='s')return `Bilanz: ${s.balance||"n/v"}.`;
   return `RSI ${de(t.rsi,0)} · ${t.s20?((t.last/t.s20-1)>=0?"+":"")+de((t.last/t.s20-1)*100,1)+" % vs. SMA 20":""} · Vola ${t.vola} % p.a.`;
 }
-const Z_INFO={tech:'Signal-Stufe, Trend zu 50-/200-Tage-Linie, RSI, 20-Tage-Momentum und auffälliges Volumen.',
-  fund:'Bewertung (KGV/PEG-Regel), wie oft die Erwartungen übertroffen wurden und die offiziellen SEC-Zahlen: Umsatzwachstum (beschleunigt?), Free-Cashflow-Marge, Netto-Cash, Aktienrückkäufe oder Verwässerung.',
-  ana:'Analysten-Empfehlungen und Abstand des durchschnittlichen Kursziels zum Kurs.',
+const Z_INFO={tech:'Minervini-Trendvorlage, relative Stärke, Wyckoff-Phase, Ereignisse des Tages (z. B. Bruch der 200-Tage-Linie), 20-Tage-Schwung und auffälliges Volumen.',
+  fund:'Bewertung (KGV/PEG-Regel), Gewinnwachstum je Aktie zum Vorjahresquartal, wie oft die Erwartungen übertroffen wurden und die offiziellen SEC-Zahlen: Umsatzwachstum (beschleunigt?), Free-Cashflow-Marge, Netto-Cash, Aktienrückkäufe oder Verwässerung.',
+  ana:'Analysten-Empfehlungen, Hoch-/Herabstufungen zum Vormonat und Kursziel-Abstand, jeweils gemessen am üblichen Analysten-Optimismus.',
   ins:'Insider-Käufe/-Verkäufe (90 Tage, SEC-Formular 4) und Aktiengeschäfte von US-Abgeordneten (90 Tage).',
   pos:'Leerverkaufsquote (viele Wetten auf fallende Kurse = Abzug) und Put/Call-Verhältnis der Optionen.',
   sent:'Einordnung der News der letzten 7 Tage (positiv/negativ, gewichtet nach Relevanz), Nachrichten-Stimmung und Reddit-Aufmerksamkeit.',
@@ -2608,9 +2608,9 @@ curBtnUpd();loadFx();setInterval(loadFx,3600000);
   <h3 id="inf-teile">🧩 Die 7 Bausteine (Gewichtung)</h3>
   <p>Jeder Baustein hat selbst einen Wert von 0–100. Ein Tipp auf den Balken zeigt, woraus er besteht. Fehlen Daten für einen Baustein, wird er einfach weggelassen.</p>
   <table>
-   <tr><td><b>Technik</b> 25 %</td><td>Kurstrend: Signal-Stufe, Lage zur 50- und 200-Tage-Linie, RSI, Schwung der letzten 20 Tage, auffälliges Volumen.</td></tr>
-   <tr><td><b>Fundamental</b> 20 %</td><td>Ist die Firma gesund und fair bewertet? KGV/PEG, übertroffene Erwartungen, offizielle SEC-Zahlen (Umsatzwachstum, Free-Cashflow, Netto-Cash, Aktienrückkäufe oder Verwässerung).</td></tr>
-   <tr><td><b>Analysten</b> 15 %</td><td>Kaufen/Halten/Verkaufen-Empfehlungen und wie weit das durchschnittliche Kursziel über oder unter dem Kurs liegt.</td></tr>
+   <tr><td><b>Technik</b> 25 %</td><td>Startwert 50, dann: Minervini-Trendvorlage (8/8 erfüllt = +15, 0/8 = −15), relative Stärke gegenüber den anderen Aktien der Watchlist (±10), Wyckoff-Phase (±6), Ereignisse des Tages wie Bruch der 50-/200-Tage-Linie, Death/Golden Cross, Kurssturz, neues Hoch oder überkauft (−12 bis +8), Schwung der letzten 20 Tage (±5) und auffälliges Volumen (±4). Anstehende Quartalszahlen senken den Wert nicht, sie sind ein Termin, kein Trendsignal.</td></tr>
+   <tr><td><b>Fundamental</b> 20 %</td><td>Ist die Firma gesund und fair bewertet? KGV/PEG, Gewinnwachstum je Aktie zum Vorjahresquartal, übertroffene Erwartungen, offizielle SEC-Zahlen (Umsatzwachstum, Free-Cashflow, Netto-Cash, Aktienrückkäufe oder Verwässerung).</td></tr>
+   <tr><td><b>Analysten</b> 15 %</td><td>Kaufen/Halten/Verkaufen-Empfehlungen, Hoch- oder Herabstufungen gegenüber dem Vormonat (±8) und wie weit das durchschnittliche Kursziel über dem Kurs liegt. Weil Analysten fast immer optimistisch sind, zählt nur, was über dem Üblichen liegt: ein Kursziel-Plus von ca. 12 % und die durchschnittliche „Kaufen“-Quote gelten als neutral (50).</td></tr>
    <tr><td><b>Insider &amp; Politik</b> 10 %</td><td>Käufe/Verkäufe von Managern (90 Tage) und Aktiengeschäfte von US-Abgeordneten.</td></tr>
    <tr><td><b>Positionierung</b> 10 %</td><td>Leerverkaufsquote und Put/Call-Verhältnis: Wie viele wetten auf fallende Kurse?</td></tr>
    <tr><td><b>Stimmung</b> 10 %</td><td>News der letzten 7 Tage (positiv/negativ, nach Wichtigkeit gewichtet) und Reddit-Aufmerksamkeit.</td></tr>
@@ -2658,7 +2658,9 @@ curBtnUpd();loadFx();setInterval(loadFx,3600000);
   <table>
    <tr><td><b>SMA 50 / 200</b></td><td>Durchschnittskurs der letzten 50 bzw. 200 Handelstage. Über der 200-Tage-Linie = langfristiger Aufwärtstrend.</td></tr>
    <tr><td><b>Golden / Death Cross</b></td><td>50-Tage-Linie kreuzt die 200-Tage-Linie nach oben (positiv) bzw. nach unten (negativ).</td></tr>
-   <tr><td><b>RSI</b></td><td>Misst Schwung (0–100). Über 70–78 überkauft (Rücksetzer wahrscheinlicher), unter 30 überverkauft.</td></tr>
+   <tr><td><b>RSI</b></td><td>Misst Schwung (0–100), berechnet nach Wilder (14 Tage, wie bei TradingView). Über 70–78 überkauft (Rücksetzer wahrscheinlicher), unter 30 überverkauft.</td></tr>
+   <tr><td><b>Minervini-Trendvorlage</b></td><td>8 Regeln von Mark Minervini für einen gesunden Aufwärtstrend („Stage 2“): Kurs über der 150- und 200-Tage-Linie, 150 über 200, 200-Tage-Linie steigt seit mind. 1 Monat, 50-Tage-Linie über 150 und 200, Kurs über der 50-Tage-Linie, mind. 30 % über dem Jahrestief, höchstens 25 % unter dem Jahreshoch und relative Stärke besser als der S&amp;P 500 (gewichtete 12-Monats-Performance).</td></tr>
+   <tr><td><b>Wyckoff-Phase</b></td><td>Vereinfachte Einordnung nach Richard Wyckoff: Akkumulation (Boden), Markup (Aufwärtsphase), Distribution (Top), Markdown (Abwärtsphase). Grundlage: Handelsspanne der letzten ca. 2 Monate, Vortrend und ob an Plus- oder Minus-Tagen mehr gehandelt wird. Dazu Spring (Fehlausbruch nach unten, positiv), Upthrust (Fehlausbruch nach oben, negativ) und Ausbrüche mit hohem Volumen.</td></tr>
    <tr><td><b>Volatilität</b></td><td>Wie stark der Kurs schwankt (% pro Jahr). Hohe Vola = kleinere Positionen.</td></tr>
    <tr><td><b>KGV / PEG</b></td><td>Kurs geteilt durch Gewinn je Aktie. PEG = KGV geteilt durch Gewinnwachstum. PEG um 1 gilt als fair.</td></tr>
    <tr><td><b>Free-Cashflow</b></td><td>Geld, das nach allen Investitionen wirklich übrig bleibt.</td></tr>

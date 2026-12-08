@@ -109,7 +109,7 @@ def main():
                      "label": LABELS["buy"] if act["lvl"] == "buy" else "🔎 Auffällig: hohes Volumen",
                      "why": why, "idea": act["idea"] if act["lvl"] == "buy" else
                      "Beobachten: Hält der Kurs das Niveau, kann ein Trend entstehen",
-                     "stop": act["stop"], "rsi": act["rsi"], "p20": act["p20"], "dd": act["dd"],
+                     "stop": act["stop"], "rsi": act["rsi"], "p20": act["p20"], "dd": act["dd"], "ev": act["ev"],
                      "vol": vi, "score": round(score, 2), "hi52": round(max(closes), 4), "lo52": round(min(closes), 4),
                      "mm": minervini([r[1] for r in vrows], spx_rs), "wyk": wyckoff([r[1] for r in vrows], [r[2] for r in vrows]),
                      "sma50": round(s50, 4) if s50 else None, "sma200": round(sma(closes, 200), 4) if sma(closes, 200) else None,

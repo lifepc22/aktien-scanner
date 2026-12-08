@@ -2,9 +2,9 @@
 """Aktien-Scanner: Gesamtscore 0–100 je Aktie aus allen Datenquellen.
 
 Sieben Bausteine (je 0–100, 50 = neutral), fehlende Bausteine werden weggelassen und die Gewichte neu verteilt:
-  Technik 25 %        Signal-Stufe, Trend (SMA 50/200), RSI, 20-Tage-Momentum, Volumen, Minervini, Wyckoff
+  Technik 25 %        Minervini-Trendvorlage, relative Stärke, Wyckoff, Tagesereignisse, 20-Tage-Momentum, Volumen
   Fundamental 20 %    Bewertung (KGV/PEG-Regel), SEC-Zahlen: Wachstum, Free-Cashflow-Marge, Netto-Cash, Rückkäufe
-  Analysten 15 %      Empfehlungen, Kursziel-Abstand
+  Analysten 15 %      Empfehlungen und Hoch-/Herabstufungen (gegen den üblichen Optimismus normiert), Kursziel-Abstand
   Insider/Politik 10 % Insider-Käufe/-Verkäufe (90 T.), Käufe/Verkäufe von US-Abgeordneten (90 T.)
   Positionierung 10 % Leerverkaufsquote, Put/Call-Verhältnis
   Stimmung 10 %       Einordnung der News (7 T.), Alpha-Vantage-Stimmung, Reddit-Aufmerksamkeit
@@ -42,32 +42,47 @@ def label(t):
     return "stark" if t >= 70 else "positiv" if t >= 57 else "neutral" if t >= 43 else "schwach" if t >= 30 else "sehr schwach"
 
 
+EV = {"br200": -8, "death": -6, "crash": -6, "br50": -4, "golden": 4, "high": 4, "ob": -4}
+EV_TXT = {"br200": "unter SMA 200 gefallen", "death": "Death Cross", "crash": "Kurssturz", "br50": "unter SMA 50 gefallen",
+          "golden": "Golden Cross", "high": "nahe 52W-Hoch", "ob": "überkauft"}
+
+
 def tech(p, why):
+    """Technik aus Bausteinen um 50 herum: Trendstruktur (Minervini), relative Stärke, Wyckoff,
+    Ereignisse des Tages, Schwung und Volumen. Termine (Quartalszahlen) zählen hier bewusst nicht."""
     a = p.get("action") or {}
-    base = {"buy": 75, "watch": 58, "hold": 50, "warn": 32, "danger": 18}.get(a.get("lvl"))
-    if base is None:
-        return None
-    s = base
     px, s50, s200 = p.get("price"), p.get("sma50"), p.get("sma200")
-    if px and s50 and s200:
-        s += 8 if px > s50 > s200 else 4 if px > s200 else -4 if px > s50 else -8
-    rsi = a.get("rsi")
-    if rsi is not None:
-        s += -6 if rsi >= 78 else 4 if rsi <= 28 and a.get("lvl") != "danger" else 0
+    if not a.get("lvl") or not px:
+        return None
+    s, txt = 50.0, []
+    mm = p.get("mm") or {}
+    if mm.get("of"):                                   # Trend Template: 8/8 → +15, 0/8 → −15
+        s += (mm["n"] / mm["of"] - 0.5) * 30
+        txt.append(f"Minervini {mm['n']}/{mm['of']}")
+    elif s50 and s200:
+        s += 12 if px > s50 > s200 else 5 if px > s200 else -5 if px > s50 else -12
+    if mm.get("rsRank") is not None:                   # relative Stärke in der Watchlist: ±10
+        s += (mm["rsRank"] - 50) * 0.2
+        txt.append(f"rel. Stärke {mm['rsRank']}/99")
+    elif mm.get("rs") is not None and mm.get("spxRs") is not None:
+        s += max(-10, min(10, (mm["rs"] - mm["spxRs"]) / 3))
+    wy = p.get("wyk") or {}
+    if wy.get("sc") is not None:                       # Wyckoff-Phase: ±6
+        s += 3 * wy["sc"]
+    ev = a.get("ev")
+    if ev is None:                                     # ältere Daten ohne Ereignisliste: Signal-Stufe als Ersatz
+        s += {"buy": 4, "watch": 2, "hold": 0, "warn": -3, "danger": -8}.get(a.get("lvl"), 0)
+        ev = []
+    s += max(-12, min(8, sum(EV.get(e, 0) for e in ev)))
+    txt += [EV_TXT[e] for e in ev if e in EV_TXT]
     p20 = a.get("p20")
-    if p20 is not None:
-        s += max(-8, min(8, p20 / 2.5))
+    if p20 is not None:                                # Schwung 20 Tage: ±5
+        s += max(-5, min(5, p20 / 4))
     rv = (p.get("vol") or {}).get("rvol")
     if rv and rv >= 2:
         s += 4 if (p.get("chg") or 0) > 0 else -4
-    mm = p.get("mm") or {}
-    if mm.get("of"):                      # Minervini Trend Template: 8/8 → +6, 0/8 → −6
-        s += (mm["n"] - mm["of"] / 2) * 12 / mm["of"]
-    wy = p.get("wyk") or {}
-    if wy.get("sc") is not None:          # Wyckoff-Phase: −2 … +2 → −4 … +4
-        s += 2 * wy["sc"]
-    why.append(f"Technik: {re.sub(r'^[^A-Za-zÄÖÜäöü]+', '', a.get('label', '').split(':')[0]).strip()}" + (f", RSI {round(rsi)}" if rsi is not None else "")
-               + (f", Minervini {mm['n']}/{mm['of']}" if mm.get("of") else ""))
+    rsi = a.get("rsi")
+    why.append("Technik: " + (", ".join(txt[:3]) or "Trend") + (f", RSI {round(rsi)}" if rsi is not None else ""))
     return clamp(s)
 
 
@@ -78,6 +93,9 @@ def fund(p, sec, why):
     if lv is not None:
         parts.append(lv)
         why.append(f"Bewertung: {v.get('lvl')}")
+    eq = (v.get("fund") or {}).get("epsQ")
+    if eq is not None:                                 # Gewinnwachstum je Aktie zum Vorjahresquartal
+        parts.append(50 + max(-20, min(20, eq / 2)))
     last = v.get("last") or {}
     if last.get("of"):
         parts.append(40 + 20 * last.get("beats", 0) / last["of"])
@@ -102,22 +120,34 @@ def fund(p, sec, why):
     return clamp(sum(parts) / len(parts)) if parts else None
 
 
+REC_AVG = 0.8   # Analysten sind im Schnitt optimistisch: ca. +0,8 auf der Skala −2 … +2 ist „normal“
+TGT_AVG = 12    # übliches Kursziel-Plus in %; erst was darüber liegt, ist ein echtes Plus
+
+
+def rec_score(r):
+    n = sum(r.get(k, 0) for k in ("strongBuy", "buy", "hold", "sell", "strongSell"))
+    return (2 * r.get("strongBuy", 0) + r.get("buy", 0) - r.get("sell", 0) - 2 * r.get("strongSell", 0)) / n if n else None
+
+
 def ana(p, x, why):
-    parts = []
+    parts, adj = [], 0
     r = x.get("rec")
-    if r:
-        n = sum(r.get(k, 0) for k in ("strongBuy", "buy", "hold", "sell", "strongSell"))
-        if n:
-            sc = (2 * r.get("strongBuy", 0) + r.get("buy", 0) - r.get("sell", 0) - 2 * r.get("strongSell", 0)) / n
-            parts.append(50 + sc * 22)
+    sc = rec_score(r) if r else None
+    if sc is not None:
+        parts.append(50 + (sc - REC_AVG) * 25)
+        pv = rec_score(r.get("prev") or {})
+        if pv is not None:                             # Hoch- oder Herabstufungen zum Vormonat: ±8
+            adj = max(-8, min(8, (sc - pv) * 40))
+            if abs(sc - pv) >= 0.1:
+                why.append("Analysten stufen " + ("hoch" if sc > pv else "herab"))
     elif (x.get("yrec") or {}).get("mean"):
-        parts.append(50 + (3 - x["yrec"]["mean"]) * 22)       # Yahoo: 1 = stark kaufen … 5 = verkaufen
+        parts.append(50 + (3 - x["yrec"]["mean"] - REC_AVG) * 25)   # Yahoo: 1 = stark kaufen … 5 = verkaufen
     t = x.get("tgt") or {}
     if t.get("a") and p.get("price"):
         up = (t["a"] / p["price"] - 1) * 100
-        parts.append(50 + max(-30, min(30, up)))
+        parts.append(50 + max(-25, min(25, up - TGT_AVG)))
         why.append(f"Kursziel {up:+.0f} %")
-    return clamp(sum(parts) / len(parts)) if parts else None
+    return clamp(sum(parts) / len(parts) + adj) if parts else None
 
 
 def insider(x, cg, why):
@@ -187,7 +217,8 @@ def main():
     hist = old.get("hist", {})
     disc = {d["tk"]: {"price": d["price"], "chg": d["chg"], "sma50": d.get("sma50"), "sma200": d.get("sma200"),
                       "vol": d.get("vol"), "val": d.get("val"), "mm": d.get("mm"), "wyk": d.get("wyk"),
-                      "action": {"lvl": d.get("lvl"), "label": d.get("label"), "rsi": d.get("rsi"), "p20": d.get("p20")}}
+                      "action": {"lvl": d.get("lvl"), "label": d.get("label"), "rsi": d.get("rsi"), "p20": d.get("p20"),
+                                 "ev": d.get("ev")}}
             for d in load("discover.json", {}).get("items", []) if d["tk"] not in P}
     mkt = clamp(M["score"] / 2 * 100) if M.get("score") is not None else None
     out = {}

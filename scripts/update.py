@@ -233,6 +233,10 @@ def assess(closes, earn_days):
         why["watch"].append("Rücksetzer an SMA 50 im Aufwärtstrend")
         ideas.append("Auf Drehen nach oben achten – möglicher Einstieg")
 
+    # Ereignisse für den Technik-Baustein im Gesamtscore (ohne Termine wie Quartalszahlen)
+    ev = [k for k, on in (("br200", br200), ("death", death), ("crash", bool(s50 and last < s50 and chg <= -7)),
+                          ("br50", br50 and not br200), ("golden", golden),
+                          ("high", bool(up and last >= hi * (1 - SETUP_NEAR_HIGH))), ("ob", r is not None and r >= 78)) if on]
     lvl = next((k for k in LEVELS[:-1] if why[k]), "hold")
     reasons = [w for k in LEVELS[:-1] for w in why[k]]
     if lvl == "hold":
@@ -246,6 +250,7 @@ def assess(closes, earn_days):
         "rsi": round(r, 1) if r is not None else None,
         "p20": round(p20, 2) if p20 is not None else None,
         "dd": round(dd, 2), "trend": "auf" if up else "ab" if down else "seitwärts",
+        "ev": ev,
     }
 
 
