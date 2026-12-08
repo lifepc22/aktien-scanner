@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T05:32:02+00:00",
+"updated": "2026-12-08T06:02:21+00:00",
 "av": {
 "date": "2026-12-08",
 "used": 2,
@@ -247,20 +247,20 @@
 ]
 },
 "batch": [
-"AKAM",
-"ALAB",
-"AMD",
-"BE",
-"DELL",
-"DOCN",
-"GLXY",
-"IBM",
-"IONQ",
-"MRVL",
-"RKLB",
-"SNOW",
-"STRL",
-"TSM"
+"AAPL",
+"AMAT",
+"APLD",
+"ASML",
+"BABA",
+"CLSK",
+"CORZ",
+"CRWV",
+"HIVE",
+"HYNIX",
+"MARA",
+"RIOT",
+"SATS",
+"ULTA"
 ],
 "stocks": {
 "MU": {
@@ -1300,7 +1300,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T04:02+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 28,
@@ -1348,11 +1348,11 @@
 },
 "pc": {
 "vol": 0.9,
-"oi": 1.07,
+"oi": 0.52,
 "pv": 8756,
 "cv": 9696,
-"po": 38259,
-"co": 35914,
+"po": 319,
+"co": 610,
 "exp": 4,
 "asOf": "2026-12-08"
 },
@@ -1373,7 +1373,7 @@
 "mean": 1.3659,
 "n": 16
 },
-"at": "2026-12-08T04:02+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "AAPL": {
 "rd": {
@@ -1448,12 +1448,12 @@
 "r": 4
 },
 {
-"id": "304c2cd1-2e85-34b1-ade0-efebf4d90467",
+"id": "fh144404897",
 "t": "Apple Stock Rises as Evercore Calls It a Rare Safe Haven in Big Tech",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-rises-evercore-calls-190556119.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=8e9d22686563ba54a688a075c3aa0ae0c8d301209275f8c2f154678f44e34549",
 "ts": 1796670356,
-"de": "Apple-Aktie steigt, da Evercore sie als seltenen sicheren Hafen im Big Tech bezeichnet",
+"de": "Apple-Aktie steigt, da Evercore sie als seltenen sicheren Hafen im Big-Tech-Sektor bezeichnet.",
 "s": "p",
 "r": 4
 },
@@ -1488,7 +1488,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T04:02+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -1579,11 +1579,11 @@
 },
 "pc": {
 "vol": 0.79,
-"oi": 1.36,
+"oi": null,
 "pv": 102878,
 "cv": 130385,
-"po": 137424,
-"co": 101096,
+"po": 0,
+"co": 0,
 "exp": 4,
 "asOf": "2026-12-08"
 },
@@ -1604,7 +1604,7 @@
 "mean": 2.1591,
 "n": 38
 },
-"at": "2026-12-08T04:02+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "AMZN": {
 "rd": {
@@ -9526,6 +9526,16 @@
 "tk": "CRWV",
 "news": [
 {
+"id": "694f3626-4411-3b60-8bf2-1f3a7c19f8ff",
+"t": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-043551703.html",
+"ts": 1796704551,
+"de": "ARK Invest von Cathie Wood kauft AMD-Aktien im Wert von über 7 Mio. $; AMD expandiert mit Robotec-Deal in Physical AI.",
+"s": "o",
+"r": 2
+},
+{
 "id": "bd9efdc5-c282-35e0-905b-897494433905",
 "t": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
 "src": "TheStreet",
@@ -9614,19 +9624,9 @@
 "de": "Anthropic-CEO warnte vor KI-Pause ohne China; Aktie fällt 8% nach 27% Anstieg in einer Woche.",
 "s": "n",
 "r": 2
-},
-{
-"id": "b14a3af4-23b5-3743-85a0-d51fa4b31c79",
-"t": "Musk Admits SpaceX Is Short of Compute: “We Ourselves Desperately Want to Rent.” Good News for CoreWeave",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/musk-admits-spacex-short-compute-193724905.html",
-"ts": 1796672244,
-"de": "Musk räumt ein, dass SpaceX Rechenkapazität fehlt: Gute Nachrichten für CoreWeave",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-08T03:32+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -9717,11 +9717,11 @@
 },
 "pc": {
 "vol": 0.63,
-"oi": 0.81,
+"oi": null,
 "pv": 51697,
 "cv": 81921,
-"po": 331290,
-"co": 410604,
+"po": 0,
+"co": 0,
 "exp": 4,
 "asOf": "2026-12-08"
 },
@@ -9742,7 +9742,7 @@
 "mean": 1.8372,
 "n": 40
 },
-"at": "2026-12-08T03:32+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "APLD": {
 "rd": {
@@ -9857,7 +9857,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T03:32+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 17,
@@ -9948,11 +9948,11 @@
 },
 "pc": {
 "vol": 0.54,
-"oi": 0.54,
+"oi": null,
 "pv": 12730,
 "cv": 23753,
-"po": 47798,
-"co": 88871,
+"po": 0,
+"co": 0,
 "exp": 4,
 "asOf": "2026-12-08"
 },
@@ -9973,7 +9973,7 @@
 "mean": 1.375,
 "n": 16
 },
-"at": "2026-12-08T03:32+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "AMAT": {
 "rd": {
@@ -10088,7 +10088,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-08T03:32+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -10144,17 +10144,17 @@
 },
 "pc": {
 "vol": 0.98,
-"oi": 1.0,
+"oi": 0.07,
 "pv": 10828,
 "cv": 11035,
-"po": 61525,
-"co": 61477,
+"po": 8,
+"co": 121,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 12.601,
-"pe": 24.7274,
+"pf": 12.4953,
+"pe": 25.4743,
 "mc": 247650009088.0,
 "nm": 29.286,
 "gm": 49.988,
@@ -10169,7 +10169,7 @@
 "mean": 1.45,
 "n": 35
 },
-"at": "2026-12-08T03:32+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "ULTA": {
 "rd": {
@@ -10284,7 +10284,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-08T03:32+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 16,
@@ -10346,18 +10346,18 @@
 "asOf": "2026-12-08"
 },
 "pc": {
-"vol": 0.81,
-"oi": 1.53,
+"vol": 0.8,
+"oi": 1.06,
 "pv": 1050,
-"cv": 1302,
-"po": 7814,
-"co": 5121,
+"cv": 1305,
+"po": 195,
+"co": 184,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 20.3724,
-"pe": 23.8615,
+"pf": 20.2221,
+"pe": 23.202,
 "mc": 27490859008.0,
 "nm": 9.339,
 "gm": 43.059,
@@ -10372,7 +10372,7 @@
 "mean": 1.75,
 "n": 25
 },
-"at": "2026-12-08T03:32+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "MARA": {
 "rd": {
@@ -10487,7 +10487,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T03:32+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 10,
@@ -10578,11 +10578,11 @@
 },
 "pc": {
 "vol": 0.63,
-"oi": 0.54,
+"oi": null,
 "pv": 38857,
 "cv": 61413,
-"po": 194207,
-"co": 362885,
+"po": 0,
+"co": 0,
 "exp": 4,
 "asOf": "2026-12-08"
 },
@@ -10603,7 +10603,7 @@
 "mean": 2.1333,
 "n": 13
 },
-"at": "2026-12-08T03:32+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "CLSK": {
 "rd": {
@@ -10685,6 +10685,26 @@
 "r": 2
 },
 {
+"id": "7dba5556-78e3-3768-9758-0eb8e58a68d7",
+"t": "TeraWulf Sinks 13% on $5 Billion Anthropic Bond Plan: CFO Says Lease Is “Backstopped by Google”",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-sinks-13-5-billion-164116791.html",
+"ts": 1796402476,
+"de": "TeraWulf fällt 13 % wegen 5-Mrd.-$-Anleihenplan mit Anthropic; CFO sagt, Leasing sei 'durch Google abgesichert'.",
+"s": "o",
+"r": 2
+},
+{
+"id": "beb8606e-fb43-3acc-b20c-62a35adba8fc",
+"t": "SpaceX Falls 5% as OpenAI’s Stalled Revenue Drags AI Compute Stocks Lower",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/spacex-falls-5-openai-stalled-162819340.html",
+"ts": 1796401699,
+"de": "SpaceX fällt 5 %, da stockende OpenAI-Umsätze KI-Compute-Aktien drücken.",
+"s": "n",
+"r": 2
+},
+{
 "id": "fh140316583",
 "t": "Watching Keel Infrastructure; Hearing Zacks Technical Analysis & Zacks Rank Buys Stock",
 "src": "Benzinga",
@@ -10693,29 +10713,9 @@
 "de": "Beobachtung von Keel Infrastructure; Zacks-Analyse und Zacks-Rank-Kaufsignal für CleanSpark.",
 "s": "p",
 "r": 2
-},
-{
-"id": "5c97ce9a-427d-303b-ad33-a4b3a4b0639d",
-"t": "CleanSpark Soars 12% in a Week as Bitcoin Rebounds, Trailing IREN and Cipher Digital. Is Texas the Drag?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-soars-12-week-bitcoin-165643869.html",
-"ts": 1796317003,
-"de": "CleanSpark steigt in einer Woche 12% mit Bitcoin-Erholung, hinter IREN und Cipher; ist Texas die Bremse?",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144361205",
-"t": "President Trump Signs Energy And Infrastructure Permitting Bill Into Law",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=3fc23325ec67e12e63ba20f9b07e2dcb57322a4bd56d516e7ed999734f68189f",
-"ts": 1796314610,
-"de": "Präsident Trump unterzeichnet Gesetz zur Genehmigung von Energie- und Infrastrukturprojekten.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-08T03:32+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 15,
@@ -10792,11 +10792,11 @@
 },
 "pc": {
 "vol": 0.06,
-"oi": 0.24,
+"oi": 0.0,
 "pv": 2730,
 "cv": 42314,
-"po": 36652,
-"co": 150437,
+"po": 0,
+"co": 196,
 "exp": 4,
 "asOf": "2026-12-08"
 },
@@ -10817,7 +10817,7 @@
 "mean": 1.3333,
 "n": 15
 },
-"at": "2026-12-08T03:32+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "RIOT": {
 "rd": {
@@ -10932,7 +10932,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T03:32+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -10988,11 +10988,11 @@
 },
 "pc": {
 "vol": 0.31,
-"oi": 0.39,
+"oi": null,
 "pv": 29029,
 "cv": 93185,
-"po": 266587,
-"co": 683006,
+"po": 70,
+"co": 0,
 "exp": 4,
 "asOf": "2026-12-08"
 },
@@ -11013,7 +11013,7 @@
 "mean": 1.3636,
 "n": 22
 },
-"at": "2026-12-08T03:32+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "HIVE": {
 "rd": {
@@ -11055,7 +11055,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T03:32+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -11111,11 +11111,11 @@
 },
 "pc": {
 "vol": 0.66,
-"oi": 0.11,
+"oi": null,
 "pv": 183,
 "cv": 279,
-"po": 4677,
-"co": 41514,
+"po": 0,
+"co": 0,
 "exp": 4,
 "asOf": "2026-12-08"
 },
@@ -11136,7 +11136,7 @@
 "mean": null,
 "n": 9
 },
-"at": "2026-12-08T03:32+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "CORZ": {
 "rd": {
@@ -11248,7 +11248,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T03:32+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -11339,11 +11339,11 @@
 },
 "pc": {
 "vol": 0.77,
-"oi": 0.42,
+"oi": 0.01,
 "pv": 6017,
 "cv": 7779,
-"po": 135816,
-"co": 322420,
+"po": 89,
+"co": 8102,
 "exp": 4,
 "asOf": "2026-12-08"
 },
@@ -11364,7 +11364,7 @@
 "mean": 1.3182,
 "n": 21
 },
-"at": "2026-12-08T03:32+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "SATS": {
 "rd": {
@@ -11446,7 +11446,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-08T03:32+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 8,
@@ -11510,7 +11510,7 @@
 "mean": null,
 "n": null
 },
-"at": "2026-12-08T03:32+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "BABA": {
 "rd": {
@@ -11562,67 +11562,57 @@
 "r": 3
 },
 {
-"id": "e033c289-110a-306d-aa11-2ddcb85ccc5d",
+"id": "fh144393505",
 "t": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/gavin-baker-warns-huawei-may-165202005.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=058f692d0dff0b4899492eaab64da91d63391d9ff66e5def1cd39109824ecdd6",
 "ts": 1796575922,
-"de": "Gavin Baker warnt, Huawei „könnte Nvidia einholen“ bei KI-Hardware, eine größere Gefahr als verlorene China-Umsätze",
+"de": "Gavin Baker warnt, Huawei 'könnte Nvidia einholen' bei KI-Hardware; größere Bedrohung als verlorene China-Umsätze.",
 "s": "n",
 "r": 2
 },
 {
-"id": "aa9d1934-4623-390c-924e-df8ca5b64348",
+"id": "fh144392484",
 "t": "Bad News for Nvidia: White House AI Czar Says China Won’t Let “600,000 H200s” In",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/bad-news-nvidia-white-house-082636736.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=bc3eab28553f5a396476b29704c65a5ea927ca23dd85702d9a8a0253e13cfd96",
 "ts": 1796545596,
-"de": "Schlechte Nachricht für Nvidia: KI-Zar des Weißen Hauses sagt, China lasse „600.000 H200“ nicht ins Land",
+"de": "Schlechte Nachrichten für Nvidia: KI-Beauftragter des Weißen Hauses sagt, China lässt '600.000 H200' nicht ins Land.",
 "s": "n",
 "r": 2
 },
 {
-"id": "580c63eb-86e2-3a1a-b207-970dfe7ae479",
-"t": "TSMC Fell 26% From Its High. Next Week’s November Sales Will Show if China Curbs Hurt",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-fell-26-high-next-213248017.html",
-"ts": 1796506368,
-"de": "TSMC ist 26% unter sein Hoch gefallen; die Novemberumsätze zeigen nächste Woche, ob Chinas Beschränkungen schaden",
-"s": "o",
-"r": 2
-},
-{
-"id": "b853a0dc-33e2-3bf6-bd41-6db7629440ec",
+"id": "fh144389997",
 "t": "Alibaba's Qwen4-35B-A3B Is the Cheapest Model on the DualEntry Accounting AI Benchmark, Matching Claude Sonnet 5.5 at 1/167th of the Cost",
-"src": "Business Wire",
-"url": "https://finance.yahoo.com/technology/ai/articles/alibabas-qwen4-35b-a3b-cheapest-154500076.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=06e75699decaae666f6e4ff7d0b3d77918af07de480a4d7203bd187c9d5a014e",
 "ts": 1796485500,
-"de": "Alibabas Qwen4-35B-A3B ist das günstigste Modell im DualEntry-Buchhaltungs-KI-Benchmark und erreicht Claude Sonnet 5.5 zu 1/167 der Kosten.",
+"de": "Alibabas Qwen4-35B-A3B ist laut DualEntry-Buchhaltungs-KI-Benchmark das günstigste Modell, bei 1/167 der Kosten von Claude Sonnet 5.5.",
 "s": "p",
-"r": 3
+"r": 2
 },
 {
-"id": "2b8d8025-54bf-3bd3-8162-f19e3934f253",
+"id": "fh144371071",
 "t": "Alibaba (BABA) Stock Sees Fair Value Cut As Analysts Weigh AI Cloud And Export Rules",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-baba-stock-sees-fair-031541179.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=80dad4819187c7dc8fe8b1a3daab50721cccddfe2a5a6da7ae7c4aa6bf4d37cb",
 "ts": 1796440541,
-"de": "Alibaba-Aktie: Analysten senken das faire Wert-Ziel, während sie KI-Cloud und Exportregeln abwägen.",
+"de": "Alibaba-Aktie (BABA): Fairer Wert wird gesenkt, während Analysten KI-Cloud und Exportregeln abwägen.",
 "s": "n",
-"r": 4
+"r": 5
 },
 {
-"id": "1fc9e7e2-710b-3e7b-9698-bafa2c6be4fe",
+"id": "fh144370669",
 "t": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-shifts-nvidia-chips-021517894.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=1963c377a2969f41cc3ac4eb7022913dd6c66805c43a73fd8f5b942578fe59e1",
 "ts": 1796436917,
-"de": "Alibaba wechselt von Nvidia-Chips weg und schließt einen KI-Deal für Fahrzeuge ab.",
+"de": "Alibaba (BABA) wendet sich von Nvidia-Chips ab und schließt einen KI-Deal für Fahrzeuge.",
 "s": "p",
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-08T03:32+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11640,10 +11630,10 @@
 "asOf": "2026-12-08"
 },
 "tgt": {
-"a": 157.3301,
-"md": 160.0192,
-"h": 205.0246,
-"l": 77.9112,
+"a": 157.3867,
+"md": 160.0768,
+"h": 205.0984,
+"l": 77.9392,
 "n": 40,
 "src": "Yahoo",
 "asOf": "2026-12-08"
@@ -11699,17 +11689,17 @@
 },
 "pc": {
 "vol": 1.43,
-"oi": 0.62,
+"oi": 1.15,
 "pv": 23331,
 "cv": 16317,
-"po": 182877,
-"co": 297144,
+"po": 4092,
+"co": 3564,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
 "pf": 9.4503,
-"pe": 12.844,
+"pe": 12.979,
 "mc": 215194124288.0,
 "nm": 10.959,
 "gm": 37.915,
@@ -11724,7 +11714,7 @@
 "mean": 1.325,
 "n": 40
 },
-"at": "2026-12-08T03:32+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
@@ -11830,9 +11820,9 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-08T03:32+00:00",
+"newsAsOf": "2026-12-08T06:02+00:00",
 "tgt": {
-"a": 2823819.0,
+"a": 2790485.8,
 "md": 3000000.0,
 "h": 4300000.0,
 "l": 1350000.0,
@@ -11841,9 +11831,9 @@
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 2.3075,
+"pf": 2.3338,
 "pe": null,
-"mc": 875120054763520.0,
+"mc": 882876967026688.0,
 "nm": 70.137,
 "gm": 77.381,
 "rg": 327.9,
@@ -11857,7 +11847,7 @@
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-08T03:32+00:00"
+"at": "2026-12-08T06:02+00:00"
 },
 "LNVGY": {
 "rd": {
