@@ -75,29 +75,29 @@
   "risiken": "Die Aktie hat ein sehr hohes Beta von 3,78, Kursschwankungen fallen also deutlich stärker aus als der Markt. Die Verschuldung ist mit einem Verhältnis Schulden zu Eigenkapital von 1,78 erhöht."
  },
  "AKAM": {
-  "asOf": "2026-12-07T08:32+00:00",
-  "basis": "2026-12-04",
-  "bilanz": "moderate Verschuldung, positive Nettomarge",
+  "asOf": "2026-12-08T17:35+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "Netto-Cash, Cashflow-stark, aber Verschuldung",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Unter SMA 200, Abwärtstrend intakt",
-    "typ": "warn"
+    "text": "Netto-Cash 3,5 Mrd. USD, FCF-Marge 12,4 %",
+    "typ": "ok"
    },
    {
-    "text": "KGV 40,5 bei fallendem Gewinn",
+    "text": "KGV 40,5 bei sinkendem Gewinn",
     "typ": "bad"
    },
    {
-    "text": "Letztes Quartal über Erwartung",
-    "typ": "ok"
+    "text": "Leerverkaufsquote 18 % des Streubesitzes",
+    "typ": "warn"
    }
   ],
-  "fazit": "Akamai notiert mit 108,82 USD knapp 32,5 % unter dem 52-Wochen-Hoch und liegt unter der SMA 200 im Abwärtstrend, der RSI von 76,9 signalisiert zugleich kurzfristig überhitzte Kursbewegung nach dem Tagesplus von 7,28 %. Mit einem KGV von 40,5 gilt die Aktie laut Bewertungsregel als teuer, obwohl das erwartete KGV bei 15,8 liegt. Die 22 Analysten sehen im Schnitt 21 % Potenzial zum Kursziel von 131,87 USD, bei 8 starken Kaufempfehlungen und 10 Halteempfehlungen. Hauptthema in den News ist die HSBC-Hochstufung und der Anthropic-Deal als KI-Fantasie.",
-  "lvl": "warn",
+  "fazit": "Akamai notiert bei 111,8 USD, rund 30 % unter dem 52-Wochen-Hoch, bei seitwärts laufendem Trend ohne klares Signal (RSI 69,9). Die Bewertung gilt als teuer: KGV 40,5 bei rückläufigem Gewinn, das erwartete KGV liegt bei 16. Das Analystenkursziel von 131,87 USD impliziert rund 18 % Potenzial, die Empfehlungen sind überwiegend positiv. Im Mittelpunkt der aktuellen Nachrichten stehen KI-Einsätze und der Ausbau der Cloud-Kapazitäten.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie ist im letzten Quartal um knapp 20 % gesunken, und die hohe Bewertung bei schrumpfendem Gewinn bleibt angreifbar. Zudem liegt der Verschuldungsgrad bei 1,47."
+  "risiken": "Der Gewinn je Aktie ist im Quartalsvergleich um rund 20 % gesunken, bei einer Verschuldung von 1,47 Schulden/Eigenkapital. Die Leerverkaufsquote liegt bei 18 % des Streubesitzes."
  },
  "ALAB": {
   "asOf": "2026-12-07T08:32+00:00",
@@ -1700,29 +1700,29 @@
   "risiken": "Der Umsatz im letzten Quartal liegt leicht unter dem Vorjahr, der Gewinn je Aktie ist um 65 % gefallen. Die Analystenmehrheit empfiehlt Halten oder Verkaufen."
  },
  "ULTA": {
-  "asOf": "2026-12-08T16:05+00:00",
+  "asOf": "2026-12-08T17:35+00:00",
   "basis": "2026-12-08",
   "bilanz": "Netto-Cash, solide Marge",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Letztes Quartal über Gewinnerwartung",
+    "text": "Letztes Quartal Gewinn je Aktie über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Aktienanzahl um 5,36 % gesunken",
+    "text": "Aktienanzahl im Jahresvergleich um 5,4 % gesunken",
     "typ": "ok"
    },
    {
-    "text": "Put/Call-Verhältnis über 1, vorsichtig",
+    "text": "Put/Call-Verhältnis über 1, vorsichtige Stimmung",
     "typ": "warn"
    }
   ],
-  "fazit": "Ulta Beauty notiert bei 672,06 USD, rund 4,9 % unter dem 52-Wochen-Hoch, im Aufwärtstrend mit RSI 60. Die Bewertung gilt als fair (KGV 23, PEG 1,9), die letzten Zahlen lagen leicht über den Erwartungen. Analysten sind überwiegend positiv, das Durchschnittskursziel von 696 USD liegt 3,6 % über dem Kurs. Wichtigstes Thema sind die Hochstufung durch William Blair und die abgeschlossene Partnerschaft nach der Trennung von Target.",
-  "lvl": "buy",
+  "fazit": "Ulta Beauty notiert mit 665,94 USD knapp 6 % unter dem 52-Wochen-Hoch und liegt im intakten Aufwärtstrend (RSI 58,5), ohne aktuelles Kaufsignal. Die Bewertung gilt als fair (KGV 23,5, PEG 1,9), und die letzten Zahlen übertrafen die Erwartungen leicht. Das Analystenkursziel von 696,2 USD liegt rund 4,5 % über dem Kurs, und die Empfehlungen sind überwiegend positiv. Das wichtigste Thema der News sind mehrere Hochstufungen, etwa durch William Blair auf Outperform.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Leerverkaufsquote von 4,7 % und ein Put/Call-Verhältnis von 1,18 zeigen eine vorsichtige Haltung am Markt. Das schwache Marktumfeld mit hohen US-Zinsen belastet zusätzlich."
+  "risiken": "Der Put/Call-Verhältnis von 1,18 zeigt eher vorsichtige Anleger am Optionsmarkt. Das schwache Marktumfeld mit einem Nasdaq-100-Abstand von -5,7 % zur 200-Tage-Linie und einer 10-Jahres-Rendite von 4,99 % könnte die Bewertung belasten."
  },
  "UNH": {
   "asOf": "2026-12-07T08:21+00:00",
