@@ -17,7 +17,7 @@ on:
 
 permissions:
   contents: write
-  actions: read
+  actions: write
 
 concurrency:
   group: eilmeldung
@@ -39,6 +39,33 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ALERT_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test || '' }}
         run: python scripts/alert.py
+
+      - name: Tagesupdate nachholen, falls der geplante Lauf ausgefallen ist
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          STALE=$(python3 - <<'PY'
+          import json
+          from datetime import datetime, timedelta, timezone
+          up = datetime.fromisoformat(json.load(open("data/prices.json"))["updated"])
+          now = datetime.now(timezone.utc)
+          # letzter US-Handelsschluss (21:00 UTC, Mo–Fr) plus 45 Min. Puffer
+          c = now.replace(hour=21, minute=45, second=0, microsecond=0)
+          if now < c: c -= timedelta(days=1)
+          while c.weekday() > 4: c -= timedelta(days=1)
+          print("1" if up < c - timedelta(minutes=45) else "0")
+          PY
+          )
+          echo "Tagesdaten veraltet: $STALE"
+          if [ "$STALE" = "1" ]; then
+            RUNNING=$(gh run list --workflow update.yml --limit 5 --json status --jq '[.[]|select(.status!="completed")]|length')
+            if [ "$RUNNING" = "0" ]; then gh workflow run update.yml && echo "Tagesupdate gestartet"; fi
+          fi
+
+      - name: Deutsche Börsenkurse in Euro und US-Vor-/Nachbörse (Yahoo)
+        continue-on-error: true
+        run: python scripts/dequotes.py
 
       - name: Wichtige Nachrichten prüfen (Finnhub + Claude Haiku)
         continue-on-error: true
@@ -115,7 +142,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/profile.json data/score.json data/health.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/profile.json data/score.json data/health.json data/de_quotes.json data/de_symbols.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else

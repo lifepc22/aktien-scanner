@@ -388,7 +388,7 @@
 const de=(x,dec)=>x==null?"n/v":x.toLocaleString('de-DE',{minimumFractionDigits:dec??2,maximumFractionDigits:dec??2});
 let CURMODE=localStorage.getItem('curMode')||'orig';let FXR=(()=>{try{return JSON.parse(localStorage.getItem('fxRates')||'null');}catch(e){return null;}})();
 const FX_CODE={'$':'USD','£':'GBP','¥':'JPY','₩':'KRW','HK$':'HKD','CHF':'CHF'};
-function money(v,cur,dec){if(v==null)return"n/v";if(CURMODE==='EUR'&&cur!=='€'&&FXR&&FXR.rates){const r=FXR.rates[FX_CODE[cur]||'USD'];if(r>0){const e=v/r;return de(e,e>=10000?0:(dec==null?2:Math.min(dec,2)))+" €";}}return moneyRaw(v,cur,dec);}
+function money(v,cur,dec){if(v==null)return"n/v";if(CURMODE==='EUR'&&cur!=='€'&&((FXR&&FXR.rates)||window.DEQ_FX)){const c3=FX_CODE[cur]||'USD';const r=c3==='USD'&&window.DEQ_FX?window.DEQ_FX:(FXR&&FXR.rates?FXR.rates[c3]:0);if(r>0){const e=v/r;return de(e,e>=10000?0:(dec==null?2:Math.min(dec,2)))+" €";}}return moneyRaw(v,cur,dec);}
 function moneyRaw(v,cur,dec){if(v==null)return"n/v";if(cur==='¥')return v.toLocaleString('de-DE')+" ¥";if(cur==='€')return de(v,dec)+" €";if(cur==='£')return de(v,dec)+" £";if(cur==='₩')return v.toLocaleString('de-DE')+" ₩";if(cur==='HK$')return de(v,dec)+" HK$";return de(v,dec)+" $";}
 const pctS=x=>x==null?"n/v":(x>0?"+":"")+de(x,1)+" %";
 const colOf=v=>v>=75?'var(--grn)':v>=45?'var(--amb)':'var(--red)';
@@ -2412,7 +2412,7 @@ fetchLiveMarket();
 </script>
 <script>
 // ===== Nahezu Live-Kurse (Finnhub) – Schlüssel bleibt nur im eigenen Browser (localStorage) =====
-const LIVE={key:localStorage.getItem('fhKey')||'',ws:null,syms:[],pc:{},last:{},dirty:new Set(),ticks:0,qi:0,timers:[],retry:0,on:false};
+const LIVE={key:localStorage.getItem('fhKey')||'',ws:null,syms:[],pc:{},last:{},lp:{},qc:{},dirty:new Set(),ticks:0,qi:0,timers:[],retry:0,on:false};
 function nyNow(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',weekday:'short',hour12:false}).formatToParts(new Date());const g=t=>(p.find(x=>x.type===t)||{}).value;return {date:`${g('year')}-${g('month')}-${g('day')}`,min:(+g('hour')%24)*60+(+g('minute')),wd:g('weekday')};}
 function usMarketState(){const n=nyNow();if(n.wd==='Sat'||n.wd==='Sun')return 'zu';if(n.min>=570&&n.min<960)return 'offen';if(n.min>=240&&n.min<570)return 'vor';if(n.min>=960&&n.min<1200)return 'nach';return 'zu';}
 function liveSymbols(){
@@ -2427,26 +2427,53 @@ function livePrevClose(tk){
   // prices.json enthält den letzten Tagesschluss. Ist der älter als heute (New York), ist er der Vortagesschluss.
   return d.asOf&&d.asOf<nyNow().date?d.price:(d.chg!=null?d.price/(1+d.chg/100):null);
 }
-function liveSet(tk,price,pc){
-  const s=STOCKS[tk];if(!s||!(price>0))return;
+function liveSet(tk,price,pc,qc){
+  if(!STOCKS[tk]||!(price>0))return;
   if(pc>0)LIVE.pc[tk]=pc;
-  const ref=livePrevClose(tk);
-  s.price=price;if(ref)s.chg=Math.round((price/ref-1)*10000)/100;
-  s.live=Date.now();LIVE.last[tk]=Date.now();LIVE.dirty.add(tk);
+  if(qc)LIVE.qc[tk]=price;
+  LIVE.lp[tk]={p:price,t:Date.now()};LIVE.last[tk]=Date.now();
+  quoteApply(tk);
 }
+// Welcher Kurs wird angezeigt? Reihenfolge: US-Live (Handelszeit) > deutscher Börsenkurs (Euro-Ansicht, außerhalb US-Handel)
+// > US-Vor-/Nachbörse > letzter US-Kurs > Tagesschluss aus prices.json
+let DEQ=null;
+const hhmm=ms=>new Date(ms).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'});
+function quoteApply(tk){
+  const s=STOCKS[tk];if(!s||s.disc)return;
+  const d=DATA.P&&DATA.P.stocks&&DATA.P.stocks[tk];if(!d)return;
+  const st=usMarketState(),now=Date.now();
+  const lp=LIVE.lp[tk],q=DEQ&&DEQ.q&&DEQ.q[tk],ux=DEQ&&DEQ.us&&DEQ.us[tk];
+  const qT=q?new Date(q.t).getTime():0,uT=ux?new Date(ux.t).getTime():0;
+  const usClose=LIVE.qc[tk]||(d.asOf&&d.asOf<nyNow().date?d.price:null)||d.price;
+  let p=d.price,chg=d.chg,src='Tagesschluss '+isoDE(d.asOf);
+  if(st==='offen'&&lp&&now-lp.t<15*60000){
+    p=lp.p;const ref=livePrevClose(tk);chg=ref?(p/ref-1)*100:chg;src='live Nasdaq/NYSE '+hhmm(lp.t);
+  }else if(st!=='offen'&&CURMODE==='EUR'&&q&&window.DEQ_FX&&now-qT<4*3600000&&q.p>0){
+    p=q.p*window.DEQ_FX;chg=q.pc?(q.p/q.pc-1)*100:chg;src=`${q.ex} ${hhmm(qT)} (Euro-Börsenkurs)`;
+  }else if(st!=='offen'&&ux&&ux.s!=='reg'&&now-uT<6*3600000&&ux.p>0&&usClose){
+    p=ux.p;chg=(p/usClose-1)*100;src=(ux.s==='pre'?'vorbörslich ':'nachbörslich ')+hhmm(uT)+' (ggü. US-Schluss)';
+  }else if(lp){
+    p=lp.p;const ref=livePrevClose(tk);chg=ref?(p/ref-1)*100:chg;src='US-Schluss · Abruf '+hhmm(lp.t);
+  }
+  s.price=p;s.chg=Math.round(chg*100)/100;s.srcTxt=src;s.live=now;LIVE.dirty.add(tk);
+}
+function quoteAll(){Object.keys(STOCKS).forEach(quoteApply);liveFlush();}
+async function loadDeq(){try{const r=await fetch('data/de_quotes.json',{cache:'no-store'});if(!r.ok)return;const j=await r.json();
+  DEQ=j;window.DEQ_FX=(j.eurusd&&hAge(j.updated)<6)?j.eurusd:null;if(DATA&&DATA.P)quoteAll();}catch(e){}}
 function liveFlush(){
+  if(currentTk&&STOCKS[currentTk]&&STOCKS[currentTk].srcTxt&&!document.querySelector('#shead .livets'))LIVE.dirty.add(currentTk);
   if(!LIVE.dirty.size)return;
   LIVE.dirty.forEach(tk=>{
     const s=STOCKS[tk];const row=document.querySelector(`#slist .srow[data-tk="${CSS.escape(tk)}"]`);
     if(row){const l2=row.querySelector('.l2');if(l2&&l2.firstChild&&l2.firstChild.nodeType===3){
       l2.firstChild.textContent=money(s.price,s.cur,s.price>=10000?0:2)+' · ';
       const sp=l2.querySelector('span');if(sp){sp.className=s.chg>=0?'g':'r';sp.textContent=pctS(s.chg);}
-      row.classList.remove('lflash');void row.offsetWidth;row.classList.add('lflash');}}
+      if(row.dataset.lp&&row.dataset.lp!=String(s.price)){row.classList.remove('lflash');void row.offsetWidth;row.classList.add('lflash');}row.dataset.lp=String(s.price);}}
     if(tk===currentTk){const box=document.querySelector('#shead .sprice');
       if(box){const p=box.querySelector('.p');if(p)p.textContent=money(s.price,s.cur,s.cur==='¥'?0:2);
         const c=box.querySelector('.chg');if(c)c.outerHTML=chgHtml(s);
         let t=box.querySelector('.livets');if(!t){t=document.createElement('div');t.className='livets';box.appendChild(t);}
-        t.innerHTML='<span class="livedot on"></span> live '+new Date(s.live).toLocaleTimeString('de-DE');}
+        t.innerHTML=(/^live/.test(s.srcTxt||'')?'<span class="livedot on"></span> ':'')+esc(s.srcTxt||'');}
       if(typeof renderMinibar==='function')renderMinibar();}
   });
   LIVE.dirty.clear();liveStatus();
@@ -2471,7 +2498,7 @@ function liveQuoteNext(){
   const tk=cand[LIVE.qi++%cand.length];
   fetch(`https://finnhub.io/api/v1/quote?symbol=${encodeURIComponent(tk)}&token=${encodeURIComponent(LIVE.key)}`)
     .then(r=>{if(r.status===401||r.status===403){liveStatus('Schlüssel ungültig');LIVE.badKey=true;}return r.ok?r.json():null;})
-    .then(q=>{if(q&&q.c>0){liveSet(tk,q.c,q.pc);}}).catch(()=>{});
+    .then(q=>{if(q&&q.c>0){liveSet(tk,q.c,q.pc,usMarketState()!=='offen');}}).catch(()=>{});
 }
 function liveConnect(){
   if(!LIVE.key)return;
@@ -2500,7 +2527,7 @@ function liveSaveKey(){const v=(document.getElementById('liveKey').value||'').tr
   document.getElementById('livebox').classList.remove('open');if(v)liveStart();else{liveStop();liveStatus();}}
 document.addEventListener('visibilitychange',()=>{if(!LIVE.key)return;
   if(!document.hidden&&(!LIVE.ws||LIVE.ws.readyState>1))liveConnect();});
-(function waitData(n){if(DATA&&(DATA.P||DATA.err)){liveStatus();if(LIVE.key)liveStart();}else if(n<120)setTimeout(()=>waitData(n+1),500);})(0);
+(function waitData(n){if(DATA&&(DATA.P||DATA.err)){liveStatus();loadDeq();setInterval(loadDeq,5*60000);setInterval(liveFlush,1500);if(LIVE.key)liveStart();}else if(n<120)setTimeout(()=>waitData(n+1),500);})(0);
 </script>
 <script>
 // ===== Umschalter Originalwährung / Euro (Wechselkurse: Frankfurter/EZB, kostenlos) =====
@@ -2509,8 +2536,8 @@ function curRerender(){try{buildWL();renderAll(currentTk);renderMinibar();}catch
 async function loadFx(){try{const r=await fetch('https://api.frankfurter.dev/v1/latest?from=EUR');if(!r.ok)return;const j=await r.json();
   if(j&&j.rates&&j.rates.USD){FXR={date:j.date,rates:j.rates};localStorage.setItem('fxRates',JSON.stringify(FXR));curBtnUpd();if(CURMODE==='EUR')curRerender();}}catch(e){}}
 function toggleCur(){
-  if(CURMODE!=='EUR'&&!(FXR&&FXR.rates)){alertCur();return;}
-  CURMODE=CURMODE==='EUR'?'orig':'EUR';localStorage.setItem('curMode',CURMODE);curBtnUpd();curRerender();}
+  if(CURMODE!=='EUR'&&!(FXR&&FXR.rates)&&!window.DEQ_FX){alertCur();return;}
+  CURMODE=CURMODE==='EUR'?'orig':'EUR';localStorage.setItem('curMode',CURMODE);curBtnUpd();if(typeof quoteAll==='function')quoteAll();curRerender();}
 function alertCur(){const n=document.getElementById('mklive');if(n){n.className='mklive warn';n.textContent='⚠ Wechselkurs konnte nicht geladen werden – Euro-Anzeige gerade nicht möglich.';}loadFx();}
 curBtnUpd();loadFx();setInterval(loadFx,3600000);
 </script>
