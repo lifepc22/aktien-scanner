@@ -15,7 +15,7 @@ import os
 import time
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -77,28 +77,34 @@ def eurusd():
     return p if p and 0.5 < p < 2 else None
 
 
-def find_symbol(tk, name, usd_price, fx):
+def search(q):
+    j = get_json("https://query2.finance.yahoo.com/v1/finance/search?"
+                 + urllib.parse.urlencode({"q": q, "quotesCount": 30, "newsCount": 0,
+                                           "lang": "de-DE", "region": "DE"}))
+    return [x.get("symbol", "") for x in (j or {}).get("quotes", [])
+            if x.get("quoteType") == "EQUITY" and "." in x.get("symbol", "")]
+
+
+def find_base(tk, name, usd_price, fx):
+    """Sucht das deutsche Börsenkürzel (ohne Endung, z. B. MTE für Micron)."""
     want = usd_price / fx if fx else None
-    cands = []
-    for q in [name, tk]:
-        j = get_json("https://query2.finance.yahoo.com/v1/finance/search?"
-                     + urllib.parse.urlencode({"q": q, "quotesCount": 25, "newsCount": 0}))
-        for x in (j or {}).get("quotes", []):
-            s = x.get("symbol", "")
-            suf = "." + s.split(".")[-1] if "." in s else ""
-            if suf in SUFFIX_ORDER and x.get("quoteType") == "EQUITY" and s not in cands:
-                cands.append(s)
-        time.sleep(0.5)
-    cands.sort(key=lambda s: SUFFIX_ORDER.index("." + s.split(".")[-1]))
-    for s in cands[:6]:
-        meta, _ = chart(s)
-        p = (meta or {}).get("regularMarketPrice")
-        if not p or (meta or {}).get("currency") != "EUR":
-            continue
-        if want and abs(p / want - 1) > 0.08:
-            print(f"  {tk}: {s} passt nicht ({p} € vs. erwartet {want:.2f} €)")
-            continue
-        return s
+    bases = []
+    for q in [name, tk, name.split(" ")[0]]:
+        for s in search(q):
+            b, suf = s.rsplit(".", 1)
+            if "." + suf in SUFFIX_ORDER and b not in bases:
+                bases.append(b)
+        time.sleep(0.4)
+    for b in [tk] + bases:  # oft ist das Kürzel gleich dem US-Ticker
+        for suf in (".DE", ".F"):
+            meta, _ = chart(b + suf)
+            p = (meta or {}).get("regularMarketPrice")
+            if not p or (meta or {}).get("currency") != "EUR":
+                continue
+            if want and abs(p / want - 1) > 0.08:
+                print(f"  {tk}: {b}{suf} passt nicht ({p} € vs. erwartet {want:.2f} €)")
+                break
+            return b
     return None
 
 
@@ -109,6 +115,8 @@ def main():
     fx = eurusd()
     out = {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "eurusd": fx, "q": {}, "us": {}}
     new_lookups = 0
+    today = datetime.now(timezone.utc).date().isoformat()
+    week_ago = (datetime.now(timezone.utc) - timedelta(days=7)).date().isoformat()
     for w in wl:
         tk = w["tk"]
         y = w.get("yahoo")
@@ -126,25 +134,33 @@ def main():
                 else:
                     st = "post" if t >= end else "reg"
                 out["us"][tk] = {"p": round(c, 4), "t": datetime.fromtimestamp(t, timezone.utc).isoformat(timespec="seconds"), "s": st}
-        # deutscher Kurs
-        if tk not in syms:
-            if new_lookups >= 15:
-                continue
+        # deutscher Kurs: Xetra (9–17:30 Uhr) und Frankfurt (8–22 Uhr), der jüngere gewinnt
+        ent = syms.get(tk)
+        if isinstance(ent, str):  # altes Format
+            ent = {"b": ent.rsplit(".", 1)[0]}
+        if (not ent or (not ent.get("b") and ent.get("tried", "") < week_ago)) and new_lookups < 20:
             usd = (prices.get(tk) or {}).get("price") or (meta or {}).get("regularMarketPrice")
-            syms[tk] = find_symbol(tk, w.get("name") or tk, usd, fx) if usd else None
+            ent = {"b": find_base(tk, w.get("name") or tk, usd, fx) if usd else None, "tried": today}
             new_lookups += 1
-            print(f"{tk}: deutsches Kürzel {syms[tk]}")
-        s = syms.get(tk)
-        if not s:
+            print(f"{tk}: deutsches Kürzel {ent['b']}")
+        syms[tk] = ent
+        if not ent or not ent.get("b"):
             continue
-        m, r = chart(s)
-        if not m or not m.get("regularMarketPrice"):
+        best = None
+        for suf in (".DE", ".F"):
+            m, _ = chart(ent["b"] + suf)
+            if not m or not m.get("regularMarketPrice") or m.get("currency") != "EUR":
+                continue
+            t = m.get("regularMarketTime") or 0
+            if not best or t > best[0] + 120:
+                best = (t, suf, m)
+            time.sleep(0.2)
+        if not best:
             continue
-        t = m.get("regularMarketTime") or 0
-        out["q"][tk] = {"sym": s, "ex": EX_NAME.get(m.get("exchangeName"), m.get("exchangeName") or s.split(".")[-1]),
+        t, suf, m = best
+        out["q"][tk] = {"sym": ent["b"] + suf, "ex": EX_NAME.get(m.get("exchangeName"), m.get("exchangeName") or suf[1:]),
                         "p": m["regularMarketPrice"], "pc": m.get("chartPreviousClose") or m.get("previousClose"),
                         "t": datetime.fromtimestamp(t, timezone.utc).isoformat(timespec="seconds")}
-        time.sleep(0.3)
     save("de_symbols.json", syms)
     save("de_quotes.json", out)
     print(f"Deutsche Kurse: {len(out['q'])}, US erweitert: {len(out['us'])}, EUR/USD {fx}")
