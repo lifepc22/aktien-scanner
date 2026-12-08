@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:13:20+00:00",
+ "updated": "2026-12-08T07:20:24+00:00",
  "count": 11,
  "signals": [
   {
@@ -604,35 +604,6 @@
    "rvol": 0.73
   },
   {
-   "tk": "S",
-   "name": "SentinelOne",
-   "lvl": "warn",
-   "label": "⚠️ Warnung: absichern",
-   "why": [
-    "RSI 83: stark überkauft",
-    "Handelsvolumen 2,7× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
-   ],
-   "idea": "Teilgewinne oder Stop nachziehen prüfen",
-   "stop": null,
-   "new": false,
-   "val": null,
-   "rvol": 2.74
-  },
-  {
-   "tk": "FTNT",
-   "name": "Fortinet",
-   "lvl": "warn",
-   "label": "⚠️ Warnung: absichern",
-   "why": [
-    "RSI 78: stark überkauft"
-   ],
-   "idea": "Teilgewinne oder Stop nachziehen prüfen",
-   "stop": null,
-   "new": false,
-   "val": "ambitioniert",
-   "rvol": 1.52
-  },
-  {
    "tk": "AKAM",
    "name": "Akamai Technologies",
    "lvl": "warn",
@@ -676,6 +647,21 @@
    "new": true,
    "val": "fair",
    "rvol": 0.81
+  },
+  {
+   "tk": "S",
+   "name": "SentinelOne",
+   "lvl": "buy",
+   "label": "🚀 Chance: Einstieg prüfen",
+   "why": [
+    "Neues 52W-Hoch – Ausbruch",
+    "Handelsvolumen 2,7× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
+   ],
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 29,64 (-8,0 %)",
+   "stop": 29.6424,
+   "new": true,
+   "val": null,
+   "rvol": 2.74
   },
   {
    "tk": "PTC",
