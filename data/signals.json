@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:54:28+00:00",
+ "updated": "2026-12-08T10:54:11+00:00",
  "count": 11,
  "signals": [
   {
@@ -42,7 +42,7 @@
    "tk": "ALV",
    "name": "Allianz",
    "type": "setup",
-   "text": "Setup: -2.0 % zum 52W-Hoch, über SMA 50/200"
+   "text": "Setup: -1.7 % zum 52W-Hoch, über SMA 50/200"
   },
   {
    "tk": "S",
@@ -66,7 +66,7 @@
    "tk": "EZJ",
    "name": "easyJet plc",
    "type": "setup",
-   "text": "Setup: +0.0 % zum 52W-Hoch, über SMA 50/200"
+   "text": "Setup: -0.2 % zum 52W-Hoch, über SMA 50/200"
   }
  ],
  "actions": [
@@ -164,13 +164,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 58 % unter 52W-Hoch"
+    "Abwärtstrend, 60 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
-   "new": true,
+   "new": false,
    "val": null,
-   "rvol": 1.05
+   "rvol": 0.15
   },
   {
    "tk": "SNDK",
@@ -542,7 +542,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.88
+   "rvol": 0.91
   },
   {
    "tk": "KTOS",
@@ -640,13 +640,13 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 2,0 % unter 52W-Hoch"
+    "Aufwärtstrend, 1,7 % unter 52W-Hoch"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 443,47 (-5,1 %)",
-   "stop": 443.472,
-   "new": true,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 445,32 (-5,1 %)",
+   "stop": 445.322,
+   "new": false,
    "val": "fair",
-   "rvol": 0.81
+   "rvol": 0.15
   },
   {
    "tk": "S",
@@ -683,14 +683,14 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Neues 52W-Hoch – Ausbruch",
+    "Aufwärtstrend, 0,2 % unter 52W-Hoch",
     "Rücksetzer an SMA 50 im Aufwärtstrend"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,84 (-1,4 %)",
-   "stop": 6.8402,
-   "new": true,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,85 (-1,3 %)",
+   "stop": 6.8476,
+   "new": false,
    "val": null,
-   "rvol": 0.64
+   "rvol": 0.11
   },
   {
    "tk": "AMZN",

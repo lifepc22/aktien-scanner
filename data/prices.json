@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:54:28+00:00",
+ "updated": "2026-12-08T10:54:11+00:00",
  "source": "Yahoo Finance",
  "market": {
   "Nasdaq 100": {
@@ -13,14 +13,14 @@
    "asOf": "2026-12-07"
   },
   "DAX": {
-   "price": 25799.36,
-   "chg": -0.45,
-   "asOf": "2026-12-07"
+   "price": 25798.44,
+   "chg": -0.0,
+   "asOf": "2026-12-08"
   },
   "VIX": {
-   "price": 23.26,
-   "chg": 7.34,
-   "asOf": "2026-12-07"
+   "price": 22.42,
+   "chg": -3.61,
+   "asOf": "2026-12-08"
   }
  },
  "spxRs": -0.5,
@@ -716,7 +716,7 @@
     "lo": 125.53,
     "rs": -35.7,
     "spxRs": -0.5,
-    "rsRank": 24
+    "rsRank": 26
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
@@ -1322,7 +1322,7 @@
     "lo": 190.95,
     "rs": 33.4,
     "spxRs": -0.5,
-    "rsRank": 85
+    "rsRank": 87
    },
    "wyk": {
     "ph": "Schwächephase – Kurs unter SMA 50 und 200",
@@ -8497,32 +8497,32 @@
    ]
   },
   "ALV": {
-   "price": 467.5,
-   "chg": 0.71,
+   "price": 469.2,
+   "chg": -0.51,
    "hi52": 477.2,
    "lo52": 344.2,
-   "sma50": 443.472,
-   "sma200": 412.058,
-   "asOf": "2026-12-04",
+   "sma50": 445.322,
+   "sma200": 412.931,
+   "asOf": "2026-12-08",
    "currency": "EUR",
    "earn": "2027-01-29",
    "action": {
     "lvl": "buy",
     "label": "🚀 Chance: Einstieg prüfen",
     "why": [
-     "Aufwärtstrend, 2,0 % unter 52W-Hoch"
+     "Aufwärtstrend, 1,7 % unter 52W-Hoch"
     ],
-    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 443,47 (-5,1 %)",
-    "stop": 443.472,
-    "rsi": 58.6,
-    "p20": 3.64,
-    "dd": -2.03,
+    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 445,32 (-5,1 %)",
+    "stop": 445.322,
+    "rsi": 58.9,
+    "p20": 1.23,
+    "dd": -1.68,
     "trend": "auf",
     "ev": [
      "high"
     ],
-    "prevLvl": null,
-    "new": true
+    "prevLvl": "buy",
+    "new": false
    },
    "val": {
     "fund": {
@@ -8559,10 +8559,10 @@
     "asOf": "2026-12-08"
    },
    "vol": {
-    "v": 404824,
-    "avg": 502430,
-    "rvol": 0.81,
-    "rvol5": 1.58
+    "v": 76426,
+    "avg": 497435,
+    "rvol": 0.15,
+    "rvol5": 0.73
    },
    "mm": {
     "c": [
@@ -8577,13 +8577,13 @@
     ],
     "n": 8,
     "of": 8,
-    "s50": 443.472,
-    "s150": 425.948,
-    "s200": 412.058,
-    "s200m": 402.8775,
+    "s50": 445.322,
+    "s150": 427.2873,
+    "s200": 412.931,
+    "s200m": 403.752,
     "hi": 477.2,
     "lo": 344.2,
-    "rs": 18.4,
+    "rs": 17.6,
     "spxRs": -0.5,
     "rsRank": 77
    },
@@ -8592,22 +8592,14 @@
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 1.82,
+    "ud": 1.77,
     "bh": 477.2,
-    "bl": 420.5,
-    "w": 13.5,
-    "pre": 3.4,
+    "bl": 425.9,
+    "w": 12.0,
+    "pre": 5.4,
     "rng": true
    },
    "hist": [
-    [
-     "15.06",
-     394.7
-    ],
-    [
-     "16.06",
-     399.0
-    ],
     [
      "17.06",
      400.2
@@ -9099,41 +9091,49 @@
     [
      "04.12",
      467.5
+    ],
+    [
+     "07.12",
+     471.6
+    ],
+    [
+     "08.12",
+     469.2
     ]
    ]
   },
   "RHM": {
-   "price": 800.2,
-   "chg": 4.55,
+   "price": 765.8,
+   "chg": -1.58,
    "hi52": 1920.0,
    "lo52": 693.4,
-   "sma50": 897.48,
-   "sma200": 1154.6545,
-   "asOf": "2026-12-04",
+   "sma50": 889.824,
+   "sma200": 1145.594,
+   "asOf": "2026-12-08",
    "currency": "EUR",
    "earn": null,
    "action": {
     "lvl": "danger",
     "label": "🚨 Dringend: Verkauf / Stop prüfen",
     "why": [
-     "Abwärtstrend, 58 % unter 52W-Hoch"
+     "Abwärtstrend, 60 % unter 52W-Hoch"
     ],
     "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
     "stop": null,
-    "rsi": 47.0,
-    "p20": -1.54,
-    "dd": -58.32,
+    "rsi": 41.4,
+    "p20": -10.25,
+    "dd": -60.11,
     "trend": "ab",
     "ev": [],
-    "prevLvl": null,
-    "new": true
+    "prevLvl": "danger",
+    "new": false
    },
    "val": null,
    "vol": {
-    "v": 251685,
-    "avg": 240604,
-    "rvol": 1.05,
-    "rvol5": 0.98
+    "v": 36206,
+    "avg": 241847,
+    "rvol": 0.15,
+    "rvol5": 0.7
    },
    "mm": {
     "c": [
@@ -9148,37 +9148,29 @@
     ],
     "n": 0,
     "of": 8,
-    "s50": 897.48,
-    "s150": 1039.5167,
-    "s200": 1154.6545,
-    "s200m": 1251.3795,
+    "s50": 889.824,
+    "s150": 1034.1587,
+    "s200": 1145.594,
+    "s200m": 1241.195,
     "hi": 1920.0,
     "lo": 693.4,
-    "rs": -35.5,
+    "rs": -37.6,
     "spxRs": -0.5,
-    "rsRank": 26
+    "rsRank": 24
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.65,
+    "ud": 0.62,
     "bh": 1090.2,
     "bl": 693.4,
     "w": 57.2,
-    "pre": -19.1,
+    "pre": 3.6,
     "rng": false
    },
    "hist": [
-    [
-     "15.06",
-     1150.2
-    ],
-    [
-     "16.06",
-     1145.6
-    ],
     [
      "17.06",
      1170.2
@@ -9670,6 +9662,14 @@
     [
      "04.12",
      800.2
+    ],
+    [
+     "07.12",
+     778.1
+    ],
+    [
+     "08.12",
+     765.8
     ]
    ]
   },
@@ -9763,7 +9763,7 @@
     "lo": 25.2337,
     "rs": 18.4,
     "spxRs": -0.5,
-    "rsRank": 77
+    "rsRank": 79
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
@@ -14602,7 +14602,7 @@
     "lo": 112.33,
     "rs": 33.7,
     "spxRs": -0.5,
-    "rsRank": 87
+    "rsRank": 89
    },
    "wyk": {
     "ph": "Distribution möglich – Topbildung, Angebot überwiegt",
@@ -32887,9 +32887,9 @@
    },
    "val": null,
    "vol": {
-    "v": 3345379,
+    "v": 3432751,
     "avg": 3781434,
-    "rvol": 0.88,
+    "rvol": 0.91,
     "rvol5": 1.03
    },
    "mm": {
@@ -34035,33 +34035,33 @@
    ]
   },
   "EZJ": {
-   "price": 6.94,
-   "chg": 0.14,
-   "hi52": 6.94,
+   "price": 6.936,
+   "chg": -0.17,
+   "hi52": 6.948,
    "lo52": 3.397,
-   "sma50": 6.8402,
-   "sma200": 5.5385,
-   "asOf": "2026-12-04",
+   "sma50": 6.8476,
+   "sma200": 5.5609,
+   "asOf": "2026-12-08",
    "currency": "GBP",
    "earn": null,
    "action": {
     "lvl": "buy",
     "label": "🚀 Chance: Einstieg prüfen",
     "why": [
-     "Neues 52W-Hoch – Ausbruch",
+     "Aufwärtstrend, 0,2 % unter 52W-Hoch",
      "Rücksetzer an SMA 50 im Aufwärtstrend"
     ],
-    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,84 (-1,4 %)",
-    "stop": 6.8402,
-    "rsi": 68.0,
-    "p20": 1.4,
-    "dd": 0.0,
+    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,85 (-1,3 %)",
+    "stop": 6.8476,
+    "rsi": 64.8,
+    "p20": 0.44,
+    "dd": -0.17,
     "trend": "auf",
     "ev": [
      "high"
     ],
-    "prevLvl": null,
-    "new": true
+    "prevLvl": "buy",
+    "new": false
    },
    "val": {
     "fund": {
@@ -34090,10 +34090,10 @@
     "asOf": "2026-12-08"
    },
    "vol": {
-    "v": 2073632,
-    "avg": 3240815,
-    "rvol": 0.64,
-    "rvol5": 0.45
+    "v": 344959,
+    "avg": 3221924,
+    "rvol": 0.11,
+    "rvol5": 0.29
    },
    "mm": {
     "c": [
@@ -34108,37 +34108,29 @@
     ],
     "n": 8,
     "of": 8,
-    "s50": 6.8402,
-    "s150": 6.1046,
-    "s200": 5.5385,
-    "s200m": 5.3208,
-    "hi": 6.94,
+    "s50": 6.8476,
+    "s150": 6.1482,
+    "s200": 5.5609,
+    "s200m": 5.3415,
+    "hi": 6.948,
     "lo": 3.397,
-    "rs": 33.9,
+    "rs": 33.1,
     "spxRs": -0.5,
-    "rsRank": 89
+    "rsRank": 85
    },
    "wyk": {
-    "ph": "Seitwärts nach Anstieg – Richtung offen",
+    "ph": "Re-Akkumulation – Pause im Aufwärtstrend",
     "ev": null,
-    "sc": 0,
-    "conf": "niedrig",
-    "ud": 1.13,
+    "sc": 1,
+    "conf": "mittel",
+    "ud": 1.37,
     "bh": 6.91,
-    "bl": 6.75,
-    "w": 2.4,
-    "pre": 34.4,
+    "bl": 6.762,
+    "w": 2.2,
+    "pre": 27.7,
     "rng": true
    },
    "hist": [
-    [
-     "12.06",
-     5.0
-    ],
-    [
-     "15.06",
-     5.0
-    ],
     [
      "16.06",
      5.054
@@ -34630,6 +34622,14 @@
     [
      "04.12",
      6.94
+    ],
+    [
+     "07.12",
+     6.948
+    ],
+    [
+     "08.12",
+     6.936
     ]
    ]
   },
