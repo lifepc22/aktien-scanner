@@ -524,6 +524,31 @@
   "period": "2026-12-31",
   "risiken": "Die Bewertung ist mit PEG 2,8 hoch, Wachstum ist bereits eingepreist. Die Liquidität ist mit einem Liquiditätsgrad von 0,96 knapp, die Verschuldung mit Schulden/Eigenkapital 0,58 moderat."
  },
+ "CSX": {
+  "asOf": "2026-12-08T22:35+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "hohe Verschuldung, sehr profitabel",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Gewinn je Aktie im Quartal 52,7 % über Vorjahr",
+    "typ": "ok"
+   },
+   {
+    "text": "Ambitionierte Bewertung, KGV 27",
+    "typ": "warn"
+   },
+   {
+    "text": "Jefferies-Abstufung auf Hold",
+    "typ": "bad"
+   }
+  ],
+  "fazit": "CSX notiert bei 50,78 USD, 4,6 % unter dem 52-Wochen-Hoch, im Aufwärtstrend mit Chance-Signal für einen Einstieg an der SMA 50. Die Bewertung ist ambitioniert (KGV 27, PEG 2,0), die letzten Zahlen lagen mit 6,1 % über Erwartung. Analysten sehen im Schnitt 53,81 USD Kursziel, 6 % über dem Kurs. Das wichtigste Thema: Jefferies stuft die Aktie auf Hold ab und senkt das Kursziel auf 55 Dollar.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": "2026-09-30",
+  "risiken": "Die Verschuldung ist mit Schulden/Eigenkapital 1,31 hoch, die Liquidität mit current ratio 0,84 knapp. Die Bewertung lässt wenig Spielraum, falls das Gewinnwachstum nachlässt."
+ },
  "DDOG": {
   "asOf": "2026-12-07T08:21+00:00",
   "basis": "2026-12-04",
@@ -1074,6 +1099,31 @@
   "period": "2026-09-30",
   "risiken": "Die Bitcoin-Abhängigkeit zeigt sich in der Nettomarge von -411 % und der Bruttomarge von -79,5 %. Ein Beta von 5,44 bedeutet extreme Kursschwankungen."
  },
+ "MDLZ": {
+  "asOf": "2026-12-08T22:35+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "Solide Margen, erhöhte Verschuldung",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Gewinn je Aktie im Quartal stark gestiegen",
+    "typ": "ok"
+   },
+   {
+    "text": "Bewertung ambitioniert, PEG 2,7",
+    "typ": "warn"
+   },
+   {
+    "text": "Liquiditätsgrad unter 1, angespannt",
+    "typ": "bad"
+   }
+  ],
+  "fazit": "Mondelez notiert bei 67,01 USD, 1,2 % unter dem 52-Wochen-Hoch, im Aufwärtstrend mit Signal Einstieg prüfen. Die Bewertung ist ambitioniert (PEG 2,7, KGV ttm 20,7), die Quartalszahlen lagen über Erwartung (+7,5 %, vier von vier Quartalen übertroffen). Das Analysten-Kursziel liegt im Schnitt bei 70,91 USD, rund 5,8 % über dem Kurs, bei 22 Analysten überwiegen Kauf-Einstufungen. Im Fokus stehen die jüngsten Hinweise auf höhere Kursziele, etwa RBC mit 72 USD.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": "2026-09-30",
+  "risiken": "Die Verschuldung ist mit Schulden/Eigenkapital von 0,82 erhöht und der Liquiditätsgrad liegt bei 0,62. Zudem ist die Aktie ambitioniert bewertet, sodass Wachstumsenttäuschungen stärker ins Gewicht fallen könnten."
+ },
  "MRVL": {
   "asOf": "2026-12-07T08:32+00:00",
   "basis": "2026-12-04",
@@ -1550,29 +1600,29 @@
   "risiken": "Der Abwärtstrend mit 65 % Abstand zum Hoch und ein Beta von 3,4 zeigen hohe Kursschwankungen. Analysten erwarten laut Schlagzeilen einen Speicher-Abschwung, was die Bewertung weiter belasten könnte."
  },
  "SNOW": {
-  "asOf": "2026-12-07T08:32+00:00",
-  "basis": "2026-12-04",
-  "bilanz": "hohe Verschuldung, Verluste",
-  "bilanzKlasse": "r",
+  "asOf": "2026-12-08T22:35+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "Netto-Cash, starkes Wachstum, Verluste",
+  "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Umsatzwachstum von 35 % im Quartal",
+    "text": "Umsatz im Quartal plus 43 %",
     "typ": "ok"
    },
    {
-    "text": "Bewertung nach Regel teuer",
-    "typ": "warn"
+    "text": "Nettomarge negativ, KUV 16,9",
+    "typ": "bad"
    },
    {
-    "text": "Gewinn je Aktie unter Erwartung",
-    "typ": "bad"
+    "text": "Insider verkauften für 441,8 Mio. USD",
+    "typ": "warn"
    }
   ],
-  "fazit": "Snowflake notiert bei 293,19 USD und liegt rund 20 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist laut Signal intakt bei neutralem RSI von 50,9. Die Bewertung gilt nach Regel als teuer, das Kurs-Umsatz-Verhältnis liegt bei 19,0. Analysten sehen im Schnitt ein Kursziel von 429,39 USD, rund 46 % über dem Kurs, bei überwiegend Kaufempfehlungen. Aktuelles Thema sind die KI-Partnerschaft mit Microsoft und Ausblicke auf 2027.",
+  "fazit": "Snowflake notiert bei 298,28 USD und liegt 19,1 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist laut Scanner intakt, es gibt keine Handlungssignale. Die Bewertung gilt als teuer, das Kurs-Umsatz-Verhältnis liegt bei 16,9 und die Nettomarge ist negativ. Die 47 Analysten erwarten im Schnitt 430 USD, was 44 % über dem Kurs liegt, und die Empfehlungen sind überwiegend positiv. Im Mittelpunkt der News stehen die Wachstumsbeschleunigung im Quartal mit 43 % Umsatzplus und die Frage nach niedrigeren KI-Margen.",
   "lvl": "hold",
   "model": "claude-haiku-5-5",
-  "period": "2026-12-31",
-  "risiken": "Die letzten Quartalszahlen blieben beim Gewinn je Aktie 6,4 % unter den Erwartungen. Die Nettomarge ist mit -20,07 % deutlich negativ und die Bewertung hoch."
+  "period": null,
+  "risiken": "Die Bewertung ist mit einem KUV von 16,9 hoch und die Nettomarge liegt bei -17,2 %. Zudem steht eine Verschuldung mit Schulden/Eigenkapital von 4,51 im Raum, und Insider haben in den letzten 90 Tagen Aktien für 441,8 Mio. USD verkauft."
  },
  "SOFI": {
   "asOf": "2026-12-07T08:21+00:00",
