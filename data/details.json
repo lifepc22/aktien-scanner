@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T21:33:10+00:00",
+"updated": "2026-12-08T22:03:20+00:00",
 "av": {
 "date": "2026-12-08",
 "used": 2,
@@ -175,20 +175,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"ADP",
-"AMD",
-"AMZN",
-"CCEP",
-"EZJ",
-"GILD",
-"KTOS",
-"LNVGY",
-"NBIS",
-"NFLX",
-"REGN",
-"ROP",
-"TSLA"
+"AFRM",
+"ALV",
+"CSCO",
+"FROG",
+"GOOGL",
+"INTC",
+"NET",
+"ORCL",
+"RHM",
+"S",
+"SNDK",
+"TSM",
+"TTD",
+"UNH"
 ],
 "stocks": {
 "MU": {
@@ -897,6 +897,16 @@
 "tk": "TSM",
 "news": [
 {
+"id": "9e829993-0d67-3d4d-9500-f49d62782747",
+"t": "Nvidia Stock Is “Not Coming Back,” Warns Dan Nathan. Gene Munster Sees 80% Growth. Who’s Right?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-not-coming-back-210533895.html",
+"ts": 1796763933,
+"de": "Nvidia-Aktie kommt laut Dan Nathan nicht zurück; Gene Munster sieht 80% Wachstum. Wer hat recht?",
+"s": "o",
+"r": 2
+},
+{
 "id": "651b8628-87cd-3b18-b0e9-1a1791a9733b",
 "t": "Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments",
 "src": "Motley Fool",
@@ -933,6 +943,16 @@
 "url": "https://finance.yahoo.com/markets/stocks/articles/ai-boom-billion-dollar-backbone-173324336.html",
 "ts": 1796751204,
 "de": "Der KI-Boom hat ein milliardenschweres Rückgrat: Taiwan Semiconductor",
+"s": "p",
+"r": 2
+},
+{
+"id": "dd422f33-34ed-30fa-a3e3-2198f4aba3f2",
+"t": "$1,000 in Taiwan Semiconductor 10 Years Ago Is Worth $12,444 Today. $1,000 in the S&P 500? Just $3,324",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/1-000-taiwan-semiconductor-10-161617962.html",
+"ts": 1796746577,
+"de": "1.000 $ in TSMC vor 10 Jahren sind heute 12.444 $ wert, 1.000 $ im S&P 500 nur 3.324 $.",
 "s": "p",
 "r": 2
 },
@@ -975,29 +995,9 @@
 "de": "TSMC beginnt mit dem Bau seiner fünften Chipfabrik in Arizona",
 "s": "p",
 "r": 4
-},
-{
-"id": "40c2e65d-8ade-31cd-a57d-e19fa3d13130",
-"t": "Tesla’s Terafab Targets 71% of the Output of “Every Factory” TSMC Has Built. Here’s the Catch",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-terafab-targets-71-output-071938528.html",
-"ts": 1796714378,
-"de": "Teslas Terafab zielt auf 71 % des Outputs aller von TSMC gebauten Fabriken, mit einem Haken.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144416445",
-"t": "Lutnick Says “50% of Our Demand” Will Be Built in America. TSMC Still Says $265 Billion, Not $365 Billion",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=edcc13e22e5934f13d9baca5b506263f48228ab3da7fdef058854a19a1cc29ca",
-"ts": 1796706538,
-"de": "Lutnick sagt, 50 % unserer Nachfrage werden in Amerika gebaut; TSMC nennt weiterhin 265 Mrd. statt 365 Mrd. Dollar",
-"s": "o",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-08T20:03+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -1087,19 +1087,19 @@
 "asOf": "2026-12-08"
 },
 "pc": {
-"vol": 0.84,
+"vol": 0.85,
 "oi": 1.14,
-"pv": 16283,
-"cv": 19407,
+"pv": 18158,
+"cv": 21461,
 "po": 251942,
 "co": 221861,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 14.4861,
-"pe": 21.9829,
-"mc": 1759227805696.0,
+"pf": 14.4196,
+"pe": 21.882,
+"mc": 1751160848384.0,
 "nm": 51.116,
 "gm": 65.846,
 "rg": 50.9,
@@ -1113,7 +1113,7 @@
 "mean": null,
 "n": 20
 },
-"at": "2026-12-08T20:03+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "ASML": {
 "rd": {
@@ -1778,34 +1778,54 @@
 "tk": "GOOGL",
 "news": [
 {
-"id": "c6bc9c31-56bb-34f2-8611-9f2eafb0f444",
-"t": "Alphabet Stocks Rise as Stifel Opens Coverage at Hold With a $300 Target",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-rise-stifel-opens-192228292.html",
-"ts": 1796757748,
-"de": "Alphabet steigt, nachdem Stifel mit Halten und 300 $ Kursziel die Abdeckung aufnimmt",
+"id": "b690f373-59fb-38d8-a93d-7c190d167320",
+"t": "“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/articles/really-iphone-anymore-asks-m-210537272.html",
+"ts": 1796763937,
+"de": "Brauchen Sie noch ein iPhone? Apple erwägt einen App Store für KI-Agenten.",
 "s": "o",
+"r": 2
+},
+{
+"id": "fh144422802",
+"t": "Alphabet Stocks Rise as Stifel Opens Coverage at Hold With a $300 Target",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=2865e60846553e34cdee27ef2420c14bcafc2384dfab09f31b97beeb479e0155",
+"ts": 1796757748,
+"de": "Alphabet-Aktien steigen, nachdem Stifel mit Halten und 300 $ Kursziel die Berichterstattung aufnimmt.",
+"s": "p",
 "r": 4
 },
 {
-"id": "b3fbc761-3aa8-35d2-949d-8b9eb5112152",
+"id": "fh144422845",
 "t": "DoorDash and Wing to bring drone delivery to 7 additional cities",
-"src": "FreightWaves",
-"url": "https://finance.yahoo.com/technology/articles/doordash-wing-bring-drone-delivery-184608930.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=0e8a3174c2549df2f8b46c66347620bfc27c6d8a0db4f860935e2fa7c2812b6e",
 "ts": 1796755568,
-"de": "DoorDash und Wing bringen Drohnenlieferungen in 7 weitere Städte",
+"de": "DoorDash und Wing bringen Drohnenlieferungen in weitere 7 Städte.",
+"s": "p",
+"r": 2
+},
+{
+"id": "fh144422846",
+"t": "Why Jim Cramer Bought Alphabet Back and What Fueled Google Cloud’s Surge",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=3af1c50e5f428c418baf1a35a3cfe12fd7335971fd9d931caee5b77487ad61ea",
+"ts": 1796755369,
+"de": "Warum Jim Cramer Alphabet zurückgekauft hat und was Google Clouds Wachstum antreibt.",
 "s": "p",
 "r": 3
 },
 {
-"id": "29370022-fb81-3407-bc1d-aac53b590d94",
-"t": "Why Jim Cramer Bought Alphabet Back and What Fueled Google Cloud’s Surge",
-"src": "Insider Monkey",
-"url": "https://finance.yahoo.com/markets/stocks/articles/why-jim-cramer-bought-alphabet-184249732.html",
-"ts": 1796755369,
-"de": "Warum Jim Cramer Alphabet zurückgekauft hat und was den Anstieg der Google Cloud antreibt",
-"s": "p",
-"r": 2
+"id": "fh144422847",
+"t": "Google Cloud Doubled, the Stock Fell. Is Alphabet (GOOGL) a 2027 Buy-and-Hold?",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=85500f418639f28578ba5660c3104c4343d83fda86cbf892bef144a4e035af2b",
+"ts": 1796753623,
+"de": "Google Cloud verdoppelt sich, die Aktie fiel. Ist Alphabet 2027 ein Buy-and-Hold-Wert?",
+"s": "o",
+"r": 3
 },
 {
 "id": "fh144421783",
@@ -1856,29 +1876,9 @@
 "de": "Meta beendet NDA-Pflichten für Rechenzentren",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144420261",
-"t": "TeraWulf Sinks 14% in a Week as AI Selloff Meets a $5 Billion Bond Plan. Its Lease Is “Backstopped by Google”",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=61d246c056f0210b6b206e1993234d27d91bc56d9ddc5bb2f29340da6efc1bf9",
-"ts": 1796742418,
-"de": "TeraWulf fällt in einer Woche um 14 %, da KI-Ausverkauf auf einen 5-Mrd.-Dollar-Anleiheplan trifft; Mietvertrag durch Google abgesichert",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144415405",
-"t": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=39466853781cdf942d0fef3e52da6aebada4726fdad7931122c278d0412bdd59",
-"ts": 1796732768,
-"de": "Warum Meta-Aktie Apple, Amazon und Google schlägt, da Anleger den KI-Trade überdenken.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-08T20:03+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1896,11 +1896,11 @@
 "asOf": "2026-12-08"
 },
 "tgt": {
-"a": 394.3874,
+"a": 392.6713,
 "md": 390.0,
 "h": 500.0,
 "l": 300.0,
-"n": 54,
+"n": 55,
 "src": "Yahoo",
 "asOf": "2026-12-08"
 },
@@ -1954,19 +1954,19 @@
 "asOf": "2026-12-08"
 },
 "pc": {
-"vol": 0.74,
+"vol": 0.71,
 "oi": 0.54,
-"pv": 42603,
-"cv": 57239,
+"pv": 47036,
+"cv": 66505,
 "po": 49118,
 "co": 90837,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 18.6993,
-"pe": 14.9373,
-"mc": 3516698460160.0,
+"pf": 18.6012,
+"pe": 14.859,
+"mc": 3498257416192.0,
 "nm": 50.031,
 "gm": 60.857,
 "rg": 24.7,
@@ -1977,10 +1977,10 @@
 },
 "yrec": {
 "key": "strong_buy",
-"mean": 1.3898,
-"n": 54
+"mean": 1.4167,
+"n": 55
 },
-"at": "2026-12-08T20:03+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "TSLA": {
 "rd": {
@@ -2414,6 +2414,36 @@
 "tk": "ORCL",
 "news": [
 {
+"id": "18dd8759-5b92-3685-a2d5-ddd8601df38a",
+"t": "OpenAI Says an 80% Price Cut Sparked “10x Usage.” Its Run Rate Stalled Anyway. That’s Microsoft’s Problem",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/openai-says-80-price-cut-202355826.html",
+"ts": 1796761435,
+"de": "OpenAI sagt, 80% Preissenkung brachte 10-fache Nutzung; Umsatzlauf stockt dennoch.",
+"s": "o",
+"r": 2
+},
+{
+"id": "75e84266-640a-3172-83c1-f9d576e943c5",
+"t": "Citi Revises Oracle Stock Price Target for 2027",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/citi-revises-oracle-stock-price-200347901.html",
+"ts": 1796760227,
+"de": "Citi passt das Oracle-Kursziel für 2027 an.",
+"s": "o",
+"r": 5
+},
+{
+"id": "fh144422974",
+"t": "Oracle CEO on Community Opposition to Data Centers",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=002fc20a6c17179093f40a62bea775dee19dd4116346935cf77357878b7717fa",
+"ts": 1796758740,
+"de": "Oracle-CEO äußert sich zum Widerstand in Gemeinden gegen Rechenzentren.",
+"s": "n",
+"r": 3
+},
+{
 "id": "ca0e1fe2-ab62-34ed-99bd-f842bf6fb0f2",
 "t": "Oracle Stocks Fall 2.79% to a Three-Year Low on a $120 Billion Capex Warning",
 "src": "GuruFocus.com",
@@ -2434,34 +2464,44 @@
 "r": 2
 },
 {
-"id": "85a9bf55-176f-3957-90f1-9118c5b128aa",
+"id": "fh144422975",
+"t": "Oracle CEO on the AI Arms Race | WSJLI",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=fb458c77528b354a84c313208b917e70795f65de223c7b8c945b4d6b5415520a",
+"ts": 1796756160,
+"de": "Oracle-CEO über das KI-Wettrüsten (WSJ-Interview).",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144422837",
 "t": "1 Big Cloud Opportunity That Could Transform Oracle’s Future",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/articles/1-big-cloud-opportunity-could-183739874.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=cc8e0c8f14e04cb81912860a93975cce6ae58cf00d23b7d5e9ca4bbb1d91eb80",
 "ts": 1796755059,
 "de": "Eine große Cloud-Chance könnte Oracles Zukunft verändern.",
 "s": "p",
 "r": 2
 },
 {
-"id": "e1d2b29e-e2f5-3981-8f6b-0904eb405ee4",
+"id": "fh144422970",
 "t": "Wall Street analyst sees a $30 billion opportunity for beaten-down Oracle stock",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analyst-sees-30-180221172.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=e54123ef0b955e2e432cbeab0497054fee29eed1474594515c3e653f38daa7a6",
 "ts": 1796752941,
-"de": "Wall-Street-Analyst sieht 30 Mrd. Dollar Chance für die gebeutelte Oracle-Aktie.",
+"de": "Analyst sieht 30 Mrd. $ Chance für die angeschlagene Oracle-Aktie.",
 "s": "p",
 "r": 4
 },
 {
-"id": "daac74f1-e999-3ccb-9e52-43c775389e16",
+"id": "fh144422971",
 "t": "Oracle Faces Capacity Expansion Risks Following Democrats' Midterm Victory, RBC Says",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/ai/articles/oracle-faces-capacity-expansion-risks-180140030.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=e4576d9a659a4a9449a4102f33f1f2ddbab3b096314ec031731ca3351876034d",
 "ts": 1796752900,
-"de": "RBC: Oracle steht nach dem demokratischen Wahlsieg bei den Midterms vor Kapazitätsausbau-Risiken.",
+"de": "RBC: Oracle hat nach dem Wahlsieg der Demokraten Risiken beim Kapazitätsausbau.",
 "s": "n",
-"r": 3
+"r": 4
 },
 {
 "id": "8f9d246c-4a09-3673-9f77-5ecf031abe97",
@@ -2472,49 +2512,9 @@
 "de": "Bloom Energy fällt 7%, da einige Oracle-Kreditgeber Teile von 18-Mrd.-$-Rechenzentrumskrediten verkaufen wollen",
 "s": "n",
 "r": 3
-},
-{
-"id": "f1c6777b-abe7-3bb9-a0bd-eefe772b195c",
-"t": "Oracle Faces Data Center Execution, Regulatory Risks Ahead of Fiscal Q2 Results, RBC Says",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/articles/oracle-faces-data-center-execution-155218172.html",
-"ts": 1796745138,
-"de": "RBC: Oracle steht vor Q2-Zahlen vor Risiken bei Rechenzentrumsumsetzung und Regulierung",
-"s": "n",
-"r": 4
-},
-{
-"id": "f2e8003b-439c-3d91-a810-1dbc3c167476",
-"t": "Oracle Stock Is a New AI Battleground. Shares Could Hit $400—or $100.",
-"src": "Barrons.com",
-"url": "https://finance.yahoo.com/m/f2e8003b-439c-3d91-a810-1dbc3c167476/oracle-stock-is-a-new-ai.html",
-"ts": 1796743920,
-"de": "Oracle-Aktie wird zum KI-Schlachtfeld: Kurs könnte 400 $ erreichen oder auf 100 $ fallen",
-"s": "o",
-"r": 2
-},
-{
-"id": "5e2e0730-b0ce-3914-9869-b97f2768e6ec",
-"t": "Citi’s Tyler Radke Still Sees $270 for Oracle Even After Cutting His Target. The Stock Is Up 2% After a 50% Tumble This Year. Here’s What It Means for a 65-Year-Old With $100,000 in Oracle",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/citi-tyler-radke-still-sees-150215492.html",
-"ts": 1796742135,
-"de": "Citi hält trotz Kürzung an 270 $ Kursziel für Oracle fest; Aktie 50% im Minus in diesem Jahr",
-"s": "o",
-"r": 4
-},
-{
-"id": "28ea54aa-7273-43bd-98d4-d2b18671fec2",
-"t": "Citi, RBC, and Cantor cut Oracle price targets ahead of earnings",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/stocks/article/citi-rbc-and-cantor-cut-oracle-price-targets-ahead-of-earnings-150015074.html",
-"ts": 1796742015,
-"de": "Citi, RBC und Cantor senken Kursziele für Oracle vor den Zahlen",
-"s": "n",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-08T19:33+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 25,
@@ -2532,10 +2532,10 @@
 "asOf": "2026-12-08"
 },
 "tgt": {
-"a": 236.184,
+"a": 233.059,
 "md": 225.0,
 "h": 400.0,
-"l": 110.0,
+"l": 100.0,
 "n": 40,
 "src": "Yahoo",
 "asOf": "2026-12-08"
@@ -2590,19 +2590,19 @@
 "asOf": "2026-12-08"
 },
 "pc": {
-"vol": 0.64,
+"vol": 0.74,
 "oi": 0.62,
-"pv": 45353,
-"cv": 71053,
+"pv": 71448,
+"cv": 96282,
 "po": 397907,
 "co": 638310,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 8.7217,
-"pe": 15.1176,
-"mc": 300702924800.0,
+"pf": 8.7877,
+"pe": 15.232,
+"mc": 302978859008.0,
 "nm": 26.36,
 "gm": 63.957,
 "rg": 29.6,
@@ -2616,7 +2616,7 @@
 "mean": 1.5,
 "n": 40
 },
-"at": "2026-12-08T19:33+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "CSCO": {
 "rd": {
@@ -2630,6 +2630,16 @@
 },
 "tk": "CSCO",
 "news": [
+{
+"id": "491cf18b-ffd7-34b1-b93e-234819b35bf8",
+"t": "Dow Jones Networking Giant Cisco Systems, CrowdStrike Near Buy Points",
+"src": "Investor's Business Daily",
+"url": "https://finance.yahoo.com/m/491cf18b-ffd7-34b1-b93e-234819b35bf8/dow-jones-networking-giant.html",
+"ts": 1796754383,
+"de": "Netzwerkriese Cisco im Dow nahe an Kaufpunkten.",
+"s": "p",
+"r": 2
+},
 {
 "id": "1880832f-4851-3dd1-b5ce-5f7e919a405e",
 "t": "Comcast Business Named Cisco’s Global Service Provider Partner of the Year as Analysts Recognize Its Leadership in Managed Services and Secure Networking",
@@ -2647,16 +2657,6 @@
 "url": "https://finance.yahoo.com/markets/stocks/articles/could-still-lift-cisco-stock-142752538.html",
 "ts": 1796740072,
 "de": "Was könnte die Cisco-Aktie noch anheben?",
-"s": "o",
-"r": 2
-},
-{
-"id": "9edeb55e-c3eb-31b3-a80c-4884a6b53721",
-"t": "AVGO Set to Report Q4 Earnings: Buy, Sell or Hold Broadcom Stock?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/avgo-set-report-q4-earnings-142100497.html",
-"ts": 1796739660,
-"de": "Broadcom legt Q4-Zahlen vor: Broadcom-Aktie kaufen, verkaufen oder halten?",
 "s": "o",
 "r": 2
 },
@@ -2731,7 +2731,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T19:33+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -2821,19 +2821,19 @@
 "asOf": "2026-12-08"
 },
 "pc": {
-"vol": 0.21,
+"vol": 0.22,
 "oi": 0.96,
-"pv": 8943,
-"cv": 42933,
+"pv": 10731,
+"cv": 48250,
 "po": 122563,
 "co": 127170,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 19.3178,
-"pe": 31.0798,
-"mc": 460714475520.0,
+"pf": 19.3186,
+"pe": 31.1197,
+"mc": 461305872384.0,
 "nm": 22.341,
 "gm": 64.074,
 "rg": 24.4,
@@ -2847,7 +2847,7 @@
 "mean": null,
 "n": 24
 },
-"at": "2026-12-08T19:33+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "INTC": {
 "rd": {
@@ -2861,6 +2861,26 @@
 },
 "tk": "INTC",
 "news": [
+{
+"id": "30f9500d-ac82-3fb5-a581-c063cb7c1a1c",
+"t": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
+"src": "MarketBeat",
+"url": "https://finance.yahoo.com/technology/articles/intel-sees-pc-weakness-2027-211216412.html",
+"ts": 1796764336,
+"de": "Intel erwartet PC-Schwäche bis 2027, während Servernachfrage das Angebot übersteigt.",
+"s": "o",
+"r": 4
+},
+{
+"id": "84df7699-b338-3290-a50f-f48637420213",
+"t": "What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/intel-intc-bringing-sovereign-ai-211133195.html",
+"ts": 1796764293,
+"de": "Was bringt Intel zur souveränen KI für regulierte Cloud-Nutzung?",
+"s": "p",
+"r": 2
+},
 {
 "id": "ca14bc8d-db1f-3be0-a927-2ae797bd42bf",
 "t": "Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It",
@@ -2892,12 +2912,32 @@
 "r": 3
 },
 {
-"id": "a406cb2e-409e-3ca5-9d1d-531c88f29947",
+"id": "fh144423526",
+"t": "Intel Corporation (INTC) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=5b530e1468a42d6dd9063db424d2fdccbdbb59395485e61abc1b99388c6c232c",
+"ts": 1796744716,
+"de": "Intel präsentiert auf der Wells Fargo TMT Summit; Transkript verfügbar.",
+"s": "o",
+"r": 2
+},
+{
+"id": "1badcdf8-b94a-39fa-a067-5b7b67d25fb6",
+"t": "Is It Too Early To Buy Intel Stock?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/too-early-buy-intel-stock-154431486.html",
+"ts": 1796744671,
+"de": "Ist es zu früh, Intel-Aktie zu kaufen?",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144420461",
 "t": "Duality Collaborates with Intel and Red Hat to enable Customer-Controlled Sovereign AI Across Hybrid Environments",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/technology/ai/articles/duality-collaborates-intel-red-hat-150000535.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=4fea02beea0e191fe2fd4a08af71f0843f29edf42f7d5c2d016bb6a5fe35560c",
 "ts": 1796742000,
-"de": "Duality arbeitet mit Intel und Red Hat an kundenkontrollierter souveräner KI in Hybridumgebungen.",
+"de": "Duality arbeitet mit Intel und Red Hat an kundenkontrollierter souveräner KI in Hybrid-Umgebungen.",
 "s": "p",
 "r": 2
 },
@@ -2912,7 +2952,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T19:33+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 13,
@@ -2967,19 +3007,19 @@
 "asOf": "2026-12-08"
 },
 "pc": {
-"vol": 0.74,
+"vol": 0.99,
 "oi": 0.67,
-"pv": 51789,
-"cv": 69986,
+"pv": 83433,
+"cv": 84613,
 "po": 679882,
 "co": 1012006,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 30.7584,
+"pf": 30.9514,
 "pe": null,
-"mc": 292351049728.0,
+"mc": 294185238528.0,
 "nm": -20.089,
 "gm": 40.152,
 "rg": 20.9,
@@ -2993,7 +3033,7 @@
 "mean": 2.5102,
 "n": 43
 },
-"at": "2026-12-08T19:33+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "UNH": {
 "rd": {
@@ -3028,20 +3068,10 @@
 "r": 3
 },
 {
-"id": "dba8514a-54a1-357f-9c2a-636b5c64b2b4",
-"t": "How Humana's Increased Reinsurance Use Is Improving Capital Efficiency",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/healthcare/articles/humanas-increased-reinsurance-improving-capital-125500876.html",
-"ts": 1796734500,
-"de": "Wie Humanas höhere Rückversicherung die Kapitaleffizienz verbessert.",
-"s": "o",
-"r": 2
-},
-{
-"id": "70553df7-068a-3d6b-994d-c4c0bf65c10e",
+"id": "fh144416629",
 "t": "What Would Stubborn Medical Costs Do To UnitedHealth Stock?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/healthcare/articles/stubborn-medical-costs-unitedhealth-stock-122404094.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=6a81d6a797ffb9d1fe46a47f370cbbf754997ea2fc6fea8f263d4fed70d1aa16",
 "ts": 1796732644,
 "de": "Was würden hartnäckig hohe Medizinkosten für die UnitedHealth-Aktie bedeuten?",
 "s": "n",
@@ -3058,16 +3088,6 @@
 "r": 2
 },
 {
-"id": "b226db73-2e45-3ff3-bf93-b1b8b4a4906d",
-"t": "Molina Healthcare Stock Beats the Industry: Is it Time to Buy or Hold?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/healthcare/articles/molina-healthcare-stock-beats-industry-123000357.html",
-"ts": 1796646600,
-"de": "Molina Healthcare schlägt die Branche: Zeit zum Kauf oder Halten?",
-"s": "o",
-"r": 2
-},
-{
 "id": "fh144401563",
 "t": "42 Sessions After The Peak, 2026 Looks Like 2000. Here Is What Happened Next",
 "src": "SeekingAlpha",
@@ -3078,17 +3098,27 @@
 "r": 2
 },
 {
-"id": "306305ed-8d71-3ec3-8862-9aec5413b027",
+"id": "fh144389789",
 "t": "How Raised Profit Guidance Will Impact UnitedHealth Stock",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/healthcare/articles/raised-profit-guidance-impact-unitedhealth-231208287.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=b6b3273f042f43ff2760077e21094161b8f4460760537131353bae86d4913310",
 "ts": 1796512328,
 "de": "Wie die erhöhte Gewinnprognose die UnitedHealth-Aktie beeinflussen wird.",
 "s": "p",
 "r": 5
+},
+{
+"id": "fh144392006",
+"t": "Fed's Rate Decision In Focus Following Weak Jobs Data",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=bbe1cdfad0413ee1aa1051cb5ff525f2b07391248698732964ee9b4ee75b7fef",
+"ts": 1796468400,
+"de": "UnitedHealth: Zinsentscheid der Fed im Fokus nach schwachen Arbeitsmarktdaten",
+"s": "o",
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-08T19:33+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 20,
@@ -3135,19 +3165,19 @@
 "asOf": "2026-12-08"
 },
 "pc": {
-"vol": 0.41,
+"vol": 0.42,
 "oi": 1.15,
-"pv": 7960,
-"cv": 19290,
+"pv": 8274,
+"cv": 19633,
 "po": 88670,
 "co": 77091,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 15.4526,
-"pe": 20.6978,
-"mc": 324920180736.0,
+"pf": 15.4081,
+"pe": 20.6381,
+"mc": 323983835136.0,
 "nm": 3.529,
 "gm": 20.048,
 "rg": -0.4,
@@ -3161,7 +3191,7 @@
 "mean": 1.5185,
 "n": 26
 },
-"at": "2026-12-08T19:33+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "ALV": {
 "tk": "ALV",
@@ -3187,9 +3217,9 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T19:33+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "tgt": {
-"a": 459.1907,
+"a": 458.3084,
 "md": 446.19,
 "h": 684.0,
 "l": 375.0,
@@ -3214,7 +3244,7 @@
 "mean": 2.8824,
 "n": 17
 },
-"at": "2026-12-08T19:33+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "RHM": {
 "tk": "RHM",
@@ -3320,9 +3350,9 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T19:33+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "tgt": {
-"a": 1151.4546,
+"a": 1146.909,
 "md": 1091.5,
 "h": 1735.0,
 "l": 880.0,
@@ -3347,7 +3377,7 @@
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-08T19:33+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "SNDK": {
 "rd": {
@@ -3412,13 +3442,6 @@
 "r": 2
 },
 {
-"id": "afd0e929-624e-30fe-a6cd-e918a48ca706",
-"t": "Micron Looks ‘Eerily’ Like Apple Before Its Stock Buybacks",
-"src": "Barrons.com",
-"url": "https://finance.yahoo.com/m/afd0e929-624e-30fe-a6cd-e918a48ca706/micron-looks-%E2%80%98eerily%E2%80%99-like.html",
-"ts": 1796741580
-},
-{
 "id": "fh144416908",
 "t": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector rises",
 "src": "Yahoo",
@@ -3426,7 +3449,7 @@
 "ts": 1796737114
 }
 ],
-"newsAsOf": "2026-12-08T19:33+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3516,19 +3539,19 @@
 "asOf": "2026-12-08"
 },
 "pc": {
-"vol": 0.94,
+"vol": 0.91,
 "oi": 0.8,
-"pv": 130106,
-"cv": 138083,
-"po": 716495,
-"co": 901048,
+"pv": 144211,
+"cv": 157865,
+"po": 716474,
+"co": 900902,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 2.5369,
-"pe": 5.755,
-"mc": 102458474496.0,
+"pf": 2.5254,
+"pe": 5.7143,
+"mc": 101993013248.0,
 "nm": 67.039,
 "gm": 79.952,
 "rg": 377.9,
@@ -3542,7 +3565,7 @@
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-08T19:33+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "FROG": {
 "rd": {
@@ -3614,7 +3637,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-08T19:33+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3704,19 +3727,19 @@
 "asOf": "2026-12-08"
 },
 "pc": {
-"vol": 2.76,
+"vol": 5.05,
 "oi": 1.14,
-"pv": 1310,
-"cv": 475,
+"pv": 1404,
+"cv": 278,
 "po": 5392,
 "co": 4733,
 "exp": 1,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 88.0371,
+"pf": 89.7835,
 "pe": null,
-"mc": 14638159872.0,
+"mc": 14928530432.0,
 "nm": -3.284,
 "gm": 78.444,
 "rg": 30.9,
@@ -3730,7 +3753,7 @@
 "mean": 1.3913,
 "n": 22
 },
-"at": "2026-12-08T19:33+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "TTD": {
 "rd": {
@@ -3845,7 +3868,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-08T19:33+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -3909,17 +3932,17 @@
 "pc": {
 "vol": 0.32,
 "oi": 0.32,
-"pv": 2204,
-"cv": 6931,
+"pv": 3279,
+"cv": 10353,
 "po": 34505,
 "co": 108295,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 12.6763,
-"pe": 22.2059,
-"mc": 7140605952.0,
+"pf": 12.8862,
+"pe": 22.5735,
+"mc": 7258828288.0,
 "nm": 11.029,
 "gm": 75.7,
 "rg": -0.5,
@@ -3933,7 +3956,7 @@
 "mean": 3.0571,
 "n": 30
 },
-"at": "2026-12-08T19:33+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "S": {
 "rd": {
@@ -3944,6 +3967,16 @@
 },
 "tk": "S",
 "news": [
+{
+"id": "5fb9734a-eecf-355c-9b73-8a332bfa80de",
+"t": "SentinelOne Appoints Brian Besanceney to Board of Directors",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-appoints-brian-besanceney-board-210500486.html",
+"ts": 1796763900,
+"de": "SentinelOne beruft Brian Besanceney in den Verwaltungsrat",
+"s": "o",
+"r": 2
+},
 {
 "id": "78581ace-d96d-348c-84bf-08366727b0dd",
 "t": "Will SentinelOne Stock Ever Get Back To Its Old High?",
@@ -4025,7 +4058,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-08T19:33+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4043,10 +4076,10 @@
 "asOf": "2026-12-08"
 },
 "tgt": {
-"a": 32.2,
+"a": 32.1167,
 "md": 33.0,
 "h": 38.0,
-"l": 20.0,
+"l": 17.5,
 "n": 30,
 "src": "Yahoo",
 "asOf": "2026-12-08"
@@ -4115,19 +4148,19 @@
 "asOf": "2026-12-08"
 },
 "pc": {
-"vol": 0.48,
-"oi": 0.46,
-"pv": 2773,
-"cv": 5756,
+"vol": 0.49,
+"oi": 0.47,
+"pv": 2904,
+"cv": 5923,
 "po": 17985,
-"co": 38697,
+"co": 38676,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 72.7691,
+"pf": 73.0728,
 "pe": null,
-"mc": 11635582976.0,
+"mc": 11684151296.0,
 "nm": -27.766,
 "gm": 72.289,
 "rg": 21.5,
@@ -4141,7 +4174,7 @@
 "mean": 2.0294,
 "n": 30
 },
-"at": "2026-12-08T19:33+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "AFRM": {
 "rd": {
@@ -4216,14 +4249,14 @@
 "r": 2
 },
 {
-"id": "f13f9f9b-7593-3e25-b1a0-0320c0549ef9",
+"id": "fh144331901",
 "t": "Affirm Soars 10% in a Week as CEO Max Levchin Pushes Back on Credit Fears: “We Are Not Seeing Weakening”",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/affirm-soars-10-week-ceo-102148481.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=1a7759fe93287f412eeaa8ceab2591fab4ee1d31a3834cf44353ccd5bbe30fa8",
 "ts": 1796293308,
-"de": "Affirm steigt in einer Woche um 10%, CEO Max Levchin weist Kreditsorgen zurück: 'Wir sehen keine Verschlechterung'",
+"de": "Affirm steigt in einer Woche um 10%, da CEO Levchin Kreditsorgen zurückweist: 'Wir sehen keine Verschlechterung'",
 "s": "p",
-"r": 3
+"r": 4
 },
 {
 "id": "fh144303013",
@@ -4246,7 +4279,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-08T19:33+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4264,7 +4297,7 @@
 "asOf": "2026-12-08"
 },
 "tgt": {
-"a": 96.08,
+"a": 95.9285,
 "md": 98.0,
 "h": 115.0,
 "l": 66.0,
@@ -4315,19 +4348,19 @@
 "asOf": "2026-12-08"
 },
 "pc": {
-"vol": 0.67,
+"vol": 0.51,
 "oi": 0.85,
-"pv": 2500,
-"cv": 3710,
+"pv": 3593,
+"cv": 7114,
 "po": 31312,
 "co": 36698,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 12.7935,
-"pe": 10.8267,
-"mc": 21178202112.0,
+"pf": 12.9963,
+"pe": 10.9983,
+"mc": 21513824256.0,
 "nm": 43.862,
 "gm": 48.952,
 "rg": 35.2,
@@ -4341,7 +4374,7 @@
 "mean": 1.4571,
 "n": 33
 },
-"at": "2026-12-08T19:33+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "NET": {
 "rd": {
@@ -4456,7 +4489,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T19:33+00:00",
+"newsAsOf": "2026-12-08T22:03+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 20,
@@ -4546,19 +4579,19 @@
 "asOf": "2026-12-08"
 },
 "pc": {
-"vol": 1.0,
+"vol": 0.99,
 "oi": 0.95,
-"pv": 5736,
-"cv": 5714,
+"pv": 6764,
+"cv": 6807,
 "po": 30181,
 "co": 31754,
 "exp": 4,
 "asOf": "2026-12-08"
 },
 "yfund": {
-"pf": 200.5607,
+"pf": 201.7925,
 "pe": null,
-"mc": 134346915840.0,
+"mc": 134755491840.0,
 "nm": -8.747,
 "gm": 71.9,
 "rg": 39.2,
@@ -4572,7 +4605,7 @@
 "mean": 1.9143,
 "n": 32
 },
-"at": "2026-12-08T19:33+00:00"
+"at": "2026-12-08T22:03+00:00"
 },
 "DDOG": {
 "rd": {
