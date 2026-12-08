@@ -281,6 +281,26 @@
   }
   @media(min-width:1000px) and (max-width:1399px){ .layout .maingrid{display:block} }
   @media(min-width:1400px){ .layout .maingrid{display:grid;grid-template-columns:390px 1fr;gap:14px;align-items:start} }
+  /* Info-Fenster */
+  .infomask{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9000;display:none;align-items:flex-start;justify-content:center;padding:24px 12px;overflow-y:auto}
+  .infomask.on{display:flex}
+  .infobox{background:var(--card);border:1px solid var(--line);border-radius:14px;max-width:760px;width:100%;padding:18px 18px 22px;position:relative;font-size:14px}
+  .infobox h2{font-size:18px;margin:0 34px 4px 0}
+  .infobox h3{font-size:15px;margin:18px 0 6px;color:var(--blu)}
+  .infobox p{margin:6px 0}
+  .infobox ul{margin:6px 0 6px 18px}
+  .infobox li{margin:3px 0}
+  .infobox table{width:100%;border-collapse:collapse;margin:6px 0;font-size:13px}
+  .infobox td,.infobox th{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top}
+  .infobox th{color:var(--mut);font-weight:600}
+  .infobox .warnbox{background:var(--card2);border-left:3px solid var(--amb);border-radius:8px;padding:9px 11px;margin:10px 0;font-size:13px}
+  .infobox .tipbox{background:var(--card2);border-left:3px solid var(--grn);border-radius:8px;padding:9px 11px;margin:10px 0;font-size:13px}
+  .infox{position:absolute;top:10px;right:10px;background:var(--card2);border:1px solid var(--line);color:var(--txt);border-radius:9px;width:34px;height:34px;font-size:18px;cursor:pointer}
+  .infonav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+  .infonav a{font-size:12px;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--txt);text-decoration:none}
+  .infobox td:first-child{white-space:nowrap}
+  @media(max-width:430px){.topbar{gap:5px}.topbar .iconbtn{padding:7px 8px}}
+  @media(max-width:600px){.infomask{padding:0}.infobox{border-radius:0;min-height:100%;border:none;padding:14px 14px 30px}.infobox td,.infobox th{padding:4px 3px}}
 </style>
 </head>
 <body>
@@ -291,6 +311,7 @@
     <div class="search">🔍<input id="q" placeholder="Watchlist filtern…" oninput="filterWL(this.value)"></div>
     <div class="iconbtn star" title="Watchlist">★</div>
     <div class="iconbtn" id="curBtn" onclick="toggleCur()" title="Kurse in Euro oder Originalwährung anzeigen" style="font-weight:700">$</div>
+    <div class="iconbtn" id="infoBtn" onclick="infoOpen()" title="Info: So liest du Score, Ampel &amp; Signale" style="font-weight:700">ⓘ</div>
     <div class="iconbtn" id="themeBtn" onclick="toggleTheme()" title="Hell/Dunkel">🌙</div>
   </div>
 
@@ -2540,6 +2561,115 @@ function toggleCur(){
   CURMODE=CURMODE==='EUR'?'orig':'EUR';localStorage.setItem('curMode',CURMODE);curBtnUpd();if(typeof quoteAll==='function')quoteAll();curRerender();}
 function alertCur(){const n=document.getElementById('mklive');if(n){n.className='mklive warn';n.textContent='⚠ Wechselkurs konnte nicht geladen werden – Euro-Anzeige gerade nicht möglich.';}loadFx();}
 curBtnUpd();loadFx();setInterval(loadFx,3600000);
+</script>
+<div class="infomask" id="infoMask" onclick="if(event.target===this)infoClose()">
+ <div class="infobox" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
+  <button class="infox" onclick="infoClose()" aria-label="Schließen">✕</button>
+  <h2 id="infoTitle">ⓘ So liest du den Aktien-Scanner</h2>
+  <div class="warnbox"><b>Nur zur Information – keine Anlageberatung.</b> Alle Werte werden automatisch aus kostenlosen Quellen berechnet und können verspätet, unvollständig oder falsch sein. Sie ersetzen keine eigene Prüfung. Jede Kauf- oder Verkaufsentscheidung triffst du selbst und auf eigenes Risiko.</div>
+  <div class="infonav">
+   <a href="#" onclick="return infoJump('inf-score')">Gesamtscore</a>
+   <a href="#" onclick="return infoJump('inf-teile')">7 Bausteine</a>
+   <a href="#" onclick="return infoJump('inf-signal')">Signale</a>
+   <a href="#" onclick="return infoJump('inf-ampel')">Marktampel</a>
+   <a href="#" onclick="return infoJump('inf-ins')">Insider &amp; Politik</a>
+   <a href="#" onclick="return infoJump('inf-pos')">Short &amp; Put/Call</a>
+   <a href="#" onclick="return infoJump('inf-tech')">Fachbegriffe</a>
+   <a href="#" onclick="return infoJump('inf-nutzen')">Sinnvoll nutzen</a>
+  </div>
+
+  <h3 id="inf-score">🎯 Gesamtscore (0–100)</h3>
+  <p>Der Ring bei jeder Aktie fasst alle Daten zu einer Zahl zusammen. 50 ist neutral, darüber überwiegen die positiven Hinweise, darunter die negativen. Er wird etwa alle 30 Minuten neu berechnet. „+3 seit gestern“ zeigt, in welche Richtung er sich bewegt.</p>
+  <table><tr><th>Wert</th><th>Einstufung</th><th>Bedeutet grob</th></tr>
+   <tr><td class="g">70–100</td><td>Stark</td><td>Fast alles zeigt nach oben: Trend, Zahlen, Analysten, Umfeld.</td></tr>
+   <tr><td class="g">57–69</td><td>Positiv</td><td>Mehr Rücken- als Gegenwind. Interessant für die engere Auswahl.</td></tr>
+   <tr><td class="a">43–56</td><td>Neutral</td><td>Gemischtes Bild, kein klarer Vorteil.</td></tr>
+   <tr><td class="r">30–42</td><td>Schwach</td><td>Mehrere Warnzeichen. Eher abwarten.</td></tr>
+   <tr><td class="r">0–29</td><td>Sehr schwach</td><td>Viele Bausteine negativ. Bestand kritisch prüfen.</td></tr>
+  </table>
+  <p class="m" style="font-size:12.5px">Steht dort „Kompakt-Score (vorläufig)“, gibt es für die Aktie noch nicht alle Daten. Dann nur vier einfache Teilwerte (Qualität, Bewertung, Sicherheit, Momentum).</p>
+
+  <h3 id="inf-teile">🧩 Die 7 Bausteine (Gewichtung)</h3>
+  <p>Jeder Baustein hat selbst einen Wert von 0–100. Ein Tipp auf den Balken zeigt, woraus er besteht. Fehlen Daten für einen Baustein, wird er einfach weggelassen.</p>
+  <table>
+   <tr><td><b>Technik</b> 25 %</td><td>Kurstrend: Signal-Stufe, Lage zur 50- und 200-Tage-Linie, RSI, Schwung der letzten 20 Tage, auffälliges Volumen.</td></tr>
+   <tr><td><b>Fundamental</b> 20 %</td><td>Ist die Firma gesund und fair bewertet? KGV/PEG, übertroffene Erwartungen, offizielle SEC-Zahlen (Umsatzwachstum, Free-Cashflow, Netto-Cash, Aktienrückkäufe oder Verwässerung).</td></tr>
+   <tr><td><b>Analysten</b> 15 %</td><td>Kaufen/Halten/Verkaufen-Empfehlungen und wie weit das durchschnittliche Kursziel über oder unter dem Kurs liegt.</td></tr>
+   <tr><td><b>Insider &amp; Politik</b> 10 %</td><td>Käufe/Verkäufe von Managern (90 Tage) und Aktiengeschäfte von US-Abgeordneten.</td></tr>
+   <tr><td><b>Positionierung</b> 10 %</td><td>Leerverkaufsquote und Put/Call-Verhältnis: Wie viele wetten auf fallende Kurse?</td></tr>
+   <tr><td><b>Stimmung</b> 10 %</td><td>News der letzten 7 Tage (positiv/negativ, nach Wichtigkeit gewichtet) und Reddit-Aufmerksamkeit.</td></tr>
+   <tr><td><b>Marktumfeld</b> 10 %</td><td>Die Marktampel. Für alle Aktien gleich: hebt den Score bei Rückenwind, senkt ihn bei Gegenwind.</td></tr>
+  </table>
+
+  <h3 id="inf-signal">🚦 Signale (Handlungsideen)</h3>
+  <p>Signale entstehen nur aus dem Kursverlauf nach festen Regeln. Sie sagen „hier lohnt ein genauer Blick“, nicht „jetzt kaufen/verkaufen“.</p>
+  <table>
+   <tr><td>🚨 <b>Dringend prüfen</b></td><td>Langfristiger Trend gebrochen: Schluss unter der 200-Tage-Linie, „Death Cross“, Kurssturz von 7 % oder mehr, oder über 35 % unter dem Jahreshoch im Abwärtstrend. Idee: Stop-Kurs prüfen, nicht nachkaufen.</td></tr>
+   <tr><td>⚠️ <b>Warnung</b></td><td>Kurzfristiger Trend gebrochen (unter 50-Tage-Linie), Quartalszahlen in den nächsten Tagen, stark überkauft (RSI ≥ 78) oder Abwärtstrend. Idee: absichern, Stop nachziehen.</td></tr>
+   <tr><td>🚀 <b>Chance</b></td><td>Aufwärtstrend nahe am 52-Wochen-Hoch oder „Golden Cross“. Mit Stop-Idee (unter der 50-Tage-Linie, höchstens ca. 8 % unter Kurs).</td></tr>
+   <tr><td>👀 <b>Beobachten</b></td><td>Rücksetzer an die 50-Tage-Linie im Aufwärtstrend. Möglicher Einstieg, wenn der Kurs wieder dreht.</td></tr>
+   <tr><td>➖ <b>Keine Aktion</b></td><td>Nichts Auffälliges. Halten bzw. abwarten.</td></tr>
+  </table>
+  <p>Weitere Filter oben: 📅 Zahlen in ≤ 7 Tagen, 💰 teuer bewertet, 📊 hohes Volumen (mind. doppelt so viel wie üblich), ⭐ Score ≥ 65, 🏛️ Abgeordnete kaufen, 👤 Insider kaufen, 🔎 neu entdeckt.</p>
+
+  <h3 id="inf-ampel">🌡️ Marktampel</h3>
+  <p>Zehn Indikatoren zeigen, ob der <b>Gesamtmarkt</b> gerade hilft oder bremst. Jeder bekommt grün, gelb oder rot. Daraus ergibt sich <span class="g">Rückenwind</span>, <span class="a">gemischt</span> oder <span class="r">Gegenwind</span>.</p>
+  <ul>
+   <li><b>VIX (Angstindex):</b> niedrig = ruhiger Markt, hoch (über ca. 25–30) = Nervosität bis Panik.</li>
+   <li><b>S&amp;P 500 / Nasdaq-Trend:</b> über der 200-Tage-Linie = Aufwärtstrend des Gesamtmarkts.</li>
+   <li><b>US-Zins 10 Jahre:</b> schnell steigende Zinsen belasten vor allem teure Wachstumsaktien.</li>
+   <li><b>Zinskurve (10 J. − 2 J.):</b> negativ („invertiert“) galt oft als Vorbote einer Rezession.</li>
+   <li><b>Hochzins-Risikoaufschlag:</b> steigt er, werden Anleger vorsichtiger.</li>
+   <li><b>Arbeitslosenquote, Erstanträge:</b> steigende Zahlen = Konjunktur kühlt ab.</li>
+   <li><b>Inflation, Leitzins Fed:</b> sinkende Inflation und Zinssenkungen helfen meist den Börsen.</li>
+  </ul>
+  <div class="tipbox">Bei <b>Gegenwind</b> fallen auch gute Aktien oft mit. Dann eher kleinere Positionen, engere Stops und Geduld. Bei <b>Rückenwind</b> funktionieren Ausbrüche (🚀) deutlich häufiger.</div>
+
+  <h3 id="inf-ins">👤 Insider &amp; 🏛️ Politik</h3>
+  <ul>
+   <li><b>Insider-Käufe</b> (Vorstände, Direktoren, SEC-Formular 4) sind ein starkes Zeichen: Wer kauft, glaubt an die eigene Firma. Mehrere Käufer gleichzeitig zählen mehr.</li>
+   <li><b>Insider-Verkäufe</b> sind oft harmlos (Steuern, Aktienvergütung, Hauskauf). Erst viele große Verkäufe verschiedener Personen gelten als Warnzeichen.</li>
+   <li><b>US-Abgeordnete</b> müssen ihre Aktiengeschäfte melden, aber erst bis zu 45 Tage später. Das ist also immer ein Blick zurück.</li>
+  </ul>
+
+  <h3 id="inf-pos">🩳 Leerverkauf &amp; Put/Call</h3>
+  <ul>
+   <li><b>Leerverkaufsquote (Short-Quote):</b> Anteil der frei handelbaren Aktien, die auf fallende Kurse gewettet sind. Unter 2 % normal, ab 10 % hoch, ab 20 % sehr hoch. Hoch heißt: viele Profis sind skeptisch. Bei guten Nachrichten kann es aber auch zum „Short Squeeze“ (schnellem Kurssprung) kommen.</li>
+   <li><b>Put/Call-Verhältnis:</b> Puts = Wetten/Absicherungen auf fallende Kurse, Calls = auf steigende. Unter ca. 0,9 überwiegen die Optimisten, deutlich über 1 die Vorsichtigen. Extremwerte können auch eine bevorstehende Wende anzeigen.</li>
+  </ul>
+
+  <h3 id="inf-tech">📖 Weitere Fachbegriffe</h3>
+  <table>
+   <tr><td><b>SMA 50 / 200</b></td><td>Durchschnittskurs der letzten 50 bzw. 200 Handelstage. Über der 200-Tage-Linie = langfristiger Aufwärtstrend.</td></tr>
+   <tr><td><b>Golden / Death Cross</b></td><td>50-Tage-Linie kreuzt die 200-Tage-Linie nach oben (positiv) bzw. nach unten (negativ).</td></tr>
+   <tr><td><b>RSI</b></td><td>Misst Schwung (0–100). Über 70–78 überkauft (Rücksetzer wahrscheinlicher), unter 30 überverkauft.</td></tr>
+   <tr><td><b>Volatilität</b></td><td>Wie stark der Kurs schwankt (% pro Jahr). Hohe Vola = kleinere Positionen.</td></tr>
+   <tr><td><b>KGV / PEG</b></td><td>Kurs geteilt durch Gewinn je Aktie. PEG = KGV geteilt durch Gewinnwachstum. PEG um 1 gilt als fair.</td></tr>
+   <tr><td><b>Free-Cashflow</b></td><td>Geld, das nach allen Investitionen wirklich übrig bleibt.</td></tr>
+   <tr><td><b>Verwässerung</b></td><td>Firma gibt neue Aktien aus, dein Anteil wird kleiner. Rückkäufe sind das Gegenteil.</td></tr>
+   <tr><td><b>Kursziel</b></td><td>Durchschnitt der Analysten-Ziele für ca. 12 Monate. Oft zu optimistisch, Richtung ist wichtiger als die genaue Zahl.</td></tr>
+  </table>
+
+  <h3 id="inf-nutzen">💡 So nutzt du die Werte sinnvoll</h3>
+  <ol style="margin:6px 0 6px 18px">
+   <li><b>Score als Vorfilter, nicht als Kaufbefehl.</b> Nimm Aktien mit Score ≥ 57 (besser ≥ 65) in die engere Wahl und schau dir dann die Gründe an.</li>
+   <li><b>Erst das Umfeld, dann die Aktie.</b> Bei roter Marktampel lieber warten oder kleiner einsteigen.</li>
+   <li><b>Mehrere Hinweise müssen zusammenpassen.</b> Am stärksten ist es, wenn Technik (Aufwärtstrend), Fundamental (gesunde Zahlen) und z. B. Insider-Käufe in dieselbe Richtung zeigen. Ein einzelner hoher Baustein reicht nicht.</li>
+   <li><b>Auf die Richtung achten.</b> Ein steigender Score über mehrere Tage sagt oft mehr als die absolute Zahl.</li>
+   <li><b>Immer mit Stop planen.</b> Lege vor dem Kauf fest, bei welchem Kurs du aussteigst (z. B. die Stop-Idee beim 🚀-Signal). Riskiere pro Position nur einen kleinen Teil deines Depots (Faustregel: 1–2 %).</li>
+   <li><b>Vor Quartalszahlen vorsichtig sein.</b> Da sind Sprünge von ±10 % und mehr möglich, in beide Richtungen.</li>
+   <li><b>🚨 ernst nehmen, aber nicht in Panik verkaufen.</b> Prüfen, ob es einen Grund gibt (News, Zahlen), und nach deinem Plan handeln.</li>
+   <li><b>Streuen.</b> Nicht alles in eine Branche oder wenige Titel stecken.</li>
+  </ol>
+  <div class="warnbox">Vergangene Kursmuster und Kennzahlen garantieren keine zukünftigen Ergebnisse. Aktien können stark fallen, bis hin zum Totalverlust. Dieses Tool ist ein privates Hilfsmittel für den Bekanntenkreis und keine Finanz- oder Anlageberatung.</div>
+  <p style="text-align:center;margin-top:14px"><button class="iconbtn" onclick="infoClose()">Schließen</button></p>
+ </div>
+</div>
+<script>
+function infoOpen(){const m=document.getElementById('infoMask');m.classList.add('on');document.body.style.overflow='hidden';m.scrollTop=0;}
+function infoClose(){document.getElementById('infoMask').classList.remove('on');document.body.style.overflow='';}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')infoClose();});
+function infoJump(id){const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});return false;}
 </script>
 </body>
 </html>
