@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:06+00:00",
+ "updated": "2026-12-08T18:05+00:00",
  "score": 1.0,
  "st": "a",
  "label": "gemischt",
@@ -8,7 +8,7 @@
    "k": "vix",
    "label": "Angstindex VIX",
    "st": "a",
-   "val": "22,7",
+   "val": "22,0",
    "note": "nervös",
    "asOf": "2026-12-08",
    "src": "Yahoo"
@@ -17,7 +17,7 @@
    "k": "spx",
    "label": "S&P 500 Trend",
    "st": "a",
-   "val": "-1,9 % zur 200-Tage-Linie",
+   "val": "-1,7 % zur 200-Tage-Linie",
    "note": "knapp unter der 200-Tage-Linie",
    "asOf": "2026-12-08",
    "src": "Yahoo"
@@ -26,7 +26,7 @@
    "k": "ndx",
    "label": "Nasdaq 100 Trend",
    "st": "r",
-   "val": "-5,7 % zur 200-Tage-Linie",
+   "val": "-5,4 % zur 200-Tage-Linie",
    "note": "Abwärtstrend (unter der 200-Tage-Linie)",
    "asOf": "2026-12-08",
    "src": "Yahoo"
@@ -35,7 +35,7 @@
    "k": "y10",
    "label": "US-Zins 10 Jahre",
    "st": "g",
-   "val": "4,99 % (+0,13 in 1 Monat)",
+   "val": "4,98 % (+0,13 in 1 Monat)",
    "note": "Zinsen stabil oder fallend",
    "asOf": "2026-12-08",
    "src": "Yahoo"
@@ -47,18 +47,16 @@
    "val": "+0,22 Pp.",
    "note": "flach",
    "asOf": "2026-12-07",
-   "src": "FRED",
-   "stale": true
+   "src": "FRED"
   },
   {
    "k": "hy",
    "label": "Risikoaufschlag Hochzins-Anleihen",
    "st": "a",
-   "val": "3,55 %",
+   "val": "3,63 %",
    "note": "Kreditmarkt vorsichtig",
-   "asOf": "2026-12-04",
-   "src": "FRED",
-   "stale": true
+   "asOf": "2026-12-07",
+   "src": "FRED"
   },
   {
    "k": "unrate",
@@ -67,8 +65,7 @@
    "val": "4,0 % (Sahm-Wert -0,03)",
    "note": "Arbeitsmarkt stabil",
    "asOf": "2026-11-01",
-   "src": "FRED",
-   "stale": true
+   "src": "FRED"
   },
   {
    "k": "claims",
@@ -77,8 +74,7 @@
    "val": "194 Tsd. (4-Wochen-Schnitt)",
    "note": "niedrig",
    "asOf": "2026-11-28",
-   "src": "FRED",
-   "stale": true
+   "src": "FRED"
   },
   {
    "k": "cpi",
@@ -87,8 +83,7 @@
    "val": "4,1 % zum Vorjahr",
    "note": "hoch – Zinssenkungen unwahrscheinlich",
    "asOf": "2026-10-01",
-   "src": "FRED",
-   "stale": true
+   "src": "FRED"
   },
   {
    "k": "fed",
@@ -97,16 +92,8 @@
    "val": "3,89 % (+0,26 in 3 Monaten)",
    "note": "Fed erhöht",
    "asOf": "2026-12-04",
-   "src": "FRED",
-   "stale": true
+   "src": "FRED"
   }
  ],
- "errors": [
-  "curve: The read operation timed out",
-  "hy: FRED antwortet gerade nicht – letzter Stand bleibt",
-  "jobs: FRED antwortet gerade nicht – letzter Stand bleibt",
-  "claims: FRED antwortet gerade nicht – letzter Stand bleibt",
-  "cpi: FRED antwortet gerade nicht – letzter Stand bleibt",
-  "fed: FRED antwortet gerade nicht – letzter Stand bleibt"
- ]
+ "errors": []
 }
