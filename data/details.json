@@ -1,15 +1,16 @@
 {
-"updated": "2026-12-09T01:32:50+00:00",
+"updated": "2026-12-09T02:03:10+00:00",
 "av": {
 "date": "2026-12-09",
-"used": 1,
+"used": 2,
 "ok": [],
 "key": true,
-"last": "2026-12-09T00:04+00:00",
+"last": "2026-12-09T02:04+00:00",
 "premium": [
-"NEWS_SENTIMENT"
+"NEWS_SENTIMENT",
+"OVERVIEW"
 ],
-"msg": "NEWS_SENTIMENT: nur mit Bezahl-Zugang"
+"msg": "OVERVIEW: nur mit Bezahl-Zugang"
 },
 "reddit": {
 "asOf": "2026-12-09T01:32+00:00",
@@ -192,20 +193,20 @@
 ]
 },
 "batch": [
-"AKAM",
-"ALAB",
-"AMD",
-"BE",
-"CRWV",
-"DELL",
-"DOCN",
-"GLXY",
-"IBM",
-"IONQ",
-"NVDA",
-"RKLB",
-"SNOW",
-"STRL"
+"AAPL",
+"AMAT",
+"AMZN",
+"APLD",
+"BABA",
+"CLSK",
+"CORZ",
+"HIVE",
+"HYNIX",
+"MARA",
+"RIOT",
+"SATS",
+"TSM",
+"ULTA"
 ],
 "stocks": {
 "MU": {
@@ -931,6 +932,13 @@
 "r": 2
 },
 {
+"id": "fh144428317",
+"t": "Tracking Dan Loeb's Third Point Portfolio - Q3 2026 Update",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=c3213ae5a6d5b041cafb015bebdefc2067b2e5202f3a5b9cf0d59a0f47594bb7",
+"ts": 1796760090
+},
+{
 "id": "651b8628-87cd-3b18-b0e9-1a1791a9733b",
 "t": "Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments",
 "src": "Motley Fool",
@@ -990,19 +998,9 @@
 "src": "Motley Fool",
 "url": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-paying-tech-stocks-165101541.html",
 "ts": 1796748661
-},
-{
-"id": "dd422f33-34ed-30fa-a3e3-2198f4aba3f2",
-"t": "$1,000 in Taiwan Semiconductor 10 Years Ago Is Worth $12,444 Today. $1,000 in the S&P 500? Just $3,324",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/1-000-taiwan-semiconductor-10-161617962.html",
-"ts": 1796746577,
-"de": "1.000 $ in TSMC vor 10 Jahren sind heute 12.444 $ wert, 1.000 $ im S&P 500 nur 3.324 $.",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-09T00:03+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -1118,7 +1116,7 @@
 "mean": null,
 "n": 20
 },
-"at": "2026-12-09T00:03+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "ASML": {
 "rd": {
@@ -1321,6 +1319,34 @@
 "tk": "AAPL",
 "news": [
 {
+"id": "8832444c-b0d6-3d37-8301-10ab226b87e8",
+"t": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/apple-still-hovering-within-3-012502408.html",
+"ts": 1796779502
+},
+{
+"id": "89e088ff-49df-3d34-bf98-d76275a2dafc",
+"t": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/300-000-vgt-holds-140-010313596.html",
+"ts": 1796778193
+},
+{
+"id": "2e0bb157-3334-3194-9163-8a306820527a",
+"t": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
+"src": "Investor's Business Daily",
+"url": "https://finance.yahoo.com/m/2e0bb157-3334-3194-9163-8a306820527a/a-historically-bad-month-for.html",
+"ts": 1796774768
+},
+{
+"id": "20e7e828-e3ca-34ca-9ba0-9afe9ea6db60",
+"t": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html",
+"ts": 1796771963
+},
+{
 "id": "5bb0dcfe-fa4b-3e23-81f3-dfb7fc3c7063",
 "t": "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
 "src": "TIKR",
@@ -1331,97 +1357,42 @@
 "r": 2
 },
 {
-"id": "b690f373-59fb-38d8-a93d-7c190d167320",
-"t": "“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
+"id": "e686ea5b-0d3c-3c77-8305-24e99d7b2bb6",
+"t": "Tesla’s China Business Was “at the Epicenter” of the SpaceX Deal’s Collapse, per William Blair. Gary Black Disagrees",
 "src": "TIKR",
-"url": "https://finance.yahoo.com/technology/articles/really-iphone-anymore-asks-m-210537272.html",
-"ts": 1796763937,
-"de": "Apple prüft laut Bericht einen App Store für KI-Agenten.",
-"s": "p",
-"r": 3
+"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-china-business-epicenter-spacex-223528846.html",
+"ts": 1796769328
 },
 {
-"id": "61e05950-50ef-3770-b03d-6e54a5cef685",
-"t": "Market Chatter: Apple Pushing to Introduce Robotic HomeView Next Year",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/articles/market-chatter-apple-pushing-introduce-205143637.html",
-"ts": 1796763103,
-"de": "Marktgerüchte: Apple will nächstes Jahr einen robotischen HomeView einführen.",
-"s": "p",
-"r": 3
+"id": "462f26e5-0e9c-335c-88a9-d8b26895ca8b",
+"t": "Apple Stock Holds Tight In Buy Zone During Holiday Shopping Season",
+"src": "Investor's Business Daily",
+"url": "https://finance.yahoo.com/m/462f26e5-0e9c-335c-88a9-d8b26895ca8b/apple-stock-holds-tight-in.html",
+"ts": 1796767949
 },
 {
-"id": "65a5b471-e53e-4a36-ad52-b7ed9d4c3a19",
-"t": "Apple could owe iPhone owners up to $95. Here's how to claim it by Dec. 21.",
-"src": "Yahoo Personal Finance",
-"url": "https://finance.yahoo.com/personal-finance/banking/article/apple-could-owe-iphone-owners-up-to-95-heres-how-to-claim-it-by-dec-21-181903229.html",
-"ts": 1796753943,
-"de": "Apple könnte iPhone-Besitzern bis zu 95 Dollar schulden, so beanspruchen Sie es bis 21. Dezember",
-"s": "o",
-"r": 2
+"id": "332150c2-f2b5-3589-af34-b91bc72db756",
+"t": "How major US stock indexes fared Tuesday 12/8/2026",
+"src": "Associated Press",
+"url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214925198.html",
+"ts": 1796766565
 },
 {
-"id": "4447f791-6fda-370b-8321-000d001daeef",
-"t": "Apple Stocks Rise 1.04% as Evercore Brands the $5.08 Trillion Giant a Super Staple",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-rise-1-04-181231735.html",
-"ts": 1796753551,
-"de": "Apple-Aktien steigen um 1,04 Prozent, da Evercore den 5,08-Billionen-Konzern als Basiswert einstuft",
-"s": "p",
-"r": 3
+"id": "db885002-ca0c-3dfc-8375-11669dd74397",
+"t": "US stocks advance ahead of Fed decision",
+"src": "AFP",
+"url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html",
+"ts": 1796765633
 },
 {
-"id": "fd2b8d7f-0192-3165-8762-c8c0c5566812",
-"t": "Apple's Foldable iPhone Could Help Lift Market Penetration In 2027, Says TrendForce",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/technology/articles/apples-foldable-iphone-could-help-122322826.html",
-"ts": 1796732602,
-"de": "Apples faltbares iPhone könnte 2027 die Marktdurchdringung steigern, sagt TrendForce.",
-"s": "p",
-"r": 4
-},
-{
-"id": "3416c715-27b0-3f26-8ec6-b65ee4f84f1d",
-"t": "Who Gets Paid When You Buy An iPhone?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/gets-paid-buy-iphone-115051005.html",
-"ts": 1796730651,
-"de": "Wer verdient mit, wenn du ein iPhone kaufst?",
-"s": "o",
-"r": 2
-},
-{
-"id": "87aca4aa-5b69-39e0-8e51-eac6d30db9ba",
-"t": "Factbox-Major European regulatory probes into Big Tech",
-"src": "Reuters",
-"url": "https://finance.yahoo.com/news/factbox-european-regulators-crack-down-130836278.html",
-"ts": 1796721394,
-"de": "Faktenübersicht: Große europäische Kartellverfahren gegen Big Tech",
-"s": "o",
-"r": 3
-},
-{
-"id": "fh144415118",
-"t": "Apple: iPhone Duo's China Debut Can Drive Over 20% Of Q1 Incremental Growth",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=cc375c8dac11d5ef27e7c3aa8a3fca4fea0398fc123ef6e64fa14690668c3377",
-"ts": 1796713071,
-"de": "Apple: Chinastart des iPhone Duo könnte über 20 % des Umsatzwachstums im ersten Quartal bringen",
-"s": "p",
-"r": 4
-},
-{
-"id": "058b9ad2-0af5-3625-ad24-d781f6aad846",
-"t": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
-"src": "BeInCrypto",
-"url": "https://finance.yahoo.com/markets/crypto/articles/why-did-bitcoin-fall-harder-050112494.html",
-"ts": 1796706072,
-"de": "Warum fiel Bitcoin stärker als Ethereum wegen Quantenängsten? Tom Lee erklärt es.",
-"s": "n",
-"r": 2
+"id": "fh144412366",
+"t": "Asian stocks mostly rise after two-day drop but AI worries linger",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=a846bd329c90ed26e3f7992720885bf3a7d2ccbb5d27aeee71582c99332786e7",
+"ts": 1796765633
 }
 ],
-"newsAsOf": "2026-12-08T23:33+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -1436,7 +1407,7 @@
 "sell": 3,
 "strongSell": 1
 },
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "tgt": {
 "a": 348.6216,
@@ -1445,7 +1416,7 @@
 "l": 250.0,
 "n": 38,
 "src": "Yahoo",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "ins": {
 "bN": 0,
@@ -1499,7 +1470,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "short": {
 "pf": 0.99,
@@ -1508,7 +1479,7 @@
 "prev": 131591865,
 "ins": 1.686,
 "date": "2026-11-13",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "pc": {
 "vol": 0.94,
@@ -1518,7 +1489,7 @@
 "po": 164998,
 "co": 134212,
 "exp": 4,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yfund": {
 "pf": 33.478,
@@ -1530,14 +1501,14 @@
 "beta": 1.071,
 "de": 84.286,
 "cur": "USD",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.1591,
 "n": 38
 },
-"at": "2026-12-08T23:33+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "AMZN": {
 "rd": {
@@ -1551,6 +1522,27 @@
 },
 "tk": "AMZN",
 "news": [
+{
+"id": "c41e132e-ee17-3df8-848c-f2a940051f6c",
+"t": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/technology/ai/articles/amazon-tried-stop-spacexs-1-002502892.html",
+"ts": 1796775902
+},
+{
+"id": "9855aff1-a25e-32df-962f-d48499841fa4",
+"t": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
+"src": "Insider Monkey",
+"url": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html",
+"ts": 1796775733
+},
+{
+"id": "c7b02441-fb7c-33ff-9ab9-b32d885760c8",
+"t": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
+"src": "Barrons.com",
+"url": "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html",
+"ts": 1796771520
+},
 {
 "id": "318921c5-ddc8-39d9-8316-e25e6a735665",
 "t": "Deutsche Bank says AWS is reasserting its AI edge",
@@ -1599,30 +1591,9 @@
 "src": "Insider Monkey",
 "url": "https://finance.yahoo.com/markets/options/articles/billionaires-quietly-buying-5-ai-204633499.html",
 "ts": 1796762793
-},
-{
-"id": "18dd8759-5b92-3685-a2d5-ddd8601df38a",
-"t": "OpenAI Says an 80% Price Cut Sparked “10x Usage.” Its Run Rate Stalled Anyway. That’s Microsoft’s Problem",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/openai-says-80-price-cut-202355826.html",
-"ts": 1796761435
-},
-{
-"id": "8bff4636-1331-3b3b-ab37-f79b90b2111e",
-"t": "“The Number One Headwind for Anthropic and OpenAI Is Open Source,” Says Jason Calacanis. Its Champion Runs Nvidia",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/number-one-headwind-anthropic-openai-201740486.html",
-"ts": 1796761060
-},
-{
-"id": "987384c0-c8d3-3c69-b885-cb0072e82d77",
-"t": "3 Dividend Stocks Behind the Drives, Storage Systems and Fiber Powering the AI Boom",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-behind-drives-201724607.html",
-"ts": 1796761044
 }
 ],
-"newsAsOf": "2026-12-09T00:03+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1722,7 +1693,7 @@
 "asOf": "2026-12-09"
 },
 "yfund": {
-"pf": 23.7327,
+"pf": 23.7441,
 "pe": 20.9725,
 "mc": 2805252227072.0,
 "nm": 16.901,
@@ -1738,7 +1709,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-09T00:03+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -9595,6 +9566,13 @@
 "r": 3
 },
 {
+"id": "fh144422152",
+"t": "Market Outlook 2027: Forces Shaping The Next Frontier",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=c93a58b24b6685f590f647828b87a673e2634af327d09f0c408429cafe8a923d",
+"ts": 1796734807
+},
+{
 "id": "8fa8b56a-7088-3e62-a7e3-03ce3a90ab18",
 "t": "Jim Chanos Asks Why Neocloud “Capex Plans” Aren’t Accelerating. CoreWeave Just Raised $3 Billion Anyway",
 "src": "TIKR",
@@ -9613,19 +9591,9 @@
 "de": "Schlechte Nachricht für Nvidia: Neocloud-Anbieter sollen bis 2030 515 Mrd. $ weniger ausgeben",
 "s": "n",
 "r": 3
-},
-{
-"id": "7e077d59-16fa-3812-ae6a-808fae6fd8e7",
-"t": "Bloomberg Intelligence Cut Its Neocloud Forecast 40%. Applied Digital Has $11 Billion Riding on CoreWeave",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/bloomberg-intelligence-cut-neocloud-forecast-232022111.html",
-"ts": 1796685622,
-"de": "Bloomberg Intelligence senkte seine Neocloud-Prognose um 40 %; Applied Digital hat 11 Mrd. $ auf CoreWeave gesetzt",
-"s": "n",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-08T23:33+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 17,
@@ -9640,7 +9608,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "tgt": {
 "a": 54.3125,
@@ -9649,7 +9617,7 @@
 "l": 22.0,
 "n": 16,
 "src": "Yahoo",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "ins": {
 "bN": 4,
@@ -9703,7 +9671,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "short": {
 "pf": 24.28,
@@ -9712,7 +9680,7 @@
 "prev": 65470743,
 "ins": 7.744,
 "date": "2026-11-13",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "pc": {
 "vol": 0.6,
@@ -9722,7 +9690,7 @@
 "po": 51773,
 "co": 100049,
 "exp": 4,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yfund": {
 "pf": -18.0841,
@@ -9734,14 +9702,14 @@
 "beta": 5.569,
 "de": 170.601,
 "cur": "USD",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.375,
 "n": 16
 },
-"at": "2026-12-08T23:33+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "AMAT": {
 "rd": {
@@ -9756,6 +9724,13 @@
 "tk": "AMAT",
 "news": [
 {
+"id": "fh144425129",
+"t": "Applied Materials CEO Addresses $250 Million Export-Control Fine",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=dc7b69714a8937bbaa616b3d0100b5529325a85c8b2343cdb8a71a485f41f2db",
+"ts": 1796768340
+},
+{
 "id": "2aaa0d20-a31e-3f88-ad18-b607f311d2ac",
 "t": "46% Upside for Applied Materials? New Street Thinks So, and Here’s How",
 "src": "TIKR",
@@ -9764,6 +9739,13 @@
 "de": "46% Kurspotenzial für Applied Materials? New Street sieht es so, hier die Begründung",
 "s": "p",
 "r": 4
+},
+{
+"id": "24199c13-9ef1-3e3a-9901-71319e9a9940",
+"t": "Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick",
+"src": "Insider Monkey",
+"url": "https://finance.yahoo.com/markets/options/articles/billionaires-quietly-buying-10-ai-205940120.html",
+"ts": 1796763580
 },
 {
 "id": "2efaadc7-c937-3811-ac8b-9e3cf7af0443",
@@ -9786,6 +9768,13 @@
 "r": 2
 },
 {
+"id": "30d60f7a-b5f3-338e-a325-1af2f2ac5718",
+"t": "Aehr Test Systems Just Fell 7% and Is Down 20% in a Month, but Still Up 112% This Year. Here’s Why the Chip-Testing Stock Has Been So Volatile",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/aehr-test-systems-just-fell-163922704.html",
+"ts": 1796747962
+},
+{
 "id": "47970a11-48ce-3144-8f80-7396411d3143",
 "t": "AMAT, ANET, EQIX Stocks Make TD Cowen’s 2027 Best Ideas List On AI Infrastructure Bets",
 "src": "Stocktwits",
@@ -9806,6 +9795,13 @@
 "r": 3
 },
 {
+"id": "7e4b005b-5329-33a6-a59b-e7d5a969adfb",
+"t": "‘Micron Just Needs to Buy Back the Whole Company,’ Says Gerber Kawasaki’s Ross Gerber. The Stock Has Soared 140% This Year. Here’s What It Means for a 65-Year-Old With $250,000 in Micron",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/micron-just-needs-buy-back-150400715.html",
+"ts": 1796742240
+},
+{
 "id": "ba5f68f2-889b-30f8-aa66-c1e0c4eeaabf",
 "t": "Semiconductor Parts Cleaning and PM Services Market Forecast to Grow from $4.07 Billion (2026) to $7.21 Billion by 2032, Profiling Applied Materials, Entegris, Lam Research & 18 Other Key Players",
 "src": "GlobeNewswire",
@@ -9814,49 +9810,9 @@
 "de": "Marktprognose für Reinigung und Wartung von Halbleiterteilen: Wachstum von 4,07 Mrd. $ (2026) auf 7,21 Mrd. $ (2032), mit Applied Materials unter 21 Akteuren.",
 "s": "o",
 "r": 2
-},
-{
-"id": "66c6f17a-e44c-3025-8d43-5a640f121335",
-"t": "Arete Research Adjusts Applied Materials Price Target to $492 From $358",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/arete-research-adjusts-applied-materials-135218125.html",
-"ts": 1796737938,
-"de": "Arete Research hebt das Applied-Materials-Kursziel von 358 auf 492 Dollar an.",
-"s": "p",
-"r": 5
-},
-{
-"id": "17121e26-2048-3e32-bed0-77353edb9dd7",
-"t": "Applied Materials, Inc. (AMAT) Is a Trending Stock: Facts to Know Before Betting on It",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-inc-amat-trending-130004143.html",
-"ts": 1796734804,
-"de": "Applied Materials, Inc. (AMAT) ist ein Trendwert: Fakten vor einer Wette.",
-"s": "o",
-"r": 2
-},
-{
-"id": "57cf4863-de36-307c-b1bd-86647c55171a",
-"t": "What Is Going On With Applied Materials Stock On Tuesday?",
-"src": "Benzinga",
-"url": "https://finance.yahoo.com/markets/stocks/articles/going-applied-materials-stock-tuesday-114144626.html",
-"ts": 1796730104,
-"de": "Was ist am Dienstag mit der Applied-Materials-Aktie los?",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144414361",
-"t": "Why Are Chip Equipment Stocks LRCX, AMAT, KLAC Rising Overnight?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=b02f8d9f2fe7ea9cfb07f4b52f50219c5cbc895ebc58dde81124024647f14fa6",
-"ts": 1796720219,
-"de": "Warum Chipausrüster LRCX, AMAT und KLAC über Nacht steigen",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-08T23:33+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -9871,7 +9827,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "tgt": {
 "a": 557.4286,
@@ -9880,7 +9836,7 @@
 "l": 370.0,
 "n": 35,
 "src": "Yahoo",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "ins": {
 "bN": 0,
@@ -9899,7 +9855,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "short": {
 "pf": 2.12,
@@ -9908,7 +9864,7 @@
 "prev": 14179138,
 "ins": 0.373,
 "date": "2026-11-13",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "pc": {
 "vol": 1.21,
@@ -9918,7 +9874,7 @@
 "po": 60439,
 "co": 63947,
 "exp": 4,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yfund": {
 "pf": 12.6537,
@@ -9930,14 +9886,14 @@
 "beta": 1.711,
 "de": 25.021,
 "cur": "USD",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.45,
 "n": 35
 },
-"at": "2026-12-08T23:33+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "ULTA": {
 "rd": {
@@ -9951,6 +9907,20 @@
 },
 "tk": "ULTA",
 "news": [
+{
+"id": "d6d677ac-ef08-3b63-8ab8-d902f5dfefdd",
+"t": "Ulta bets big on $700 billion trend with help from Costco favorite",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/healthcare/articles/ulta-bets-big-700-billion-233300053.html",
+"ts": 1796772780
+},
+{
+"id": "fh144422884",
+"t": "Stock Market Today: Dow Gains Momentum, Anthropic Cuts Its Losses, But JPMorgan Slumps (Live Coverage)",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=93ebc1b8073afcccad5c8e8c24f8367a74af3ca515e102b539a0a40a0e32f7e5",
+"ts": 1796755657
+},
 {
 "id": "fh144421749",
 "t": "Stock Market Today: Dow Edges Higher, Anthropic Slips Below Entry; Ulta Rebounds (Live Coverage)",
@@ -9970,6 +9940,13 @@
 "de": "Ulta Beauty hochgestuft, Tesla abgestuft: die wichtigsten Analystenurteile der Wall Street.",
 "s": "p",
 "r": 5
+},
+{
+"id": "e98fb8b1-4f7d-36eb-a13c-2f9bd3f7c34c",
+"t": "3 Beauty Stocks in Focus as Skincare and Wellness Trends Evolve",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/3-beauty-stocks-focus-skincare-143600492.html",
+"ts": 1796740560
 },
 {
 "id": "16e2d6b3-d3fa-39eb-9887-0e173da99808",
@@ -10002,6 +9979,13 @@
 "r": 5
 },
 {
+"id": "fh144413588",
+"t": "Five Below: I Expect Increased Revenue And Gross Profit Percentages Through The Holidays",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=73e423f82a1cf4f3d1d96519b1d83d1bf77ecc542f746d97d2041665d678e5f2",
+"ts": 1796693617
+},
+{
 "id": "ce15244e-ca49-3535-b305-a81ce6060725",
 "t": "Marubeni Acquires Majority Interest in Kitsch as Founders Continue to Lead One of the Fastest-Growing Brands in Haircare",
 "src": "Business Wire",
@@ -10010,49 +9994,9 @@
 "de": "Marubeni übernimmt Mehrheitsbeteiligung an Kitsch, während die Gründer weiterhin führen",
 "s": "o",
 "r": 3
-},
-{
-"id": "db876e03-f5c8-3126-bc74-1f898a90cbdf",
-"t": "Ulta Beauty strikes major partnership after Target breakup",
-"src": "TheStreet",
-"url": "https://finance.yahoo.com/small-business/articles/ulta-beauty-strikes-major-partnership-181744159.html",
-"ts": 1796667464,
-"de": "Ulta Beauty schließt nach der Trennung von Target eine wichtige Partnerschaft ab",
-"s": "p",
-"r": 4
-},
-{
-"id": "85ab8dae-d735-3c81-92a5-2786647b72a6",
-"t": "Company News for Dec 7, 2026",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-7-2026-132100038.html",
-"ts": 1796649660,
-"de": "Unternehmensnachrichten vom 7. Dezember 2026.",
-"s": "o",
-"r": 2
-},
-{
-"id": "b2e4935c-b735-32df-bd42-8b40c898755d",
-"t": "Ulta Beauty signs NFL deal and raises fiscal 2026 guidance",
-"src": "Retail Insight Network",
-"url": "https://finance.yahoo.com/news/ulta-beauty-signs-nfl-deal-115808149.html",
-"ts": 1796644688,
-"de": "Ulta Beauty schließt NFL-Deal ab und hebt Prognose für Geschäftsjahr 2026 an",
-"s": "p",
-"r": 5
-},
-{
-"id": "fh144401675",
-"t": "Canaccord Genuity Maintains Buy on Ulta Beauty, Raises Price Target to $742",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=d20599520603e74f65fbcb7087919f06ae5e325522089f315711418f3915b725",
-"ts": 1796638459,
-"de": "Canaccord Genuity bestätigt Kaufempfehlung für Ulta Beauty und hebt Kursziel auf 742 Dollar",
-"s": "p",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-08T23:33+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 16,
@@ -10067,7 +10011,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "tgt": {
 "a": 696.2,
@@ -10076,7 +10020,7 @@
 "l": 520.0,
 "n": 25,
 "src": "Yahoo",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "ins": {
 "bN": 0,
@@ -10102,7 +10046,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "short": {
 "pf": 4.7,
@@ -10111,7 +10055,7 @@
 "prev": 2134746,
 "ins": 0.275,
 "date": "2026-11-13",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "pc": {
 "vol": 1.16,
@@ -10121,7 +10065,7 @@
 "po": 8072,
 "co": 5510,
 "exp": 4,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yfund": {
 "pf": 20.6113,
@@ -10133,14 +10077,14 @@
 "beta": 0.826,
 "de": 116.988,
 "cur": "USD",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.75,
 "n": 25
 },
-"at": "2026-12-08T23:33+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "MARA": {
 "rd": {
@@ -10154,6 +10098,13 @@
 },
 "tk": "MARA",
 "news": [
+{
+"id": "9ae1eb46-1bef-4d4f-847f-db1a76aa02ce",
+"t": "Anthropic bans Claude usage for cracking 'widely used cryptography'",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/anthropic-bans-claude-from-work-on-breaking-widely-used-cryptography-190356246.html",
+"ts": 1796756636
+},
 {
 "id": "a94737b6-8b06-3a49-a42c-64583613706f",
 "t": "Strategy Falls 4% as Bitcoin Slides Before Expected Fed Hike: Saylor Says “Buy What Fear Is Putting on Sale”",
@@ -10225,6 +10176,13 @@
 "r": 3
 },
 {
+"id": "61613c7b-a577-330c-822f-74437d1cecd8",
+"t": "Musk: “Plenty of Time for Bitcoin.” His Fix Is Bigger Keys. Strategy Needs All the Help It Can Get",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/crypto/articles/musk-plenty-time-bitcoin-fix-151706544.html",
+"ts": 1796656626
+},
+{
 "id": "7c044548-60e1-35fc-bb40-b74856a50832",
 "t": "MSTR's $227M Preferred Buyback: Is Its Capital Strategy Shifting?",
 "src": "Zacks",
@@ -10233,29 +10191,9 @@
 "de": "MSTR-Rückkauf von Vorzugsaktien über 227 Mio. Dollar: Ändert sich die Kapitalstrategie?",
 "s": "o",
 "r": 2
-},
-{
-"id": "18dbc797-1e3e-36f3-b46e-eb3242c2bddd",
-"t": "Forget Strategy: CleanSpark Has More to Lose From Bitcoin’s Slide Below $41,000",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/crypto/articles/forget-strategy-cleanspark-more-lose-180542277.html",
-"ts": 1796580342,
-"de": "CleanSpark hat bei einem Bitcoin-Fall unter 41.000 Dollar mehr zu verlieren als Strategy",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144393982",
-"t": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=4063d663b6424abe94be192bbeb8a0d14d058a3169810783061e1a8b1e7ede37",
-"ts": 1796579431,
-"de": "Riots Kosten pro Bitcoin lagen bei 49.912 $; Bitcoin ist gerade in die 40.000er gefallen.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-08T23:33+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 10,
@@ -10270,7 +10208,7 @@
 "sell": 2,
 "strongSell": 0
 },
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "tgt": {
 "a": 15.7631,
@@ -10279,7 +10217,7 @@
 "l": 9.0,
 "n": 13,
 "src": "Yahoo",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "ins": {
 "bN": 0,
@@ -10333,7 +10271,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "short": {
 "pf": 31.24,
@@ -10342,7 +10280,7 @@
 "prev": 111935490,
 "ins": 0.715,
 "date": "2026-11-13",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "pc": {
 "vol": 1.14,
@@ -10352,7 +10290,7 @@
 "po": 202545,
 "co": 386430,
 "exp": 4,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yfund": {
 "pf": -7.8481,
@@ -10364,14 +10302,14 @@
 "beta": 5.241,
 "de": 125.679,
 "cur": "USD",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.1333,
 "n": 13
 },
-"at": "2026-12-08T23:33+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "CLSK": {
 "rd": {
@@ -10483,7 +10421,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T23:33+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 15,
@@ -10498,7 +10436,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "tgt": {
 "a": 17.7,
@@ -10507,7 +10445,7 @@
 "l": 9.5,
 "n": 15,
 "src": "Yahoo",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "ins": {
 "bN": 0,
@@ -10547,7 +10485,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "short": {
 "pf": 43.16,
@@ -10556,7 +10494,7 @@
 "prev": 78749690,
 "ins": 4.156,
 "date": "2026-11-13",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "pc": {
 "vol": 0.13,
@@ -10566,7 +10504,7 @@
 "po": 37529,
 "co": 176431,
 "exp": 4,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yfund": {
 "pf": -2.1741,
@@ -10578,14 +10516,14 @@
 "beta": 3.723,
 "de": 519.954,
 "cur": "USD",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3333,
 "n": 15
 },
-"at": "2026-12-08T23:33+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "RIOT": {
 "rd": {
@@ -10596,6 +10534,13 @@
 },
 "tk": "RIOT",
 "news": [
+{
+"id": "fh144422152",
+"t": "Market Outlook 2027: Forces Shaping The Next Frontier",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=c93a58b24b6685f590f647828b87a673e2634af327d09f0c408429cafe8a923d",
+"ts": 1796734807
+},
 {
 "id": "3ebce63d-154d-397c-bd94-7b77fe1a8063",
 "t": "Coinbase Soars 7%, Circle Up 5% as Bitcoin Rebounds: Musk Sees “Plenty of Time for Bitcoin”",
@@ -10657,6 +10602,13 @@
 "r": 2
 },
 {
+"id": "aeae18ce-d541-3375-881d-b8b32135fbf8",
+"t": "Applied Digital Stock Down 59% in 6 Months: Buy or Stay Away?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-stock-down-59-152200592.html",
+"ts": 1796397720
+},
+{
 "id": "a32d4c48-73eb-34c8-9862-d646c5e37692",
 "t": "Musk Says There’s “No Immediate Risk” to Your Crypto. So Why Did Coinbase Declare a Code Red?",
 "src": "TIKR",
@@ -10675,29 +10627,9 @@
 "de": "Börse heute, 3. Dez.: Strategy-Aktie fällt 15%, da Bitcoin einbricht und neue Risiken auftauchen",
 "s": "n",
 "r": 2
-},
-{
-"id": "5c97ce9a-427d-303b-ad33-a4b3a4b0639d",
-"t": "CleanSpark Soars 12% in a Week as Bitcoin Rebounds, Trailing IREN and Cipher Digital. Is Texas the Drag?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-soars-12-week-bitcoin-165643869.html",
-"ts": 1796317003,
-"de": "CleanSpark steigt binnen einer Woche um 12%, da Bitcoin sich erholt; Texas als Bremse?",
-"s": "p",
-"r": 2
-},
-{
-"id": "48b7eb56-e0c4-31c4-94b1-6172f845769a",
-"t": "What Changed For Cipher Digital Stock, And What Did Not?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/changed-cipher-digital-stock-did-154850146.html",
-"ts": 1796312930,
-"de": "Was hat sich bei der Cipher-Digital-Aktie geändert, und was nicht?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-08T23:33+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -10712,7 +10644,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "tgt": {
 "a": 32.8809,
@@ -10721,7 +10653,7 @@
 "l": 23.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "ins": {
 "bN": 0,
@@ -10740,7 +10672,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "short": {
 "pf": 14.48,
@@ -10749,7 +10681,7 @@
 "prev": 53611621,
 "ins": 6.828,
 "date": "2026-11-13",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "pc": {
 "vol": 0.38,
@@ -10759,7 +10691,7 @@
 "po": 280060,
 "co": 651310,
 "exp": 4,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yfund": {
 "pf": -18.987,
@@ -10771,14 +10703,14 @@
 "beta": 3.775,
 "de": 32.311,
 "cur": "USD",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3636,
 "n": 22
 },
-"at": "2026-12-08T23:33+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "HIVE": {
 "rd": {
@@ -10830,7 +10762,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T23:33+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -10845,7 +10777,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "tgt": {
 "a": 5.1667,
@@ -10854,7 +10786,7 @@
 "l": 2.5,
 "n": 9,
 "src": "Yahoo",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "ins": {
 "bN": 0,
@@ -10873,7 +10805,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "short": {
 "pf": null,
@@ -10882,7 +10814,7 @@
 "prev": 57362159,
 "ins": 1.335,
 "date": "2026-11-13",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "pc": {
 "vol": 0.29,
@@ -10892,7 +10824,7 @@
 "po": 4677,
 "co": 41583,
 "exp": 4,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yfund": {
 "pf": 12.5,
@@ -10904,14 +10836,14 @@
 "beta": 3.584,
 "de": 102.635,
 "cur": "USD",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": 9
 },
-"at": "2026-12-08T23:33+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "CORZ": {
 "rd": {
@@ -10922,6 +10854,20 @@
 },
 "tk": "CORZ",
 "news": [
+{
+"id": "d4b9e762-5b0e-35d7-bb58-f96339db943b",
+"t": "Applied Digital Halved in 3 Months: This Pro’s Recently Revised Target Predicts 400%+ Gains",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-halved-3-months-154521315.html",
+"ts": 1796744721
+},
+{
+"id": "fh144422152",
+"t": "Market Outlook 2027: Forces Shaping The Next Frontier",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=c93a58b24b6685f590f647828b87a673e2634af327d09f0c408429cafe8a923d",
+"ts": 1796734807
+},
 {
 "id": "7e077d59-16fa-3812-ae6a-808fae6fd8e7",
 "t": "Bloomberg Intelligence Cut Its Neocloud Forecast 40%. Applied Digital Has $11 Billion Riding on CoreWeave",
@@ -11001,29 +10947,9 @@
 "de": "Applied Digital 2026 um 34 % eingebrochen; Top-Analyst sieht 335 % Gewinn für heutige Käufer.",
 "s": "o",
 "r": 2
-},
-{
-"id": "f95f8248-f16c-3fef-8904-4715f934bc38",
-"t": "CoreWeave Soars 7% as $4.3 Billion Meta-Backed Chip Loan Draws Over $8 Billion in Orders",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-soars-7-4-3-180511400.html",
-"ts": 1796321111,
-"de": "CoreWeave steigt um 7%, da ein 4,3-Milliarden-Chipkredit mit Meta-Rückendeckung über 8 Milliarden Dollar Orders erhält.",
-"s": "p",
-"r": 2
-},
-{
-"id": "bb2bbb69-4769-3f62-aed4-7b1bac3750fc",
-"t": "Is Core Scientific Spending Too Much?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/core-scientific-spending-too-much-135751524.html",
-"ts": 1796306271,
-"de": "Gibt Core Scientific zu viel aus?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-08T23:33+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -11038,7 +10964,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "tgt": {
 "a": 27.2381,
@@ -11047,7 +10973,7 @@
 "l": 16.0,
 "n": 21,
 "src": "Yahoo",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "ins": {
 "bN": 1,
@@ -11101,7 +11027,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "short": {
 "pf": 25.44,
@@ -11110,7 +11036,7 @@
 "prev": 76629611,
 "ins": 1.472,
 "date": "2026-11-13",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "pc": {
 "vol": 0.45,
@@ -11120,7 +11046,7 @@
 "po": 134409,
 "co": 323923,
 "exp": 4,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yfund": {
 "pf": 48.1735,
@@ -11132,14 +11058,14 @@
 "beta": 5.449,
 "de": null,
 "cur": "USD",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3182,
 "n": 21
 },
-"at": "2026-12-08T23:33+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "SATS": {
 "rd": {
@@ -11251,7 +11177,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T23:33+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 8,
@@ -11266,7 +11192,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "ins": {
 "bN": 0,
@@ -11277,7 +11203,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "short": {
 "pf": null,
@@ -11286,7 +11212,7 @@
 "prev": null,
 "ins": 0.0,
 "date": "2026-11-13",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "pc": {
 "vol": 0.56,
@@ -11296,7 +11222,7 @@
 "po": 75661,
 "co": 97968,
 "exp": 1,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yfund": {
 "pf": null,
@@ -11308,14 +11234,14 @@
 "beta": 13.266,
 "de": 0.122,
 "cur": "USD",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": null
 },
-"at": "2026-12-08T23:33+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "BABA": {
 "rd": {
@@ -11370,6 +11296,16 @@
 "r": 2
 },
 {
+"id": "49c1577c-47f8-39f9-8b93-3a285c47e9e1",
+"t": "Cathie Wood, David Tepper and Another Famous Investor Own Alibaba. Here’s Who Sold Recently",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-david-tepper-another-005019497.html",
+"ts": 1796604619,
+"de": "Cathie Wood, David Tepper und ein weiterer bekannter Investor halten Alibaba; hier die jüngsten Verkäufer",
+"s": "o",
+"r": 2
+},
+{
 "id": "662dc9ed-4fb7-3e92-a975-2eba221d15e7",
 "t": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic",
 "src": "TIKR",
@@ -11410,7 +11346,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T23:33+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11425,16 +11361,16 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "tgt": {
-"a": 157.5846,
-"md": 160.281,
-"h": 205.3601,
-"l": 78.0387,
+"a": 157.2801,
+"md": 159.9712,
+"h": 204.9632,
+"l": 77.8879,
 "n": 40,
 "src": "Yahoo",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "ins": {
 "bN": 0,
@@ -11474,7 +11410,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "short": {
 "pf": 1.64,
@@ -11483,7 +11419,7 @@
 "prev": 37759837,
 "ins": 1.773,
 "date": "2026-11-13",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "pc": {
 "vol": 1.95,
@@ -11493,7 +11429,7 @@
 "po": 185815,
 "co": 302227,
 "exp": 4,
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yfund": {
 "pf": 9.506,
@@ -11505,14 +11441,14 @@
 "beta": 0.431,
 "de": 21.571,
 "cur": "CNY",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.325,
 "n": 40
 },
-"at": "2026-12-08T23:33+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
@@ -11618,7 +11554,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-08T23:33+00:00",
+"newsAsOf": "2026-12-09T02:03+00:00",
 "tgt": {
 "a": 2790485.8,
 "md": 3000000.0,
@@ -11626,26 +11562,26 @@
 "l": 1350000.0,
 "n": 39,
 "src": "Yahoo",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yfund": {
-"pf": 2.3745,
+"pf": 2.3166,
 "pe": null,
-"mc": 895570138890240.0,
+"mc": 873709761986560.0,
 "nm": 70.137,
 "gm": 77.381,
 "rg": 327.9,
 "beta": 2.485,
 "de": 5.865,
 "cur": "KRW",
-"asOf": "2026-12-08"
+"asOf": "2026-12-09"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-08T23:33+00:00"
+"at": "2026-12-09T02:03+00:00"
 },
 "LNVGY": {
 "rd": {
