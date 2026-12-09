@@ -225,29 +225,29 @@
   "risiken": "Der Kurs ist stark schwankungsanfällig (Beta 2,61) und das Gesamtumfeld ist gemischt, der Nasdaq 100 liegt 6,1 % unter seiner 200-Tage-Linie. Zudem sind 71 Insider-Verkäufe über 111,8 Mio. USD in den letzten 90 Tagen gemeldet."
  },
  "AMZN": {
-  "asOf": "2026-12-09T19:34+00:00",
+  "asOf": "2026-12-09T22:35+00:00",
   "basis": "2026-12-09",
-  "bilanz": "Netto-Cash, solide Marge",
+  "bilanz": "Netto-Cash, Marge solide",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Kurs unter 50-Tage-Linie",
-    "typ": "warn"
-   },
-   {
-    "text": "Analystenkursziel rund 28 % darüber",
+    "text": "Free-Cashflow-Marge 21,1 %",
     "typ": "ok"
    },
    {
-    "text": "Letztes Quartal unter Gewinnerwartung",
+    "text": "Gewinn je Aktie zuletzt unter Erwartung",
     "typ": "warn"
+   },
+   {
+    "text": "Umsatzwachstum zuletzt verlangsamt",
+    "typ": "bad"
    }
   ],
-  "fazit": "Amazon notiert bei 255,41 USD und damit unter der 50-Tage-Linie, der kurzfristige Trend ist gebrochen, das Gesamtbild bleibt aufwärts gerichtet. Mit einem KGV von 20,5 und einem PEG von 0,77 wirkt die Aktie fair bewertet. Analysten sehen im Schnitt 326,65 USD Kursziel (ca. 28 % Potenzial), 66 Empfehlungen sind überwiegend Kauf. Das wichtigste Thema sind die Zahlen des Quartals bis September, die knapp unter den Erwartungen lagen, sowie der Streit um Lieferungen in New York.",
-  "lvl": "warn",
+  "fazit": "Amazon notiert 9,3 % unter dem 52-Wochen-Hoch in einem intakten Aufwärtstrend, der Kurs setzt gerade an der 50-Tage-Linie zurück. Die Bewertung gilt mit KGV 20,5 und PEG 0,77 als fair. Analysten sehen im Schnitt 26,8 % Potenzial zum Kursziel von 326,65 USD, bei 66 Empfehlungen überwiegend Kauf. Das zentrale Thema sind die Quartalszahlen, die beim Gewinn je Aktie unter den Erwartungen blieben.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Das letzte Quartal verfehlte die Gewinnerwartung um 5,6 %, und der Gewinn je Aktie lag im Jahresvergleich 3,1 % tiefer. Die Aktie schwankt stark (Beta 1,49) und das Marktumfeld ist mit fallenden Nasdaq-Werten und einem VIX von 21,4 angespannt."
+  "risiken": "Der Gewinn je Aktie lag im letzten Quartal 5,6 % unter der Erwartung und schrumpfte zum Vorjahr um 2,4 %. Der Umsatzwachstum hat sich von 19,6 % auf 12,1 % verlangsamt, und der Nettoverschuldungsgrad ist mit einem Schulden-Eigenkapital-Verhältnis von 0,28 spürbar."
  },
  "APLD": {
   "asOf": "2026-12-07T08:32+00:00",
@@ -300,29 +300,29 @@
   "risiken": "Culper Research wirft dem Unternehmen mutmaßliche Betrugs-Storefronts vor, was die Aktie volatil macht. Der Beta von 2,16 und das wegen hoher Zinsen angespannte Marktumfeld verstärken Kursschwankungen."
  },
  "ASML": {
-  "asOf": "2026-12-09T19:34+00:00",
+  "asOf": "2026-12-09T22:35+00:00",
   "basis": "2026-12-09",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Netto-Cash 8,9 Mrd. EUR, Nettomarge 29,5 %",
+    "text": "Unter 200-Tage-Linie im Abwärtstrend",
+    "typ": "warn"
+   },
+   {
+    "text": "Zahlen über Erwartung, 3 von 4 Quartalen",
     "typ": "ok"
    },
    {
-    "text": "Abwärtstrend, 35 % unter 52-Wochen-Hoch",
+    "text": "Hohes KGV von 45 bei mäßigem Wachstum",
     "typ": "bad"
-   },
-   {
-    "text": "KGV 44,8 bei mäßigem Wachstum",
-    "typ": "warn"
    }
   ],
-  "fazit": "ASML notiert bei 1292,74 USD und liegt damit 35 % unter dem 52-Wochen-Hoch; der Trend-Indikator zeigt Abwärtstrend mit Verkaufs-/Stop-Prüfung. Die Bewertung ist mit einem KGV von 44,8 ambitioniert, die Analysten sehen im Schnitt 60 % Kurspotenzial bei einem Ziel von 2073 USD. Die letzten Quartalszahlen lagen mit 17,1 % über den Erwartungen. Das wichtigste Thema sind US-Chipkontrollen und mögliche chinesische Gegenmaßnahmen.",
-  "lvl": "danger",
+  "fazit": "ASML notiert mit 1309,24 USD rund 34 % unter dem 52-Wochen-Hoch und liegt unter der 200-Tage-Linie im Abwärtstrend, der RSI liegt bei 39,8. Bewertet ist die Aktie ambitioniert mit einem KGV von 45 bei mäßigem Wachstum. Die letzten Zahlen übertrafen die Erwartungen um 17,1 %, und das Analystenmittel liegt bei 2085 USD (59 % über dem Kurs). Im Vordergrund stehen aktuell Warnungen zu strengeren US-Chipkontrollen und möglicher chinesischer Vergeltung.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Kurs bleibt im Abwärtstrend, und die Bewertung lässt wenig Spielraum bei einer Verfehlung der Erwartungen. Zusätzlich drücken politische Risiken durch US-Chipbeschränkungen und ein hohes Beta von 2,0."
+  "risiken": "Strengere US-Exportbeschränkungen für Chipmaschinen und mögliche chinesische Gegenmaßnahmen könnten Absatz und Ausblick belasten. Die Bewertung mit KGV 45 lässt wenig Spielraum, falls Wachstumserwartungen enttäuscht werden."
  },
  "AXON": {
   "asOf": "2026-12-07T08:32+00:00",
@@ -1525,29 +1525,29 @@
   "risiken": "Die gesenkten Umsatz- und Mittelfristprognosen nach Projektverzögerungen und Auftragsrückschlägen belasten den Ausblick. Der Kurs liegt deutlich unter dem Jahreshoch, und der Scanner meldet ein Abwärtstrendsignal."
  },
  "RIOT": {
-  "asOf": "2026-12-07T08:32+00:00",
-  "basis": "2026-12-04",
-  "bilanz": "Moderate Verschuldung, Verluste",
+  "asOf": "2026-12-09T22:35+00:00",
+  "basis": "2026-12-09",
+  "bilanz": "Netto-Cash, aber Verluste",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Kurs unter SMA 200, Abwärtstrend",
-    "typ": "bad"
-   },
-   {
-    "text": "Nettomarge bei minus 210,79 Prozent",
+    "text": "Abwärtstrend unter SMA 200",
     "typ": "warn"
    },
    {
-    "text": "Liquiditätsgrad 3,49, gute Liquidität",
+    "text": "Nettomarge -210,8 %, Gewinn stark rückläufig",
+    "typ": "bad"
+   },
+   {
+    "text": "Analysten mehrheitlich positiv, Ø-Kursziel 32,88 USD",
     "typ": "ok"
    }
   ],
-  "fazit": "Riot Platforms notiert mit 18,63 USD deutlich unter der 200-Tage-Linie und damit im gebrochenen langfristigen Abwärtstrend, rund 35 Prozent unter dem 52-Wochen-Hoch. Die Bewertung gilt als teuer, da das Unternehmen Verluste schreibt und das Kurs-Umsatz-Verhältnis bei 10,3 liegt. Analysten sehen im Schnitt ein Kursziel von 32,52 USD, ihre Empfehlungen sind überwiegend positiv. Das wichtigste Thema in den News ist der fallende Bitcoin-Kurs, der die Kosten pro Bitcoin und damit die Lage der Miner belastet.",
-  "lvl": "danger",
+  "fazit": "Riot Platforms notiert bei 18,88 USD und liegt 34,2 % unter dem 52-Wochen-Hoch, der Trend ist laut Signal abwärts unter der 200-Tage-Linie. Die Bewertung wird als ambitioniert eingestuft (Kurs-Umsatz 9,6). Analysten sehen im Schnitt 32,88 USD Kursziel, also rund 74 % Potenzial, bei 7 starken Kaufempfehlungen und 19 Kaufempfehlungen. Im Fokus stehen die Bitcoin-Kursschwäche und Meldungen über Bitcoin-Verkäufe zur Schuldentilgung.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Bitcoin-Kurs fällt in den Bereich um 40.000 Dollar, während Riots Kosten pro Bitcoin laut Meldung bei 49.912 Dollar liegen. Zudem ist die Aktie mit einem Beta von 3,91 sehr schwankungsanfällig."
+  "risiken": "Der Umsatz stagniert laut SEC-Zahlen (+0,7 %) und der Gewinn je Aktie ist stark gefallen, die Nettomarge liegt bei -210,8 %. Die Leerverkaufsquote von 14,5 % des Streubesitzes und ein Beta von 3,9 zeigen hohe Schwankungsanfälligkeit."
  },
  "RKLB": {
   "asOf": "2026-12-07T08:32+00:00",
