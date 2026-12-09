@@ -225,29 +225,29 @@
   "risiken": "Der Kurs ist stark schwankungsanfällig (Beta 2,61) und das Gesamtumfeld ist gemischt, der Nasdaq 100 liegt 6,1 % unter seiner 200-Tage-Linie. Zudem sind 71 Insider-Verkäufe über 111,8 Mio. USD in den letzten 90 Tagen gemeldet."
  },
  "AMZN": {
-  "asOf": "2026-12-08T07:35+00:00",
-  "basis": "2026-12-07",
-  "bilanz": "Netto-Cash-Position, hohe Marge",
+  "asOf": "2026-12-09T19:34+00:00",
+  "basis": "2026-12-09",
+  "bilanz": "Netto-Cash, solide Marge",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Free-Cashflow-Marge von 21,1 %",
+    "text": "Kurs unter 50-Tage-Linie",
+    "typ": "warn"
+   },
+   {
+    "text": "Analystenkursziel rund 28 % darüber",
     "typ": "ok"
    },
    {
     "text": "Letztes Quartal unter Gewinnerwartung",
     "typ": "warn"
-   },
-   {
-    "text": "Leerverkaufsquote mit 1,03 % niedrig",
-    "typ": "ok"
    }
   ],
-  "fazit": "Amazon notiert bei 255,26 USD und liegt rund 10 % unter dem 52-Wochen-Hoch. Das Signal lautet Beobachten: Die Aktie setzt im intakten Aufwärtstrend an der 50-Tage-Linie zurück, der RSI liegt bei 48,6. Mit einem KGV von 20,4 gilt die Bewertung als fair. Analysten sehen im Schnitt 28 % Potenzial beim Kursziel von 326,67 USD, 66 von 70 Empfehlungen lauten auf kaufen. Das wichtigste Thema sind die KI-Geschäfte, die laut Nachrichten mehr verdienen könnten als erwartet, während der letzte Quartalsgewinn unter den Erwartungen blieb.",
-  "lvl": "watch",
+  "fazit": "Amazon notiert bei 255,41 USD und damit unter der 50-Tage-Linie, der kurzfristige Trend ist gebrochen, das Gesamtbild bleibt aufwärts gerichtet. Mit einem KGV von 20,5 und einem PEG von 0,77 wirkt die Aktie fair bewertet. Analysten sehen im Schnitt 326,65 USD Kursziel (ca. 28 % Potenzial), 66 Empfehlungen sind überwiegend Kauf. Das wichtigste Thema sind die Zahlen des Quartals bis September, die knapp unter den Erwartungen lagen, sowie der Streit um Lieferungen in New York.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der letzte Quartalsgewinn je Aktie verfehlte die Erwartungen um 5,6 %, und der Gewinn lag 2,4 % unter dem Vorjahr. Zudem steigen die Zinsen auf 5,00 % für zehn Jahre, und der Nasdaq 100 liegt 6,1 % unter seiner 200-Tage-Linie."
+  "risiken": "Das letzte Quartal verfehlte die Gewinnerwartung um 5,6 %, und der Gewinn je Aktie lag im Jahresvergleich 3,1 % tiefer. Die Aktie schwankt stark (Beta 1,49) und das Marktumfeld ist mit fallenden Nasdaq-Werten und einem VIX von 21,4 angespannt."
  },
  "APLD": {
   "asOf": "2026-12-07T08:32+00:00",
@@ -300,29 +300,29 @@
   "risiken": "Culper Research wirft dem Unternehmen mutmaßliche Betrugs-Storefronts vor, was die Aktie volatil macht. Der Beta von 2,16 und das wegen hoher Zinsen angespannte Marktumfeld verstärken Kursschwankungen."
  },
  "ASML": {
-  "asOf": "2026-12-07T08:21+00:00",
-  "basis": "2026-12-04",
-  "bilanz": "Netto-Cash fehlt, solide Margen, moderate Verschuldung",
+  "asOf": "2026-12-09T19:34+00:00",
+  "basis": "2026-12-09",
+  "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Unter SMA 200, Abwärtstrend",
-    "typ": "warn"
-   },
-   {
-    "text": "Letztes Quartal Gewinn 17,1 % über Erwartung",
+    "text": "Netto-Cash 8,9 Mrd. EUR, Nettomarge 29,5 %",
     "typ": "ok"
    },
    {
-    "text": "KGV 46 bei mäßigem Wachstum",
+    "text": "Abwärtstrend, 35 % unter 52-Wochen-Hoch",
     "typ": "bad"
+   },
+   {
+    "text": "KGV 44,8 bei mäßigem Wachstum",
+    "typ": "warn"
    }
   ],
-  "fazit": "ASML notiert mit 1323,35 USD bei minus 3,3 % am Tag und liegt 33,5 % unter dem 52-Wochen-Hoch. Der Kurs steht unter der 200-Tage-Linie im Abwärtstrend, das Signal lautet Warnung. Mit einem KGV von 46 gilt die Aktie als ambitioniert bewertet, die Analysten sehen im Schnitt 56,8 % Potenzial beim Kursziel von 2074,78 USD. Das wichtigste Thema sind die Aufträge für EUV-Maschinen: Laut SemiAnalysis kommt inzwischen mehr als die Hälfte der Low-NA-EUV-Aufträge aus dem DRAM-Bereich.",
-  "lvl": "warn",
+  "fazit": "ASML notiert bei 1292,74 USD und liegt damit 35 % unter dem 52-Wochen-Hoch; der Trend-Indikator zeigt Abwärtstrend mit Verkaufs-/Stop-Prüfung. Die Bewertung ist mit einem KGV von 44,8 ambitioniert, die Analysten sehen im Schnitt 60 % Kurspotenzial bei einem Ziel von 2073 USD. Die letzten Quartalszahlen lagen mit 17,1 % über den Erwartungen. Das wichtigste Thema sind US-Chipkontrollen und mögliche chinesische Gegenmaßnahmen.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Kurs ist deutlich unter Trend, die Schwankungsbreite ist mit Beta 2,01 hoch. Die Diskussion um Investitionszyklen bei Chipherstellern und die Skepsis zu Terafab-Großprojekten könnten die Nachfrage nach EUV-Maschinen dämpfen."
+  "risiken": "Der Kurs bleibt im Abwärtstrend, und die Bewertung lässt wenig Spielraum bei einer Verfehlung der Erwartungen. Zusätzlich drücken politische Risiken durch US-Chipbeschränkungen und ein hohes Beta von 2,0."
  },
  "AXON": {
   "asOf": "2026-12-07T08:32+00:00",
