@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T07:09:44+00:00",
- "count": 8,
+ "updated": "2026-12-09T11:11:49+00:00",
+ "count": 9,
  "signals": [
   {
    "tk": "AAPL",
@@ -49,6 +49,12 @@
    "name": "Fortinet",
    "type": "volumen",
    "text": "Handelsvolumen 2,0× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
+  },
+  {
+   "tk": "EZJ",
+   "name": "easyJet plc",
+   "type": "setup",
+   "text": "Setup: -0.2 % zum 52W-Hoch, über SMA 50/200"
   }
  ],
  "actions": [
@@ -115,13 +121,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 59 % unter 52W-Hoch"
+    "Abwärtstrend, 60 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.63
+   "rvol": 0.13
   },
   {
    "tk": "SNDK",
@@ -381,6 +387,148 @@
    "rvol": 1.02
   },
   {
+   "tk": "AMAT",
+   "name": "Applied Materials",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Abwärtstrend, 56 % unter 52W-Hoch"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": false,
+   "val": "fair",
+   "rvol": 0.64
+  },
+  {
+   "tk": "MARA",
+   "name": "MARA Holdings",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Abwärtstrend, 68 % unter 52W-Hoch"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": false,
+   "val": null,
+   "rvol": 0.86
+  },
+  {
+   "tk": "CLSK",
+   "name": "CleanSpark",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Abwärtstrend, 75 % unter 52W-Hoch"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": false,
+   "val": null,
+   "rvol": 0.92
+  },
+  {
+   "tk": "RIOT",
+   "name": "Riot Platforms",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Abwärtstrend, 40 % unter 52W-Hoch"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": false,
+   "val": "ambitioniert",
+   "rvol": 0.48
+  },
+  {
+   "tk": "HIVE",
+   "name": "HIVE Digital Technologies",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Abwärtstrend, 74 % unter 52W-Hoch"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": false,
+   "val": null,
+   "rvol": 0.94
+  },
+  {
+   "tk": "CORZ",
+   "name": "Core Scientific",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Abwärtstrend, 62 % unter 52W-Hoch"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": false,
+   "val": null,
+   "rvol": 0.55
+  },
+  {
+   "tk": "BABA",
+   "name": "Alibaba Group",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Abwärtstrend, 51 % unter 52W-Hoch"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": false,
+   "val": "guenstig",
+   "rvol": 0.55
+  },
+  {
+   "tk": "HYNIX",
+   "name": "SK hynix",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Abwärtstrend, 58 % unter 52W-Hoch"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": false,
+   "val": null,
+   "rvol": 0.61
+  },
+  {
+   "tk": "KTOS",
+   "name": "Kratos Defense & Security Solutions",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Abwärtstrend, 77 % unter 52W-Hoch",
+    "Dazu: hoch bewertet"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": false,
+   "val": "teuer",
+   "rvol": 0.7
+  },
+  {
+   "tk": "NBIS",
+   "name": "Nebius Group N.V.",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Abwärtstrend, 68 % unter 52W-Hoch",
+    "Dazu: hoch bewertet"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": false,
+   "val": "teuer",
+   "rvol": 0.63
+  },
+  {
    "tk": "ASML",
    "name": "ASML",
    "lvl": "warn",
@@ -447,11 +595,11 @@
    "why": [
     "Aufwärtstrend, 1,2 % unter 52W-Hoch"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 444,39 (-5,8 %)",
-   "stop": 444.394,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 446,44 (-5,3 %)",
+   "stop": 446.442,
    "new": false,
    "val": "fair",
-   "rvol": 0.69
+   "rvol": 0.11
   },
   {
    "tk": "FROG",
@@ -498,6 +646,21 @@
    "rvol": 0.22
   },
   {
+   "tk": "EZJ",
+   "name": "easyJet plc",
+   "lvl": "buy",
+   "label": "🚀 Chance: Einstieg prüfen",
+   "why": [
+    "Aufwärtstrend, 0,2 % unter 52W-Hoch",
+    "Rücksetzer an SMA 50 im Aufwärtstrend"
+   ],
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,85 (-1,2 %)",
+   "stop": 6.8507,
+   "new": false,
+   "val": null,
+   "rvol": 0.06
+  },
+  {
    "tk": "AMZN",
    "name": "Amazon",
    "lvl": "watch",
@@ -527,20 +690,5 @@
   }
  ],
  "note": "Regelbasierte Signale aus Kursdaten, keine Anlageberatung.",
- "failed": [
-  "AMAT",
-  "ULTA",
-  "MARA",
-  "CLSK",
-  "RIOT",
-  "HIVE",
-  "CORZ",
-  "SATS",
-  "BABA",
-  "HYNIX",
-  "LNVGY",
-  "EZJ",
-  "KTOS",
-  "NBIS"
- ]
+ "failed": []
 }
