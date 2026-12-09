@@ -24,6 +24,31 @@
   "period": "2026-09-30",
   "risiken": "Die hohe Bewertung mit KGV 38 gegenüber 20 % Gewinnwachstum erhöht das Rückschlagrisiko. Zudem werden Rückstände bei KI-Agenten und Lieferengpässe beim iPhone Duo gemeldet."
  },
+ "ABNB": {
+  "asOf": "2026-12-09T07:34+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "Solide Marge, moderate Verschuldung",
+  "bilanzKlasse": "g",
+  "chips": [
+   {
+    "text": "Nettomarge 23 %, Bruttomarge 73 %",
+    "typ": "ok"
+   },
+   {
+    "text": "Bewertung ambitioniert, PEG 2,3",
+    "typ": "warn"
+   },
+   {
+    "text": "Gewinn je Aktie 8,6 % über Erwartung",
+    "typ": "ok"
+   }
+  ],
+  "fazit": "Airbnb notiert bei 185,76 USD, 2,5 % unter dem 52-Wochen-Hoch, mit Aufwärtstrend-Signal, jedoch bei geringem Handelsvolumen. Die Bewertung gilt als ambitioniert (KGV ttm 34,6, PEG 2,3). Analysten sehen im Schnitt ein Kursziel von 206,93 USD (11,4 % Potenzial), 30 von 48 Bewertungen lauten Kauf. Das wichtigste Thema sind die Guggenheim-Kaufempfehlung mit Kursziel 205 USD und die Quartalszahlen, die mit 8,6 % über den Erwartungen lagen.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": "2026-09-30",
+  "risiken": "Die Bewertung ist anspruchsvoll, wodurch Enttäuschungen stärker bestraft werden könnten. Citic Securities hat das Kursziel zuletzt von 195 auf 187 USD gesenkt, und das Marktumfeld ist mit einem Nasdaq-100-Abstand von -5,3 % zur 200-Tage-Linie und einer 10-jährigen Rendite von 5,00 % gemischt."
+ },
  "ADP": {
   "asOf": "2026-12-07T08:42+00:00",
   "basis": "2026-12-04",
@@ -248,6 +273,31 @@
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
   "risiken": "Das letzte Quartal verfehlte die Erwartungen deutlich (Gewinn je Aktie -0,82 statt -0,306), und die Nettomarge liegt bei -54,17 %. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 3,6 hoch, zudem ist das Beta mit 5,38 sehr hoch."
+ },
+ "APP": {
+  "asOf": "2026-12-09T07:34+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "Hohe Nettomarge, solide Liquidität",
+  "bilanzKlasse": "g",
+  "chips": [
+   {
+    "text": "Letzte vier Quartale über Erwartung",
+    "typ": "ok"
+   },
+   {
+    "text": "Culper-Leerverkaufsbericht mit Betrugsvorwürfen",
+    "typ": "warn"
+   },
+   {
+    "text": "Put/Call-Verhältnis über 1, vorsichtig",
+    "typ": "warn"
+   }
+  ],
+  "fazit": "Applovin notiert nach einem Tagesplus von 11,4 % bei 433,38 USD, 40,9 % unter dem 52-Wochen-Hoch. Das Handelsvolumen liegt deutlich über dem Schnitt, was auf starkes Kaufinteresse hinweist. Die Bewertung gilt als fair (KGV 29, PEG 0,49), Analysten sehen im Schnitt 7,6 % Potenzial zum Kursziel von 466. Das wichtigste Thema sind der Leerverkaufsbericht von Culper Research mit Betrugsvorwürfen und die positive Reaktion auf Stifels Top-Pick.",
+  "lvl": "watch",
+  "model": "claude-haiku-5-5",
+  "period": "2026-09-30",
+  "risiken": "Culper Research wirft dem Unternehmen mutmaßliche Betrugs-Storefronts vor, was die Aktie volatil macht. Der Beta von 2,16 und das wegen hoher Zinsen angespannte Marktumfeld verstärken Kursschwankungen."
  },
  "ASML": {
   "asOf": "2026-12-07T08:21+00:00",
@@ -675,29 +725,29 @@
   "risiken": "Die Bewertung ist sehr hoch, der Put/Call-Verhältnis von 1,79 zeigt vorsichtige Optionspositionierung. Insider haben in den letzten 90 Tagen für 50,47 Mio. verkauft, ohne Käufe."
  },
  "FTNT": {
-  "asOf": "2026-12-08T07:35+00:00",
-  "basis": "2026-12-07",
-  "bilanz": "Netto-Cash, sehr profitabel",
+  "asOf": "2026-12-09T07:34+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "Netto-Cash, hohe Profitabilität",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Quartalszahlen 4 von 4 mal übertroffen",
+    "text": "Letzte Quartalszahlen über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Free-Cashflow-Marge 44,1 %, Netto-Cash 4,5 Mrd. USD",
-    "typ": "ok"
+    "text": "Kurs 19 % über Analysten-Kursziel",
+    "typ": "warn"
    },
    {
-    "text": "Analysten-Kursziel 11,4 % unter Kurs",
+    "text": "Bewertung ambitioniert, PEG 2,5",
     "typ": "warn"
    }
   ],
-  "fazit": "Fortinet notiert bei 168,39 USD und damit 13,5 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist laut Scanner intakt, am Tag gab es aber ein Minus von 5,5 %. Die Bewertung gilt als ambitioniert (KGV ttm 57,4, PEG 2,5). Die Analysten-Durchschnittsziel von 149,14 USD liegt 11,4 % unter dem Kurs, die Mehrheit empfiehlt zu halten. Das wichtigste Thema in den News ist die Schwäche der Cybersicherheitswerte nach der jüngsten Rally.",
-  "lvl": "hold",
+  "fazit": "Fortinet notiert mit 184,56 USD nahe am 52-Wochen-Hoch (Abstand 5,2 %) nach einem Tagesplus von 9,6 % bei doppeltem Handelsvolumen; der Trend ist aufwärts, der RSI liegt bei 70,6. Die Bewertung gilt als ambitioniert (KGV ttm 54,2, PEG 2,5). Analysten sehen im Schnitt ein Kursziel von 149,14 USD, also 19,2 % unter dem Kurs, bei überwiegend Halten-Empfehlungen. Das wichtigste Thema sind Geschäftsupdates nächste Woche sowie das Interesse an Cybersicherheitswerten.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist hoch und das Analysten-Kursziel liegt unter dem aktuellen Kurs. Der Markt insgesamt ist gemischt, der Nasdaq 100 liegt 6,1 % unter seiner 200-Tage-Linie und der Zins für 10-jährige US-Staatsanleihen steigt."
+  "risiken": "Der Kurs liegt deutlich über dem durchschnittlichen Analystenziel und die Bewertung ist anspruchsvoll. Der Nasdaq 100 liegt 5,3 % unter seiner 200-Tage-Linie, und das Zinsumfeld mit 10-Jahres-Rendite von 5,00 % belastet Wachstumswerte."
  },
  "GEHC": {
   "asOf": "2026-12-08T07:35+00:00",
@@ -1123,6 +1173,31 @@
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
   "risiken": "Die Verschuldung ist mit Schulden/Eigenkapital von 0,82 erhöht und der Liquiditätsgrad liegt bei 0,62. Zudem ist die Aktie ambitioniert bewertet, sodass Wachstumsenttäuschungen stärker ins Gewicht fallen könnten."
+ },
+ "MRNA": {
+  "asOf": "2026-12-09T07:34+00:00",
+  "basis": "2026-12-08",
+  "bilanz": "Verluste, aber solide Liquidität",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Letztes Quartal Gewinn je Aktie über Erwartung",
+    "typ": "ok"
+   },
+   {
+    "text": "Kurs-Umsatz-Verhältnis 40,3, sehr hoch",
+    "typ": "bad"
+   },
+   {
+    "text": "Analysten-Kursziel im Schnitt 35 % unter Kurs",
+    "typ": "warn"
+   }
+  ],
+  "fazit": "Moderna notiert bei 256,68 USD, nur 4,6 % unter dem 52-Wochen-Hoch, im Aufwärtstrend laut Scanner. Die Bewertung ist mit einem Kurs-Umsatz-Verhältnis von 40,3 sehr hoch, und die Analysten liegen mit einem Durchschnittskursziel von 166,37 USD deutlich darunter. Im Mittelpunkt der News stehen die FDA-Prüfung der mRNA-Standards vor der Einreichung eines Melanom-Impfstoffs sowie eine Abstufung. Die Leerverkaufsquote von 9,89 % liegt knapp unter der Auffälligkeitsschwelle.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": "2026-09-30",
+  "risiken": "Die Analysten-Kursziele liegen im Schnitt 35 % unter dem Kurs, und die Nettomarge ist mit -110,5 % stark negativ. Zudem könnten regulatorische Vorgaben der FDA die Einreichung des Krebsimpfstoffs beeinflussen."
  },
  "MRVL": {
   "asOf": "2026-12-07T08:32+00:00",
@@ -1600,29 +1675,29 @@
   "risiken": "Der Abwärtstrend mit 65 % Abstand zum Hoch und ein Beta von 3,4 zeigen hohe Kursschwankungen. Analysten erwarten laut Schlagzeilen einen Speicher-Abschwung, was die Bewertung weiter belasten könnte."
  },
  "SNOW": {
-  "asOf": "2026-12-08T22:35+00:00",
+  "asOf": "2026-12-09T07:34+00:00",
   "basis": "2026-12-08",
-  "bilanz": "Netto-Cash, starkes Wachstum, Verluste",
+  "bilanz": "Netto-Cash 5,4 Mrd. USD, hohe Verschuldung",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Umsatz im Quartal plus 43 %",
+    "text": "Umsatz im Quartal 43 % über Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "Nettomarge negativ, KUV 16,9",
-    "typ": "bad"
+    "text": "Bewertung teuer, Kurs-Umsatz 17,8",
+    "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 441,8 Mio. USD",
-    "typ": "warn"
+    "text": "Nettomarge -17,2 %, Gewinn unter Erwartung",
+    "typ": "bad"
    }
   ],
-  "fazit": "Snowflake notiert bei 298,28 USD und liegt 19,1 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist laut Scanner intakt, es gibt keine Handlungssignale. Die Bewertung gilt als teuer, das Kurs-Umsatz-Verhältnis liegt bei 16,9 und die Nettomarge ist negativ. Die 47 Analysten erwarten im Schnitt 430 USD, was 44 % über dem Kurs liegt, und die Empfehlungen sind überwiegend positiv. Im Mittelpunkt der News stehen die Wachstumsbeschleunigung im Quartal mit 43 % Umsatzplus und die Frage nach niedrigeren KI-Margen.",
+  "fazit": "Snowflake liegt mit 298,28 USD rund 19 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist laut Scanner intakt (RSI 52,8). Die Bewertung wird als teuer eingestuft (Kurs-Umsatz 17,8, erwartetes KGV 94,8). Analysten sehen im Schnitt 430 USD Kursziel, rund 44 % über dem Kurs, bei 50 von 47 Stimmen mit Kauf-Tendenz. Das wichtigste Thema sind der CFO-Wechsel und das leicht unter Erwartung liegende Quartal.",
   "lvl": "hold",
   "model": "claude-haiku-5-5",
-  "period": null,
-  "risiken": "Die Bewertung ist mit einem KUV von 16,9 hoch und die Nettomarge liegt bei -17,2 %. Zudem steht eine Verschuldung mit Schulden/Eigenkapital von 4,51 im Raum, und Insider haben in den letzten 90 Tagen Aktien für 441,8 Mio. USD verkauft."
+  "period": "2026-12-31",
+  "risiken": "Die Nettomarge ist mit -17,2 % negativ und die Verschuldung (Schulden/Eigenkapital 4,51) hoch. Der Gewinn je Aktie verfehlte zuletzt die Erwartung um 6,4 %, zudem gab es 88 Insider-Verkäufe über 424 Mio. USD in 90 Tagen."
  },
  "SOFI": {
   "asOf": "2026-12-07T08:21+00:00",
