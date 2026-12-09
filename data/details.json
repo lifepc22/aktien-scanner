@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T06:32:49+00:00",
+"updated": "2026-12-09T07:03:13+00:00",
 "av": {
 "date": "2026-12-09",
 "used": 2,
@@ -193,20 +193,20 @@
 ]
 },
 "batch": [
-"AKAM",
-"ALAB",
-"AMZN",
-"ASML",
-"BE",
-"CRWV",
-"DELL",
-"DOCN",
-"GLXY",
-"IBM",
-"IONQ",
-"RKLB",
-"SNOW",
-"STRL"
+"AMAT",
+"APLD",
+"BABA",
+"CLSK",
+"CORZ",
+"GOOGL",
+"HIVE",
+"HYNIX",
+"MARA",
+"MU",
+"RIOT",
+"SATS",
+"TSLA",
+"ULTA"
 ],
 "stocks": {
 "MU": {
@@ -221,6 +221,16 @@
 },
 "tk": "MU",
 "news": [
+{
+"id": "5bb0dcfe-fa4b-3e23-81f3-dfb7fc3c7063",
+"t": "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-handset-revenue-fell-26-225035819.html",
+"ts": 1796770235,
+"de": "Qualcomms Handelsumsatz fiel um 26%, Smartphones sollen 2027 weiter einbrechen.",
+"s": "o",
+"r": 2
+},
 {
 "id": "95dc4c4b-9964-3fad-b097-70bc02f4f760",
 "t": "Micron (MU) Stock Declines While Market Improves: Some Information for Investors",
@@ -310,19 +320,9 @@
 "de": "Micron wirkt auffallend ähnlich wie Apple vor dessen Aktienrückkäufen",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144421846",
-"t": "Micron Stocks Fall 6.73% After Bernstein Cuts Rating and Slashes Target to $760",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=3fb5463255f8d4d02fc9193f749f167cd96fb8783099e6ab6f628b5755f31f5b",
-"ts": 1796752452,
-"de": "Micron-Aktien fallen um 6,73%, nachdem Bernstein das Rating senkt und das Kursziel auf 760 kürzt.",
-"s": "n",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-09T05:02+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -413,11 +413,11 @@
 },
 "pc": {
 "vol": 0.59,
-"oi": 1.07,
+"oi": null,
 "pv": 157993,
 "cv": 267293,
-"po": 137714,
-"co": 128929,
+"po": 0,
+"co": 0,
 "exp": 4,
 "asOf": "2026-12-09"
 },
@@ -438,7 +438,7 @@
 "mean": 1.3674,
 "n": 45
 },
-"at": "2026-12-09T05:02+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "NVDA": {
 "rd": {
@@ -1683,6 +1683,46 @@
 "tk": "GOOGL",
 "news": [
 {
+"id": "fh144437069",
+"t": "Celestica: The Valuation Now Makes Sense (Rating Upgrade)",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=6f88a243590b7d1c93851e38f9e97389864ecd6c14e50a71723b4dc9a75dcc4d",
+"ts": 1796777972,
+"de": "Celestica: Die Bewertung ergibt jetzt Sinn (Hochstufung).",
+"s": "p",
+"r": 2
+},
+{
+"id": "fh144427004",
+"t": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=e49623571f5cb5e037fae262179abdae0be8729973df22c7635a4cef08d71c86",
+"ts": 1796771520,
+"de": "Synopsys meldet starke Nachfrage nach seinen KI-Chipdesign-Werkzeugen.",
+"s": "p",
+"r": 2
+},
+{
+"id": "fh144425057",
+"t": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=c4b800c6c734228ad77f09b8f4be253de6b87a8d13820895460ae8a36efdc64d",
+"ts": 1796769326,
+"de": "Nadella: KI-Sicherheit kann nicht warten; Microsoft kann sich strengere Regeln leisten.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144425068",
+"t": "Anthropic Limits Claude's Ability to Crack Cryptography",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=2b64e22752c5451863f87c9fae45459e414c45f5c03f6c56e38f883fe4ec93d6",
+"ts": 1796768280,
+"de": "Anthropic begrenzt Claudes Fähigkeit, Kryptografie zu knacken.",
+"s": "o",
+"r": 2
+},
+{
 "id": "fh144424059",
 "t": "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
 "src": "Yahoo",
@@ -1723,7 +1763,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-09T04:32+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1800,17 +1840,17 @@
 },
 "pc": {
 "vol": 0.71,
-"oi": 0.54,
+"oi": null,
 "pv": 47036,
 "cv": 66505,
-"po": 49118,
-"co": 90837,
+"po": 0,
+"co": 0,
 "exp": 4,
 "asOf": "2026-12-09"
 },
 "yfund": {
-"pf": 18.6012,
-"pe": 14.859,
+"pf": 18.4686,
+"pe": 14.7588,
 "mc": 3498257416192.0,
 "nm": 50.031,
 "gm": 60.857,
@@ -1825,7 +1865,7 @@
 "mean": 1.4167,
 "n": 55
 },
-"at": "2026-12-09T04:32+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "TSLA": {
 "rd": {
@@ -1924,7 +1964,7 @@
 "ts": 1796765633
 }
 ],
-"newsAsOf": "2026-12-09T05:02+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 21,
@@ -1972,11 +2012,11 @@
 },
 "pc": {
 "vol": 0.71,
-"oi": 1.42,
+"oi": 0.0,
 "pv": 364379,
 "cv": 513412,
-"po": 294489,
-"co": 206925,
+"po": 0,
+"co": 1118,
 "exp": 4,
 "asOf": "2026-12-09"
 },
@@ -1997,7 +2037,7 @@
 "mean": 2.2444,
 "n": 41
 },
-"at": "2026-12-09T05:02+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "NFLX": {
 "rd": {
@@ -9502,7 +9542,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-09T04:32+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 17,
@@ -9593,11 +9633,11 @@
 },
 "pc": {
 "vol": 0.6,
-"oi": 0.52,
+"oi": null,
 "pv": 14681,
 "cv": 24516,
-"po": 51773,
-"co": 100049,
+"po": 0,
+"co": 0,
 "exp": 4,
 "asOf": "2026-12-09"
 },
@@ -9618,7 +9658,7 @@
 "mean": 1.375,
 "n": 16
 },
-"at": "2026-12-09T04:32+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "AMAT": {
 "rd": {
@@ -9733,7 +9773,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-09T04:32+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -9789,11 +9829,11 @@
 },
 "pc": {
 "vol": 1.21,
-"oi": 0.95,
+"oi": 0.07,
 "pv": 8507,
 "cv": 7028,
-"po": 60439,
-"co": 63947,
+"po": 8,
+"co": 121,
 "exp": 4,
 "asOf": "2026-12-09"
 },
@@ -9814,7 +9854,7 @@
 "mean": 1.45,
 "n": 35
 },
-"at": "2026-12-09T04:32+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "ULTA": {
 "rd": {
@@ -9929,7 +9969,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-09T04:32+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 16,
@@ -9992,17 +10032,17 @@
 },
 "pc": {
 "vol": 1.16,
-"oi": 1.46,
+"oi": 1.06,
 "pv": 1465,
-"cv": 1260,
-"po": 8072,
-"co": 5510,
+"cv": 1263,
+"po": 195,
+"co": 184,
 "exp": 4,
 "asOf": "2026-12-09"
 },
 "yfund": {
-"pf": 20.6113,
-"pe": 24.1414,
+"pf": 20.4593,
+"pe": 23.4741,
 "mc": 27813312512.0,
 "nm": 9.339,
 "gm": 43.059,
@@ -10017,7 +10057,7 @@
 "mean": 1.75,
 "n": 25
 },
-"at": "2026-12-09T04:32+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "MARA": {
 "rd": {
@@ -10112,27 +10152,27 @@
 "r": 2
 },
 {
-"id": "fh144393982",
-"t": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=4063d663b6424abe94be192bbeb8a0d14d058a3169810783061e1a8b1e7ede37",
-"ts": 1796579431,
-"de": "Riots Kosten pro Bitcoin lagen bei 49.912 Dollar, Bitcoin fiel gerade in die 40.000er-Zone",
+"id": "0fd3a018-e413-35ce-b0ea-02c9146654b7",
+"t": "‘I Still Do Not Believe Bitcoin Is Worth Anywhere Near $40,000. Or Even $1,000,’ Says Michael Burry. Strategy Lost 55% in a Month. Here’s What’s Left of a 65-Year-Old’s $100,000",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/crypto/articles/still-not-believe-bitcoin-worth-142438383.html",
+"ts": 1796653478,
+"de": "Burry: Bitcoin ist nicht 40.000 oder auch nur 1.000 Dollar wert; Strategy verlor 55% im Monat.",
 "s": "n",
 "r": 2
 },
 {
-"id": "fh144393983",
-"t": "Bitcoin Sinks Into the $40Ks. MARA Freed Its Pledged Coins Just in Time. The 2027 Puts Are Next",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=b33dd79726191262fcff3926e0f3d4fc21e7921fb39ae4bd9b58eed686ede06f",
-"ts": 1796545099,
-"de": "Bitcoin fällt in die 40.000er-Zone; MARA gab verpfändete Coins rechtzeitig frei, 2027-Puts sind als Nächstes",
-"s": "o",
-"r": 3
+"id": "18dbc797-1e3e-36f3-b46e-eb3242c2bddd",
+"t": "Forget Strategy: CleanSpark Has More to Lose From Bitcoin’s Slide Below $41,000",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/crypto/articles/forget-strategy-cleanspark-more-lose-180542277.html",
+"ts": 1796580342,
+"de": "CleanSpark hat bei Bitcoin-Fall unter 41.000 Dollar mehr zu verlieren als Strategy.",
+"s": "n",
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-09T04:32+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 10,
@@ -10223,11 +10263,11 @@
 },
 "pc": {
 "vol": 1.14,
-"oi": 0.52,
+"oi": null,
 "pv": 52324,
 "cv": 45957,
-"po": 202545,
-"co": 386430,
+"po": 0,
+"co": 0,
 "exp": 4,
 "asOf": "2026-12-09"
 },
@@ -10248,7 +10288,7 @@
 "mean": 2.1333,
 "n": 13
 },
-"at": "2026-12-09T04:32+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "CLSK": {
 "rd": {
@@ -10360,7 +10400,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-09T04:32+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 15,
@@ -10437,11 +10477,11 @@
 },
 "pc": {
 "vol": 0.13,
-"oi": 0.21,
+"oi": 0.0,
 "pv": 3587,
 "cv": 27886,
-"po": 37529,
-"co": 176431,
+"po": 0,
+"co": 196,
 "exp": 4,
 "asOf": "2026-12-09"
 },
@@ -10462,7 +10502,7 @@
 "mean": 1.3333,
 "n": 15
 },
-"at": "2026-12-09T04:32+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "RIOT": {
 "rd": {
@@ -10574,7 +10614,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-09T04:32+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -10630,11 +10670,11 @@
 },
 "pc": {
 "vol": 0.38,
-"oi": 0.43,
+"oi": null,
 "pv": 24357,
 "cv": 63587,
-"po": 280060,
-"co": 651310,
+"po": 70,
+"co": 0,
 "exp": 4,
 "asOf": "2026-12-09"
 },
@@ -10655,7 +10695,7 @@
 "mean": 1.3636,
 "n": 22
 },
-"at": "2026-12-09T04:32+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "HIVE": {
 "rd": {
@@ -10707,7 +10747,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-09T04:32+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -10763,11 +10803,11 @@
 },
 "pc": {
 "vol": 0.29,
-"oi": 0.11,
+"oi": null,
 "pv": 183,
 "cv": 629,
-"po": 4677,
-"co": 41583,
+"po": 0,
+"co": 0,
 "exp": 4,
 "asOf": "2026-12-09"
 },
@@ -10788,7 +10828,7 @@
 "mean": null,
 "n": 9
 },
-"at": "2026-12-09T04:32+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "CORZ": {
 "rd": {
@@ -10890,7 +10930,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-09T04:32+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -10981,11 +11021,11 @@
 },
 "pc": {
 "vol": 0.45,
-"oi": 0.41,
+"oi": 0.01,
 "pv": 4649,
 "cv": 10295,
-"po": 134409,
-"co": 323923,
+"po": 89,
+"co": 8102,
 "exp": 4,
 "asOf": "2026-12-09"
 },
@@ -11006,7 +11046,7 @@
 "mean": 1.3182,
 "n": 21
 },
-"at": "2026-12-09T04:32+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "SATS": {
 "rd": {
@@ -11118,7 +11158,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-09T04:32+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 8,
@@ -11182,7 +11222,7 @@
 "mean": null,
 "n": null
 },
-"at": "2026-12-09T04:32+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "BABA": {
 "rd": {
@@ -11215,6 +11255,16 @@
 "de": "Alibaba (BABA): Alibaba stellt Qwen4 35B A3B und HappyWan für KI-Entwickler vor",
 "s": "p",
 "r": 3
+},
+{
+"id": "53d94929-80cf-3d8b-ba10-b54630036699",
+"t": "AI Will Continue to Reshape the Global Tech Landscape in 2027, Says TrendForce",
+"src": "GlobeNewswire",
+"url": "https://finance.yahoo.com/technology/ai/articles/ai-continue-reshape-global-tech-130000273.html",
+"ts": 1796734800,
+"de": "TrendForce zufolge wird KI auch 2027 die globale Technologielandschaft weiter prägen.",
+"s": "o",
+"r": 2
 },
 {
 "id": "fh144418257",
@@ -11287,7 +11337,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-09T04:32+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11305,10 +11355,10 @@
 "asOf": "2026-12-09"
 },
 "tgt": {
-"a": 157.3319,
-"md": 160.024,
-"h": 205.0308,
-"l": 77.9135,
+"a": 157.2801,
+"md": 159.9712,
+"h": 204.9632,
+"l": 77.8879,
 "n": 40,
 "src": "Yahoo",
 "asOf": "2026-12-09"
@@ -11364,17 +11414,17 @@
 },
 "pc": {
 "vol": 1.95,
-"oi": 0.61,
+"oi": 1.81,
 "pv": 27959,
 "cv": 14332,
-"po": 185815,
-"co": 302227,
+"po": 4092,
+"co": 2261,
 "exp": 4,
 "asOf": "2026-12-09"
 },
 "yfund": {
 "pf": 9.506,
-"pe": 12.9198,
+"pe": 13.0556,
 "mc": 216463769600.0,
 "nm": 10.959,
 "gm": 37.915,
@@ -11389,11 +11439,21 @@
 "mean": 1.325,
 "n": 40
 },
-"at": "2026-12-09T04:32+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
 "news": [
+{
+"id": "23af9fa0-b7cb-3927-9153-3e6d2c1987a0",
+"t": "Has SK Hynix (NasdaqGS:SKHY) Fallen Far Enough on Earnings?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-nasdaqgs-skhy-fallen-061430104.html",
+"ts": 1796796870,
+"de": "Hat SK hynix nach den Zahlen zu stark nachgegeben?",
+"s": "o",
+"r": 2
+},
 {
 "id": "f028b05f-38aa-3db1-a794-d3dc7b383021",
 "t": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
@@ -11483,19 +11543,9 @@
 "de": "Sandisk-Aktien fallen um 11,87 %, nachdem Goldman das Kursziel wegen NAND-Preissorgen senkt.",
 "s": "n",
 "r": 2
-},
-{
-"id": "a5392e33-02dd-40c0-8a48-d5b4b4e86b12",
-"t": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
-"ts": 1796654928,
-"de": "Nvidia-Aktie zieht Chipsektor nach unten, da Micron herabgestuft wird",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-09T04:32+00:00",
+"newsAsOf": "2026-12-09T07:03+00:00",
 "tgt": {
 "a": 2790485.8,
 "md": 3000000.0,
@@ -11506,9 +11556,9 @@
 "asOf": "2026-12-09"
 },
 "yfund": {
-"pf": 2.3334,
+"pf": 2.2979,
 "pe": null,
-"mc": 880056314363904.0,
+"mc": 866658029666304.0,
 "nm": 70.137,
 "gm": 77.381,
 "rg": 327.9,
@@ -11522,7 +11572,7 @@
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-09T04:32+00:00"
+"at": "2026-12-09T07:03+00:00"
 },
 "LNVGY": {
 "rd": {
