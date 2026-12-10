@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T14:33:33+00:00",
+"updated": "2026-12-10T15:03:45+00:00",
 "av": {
 "date": "2026-12-10",
 "used": 2,
@@ -193,20 +193,20 @@
 ]
 },
 "batch": [
-"AMAT",
-"BABA",
-"CLSK",
-"CORZ",
-"CSCO",
-"HIVE",
-"INTC",
-"MARA",
-"MU",
-"ORCL",
-"RIOT",
-"SATS",
-"TSM",
-"ULTA"
+"AAPL",
+"ALV",
+"ASML",
+"CCEP",
+"EZJ",
+"FROG",
+"HYNIX",
+"KTOS",
+"LNVGY",
+"NBIS",
+"RHM",
+"SNDK",
+"TTD",
+"UNH"
 ],
 "stocks": {
 "MU": {
@@ -1146,6 +1146,16 @@
 "tk": "ASML",
 "news": [
 {
+"id": "4b0a4eb6-1544-3141-84ea-5540369bf7f5",
+"t": "Applied Materials Is Down 56% From Its June High. TSMC’s CEO Says He’s Short of Tools. Time to Buy?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-down-56-june-143351029.html",
+"ts": 1796913231,
+"de": "Applied Materials ist 56% unter seinem Juni-Hoch. TSMC-Chef sagt, ihm fehlen Anlagen. Zeit zum Kauf?",
+"s": "p",
+"r": 2
+},
+{
 "id": "68ef132e-4cef-3459-b2ba-14bd4855aa82",
 "t": "European Indexes Fall as Tech, Bank Stocks Weaken",
 "src": "The Wall Street Journal",
@@ -1163,6 +1173,16 @@
 "ts": 1796890710,
 "de": "Europäische Aktien geben nach, da die Fed weitere Zinserhöhungen signalisiert; Technologiewerte belasten",
 "s": "n",
+"r": 4
+},
+{
+"id": "fh144501573",
+"t": "ASML: Buy But Its Biggest Threat Is Not China, It's Washington",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=431c0498ecf7ac827ec6fd2dfea7a07d886ec27154510136d3047ade8e4a03fd",
+"ts": 1796890332,
+"de": "ASML: Kaufen, aber die größte Bedrohung ist nicht China, sondern Washington.",
+"s": "p",
 "r": 4
 },
 {
@@ -1221,29 +1241,9 @@
 "src": "The Wall Street Journal",
 "url": "https://finance.yahoo.com/m/fc7666ae-8c4f-3f14-bc1c-7c8de89f3657/tech%2C-media-%26-telecom.html",
 "ts": 1796837100
-},
-{
-"id": "fh144467973",
-"t": "European Equities Higher in Wednesday Trading; ASML Says Tighter US Chip Controls May Trigger China Retaliation",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=00beae90d88c1400140988cd157a9419c422c3826fb7b786111ae8cb022a8df8",
-"ts": 1796836245,
-"de": "Europäische Aktien am Mittwoch höher; ASML warnt, strengere US-Chipkontrollen könnten Vergeltung Chinas auslösen",
-"s": "n",
-"r": 4
-},
-{
-"id": "fh144467974",
-"t": "ASML Says US Chip Curbs Could Backfire by Helping China",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=b26c14e9666b8b455341b14e98186888efb8427b89bf07ce510c017ed0bb96cc",
-"ts": 1796834155,
-"de": "ASML sagt, US-Chipbeschränkungen könnten nach hinten losgehen und China helfen",
-"s": "o",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-10T13:03+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 28,
@@ -1261,10 +1261,10 @@
 "asOf": "2026-12-10"
 },
 "tgt": {
-"a": 2077.686,
-"md": 2154.3442,
-"h": 2855.274,
-"l": 840.1826,
+"a": 2065.5723,
+"md": 2141.7837,
+"h": 2838.6267,
+"l": 835.284,
 "n": 16,
 "src": "Yahoo",
 "asOf": "2026-12-10"
@@ -1290,19 +1290,19 @@
 "asOf": "2026-12-10"
 },
 "pc": {
-"vol": 0.83,
+"vol": 0.98,
 "oi": 1.01,
-"pv": 9813,
-"cv": 11843,
+"pv": 8031,
+"cv": 8193,
 "po": 40531,
 "co": 39971,
 "exp": 4,
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": 20.4523,
-"pe": 32.311,
-"mc": 504604295168.0,
+"pf": 20.2589,
+"pe": 32.0054,
+"mc": 499832815616.0,
 "nm": 34.135,
 "gm": 54.337,
 "rg": 55.2,
@@ -1316,7 +1316,7 @@
 "mean": 1.3659,
 "n": 16
 },
-"at": "2026-12-10T13:03+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "AAPL": {
 "rd": {
@@ -1361,12 +1361,12 @@
 "r": 2
 },
 {
-"id": "5d711f43-9f7c-3529-bd34-dbfe42186d0e",
+"id": "fh144499108",
 "t": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/apple-amazon-far-best-performing-102502478.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=2646fc1c09bdc4bfb7737439e90878e15678687dcbf704fd035692c02d6c86e9",
 "ts": 1796898302,
-"de": "Apple und Amazon sind dieses Jahr die besten Magnificent-Seven-Aktien. Die bessere Wahl für 2027?",
+"de": "Apple und Amazon sind dieses Jahr die mit Abstand besten „Magnificent Seven“-Aktien.",
 "s": "p",
 "r": 2
 },
@@ -1431,7 +1431,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-10T13:03+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -1521,19 +1521,19 @@
 "asOf": "2026-12-10"
 },
 "pc": {
-"vol": 1.73,
+"vol": 1.35,
 "oi": 1.06,
-"pv": 51295,
-"cv": 29636,
+"pv": 51510,
+"cv": 38203,
 "po": 685764,
 "co": 649611,
 "exp": 4,
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": 33.3181,
-"pe": 39.4479,
-"mc": 5119251841024.0,
+"pf": 33.1048,
+"pe": 39.1954,
+"mc": 5086481743872.0,
 "nm": 27.604,
 "gm": 48.786,
 "rg": 11.7,
@@ -1547,7 +1547,7 @@
 "mean": 2.1591,
 "n": 38
 },
-"at": "2026-12-10T13:03+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "AMZN": {
 "rd": {
@@ -3071,6 +3071,36 @@
 "tk": "UNH",
 "news": [
 {
+"id": "b654fa01-bbe8-3068-95a2-f9e8058d4a97",
+"t": "UnitedHealth Bets on AI to Reshape Litigation",
+"src": "The Wall Street Journal",
+"url": "https://finance.yahoo.com/m/b654fa01-bbe8-3068-95a2-f9e8058d4a97/unitedhealth-bets-on-ai-to.html",
+"ts": 1796912640,
+"de": "UnitedHealth setzt auf KI, um Rechtsstreitigkeiten neu zu gestalten.",
+"s": "o",
+"r": 2
+},
+{
+"id": "f61189ac-219b-3c50-8270-c3c77b41f64a",
+"t": "Is UnitedHealth Stock Cheap For A Reason?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-stock-cheap-reason-141036314.html",
+"ts": 1796911836,
+"de": "Ist die UnitedHealth-Aktie aus einem Grund günstig?",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144503431",
+"t": "Mark Cuban Warns Bernie Sanders' Medicare for All Could Backfire Without UnitedHealth Breakup: 'Ideology Is Not a Strategy'",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=cf026070e6db08cdc06dd73434e121c875b20ce11e78bc810767d35bb47176df",
+"ts": 1796894314,
+"de": "Mark Cuban warnt, Medicare for All könne ohne Zerschlagung von UnitedHealth nach hinten losgehen.",
+"s": "o",
+"r": 2
+},
+{
 "id": "a2d18b73-96d9-3ac3-9e03-8fa55dc696a8",
 "t": "Humana Rallies 64.4% YTD: Is It Too Late to Buy the Stock Now?",
 "src": "Zacks",
@@ -3139,39 +3169,9 @@
 "de": "Ist CVS-Aktie wegen höherer EPS- und Cashflow-Ziele ein Halten?",
 "s": "o",
 "r": 2
-},
-{
-"id": "7b8b2c1f-aac6-3746-8dba-faa702f856e7",
-"t": "PCMA rebrands to Pharmacy Benefits Alliance at inflection point for PBMs",
-"src": "Healthcare Dive",
-"url": "https://finance.yahoo.com/healthcare/articles/pcma-rebrands-pharmacy-benefits-alliance-134054111.html",
-"ts": 1796737254,
-"de": "PCMA firmiert als Pharmacy Benefits Alliance um, an einem Wendepunkt für PBMs",
-"s": "o",
-"r": 2
-},
-{
-"id": "dba8514a-54a1-357f-9c2a-636b5c64b2b4",
-"t": "How Humana's Increased Reinsurance Use Is Improving Capital Efficiency",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/healthcare/articles/humanas-increased-reinsurance-improving-capital-125500876.html",
-"ts": 1796734500,
-"de": "Wie Humanas höhere Rückversicherungsnutzung die Kapitaleffizienz verbessert.",
-"s": "p",
-"r": 2
-},
-{
-"id": "70553df7-068a-3d6b-994d-c4c0bf65c10e",
-"t": "What Would Stubborn Medical Costs Do To UnitedHealth Stock?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/healthcare/articles/stubborn-medical-costs-unitedhealth-stock-122404094.html",
-"ts": 1796732644,
-"de": "Was hartnäckig hohe Medizinkosten für die UnitedHealth-Aktie bedeuten würden.",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-10T12:33+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 20,
@@ -3218,19 +3218,19 @@
 "asOf": "2026-12-10"
 },
 "pc": {
-"vol": 0.65,
+"vol": 0.63,
 "oi": 1.14,
-"pv": 12234,
-"cv": 18735,
+"pv": 7341,
+"cv": 11662,
 "po": 90772,
 "co": 79675,
 "exp": 4,
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": 15.3324,
-"pe": 20.6357,
-"mc": 322281406464.0,
+"pf": 15.014,
+"pe": 20.2071,
+"mc": 315588116480.0,
 "nm": 3.529,
 "gm": 20.048,
 "rg": -0.4,
@@ -3244,7 +3244,7 @@
 "mean": 1.5185,
 "n": 26
 },
-"at": "2026-12-10T12:33+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "ALV": {
 "tk": "ALV",
@@ -3270,7 +3270,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-10T12:33+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "tgt": {
 "a": 458.426,
 "md": 446.19,
@@ -3281,9 +3281,9 @@
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": 14.0389,
-"pe": 15.2781,
-"mc": 174617903104.0,
+"pf": 14.0479,
+"pe": 15.288,
+"mc": 174730117120.0,
 "nm": 9.812,
 "gm": 23.734,
 "rg": 8.2,
@@ -3297,7 +3297,7 @@
 "mean": 2.9412,
 "n": 17
 },
-"at": "2026-12-10T12:33+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "RHM": {
 "tk": "RHM",
@@ -3403,7 +3403,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-10T12:33+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3414,9 +3414,9 @@
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": 17.0986,
-"pe": 27.5,
-"mc": 37012439040.0,
+"pf": 17.6505,
+"pe": 28.3877,
+"mc": 38207143936.0,
 "nm": 7.018,
 "gm": 51.983,
 "rg": 36.4,
@@ -3430,7 +3430,7 @@
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-10T12:33+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "SNDK": {
 "rd": {
@@ -3444,6 +3444,26 @@
 },
 "tk": "SNDK",
 "news": [
+{
+"id": "fh144501946",
+"t": "S&P 500 Premarket Losers for Dec. 10, 2026",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=fa871f4a33d0c6662e7ad08e65ed359ea77aec1373d482f4117a514a378fd132",
+"ts": 1796909764,
+"de": "S&P 500 Verlierer im vorbörslichen Handel am 10. Dezember 2026.",
+"s": "n",
+"r": 2
+},
+{
+"id": "d845cdb5-d6ad-398d-ae72-b4069c8f86a4",
+"t": "“We Now Have 3 U.S. Hyperscalers” Signed, Says Sandisk’s CFO. 96% of the Bits Go to Top Credits",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/now-3-u-hyperscalers-signed-112835012.html",
+"ts": 1796902115,
+"de": "„Wir haben jetzt 3 US-Hyperscaler“: Sandisk-CFO meldet Abschlüsse, 96% der Bits gehen an Top-Kunden.",
+"s": "p",
+"r": 4
+},
 {
 "id": "30428cec-5f93-3be7-9247-5477a79c8cc8",
 "t": "This Is the Best-Performing Stock in the S&P 500 in 2026. Should You Invest?",
@@ -3461,6 +3481,16 @@
 "url": "https://finance.yahoo.com/markets/stocks/articles/more-competition-mu-sndk-skhy-091358125.html",
 "ts": 1796894038,
 "de": "Mehr Konkurrenz für MU, SNDK, SKHY? Chinas YMTC plant angeblich vier neue Fabriken.",
+"s": "n",
+"r": 3
+},
+{
+"id": "fh144502411",
+"t": "Sandisk Stock Is Falling Thursday: What's Going On?",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=257b42a315a193407059145316b58bea796f2f78622eb750f354772de832267e",
+"ts": 1796884915,
+"de": "Sandisk-Aktie fällt am Donnerstag: Was ist los?",
 "s": "n",
 "r": 3
 },
@@ -3513,39 +3543,9 @@
 "de": "Sandisk setzt auf den KI-Speicherboom: Könnte die NAND-Nachfrage höhere Gewinne treiben?",
 "s": "o",
 "r": 2
-},
-{
-"id": "5c84c973-8694-3d8f-9aae-5f2f35f89284",
-"t": "Sandisk Is the Second-Best Performing S&P 500 Stock This Year. It Could Be the Best in 2027.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-second-best-performing-p-190501420.html",
-"ts": 1796843101,
-"de": "Sandisk ist der zweitbeste S&P-500-Wert in diesem Jahr und könnte 2027 der beste sein.",
-"s": "p",
-"r": 2
-},
-{
-"id": "658c8ff0-b37b-3ee9-995b-b16830a1a6db",
-"t": "Sandisk Customers Admit They “Underestimated the Amount of NAND Required for Inference.” So Flash Demand Gets a New Engine",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-customers-admit-underestimated-amount-190408315.html",
-"ts": 1796843048,
-"de": "Sandisk-Kunden räumen ein, den NAND-Bedarf für Inferenz unterschätzt zu haben; das treibt die Flash-Nachfrage.",
-"s": "p",
-"r": 3
-},
-{
-"id": "fh144468709",
-"t": "214% Upside for Sandisk? JPMorgan Thinks So, and Here’s How",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=6600270d7e525a56b7fdcc13664180dd18e6757687f425ec0609f6c32d414cf9",
-"ts": 1796842282,
-"de": "214 % Kurspotenzial für Sandisk? JPMorgan sieht das so und begründet es.",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-10T12:33+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3635,19 +3635,19 @@
 "asOf": "2026-12-10"
 },
 "pc": {
-"vol": 0.54,
+"vol": 1.15,
 "oi": 0.8,
-"pv": 114444,
-"cv": 212382,
+"pv": 64062,
+"cv": 55514,
 "po": 736099,
 "co": 925820,
 "exp": 4,
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": 2.6331,
-"pe": 6.0544,
-"mc": 106341376000.0,
+"pf": 2.6069,
+"pe": 5.9943,
+"mc": 105284788224.0,
 "nm": 67.039,
 "gm": 79.952,
 "rg": 377.9,
@@ -3661,7 +3661,7 @@
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-10T12:33+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "FROG": {
 "rd": {
@@ -3723,7 +3723,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-10T12:33+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3813,19 +3813,19 @@
 "asOf": "2026-12-10"
 },
 "pc": {
-"vol": 3.08,
+"vol": 2.68,
 "oi": 1.2,
-"pv": 1917,
-"cv": 622,
+"pv": 1604,
+"cv": 598,
 "po": 5751,
 "co": 4804,
 "exp": 1,
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": 81.5464,
+"pf": 82.071,
 "pe": null,
-"mc": 13558929408.0,
+"mc": 13646164992.0,
 "nm": -3.284,
 "gm": 78.444,
 "rg": 30.9,
@@ -3839,7 +3839,7 @@
 "mean": 1.3913,
 "n": 22
 },
-"at": "2026-12-10T12:33+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "TTD": {
 "rd": {
@@ -3951,7 +3951,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-10T12:33+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -4013,19 +4013,19 @@
 "asOf": "2026-12-10"
 },
 "pc": {
-"vol": 0.62,
+"vol": 1.6,
 "oi": 0.32,
-"pv": 4645,
-"cv": 7523,
+"pv": 3521,
+"cv": 2200,
 "po": 35594,
 "co": 112705,
 "exp": 4,
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": 13.0541,
-"pe": 22.5362,
-"mc": 7353405440.0,
+"pf": 12.7435,
+"pe": 22.0,
+"mc": 7178437120.0,
 "nm": 11.029,
 "gm": 75.7,
 "rg": -0.5,
@@ -4039,7 +4039,7 @@
 "mean": 3.0571,
 "n": 30
 },
-"at": "2026-12-10T12:33+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "S": {
 "rd": {
@@ -11648,6 +11648,16 @@
 "tk": "HYNIX",
 "news": [
 {
+"id": "76d4e2b8-428f-3099-8670-d1fc32b8d7d7",
+"t": "UBS flags 3 memory stocks to buy after massive pullback",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ubs-flags-3-memory-stocks-134336631.html",
+"ts": 1796910216,
+"de": "UBS nennt drei Speicheraktien zum Kauf nach massivem Rückgang.",
+"s": "p",
+"r": 3
+},
+{
 "id": "ae044271-24a1-3d4a-9b11-0582354d1d64",
 "t": "Market Chatter: SK Hynix to Build Memory Packaging Facility in Malaysia",
 "src": "MT Newswires",
@@ -11736,19 +11746,9 @@
 "de": "SK-hynix-Aktien fallen um 3,23%, da Speicherwerte wegen Zweifeln an KI-Ausgaben abverkauft werden.",
 "s": "n",
 "r": 3
-},
-{
-"id": "c222eef7-78e2-38ee-a2af-d20ed23f9b8b",
-"t": "Jim Cramer: Micron Is “Much Higher Quality” Than SK Hynix. Nope, I Don’t Buy It.",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-micron-much-higher-165615371.html",
-"ts": 1796835375,
-"de": "Jim Cramer: Micron ist „deutlich höhere Qualität“ als SK Hynix – er teilt diese Sicht nicht.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-10T12:33+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "tgt": {
 "a": 2778947.2,
 "md": 3000000.0,
@@ -11775,7 +11775,7 @@
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-10T12:33+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "LNVGY": {
 "rd": {
@@ -11837,7 +11837,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-10T12:33+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -11891,7 +11891,7 @@
 "mean": null,
 "n": 1
 },
-"at": "2026-12-10T12:33+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -11997,7 +11997,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-10T12:33+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "tgt": {
 "a": 6.7007,
 "md": 7.03,
@@ -12008,9 +12008,9 @@
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": 11.3761,
-"pe": 231.0333,
-"mc": 5181104128.0,
+"pf": 11.3777,
+"pe": 231.0667,
+"mc": 5181851648.0,
 "nm": 0.186,
 "gm": 32.039,
 "rg": 3.2,
@@ -12024,7 +12024,7 @@
 "mean": 2.9286,
 "n": 14
 },
-"at": "2026-12-10T12:33+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "KTOS": {
 "rd": {
@@ -12038,6 +12038,36 @@
 },
 "tk": "KTOS",
 "news": [
+{
+"id": "53c9a960-b185-3b26-a8f5-225f5eaff895",
+"t": "Kratos Defense & Security Wins About $70 Million Air Defense Hardware Contract",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/kratos-defense-security-wins-70-133157069.html",
+"ts": 1796909517,
+"de": "Kratos Defense gewinnt Auftrag über rund 70 Mio. Dollar für Luftverteidigungs-Hardware.",
+"s": "p",
+"r": 4
+},
+{
+"id": "789c0025-1e66-3710-8c6d-68c6d2c082c0",
+"t": "Kratos Receives Approximate $70 Million Air Defense System Single Award Production Contract",
+"src": "GlobeNewswire",
+"url": "https://finance.yahoo.com/technology/articles/kratos-receives-approximate-70-million-130000896.html",
+"ts": 1796907600,
+"de": "Kratos erhält Auftrag über rund 70 Millionen US-Dollar für Luftverteidigungssysteme (Einzelvergabe, Serienproduktion).",
+"s": "p",
+"r": 5
+},
+{
+"id": "fh144504125",
+"t": "Kratos Receives Approximately $70 Million Contract for Military-Grade Air Defense Hardware Production",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=680c48bc64aed6bf9ac3f9a214dee55cc95f5eb98d88398ed2f6a34db180e21a",
+"ts": 1796893584,
+"de": "Kratos erhält Auftrag über rund 70 Millionen US-Dollar für militärisch qualifizierte Luftverteidigungs-Hardware in der Produktion.",
+"s": "p",
+"r": 5
+},
 {
 "id": "51ca9417-a784-39a2-969b-69c39304cf24",
 "t": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
@@ -12089,6 +12119,16 @@
 "r": 2
 },
 {
+"id": "fh144502584",
+"t": "Kratos Defense Stock Rises: What's Fueling the Move?",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=e9e9550c353ca901acaf8efc827d1fc3bc743e34e79cd3f95410cd10fb2e2f39",
+"ts": 1796822758,
+"de": "Kratos-Aktie steigt: Was treibt die Bewegung an?",
+"s": "p",
+"r": 2
+},
+{
 "id": "05630438-e085-3aa1-a7ba-11938837945c",
 "t": "AeroVironment Stock Jumps After Earnings. The Military Still Needs New Technology.",
 "src": "Barrons.com",
@@ -12097,49 +12137,9 @@
 "de": "AeroVironment-Aktie springt nach Zahlen; das Militär braucht weiterhin neue Technologie.",
 "s": "p",
 "r": 2
-},
-{
-"id": "71703957-eb7b-378b-8d1c-705e23b39478",
-"t": "What Could Lift Kratos Stock From Here?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/could-lift-kratos-stock-115814288.html",
-"ts": 1796817494,
-"de": "Was könnte die Kratos-Aktie von hier aus antreiben?",
-"s": "o",
-"r": 2
-},
-{
-"id": "dc6c1fce-742c-324a-8d4f-f6de68060334",
-"t": "Can Redwire's Marine Corps Orders Strengthen Its Stalker UAS Business?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/technology/articles/redwires-marine-corps-orders-strengthen-113300332.html",
-"ts": 1796815980,
-"de": "Können Redwire-Aufträge des Marine Corps das Stalker-UAS-Geschäft stärken?",
-"s": "o",
-"r": 2
-},
-{
-"id": "162134c5-82b7-3d8b-8371-945dbbcbd65e",
-"t": "Kratos Defense & Security Solutions (KTOS) Lands Fresh Growth Wins, Is It Still Below Fair Value?",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/kratos-defense-security-solutions-ktos-110724630.html",
-"ts": 1796814444,
-"de": "Kratos gewinnt neue Wachstumsaufträge: Ist die Aktie noch unter fairem Wert?",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144460167",
-"t": "Kratos (KTOS) Stock Could Be 46% Above Fair Value After Mighty Hornet Progress",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=8fce29f87ed064c5bf9b88f59402dc29c851b1d38b08280ae71125a5fc9be3cf",
-"ts": 1796810742,
-"de": "Kratos-Aktie könnte nach Fortschritten bei Mighty Hornet 46% über dem fairen Wert liegen.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-10T12:33+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12229,19 +12229,19 @@
 "asOf": "2026-12-10"
 },
 "pc": {
-"vol": 0.62,
+"vol": 2.21,
 "oi": 0.4,
-"pv": 1766,
-"cv": 2856,
+"pv": 1603,
+"cv": 724,
 "po": 5668,
 "co": 14206,
 "exp": 4,
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": 29.4186,
-"pe": 252.0,
-"mc": 6167839744.0,
+"pf": 29.1762,
+"pe": 249.9231,
+"mc": 6117006336.0,
 "nm": 1.336,
 "gm": 23.022,
 "rg": 35.7,
@@ -12255,7 +12255,7 @@
 "mean": 1.32,
 "n": 25
 },
-"at": "2026-12-10T12:33+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "NBIS": {
 "rd": {
@@ -12269,6 +12269,56 @@
 },
 "tk": "NBIS",
 "news": [
+{
+"id": "a203e1e1-f2e1-3e9a-9b6a-ee28a649bd6e",
+"t": "CRWV, NBIS and IREN compared: scale, margins and risk across three AI infrastructure plays",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-iren-compared-scale-135259590.html",
+"ts": 1796910779,
+"de": "CRWV, NBIS und IREN im Vergleich: Skalierung, Margen und Risiko bei drei KI-Infrastruktur-Investments.",
+"s": "o",
+"r": 2
+},
+{
+"id": "bccf796c-fc4c-351c-8e4c-283fe7cceab7",
+"t": "BlackRock Just Added $300 Million of Nebius Which is Enough to Keep Me Adding",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/blackrock-just-added-300-million-134555791.html",
+"ts": 1796910355,
+"de": "BlackRock hat Nebius-Aktien im Wert von 300 Millionen US-Dollar hinzugekauft.",
+"s": "p",
+"r": 4
+},
+{
+"id": "d442ed47-8e2c-3ec2-895a-3bff306526e5",
+"t": "Will Nebius Partnership Help Cloudflare Capture Enterprise AI Demand?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/technology/ai/articles/nebius-partnership-help-cloudflare-capture-133500445.html",
+"ts": 1796909700,
+"de": "Könnte die Partnerschaft mit Nebius Cloudflare helfen, die Nachfrage von Unternehmen nach KI zu erschließen?",
+"s": "o",
+"r": 2
+},
+{
+"id": "1442dbd0-14f3-360f-9327-ebdea527ef03",
+"t": "Nebius Group (NBIS) Brings Global Security Tools Into Its AI Cloud",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-brings-global-131006939.html",
+"ts": 1796908206,
+"de": "Nebius Group (NBIS) bringt globale Sicherheitswerkzeuge in seine KI-Cloud.",
+"s": "p",
+"r": 3
+},
+{
+"id": "2c685a0e-f367-3734-a6a5-f15d884332ed",
+"t": "CoreWeave and Nebius Stocks Drop. Blame Musk—and This Little-Known British Neocloud.",
+"src": "Barrons.com",
+"url": "https://finance.yahoo.com/m/2c685a0e-f367-3734-a6a5-f15d884332ed/coreweave-and-nebius-stocks.html",
+"ts": 1796906340,
+"de": "CoreWeave- und Nebius-Aktien fallen; Musk ist schuld, sagt der Artikel, sowie ein wenig bekannter britischer Neocloud-Anbieter.",
+"s": "n",
+"r": 2
+},
 {
 "id": "340149fd-77c1-3369-aa4e-72fe9e396357",
 "t": "Why Nebius Stock At $100 Hinges On Lenders",
@@ -12318,59 +12368,9 @@
 "de": "Neocloud-Aktien fallen nachbörslich, nachdem Nscale ein 45-Mrd.-Dollar-Projekt mit Anthropic verzögert.",
 "s": "n",
 "r": 3
-},
-{
-"id": "8642f410-28ca-3c52-a8d5-4bcaf43972ab",
-"t": "Canaccord’s $190 Target Says Nebius’s Selloff Went Too Far",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/canaccord-190-target-says-nebius-043218443.html",
-"ts": 1796877138,
-"de": "Canaccord mit Kursziel von 190 US-Dollar: Der Ausverkauf bei Nebius ging zu weit.",
-"s": "p",
-"r": 4
-},
-{
-"id": "a60561f1-232a-353b-8aff-5dd2ec560fa9",
-"t": "CRWV, IREN, NBIS Dip As Nvidia Warns Neocloud Funding Risks, Says ‘Adverse Market Conditions’ Could Further Constrain Financing",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/crwv-iren-nbis-dip-nvidia-041958065.html",
-"ts": 1796876398,
-"de": "CRWV, IREN und NBIS geben nach, nachdem Nvidia Finanzierungsrisiken für Neocloud-Anbieter warnt.",
-"s": "n",
-"r": 3
-},
-{
-"id": "fh144484544",
-"t": "Nebius: Expect More Delays And Downgrades In 2027",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=15fd0f90ff799d07d4cc8f92d0ff07c0b2eae40f7ceba24511a7f97124f5ee91",
-"ts": 1796867296,
-"de": "Nebius: Mit weiteren Verzögerungen und Herabstufungen im Jahr 2027 ist zu rechnen.",
-"s": "n",
-"r": 4
-},
-{
-"id": "ee4f5d7b-27c0-320a-8b45-7c1043e45a12",
-"t": "Nebius Soars 6% on Canaccord’s $190 Target: Analyst Says AI Demand Is “Real And Still Compounding”",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nebius-soars-6-canaccord-190-194028490.html",
-"ts": 1796845228,
-"de": "Nebius steigt um 6 % nach Canaccords Kursziel von 190 Dollar; Analyst sieht KI-Nachfrage als „real und weiter wachsend“.",
-"s": "p",
-"r": 5
-},
-{
-"id": "b08c0d4a-6d3c-335d-bec7-5986ca833f26",
-"t": "Musk Sees GPU Rents “Increase Significantly.” IREN Rented Microsoft Its Biggest Block at $9.7 Million per MW",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/musk-sees-gpu-rents-increase-183534462.html",
-"ts": 1796841334,
-"de": "Musk erwartet deutlich steigende GPU-Mieten; IREN vermietete seinen größten Block an Microsoft für 9,7 Mio. Dollar pro MW.",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-10T12:33+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12460,19 +12460,19 @@
 "asOf": "2026-12-10"
 },
 "pc": {
-"vol": 0.49,
+"vol": 0.57,
 "oi": 0.7,
-"pv": 26355,
-"cv": 53358,
+"pv": 8708,
+"cv": 15260,
 "po": 173827,
 "co": 247723,
 "exp": 4,
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": -32.8861,
+"pf": -31.72,
 "pe": null,
-"mc": 29322459136.0,
+"mc": 28282654720.0,
 "nm": 5.685,
 "gm": 75.998,
 "rg": 571.3,
@@ -12486,7 +12486,7 @@
 "mean": 1.75,
 "n": 22
 },
-"at": "2026-12-10T12:33+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "REGN": {
 "rd": {
@@ -13919,7 +13919,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-10T12:33+00:00",
+"newsAsOf": "2026-12-10T15:03+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 9,
@@ -13937,10 +13937,10 @@
 "asOf": "2026-12-10"
 },
 "tgt": {
-"a": 118.3595,
-"md": 118.3078,
-"h": 130.325,
-"l": 96.083,
+"a": 117.5039,
+"md": 117.4525,
+"h": 129.3828,
+"l": 95.3884,
 "n": 12,
 "src": "Yahoo",
 "asOf": "2026-12-10"
@@ -13976,9 +13976,9 @@
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": 21.9645,
-"pe": 23.1943,
-"mc": 53383987200.0,
+"pf": 21.6145,
+"pe": 22.8248,
+"mc": 52533493760.0,
 "nm": 9.349,
 "gm": 35.572,
 "rg": 4.4,
@@ -13992,7 +13992,7 @@
 "mean": 2.0769,
 "n": 12
 },
-"at": "2026-12-10T12:33+00:00"
+"at": "2026-12-10T15:03+00:00"
 },
 "IDXX": {
 "rd": {
