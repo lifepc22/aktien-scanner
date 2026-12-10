@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:04:36+00:00",
+ "updated": "2026-12-10T10:48:48+00:00",
  "source": "Yahoo Finance",
  "market": {
   "Nasdaq 100": {
@@ -13,14 +13,14 @@
    "asOf": "2026-12-09"
   },
   "DAX": {
-   "price": 25975.26,
-   "chg": 0.84,
-   "asOf": "2026-12-09"
+   "price": 25816.39,
+   "chg": -0.61,
+   "asOf": "2026-12-10"
   },
   "VIX": {
-   "price": 20.73,
-   "chg": -5.04,
-   "asOf": "2026-12-09"
+   "price": 21.4,
+   "chg": 3.23,
+   "asOf": "2026-12-10"
   }
  },
  "spxRs": 0.8,
@@ -36,12 +36,12 @@
    "currency": "USD",
    "earn": "2026-12-17",
    "action": {
-    "lvl": "hold",
-    "label": "➖ Keine Aktion",
+    "lvl": "warn",
+    "label": "⚠️ Warnung: absichern",
     "why": [
-     "Kurs unter SMA 50 und 200 – Trend angeschlagen"
+     "Quartalszahlen in 7 Tagen – große Kurssprünge möglich"
     ],
-    "idea": "Halten bzw. abwarten",
+    "idea": "Vor den Zahlen Positionsgröße prüfen bzw. absichern",
     "stop": null,
     "rsi": 50.0,
     "p20": 1.93,
@@ -49,16 +49,16 @@
     "trend": "seitwärts",
     "ev": [],
     "prevLvl": "hold",
-    "new": false
+    "new": true
    },
    "val": {
     "fund": {
-     "mc": 851923.8,
+     "mc": 937349.4,
      "gm": 80.72,
      "nm": 63.8,
      "om": 74.59,
      "dy": 0.6,
-     "beta": 2.47,
+     "beta": 2.48,
      "revQ": 379.27,
      "epsQ": 1061.37,
      "debtEq": 0.04,
@@ -67,11 +67,11 @@
     "lvl": "guenstig",
     "label": "🟢 Günstig bewertet",
     "why": [
-     "KGV 10, PEG 0,09",
+     "KGV 11, PEG 0,09",
      "Letzte Zahlen über Erwartung (+2,6 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 10.0,
-    "ps": 6.4,
+    "pe": 11.0,
+    "ps": 7.0,
     "peg": 0.09,
     "revG": 256.3,
     "epsG": 878.8,
@@ -83,12 +83,12 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 49170619,
+    "v": 49960000,
     "avg": 31998994,
-    "rvol": 1.54,
+    "rvol": 1.56,
     "rvol5": 1.11
    },
    "mm": {
@@ -119,7 +119,7 @@
     "ev": null,
     "sc": -1,
     "conf": "mittel",
-    "ud": 0.7,
+    "ud": 0.71,
     "bh": 983.23,
     "bl": 594.51,
     "w": 65.4,
@@ -657,7 +657,7 @@
    },
    "val": {
     "fund": {
-     "mc": 3153967.0,
+     "mc": 3129626.0,
      "gm": 74.92,
      "nm": 62.53,
      "om": 65.53,
@@ -674,7 +674,7 @@
      "KGV 14, PEG 0,46",
      "Letzte Zahlen über Erwartung (+6,1 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 13.9,
+    "pe": 13.8,
     "ps": 8.7,
     "peg": 0.46,
     "revG": 93.3,
@@ -687,13 +687,13 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 258616084,
+    "v": 269721500,
     "avg": 226679426,
-    "rvol": 1.14,
-    "rvol5": 1.26
+    "rvol": 1.19,
+    "rvol5": 1.27
    },
    "mm": {
     "c": [
@@ -1242,7 +1242,7 @@
    "sma200": 443.7441,
    "asOf": "2026-12-09",
    "currency": "USD",
-   "earn": "2027-02-01",
+   "earn": null,
    "action": {
     "lvl": "hold",
     "label": "➖ Keine Aktion",
@@ -1261,12 +1261,12 @@
    },
    "val": {
     "fund": {
-     "mc": 689246.7,
+     "mc": 702441.2,
      "gm": 53.72,
      "nm": 16.77,
      "om": 17.72,
      "dy": null,
-     "beta": 2.6,
+     "beta": 2.61,
      "revQ": 44.68,
      "epsQ": 92.98,
      "debtEq": 0.1,
@@ -1278,8 +1278,8 @@
      "PEG 2,0: Wachstum ist eingepreist",
      "Letzte Zahlen über Erwartung (+6,1 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 90.5,
-    "ps": 15.2,
+    "pe": 92.2,
+    "ps": 15.5,
     "peg": 2.04,
     "revG": 41.9,
     "epsG": 127.4,
@@ -1291,12 +1291,12 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 23872123,
+    "v": 24143300,
     "avg": 31498162,
-    "rvol": 0.76,
+    "rvol": 0.77,
     "rvol5": 0.82
    },
    "mm": {
@@ -1867,7 +1867,7 @@
    },
    "val": {
     "fund": {
-     "mc": 55495256.0,
+     "mc": 55235932.0,
      "gm": 65.85,
      "nm": 51.53,
      "om": 57.98,
@@ -1884,7 +1884,7 @@
      "KGV 22, PEG 0,68, Wachstum 61 %",
      "Letzte Zahlen über Erwartung (+0,6 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 21.8,
+    "pe": 21.7,
     "ps": 11.2,
     "peg": 0.68,
     "revG": 36.2,
@@ -1897,12 +1897,12 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 15468173,
+    "v": 15707400,
     "avg": 14769960,
-    "rvol": 1.05,
+    "rvol": 1.06,
     "rvol5": 0.99
    },
    "mm": {
@@ -2471,7 +2471,7 @@
    },
    "val": {
     "fund": {
-     "mc": 467014.72,
+     "mc": 467167.53,
      "gm": 50.71,
      "nm": 29.49,
      "om": 34.82,
@@ -2502,12 +2502,12 @@
      "beats": 3,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 2085313,
+    "v": 2102100,
     "avg": 1713002,
-    "rvol": 1.22,
+    "rvol": 1.23,
     "rvol5": 1.08
    },
    "mm": {
@@ -3080,7 +3080,7 @@
    },
    "val": {
     "fund": {
-     "mc": 5117798.5,
+     "mc": 5109425.0,
      "gm": 48.79,
      "nm": 27.6,
      "om": 33.01,
@@ -3110,12 +3110,12 @@
      "beats": 3,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 30576722,
+    "v": 31622700,
     "avg": 43538830,
-    "rvol": 0.7,
+    "rvol": 0.73,
     "rvol5": 0.77
    },
    "mm": {
@@ -3684,7 +3684,7 @@
    },
    "val": {
     "fund": {
-     "mc": 2760161.5,
+     "mc": 2805252.5,
      "gm": 51.37,
      "nm": 16.9,
      "om": 13.09,
@@ -3698,10 +3698,10 @@
     "lvl": "fair",
     "label": "🟢 Fair bewertet",
     "why": [
-     "KGV 20, PEG 0,77, Wachstum 75 %",
+     "KGV 21, PEG 0,77, Wachstum 75 %",
      "Letzte Zahlen (Quartal 09/2026) unter Erwartung (-5,6 %)"
     ],
-    "pe": 20.5,
+    "pe": 20.8,
     "ps": 3.5,
     "peg": 0.77,
     "revG": 15.3,
@@ -3714,12 +3714,12 @@
      "beats": 1,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 27985571,
+    "v": 28674300,
     "avg": 44265418,
-    "rvol": 0.63,
+    "rvol": 0.65,
     "rvol5": 0.73
    },
    "mm": {
@@ -4288,12 +4288,12 @@
    },
    "val": {
     "fund": {
-     "mc": 3527763.2,
+     "mc": 3452155.2,
      "gm": 60.86,
      "nm": 50.03,
      "om": 33.2,
-     "dy": 0.3,
-     "beta": 1.21,
+     "dy": 0.31,
+     "beta": 1.22,
      "revQ": 24.65,
      "epsQ": -25.34,
      "debtEq": 0.18,
@@ -4305,8 +4305,8 @@
      "KGV 15, PEG 0,88",
      "Letzte Zahlen (Quartal 09/2026) unter Erwartung (-14,1 %)"
     ],
-    "pe": 15.0,
-    "ps": 7.5,
+    "pe": 14.6,
+    "ps": 7.3,
     "peg": 0.88,
     "revG": 22.2,
     "epsG": 91.9,
@@ -4318,13 +4318,13 @@
      "beats": 1,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 29940208,
+    "v": 31213700,
     "avg": 35307620,
-    "rvol": 0.85,
-    "rvol5": 0.82
+    "rvol": 0.88,
+    "rvol5": 0.83
    },
    "mm": {
     "c": [
@@ -4892,7 +4892,7 @@
    },
    "val": {
     "fund": {
-     "mc": 1455089.2,
+     "mc": 1441570.9,
      "gm": 19.29,
      "nm": 3.11,
      "om": 3.35,
@@ -4906,12 +4906,12 @@
     "lvl": "teuer",
     "label": "🔴 Teuer / überbewertet",
     "why": [
-     "KGV 452 bei nur 8 % Umsatzwachstum",
-     "KGV 452 bei schrumpfendem Gewinn (-39 %)",
+     "KGV 448 bei nur 8 % Umsatzwachstum",
+     "KGV 448 bei schrumpfendem Gewinn (-39 %)",
      "Letzte Zahlen über Erwartung (+10,1 %), 3 von 4 Quartalen übertroffen"
     ],
-    "pe": 451.9,
-    "ps": 14.0,
+    "pe": 447.7,
+    "ps": 13.9,
     "peg": 35.96,
     "revG": 8.3,
     "epsG": -39.2,
@@ -4923,12 +4923,12 @@
      "beats": 3,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 38122055,
+    "v": 38649400,
     "avg": 36732802,
-    "rvol": 1.04,
+    "rvol": 1.05,
     "rvol5": 1.14
    },
    "mm": {
@@ -4959,7 +4959,7 @@
     "ev": "Upthrust: kurz über die Spanne gestiegen und zurückgefallen",
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.8,
+    "ud": 0.79,
     "bh": 424.59,
     "bl": 343.69,
     "w": 23.5,
@@ -5497,12 +5497,12 @@
    },
    "val": {
     "fund": {
-     "mc": 244038.97,
+     "mc": 245886.81,
      "gm": 50.68,
      "nm": 29.69,
      "om": 36.93,
      "dy": null,
-     "beta": 1.54,
+     "beta": 1.53,
      "revQ": 11.85,
      "epsQ": 48.84,
      "debtEq": 0.52,
@@ -5514,7 +5514,7 @@
      "KGV 17, PEG 0,96, Wachstum 45 %",
      "Letzte Zahlen über Erwartung (+3,7 %), 1 von 4 Quartalen übertroffen"
     ],
-    "pe": 16.5,
+    "pe": 16.7,
     "ps": 4.9,
     "peg": 0.96,
     "revG": 14.7,
@@ -5527,10 +5527,10 @@
      "beats": 1,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 27279576,
+    "v": 27365900,
     "avg": 40641964,
     "rvol": 0.67,
     "rvol5": 0.82
@@ -6088,7 +6088,7 @@
     "label": "🚨 Dringend: Verkauf / Stop prüfen",
     "why": [
      "Abwärtstrend, 60 % unter 52W-Hoch",
-     "Quartalszahlen in 5 Tagen – große Kurssprünge möglich"
+     "Quartalszahlen in 4 Tagen – große Kurssprünge möglich"
     ],
     "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
     "stop": null,
@@ -6102,12 +6102,12 @@
    },
    "val": {
     "fund": {
-     "mc": 294821.72,
+     "mc": 302223.34,
      "gm": 63.96,
      "nm": 26.36,
      "om": 32.12,
      "dy": 1.38,
-     "beta": 1.89,
+     "beta": 1.88,
      "revQ": 29.61,
      "epsQ": 57.69,
      "debtEq": 2.01,
@@ -6119,8 +6119,8 @@
      "KGV 16, PEG 0,79, Wachstum 49 %",
      "Letzte Zahlen über Erwartung (+8,2 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 15.6,
-    "ps": 4.1,
+    "pe": 16.0,
+    "ps": 4.2,
     "peg": 0.79,
     "revG": 21.6,
     "epsG": 49.1,
@@ -6132,13 +6132,13 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 26610297,
+    "v": 28298300,
     "avg": 35042256,
-    "rvol": 0.76,
-    "rvol5": 1.04
+    "rvol": 0.81,
+    "rvol5": 1.05
    },
    "mm": {
     "c": [
@@ -6168,7 +6168,7 @@
     "ev": "Bruch unter die Spanne mit hohem Volumen (Sign of Weakness)",
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.65,
+    "ud": 0.66,
     "bh": 144.54,
     "bl": 101.19,
     "w": 42.8,
@@ -6706,7 +6706,7 @@
    },
    "val": {
     "fund": {
-     "mc": 461305.88,
+     "mc": 475341.0,
      "gm": 64.07,
      "nm": 22.34,
      "om": 26.29,
@@ -6723,8 +6723,8 @@
      "PEG 2,8: Wachstum ist eingepreist",
      "Letzte Zahlen über Erwartung (+3,5 %), 3 von 4 Quartalen übertroffen"
     ],
-    "pe": 30.8,
-    "ps": 6.9,
+    "pe": 31.8,
+    "ps": 7.1,
     "peg": 2.81,
     "revG": 16.1,
     "epsG": 45.3,
@@ -6736,12 +6736,12 @@
      "beats": 3,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 28730212,
+    "v": 28866600,
     "avg": 20197684,
-    "rvol": 1.42,
+    "rvol": 1.43,
     "rvol5": 1.43
    },
    "mm": {
@@ -7310,12 +7310,12 @@
    },
    "val": {
     "fund": {
-     "mc": 289694.06,
+     "mc": 301333.9,
      "gm": 39.9,
      "nm": -20.09,
      "om": 2.89,
      "dy": 1.14,
-     "beta": 2.49,
+     "beta": 2.5,
      "revQ": 20.95,
      "epsQ": -30.23,
      "debtEq": 0.44,
@@ -7324,11 +7324,11 @@
     "lvl": null,
     "label": "⚪ Bewertung: keine klare Einstufung",
     "why": [
-     "Verlust – KGV nicht aussagekräftig, Kurs-Umsatz-Verhältnis 4,8",
+     "Verlust – KGV nicht aussagekräftig, Kurs-Umsatz-Verhältnis 5,0",
      "Letzte Zahlen über Erwartung (+28,6 %), 4 von 4 Quartalen übertroffen"
     ],
     "pe": null,
-    "ps": 4.8,
+    "ps": 5.0,
     "peg": null,
     "revG": 12.1,
     "epsG": -30.2,
@@ -7340,12 +7340,12 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 80859825,
+    "v": 83644900,
     "avg": 122292210,
-    "rvol": 0.66,
+    "rvol": 0.68,
     "rvol5": 0.73
    },
    "mm": {
@@ -7944,10 +7944,10 @@
      "beats": 3,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 6029437,
+    "v": 6032500,
     "avg": 6577342,
     "rvol": 0.92,
     "rvol5": 0.9
@@ -8491,26 +8491,26 @@
    ]
   },
   "ALV": {
-   "price": 472.2,
-   "chg": 0.47,
+   "price": 466.7,
+   "chg": -1.16,
    "hi52": 477.2,
    "lo52": 344.2,
-   "sma50": 446.456,
-   "sma200": 413.385,
-   "asOf": "2026-12-09",
+   "sma50": 447.55,
+   "sma200": 413.8665,
+   "asOf": "2026-12-10",
    "currency": "EUR",
-   "earn": "2027-01-29",
+   "earn": null,
    "action": {
     "lvl": "buy",
     "label": "🚀 Chance: Einstieg prüfen",
     "why": [
-     "Aufwärtstrend, 1,0 % unter 52W-Hoch"
+     "Aufwärtstrend, 2,2 % unter 52W-Hoch"
     ],
-    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 446,46 (-5,5 %)",
-    "stop": 446.456,
-    "rsi": 61.3,
-    "p20": 1.86,
-    "dd": -1.05,
+    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 447,55 (-4,1 %)",
+    "stop": 447.55,
+    "rsi": 55.5,
+    "p20": -1.21,
+    "dd": -2.2,
     "trend": "auf",
     "ev": [
      "high"
@@ -8520,12 +8520,12 @@
    },
    "val": {
     "fund": {
-     "mc": 8568.8,
+     "mc": 8622.8,
      "gm": 18.97,
      "nm": 5.64,
      "om": 9.05,
      "dy": 2.65,
-     "beta": 1.38,
+     "beta": 1.39,
      "revQ": -0.48,
      "epsQ": -6.81,
      "debtEq": 0.79,
@@ -8537,7 +8537,7 @@
      "KGV 14, PEG 1,6, Wachstum 4 %",
      "Letzte Zahlen (Quartal 09/2026) unter Erwartung (-6,2 %)"
     ],
-    "pe": 13.7,
+    "pe": 13.8,
     "ps": 0.8,
     "peg": 1.62,
     "revG": 4.3,
@@ -8550,13 +8550,13 @@
      "beats": 2,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 438280,
-    "avg": 499513,
-    "rvol": 0.88,
-    "rvol5": 0.88
+    "v": 64833,
+    "avg": 495370,
+    "rvol": 0.13,
+    "rvol5": 0.7
    },
    "mm": {
     "c": [
@@ -8571,33 +8571,29 @@
     ],
     "n": 8,
     "of": 8,
-    "s50": 446.456,
-    "s150": 427.9587,
-    "s200": 413.385,
-    "s200m": 404.223,
+    "s50": 447.55,
+    "s150": 428.5347,
+    "s200": 413.8665,
+    "s200m": 404.682,
     "hi": 477.2,
     "lo": 344.2,
-    "rs": 17.6,
+    "rs": 15.4,
     "spxRs": 0.8,
-    "rsRank": 75
+    "rsRank": 73
    },
    "wyk": {
     "ph": "Seitwärts-Range ohne klaren Vortrend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 1.66,
+    "ud": 1.58,
     "bh": 477.2,
     "bl": 425.9,
     "w": 12.0,
-    "pre": 5.6,
+    "pre": 6.4,
     "rng": true
    },
    "hist": [
-    [
-     "18.06",
-     400.0
-    ],
     [
      "19.06",
      400.4
@@ -9093,17 +9089,21 @@
     [
      "09.12",
      472.2
+    ],
+    [
+     "10.12",
+     466.7
     ]
    ]
   },
   "RHM": {
-   "price": 789.6,
-   "chg": 2.41,
+   "price": 793.5,
+   "chg": 0.49,
    "hi52": 1920.0,
    "lo52": 693.4,
-   "sma50": 886.592,
-   "sma200": 1141.2505,
-   "asOf": "2026-12-09",
+   "sma50": 883.546,
+   "sma200": 1137.0805,
+   "asOf": "2026-12-10",
    "currency": "EUR",
    "earn": null,
    "action": {
@@ -9114,9 +9114,9 @@
     ],
     "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
     "stop": null,
-    "rsi": 46.2,
-    "p20": -0.57,
-    "dd": -58.88,
+    "rsi": 47.0,
+    "p20": 2.71,
+    "dd": -58.67,
     "trend": "ab",
     "ev": [],
     "prevLvl": "danger",
@@ -9124,10 +9124,10 @@
    },
    "val": null,
    "vol": {
-    "v": 193811,
-    "avg": 240640,
-    "rvol": 0.81,
-    "rvol5": 0.8
+    "v": 34674,
+    "avg": 241039,
+    "rvol": 0.14,
+    "rvol5": 0.65
    },
    "mm": {
     "c": [
@@ -9142,33 +9142,29 @@
     ],
     "n": 0,
     "of": 8,
-    "s50": 886.592,
-    "s150": 1031.98,
-    "s200": 1141.2505,
-    "s200m": 1236.484,
+    "s50": 883.546,
+    "s150": 1029.6487,
+    "s200": 1137.0805,
+    "s200m": 1231.547,
     "hi": 1920.0,
     "lo": 693.4,
-    "rs": -34.8,
+    "rs": -35.0,
     "spxRs": 0.8,
-    "rsRank": 24
+    "rsRank": 22
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.61,
+    "ud": 0.57,
     "bh": 1090.2,
     "bl": 693.4,
     "w": 57.2,
-    "pre": 8.1,
+    "pre": 15.2,
     "rng": false
    },
    "hist": [
-    [
-     "18.06",
-     1178.6
-    ],
     [
      "19.06",
      1202.6
@@ -9664,6 +9660,10 @@
     [
      "09.12",
      789.6
+    ],
+    [
+     "10.12",
+     793.5
     ]
    ]
   },
@@ -9695,7 +9695,7 @@
    },
    "val": {
     "fund": {
-     "mc": 103393.13,
+     "mc": 101993.01,
      "gm": 79.95,
      "nm": 67.04,
      "om": 72.46,
@@ -9713,7 +9713,7 @@
      "Letzte Zahlen über Erwartung (+5,0 %), 4 von 4 Quartalen übertroffen"
     ],
     "pe": 5.3,
-    "ps": 3.6,
+    "ps": 3.5,
     "peg": 0.03,
     "revG": 272.4,
     "epsG": 6895.2,
@@ -9725,13 +9725,13 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 115700458,
+    "v": 117110200,
     "avg": 94953540,
-    "rvol": 1.22,
-    "rvol5": 1.33
+    "rvol": 1.23,
+    "rvol5": 1.34
    },
    "mm": {
     "c": [
@@ -9754,7 +9754,7 @@
     "lo": 25.2337,
     "rs": 15.9,
     "spxRs": 0.8,
-    "rsRank": 73
+    "rsRank": 75
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
@@ -10299,12 +10299,12 @@
    },
    "val": {
     "fund": {
-     "mc": 14928.53,
+     "mc": 13558.93,
      "gm": 78.44,
      "nm": -3.28,
      "om": -7.68,
      "dy": null,
-     "beta": 1.22,
+     "beta": 1.24,
      "revQ": 30.87,
      "epsQ": null,
      "debtEq": 0.0,
@@ -10313,12 +10313,12 @@
     "lvl": "teuer",
     "label": "🔴 Teuer / überbewertet",
     "why": [
-     "Verlust und Kurs-Umsatz-Verhältnis 23,2",
-     "Kurs-Umsatz-Verhältnis 23,2 sehr hoch",
+     "Verlust und Kurs-Umsatz-Verhältnis 21,1",
+     "Kurs-Umsatz-Verhältnis 21,1 sehr hoch",
      "Letzte Zahlen über Erwartung (+35,1 %), 4 von 4 Quartalen übertroffen"
     ],
     "pe": null,
-    "ps": 23.2,
+    "ps": 21.1,
     "peg": null,
     "revG": 27.8,
     "epsG": null,
@@ -10330,10 +10330,10 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 3411961,
+    "v": 3413300,
     "avg": 2102044,
     "rvol": 1.62,
     "rvol5": 1.08
@@ -10904,12 +10904,12 @@
    },
    "val": {
     "fund": {
-     "mc": 6998.74,
+     "mc": 7332.13,
      "gm": 75.57,
      "nm": 11.03,
      "om": 17.33,
      "dy": null,
-     "beta": 0.92,
+     "beta": 0.91,
      "revQ": -0.47,
      "epsQ": -65.49,
      "debtEq": 0.0,
@@ -10918,11 +10918,11 @@
     "lvl": "fair",
     "label": "🟢 Fair bewertet",
     "why": [
-     "KGV 21, PEG -2,75, Wachstum 7 %",
+     "KGV 22, PEG -2,75, Wachstum 7 %",
      "Letzte Zahlen über Erwartung (+28,8 %), 2 von 4 Quartalen übertroffen"
     ],
-    "pe": 21.2,
-    "ps": 2.3,
+    "pe": 22.3,
+    "ps": 2.5,
     "peg": -2.75,
     "revG": 7.0,
     "epsG": -21.4,
@@ -10934,10 +10934,10 @@
      "beats": 2,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 13475173,
+    "v": 13483400,
     "avg": 19326638,
     "rvol": 0.7,
     "rvol5": 1.06
@@ -11494,8 +11494,7 @@
     "lvl": "buy",
     "label": "🚀 Chance: Einstieg prüfen",
     "why": [
-     "Aufwärtstrend, 4,7 % unter 52W-Hoch",
-     "Achtung: hoch bewertet – Rückschlagrisiko größer"
+     "Aufwärtstrend, 4,7 % unter 52W-Hoch"
     ],
     "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 29,54 (-8,0 %)",
     "stop": 29.5412,
@@ -11511,7 +11510,7 @@
    },
    "val": {
     "fund": {
-     "mc": 11684.15,
+     "mc": 11139.49,
      "gm": 72.29,
      "nm": -27.77,
      "om": -25.26,
@@ -11522,14 +11521,14 @@
      "debtEq": 1.19,
      "cur": 2.92
     },
-    "lvl": "teuer",
-    "label": "🔴 Teuer / überbewertet",
+    "lvl": null,
+    "label": "⚪ Bewertung: keine klare Einstufung",
     "why": [
-     "Verlust und Kurs-Umsatz-Verhältnis 10,1",
+     "Verlust – KGV nicht aussagekräftig, Kurs-Umsatz-Verhältnis 9,6",
      "Letzte Zahlen über Erwartung (+16,9 %), 4 von 4 Quartalen übertroffen"
     ],
     "pe": null,
-    "ps": 10.1,
+    "ps": 9.6,
     "peg": null,
     "revG": 20.8,
     "epsG": null,
@@ -11541,10 +11540,10 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 11680230,
+    "v": 11692300,
     "avg": 12559336,
     "rvol": 0.93,
     "rvol5": 2.09
@@ -12115,12 +12114,12 @@
    },
    "val": {
     "fund": {
-     "mc": 21513.88,
+     "mc": 21154.52,
      "gm": 92.97,
      "nm": 43.86,
      "om": 11.77,
      "dy": null,
-     "beta": 3.77,
+     "beta": 3.78,
      "revQ": 35.24,
      "epsQ": 101.42,
      "debtEq": 1.78,
@@ -12132,8 +12131,8 @@
      "KGV 11, PEG -1,17",
      "Letzte Zahlen über Erwartung (+21,9 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 10.7,
-    "ps": 4.7,
+    "pe": 10.5,
+    "ps": 4.6,
     "peg": -1.17,
     "revG": 32.7,
     "epsG": 791.1,
@@ -12145,13 +12144,13 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 3133853,
+    "v": 3923400,
     "avg": 4306852,
-    "rvol": 0.73,
-    "rvol5": 0.88
+    "rvol": 0.91,
+    "rvol5": 0.92
    },
    "mm": {
     "c": [
@@ -12181,7 +12180,7 @@
     "ev": null,
     "sc": -1,
     "conf": "mittel",
-    "ud": 0.76,
+    "ud": 0.75,
     "bh": 75.92,
     "bl": 54.0,
     "w": 40.6,
@@ -12719,12 +12718,12 @@
    },
    "val": {
     "fund": {
-     "mc": 134045.38,
+     "mc": 125506.93,
      "gm": 71.9,
      "nm": -8.75,
      "om": -14.08,
      "dy": null,
-     "beta": 1.29,
+     "beta": 1.28,
      "revQ": 39.23,
      "epsQ": null,
      "debtEq": 3.03,
@@ -12733,13 +12732,13 @@
     "lvl": "teuer",
     "label": "🔴 Teuer / überbewertet",
     "why": [
-     "Verlust und Kurs-Umsatz-Verhältnis 49,0",
-     "Kurs-Umsatz-Verhältnis 49,0 sehr hoch",
+     "Verlust und Kurs-Umsatz-Verhältnis 45,9",
+     "Kurs-Umsatz-Verhältnis 45,9 sehr hoch",
      "Letzte Zahlen über Erwartung (+10,0 %), 4 von 4 Quartalen übertroffen"
     ],
     "pe": null,
-    "ps": 49.0,
-    "peg": -4.24,
+    "ps": 45.9,
+    "peg": -4.4,
     "revG": 35.7,
     "epsG": null,
     "last": {
@@ -12750,10 +12749,10 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 7202424,
+    "v": 7212800,
     "avg": 3860378,
     "rvol": 1.87,
     "rvol5": 1.69
@@ -13324,12 +13323,12 @@
    },
    "val": {
     "fund": {
-     "mc": 68334.91,
+     "mc": 66823.62,
      "gm": 79.58,
      "nm": 6.12,
      "om": 2.26,
      "dy": null,
-     "beta": 1.55,
+     "beta": 1.57,
      "revQ": 35.16,
      "epsQ": 237.07,
      "debtEq": 0.21,
@@ -13338,11 +13337,11 @@
     "lvl": "teuer",
     "label": "🔴 Teuer / überbewertet",
     "why": [
-     "PEG 26,1: KGV 261 deutlich über dem Gewinnwachstum (140 %)",
+     "PEG 26,1: KGV 255 deutlich über dem Gewinnwachstum (140 %)",
      "Letzte Zahlen über Erwartung (+21,5 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 260.8,
-    "ps": 16.0,
+    "pe": 255.0,
+    "ps": 15.6,
     "peg": 26.13,
     "revG": 33.2,
     "epsG": 139.6,
@@ -13354,10 +13353,10 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 3995559,
+    "v": 3999200,
     "avg": 4247492,
     "rvol": 0.94,
     "rvol5": 1.41
@@ -13928,7 +13927,7 @@
    },
    "val": {
     "fund": {
-     "mc": 62476.08,
+     "mc": 66951.52,
      "gm": 95.14,
      "nm": 39.04,
      "om": 45.65,
@@ -13942,11 +13941,11 @@
     "lvl": "ambitioniert",
     "label": "🟠 Ambitioniert bewertet",
     "why": [
-     "KGV 31 bei schrumpfendem Gewinn (-10 %)",
+     "KGV 34 bei schrumpfendem Gewinn (-10 %)",
      "Letzte Zahlen (Quartal 09/2026) unter Erwartung (-9,0 %)"
     ],
-    "pe": 31.5,
-    "ps": 12.3,
+    "pe": 33.7,
+    "ps": 13.2,
     "peg": 1.78,
     "revG": 20.9,
     "epsG": -9.7,
@@ -13958,12 +13957,12 @@
      "beats": 2,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 23857645,
+    "v": 24137300,
     "avg": 19982430,
-    "rvol": 1.19,
+    "rvol": 1.21,
     "rvol5": 1.11
    },
    "mm": {
@@ -14535,7 +14534,7 @@
    },
    "val": {
     "fund": {
-     "mc": 21478.06,
+     "mc": 21464.43,
      "gm": 83.29,
      "nm": 37.8,
      "om": 32.78,
@@ -14565,10 +14564,10 @@
      "beats": 3,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 1257107,
+    "v": 1257100,
     "avg": 2744218,
     "rvol": 0.46,
     "rvol5": 0.41
@@ -15139,7 +15138,7 @@
    },
    "val": {
     "fund": {
-     "mc": 237867.14,
+     "mc": 236049.6,
      "gm": 51.05,
      "nm": 32.34,
      "om": 36.95,
@@ -15156,8 +15155,8 @@
      "KGV 28, PEG 0,97, Wachstum 48 %",
      "Letzte Zahlen (Quartal 09/2026) unter Erwartung (-1,0 %)"
     ],
-    "pe": 28.2,
-    "ps": 9.1,
+    "pe": 27.9,
+    "ps": 9.0,
     "peg": 0.97,
     "revG": 33.4,
     "epsG": 48.1,
@@ -15169,10 +15168,10 @@
      "beats": 3,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 12384510,
+    "v": 12461100,
     "avg": 12048304,
     "rvol": 1.03,
     "rvol5": 0.91
@@ -15743,12 +15742,12 @@
    },
    "val": {
     "fund": {
-     "mc": 26124.26,
+     "mc": 28433.01,
      "gm": 85.81,
      "nm": -12.46,
      "om": 3.56,
      "dy": null,
-     "beta": 3.51,
+     "beta": 3.49,
      "revQ": -34.95,
      "epsQ": 68.45,
      "debtEq": 0.48,
@@ -15757,12 +15756,12 @@
     "lvl": "fair",
     "label": "🟢 Fair bewertet",
     "why": [
-     "KGV 21, PEG 0,30, Wachstum 68 %",
+     "KGV 23, PEG 0,33, Wachstum 68 %",
      "Letzte Zahlen über Erwartung (+4.397,9 %), 1 von 4 Quartalen übertroffen"
     ],
-    "pe": 20.7,
-    "ps": 4.6,
-    "peg": 0.3,
+    "pe": 22.6,
+    "ps": 5.1,
+    "peg": 0.33,
     "revG": -26.6,
     "epsG": 68.5,
     "last": {
@@ -15773,13 +15772,13 @@
      "beats": 1,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 14757438,
+    "v": 14803800,
     "avg": 9157924,
-    "rvol": 1.61,
-    "rvol5": 1.74
+    "rvol": 1.62,
+    "rvol5": 1.75
    },
    "mm": {
     "c": [
@@ -16347,12 +16346,12 @@
    },
    "val": {
     "fund": {
-     "mc": 18647.06,
+     "mc": 18672.16,
      "gm": 91.55,
      "nm": 32.11,
      "om": 29.4,
      "dy": null,
-     "beta": 2.17,
+     "beta": 2.18,
      "revQ": 53.01,
      "epsQ": 74.89,
      "debtEq": 0.0,
@@ -16377,10 +16376,10 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 3359823,
+    "v": 3364600,
     "avg": 5619222,
     "rvol": 0.6,
     "rvol5": 0.68
@@ -16951,12 +16950,12 @@
    },
    "val": {
     "fund": {
-     "mc": 123717.78,
+     "mc": 135594.36,
      "gm": 79.75,
      "nm": 28.96,
      "om": 32.98,
      "dy": null,
-     "beta": 0.88,
+     "beta": 0.9,
      "revQ": 20.49,
      "epsQ": 37.46,
      "debtEq": 0.22,
@@ -16968,8 +16967,8 @@
      "PEG 2,5: Wachstum ist eingepreist",
      "Letzte Zahlen über Erwartung (+4,1 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 54.2,
-    "ps": 15.7,
+    "pe": 59.4,
+    "ps": 17.2,
     "peg": 2.47,
     "revG": 20.2,
     "epsG": 26.5,
@@ -16981,13 +16980,13 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 5922154,
+    "v": 5951200,
     "avg": 5452648,
     "rvol": 1.09,
-    "rvol5": 1.64
+    "rvol5": 1.65
    },
    "mm": {
     "c": [
@@ -17536,7 +17535,7 @@
    "sma200": 16.7451,
    "asOf": "2026-12-09",
    "currency": "USD",
-   "earn": null,
+   "earn": "2027-01-28",
    "action": {
     "lvl": "danger",
     "label": "🚨 Dringend: Verkauf / Stop prüfen",
@@ -17555,7 +17554,7 @@
    },
    "val": {
     "fund": {
-     "mc": 16975.75,
+     "mc": 17300.21,
      "gm": null,
      "nm": -19.79,
      "om": -19.92,
@@ -17572,7 +17571,7 @@
      "KGV 23, PEG 0,73, Wachstum 206 %",
      "Letzte Zahlen über Erwartung (+8,6 %), 3 von 4 Quartalen übertroffen"
     ],
-    "pe": 23.0,
+    "pe": 23.4,
     "ps": 3.3,
     "peg": 0.73,
     "revG": 205.5,
@@ -17585,12 +17584,12 @@
      "beats": 3,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 70550856,
+    "v": 70802800,
     "avg": 51784748,
-    "rvol": 1.36,
+    "rvol": 1.37,
     "rvol5": 1.22
    },
    "mm": {
@@ -18140,7 +18139,7 @@
    "sma200": 458.379,
    "asOf": "2026-12-09",
    "currency": "USD",
-   "earn": null,
+   "earn": "2027-02-22",
    "action": {
     "lvl": "danger",
     "label": "🚨 Dringend: Verkauf / Stop prüfen",
@@ -18160,12 +18159,12 @@
    },
    "val": {
     "fund": {
-     "mc": 32362.99,
+     "mc": 33379.27,
      "gm": 58.53,
      "nm": 7.56,
      "om": 1.69,
      "dy": null,
-     "beta": 1.53,
+     "beta": 1.52,
      "revQ": 27.85,
      "epsQ": null,
      "debtEq": 0.76,
@@ -18174,11 +18173,11 @@
     "lvl": "teuer",
     "label": "🔴 Teuer / überbewertet",
     "why": [
-     "KGV 125 bei schrumpfendem Gewinn (-1 %)",
+     "KGV 129 bei schrumpfendem Gewinn (-1 %)",
      "Letzte Zahlen (Quartal 09/2026) unter Erwartung (-10,6 %)"
     ],
-    "pe": 125.2,
-    "ps": 9.5,
+    "pe": 129.1,
+    "ps": 9.8,
     "peg": 6.25,
     "revG": 33.6,
     "epsG": -0.9,
@@ -18190,10 +18189,10 @@
      "beats": 1,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 1970593,
+    "v": 1972500,
     "avg": 1406830,
     "rvol": 1.4,
     "rvol5": 1.14
@@ -18764,7 +18763,7 @@
    },
    "val": {
     "fund": {
-     "mc": 5665.17,
+     "mc": 6064.07,
      "gm": 73.37,
      "nm": -194.36,
      "om": -182.54,
@@ -18778,11 +18777,11 @@
     "lvl": "ambitioniert",
     "label": "🟠 Ambitioniert bewertet",
     "why": [
-     "Kurs-Umsatz-Verhältnis 8,2",
+     "Kurs-Umsatz-Verhältnis 8,7",
      "Letzte Zahlen (Quartal 09/2026) unter Erwartung (-0,2 %)"
     ],
     "pe": null,
-    "ps": 8.2,
+    "ps": 8.7,
     "peg": null,
     "revG": 1.1,
     "epsG": null,
@@ -18794,12 +18793,12 @@
      "beats": 0,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 60855488,
+    "v": 61717500,
     "avg": 69303888,
-    "rvol": 0.88,
+    "rvol": 0.89,
     "rvol5": 0.95
    },
    "mm": {
@@ -19368,7 +19367,7 @@
    },
    "val": {
     "fund": {
-     "mc": 128910.98,
+     "mc": 135137.4,
      "gm": 52.53,
      "nm": 13.6,
      "om": 17.54,
@@ -19382,11 +19381,11 @@
     "lvl": "teuer",
     "label": "🔴 Teuer / überbewertet",
     "why": [
-     "KGV 90 bei schrumpfendem Gewinn (-45 %)",
+     "KGV 94 bei schrumpfendem Gewinn (-45 %)",
      "Letzte Zahlen (Quartal 12/2026) unter Erwartung (-0,3 %)"
     ],
-    "pe": 90.0,
-    "ps": 12.2,
+    "pe": 94.4,
+    "ps": 12.8,
     "peg": 1.2,
     "revG": 35.1,
     "epsG": -44.7,
@@ -19398,13 +19397,13 @@
      "beats": 0,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 18019485,
+    "v": 18351100,
     "avg": 28113596,
-    "rvol": 0.64,
-    "rvol5": 0.88
+    "rvol": 0.65,
+    "rvol5": 0.89
    },
    "mm": {
     "c": [
@@ -19972,7 +19971,7 @@
    },
    "val": {
     "fund": {
-     "mc": 217760.73,
+     "mc": 223475.47,
      "gm": 20.04,
      "nm": 8.65,
      "om": 10.93,
@@ -19989,7 +19988,7 @@
      "KGV 14, PEG 0,45",
      "Letzte Zahlen über Erwartung (+40,6 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 14.0,
+    "pe": 14.4,
     "ps": 1.2,
     "peg": 0.45,
     "revG": 72.1,
@@ -20002,12 +20001,12 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 5651908,
+    "v": 5717100,
     "avg": 8251392,
-    "rvol": 0.68,
+    "rvol": 0.69,
     "rvol5": 0.83
    },
    "mm": {
@@ -20576,7 +20575,7 @@
    },
    "val": {
     "fund": {
-     "mc": 15464.25,
+     "mc": 16387.32,
      "gm": 56.39,
      "nm": 8.84,
      "om": 9.07,
@@ -20587,15 +20586,14 @@
      "debtEq": 1.47,
      "cur": 2.13
     },
-    "lvl": "ambitioniert",
-    "label": "🟠 Ambitioniert bewertet",
+    "lvl": "teuer",
+    "label": "🔴 Teuer / überbewertet",
     "why": [
-     "KGV 40 bei mäßigem Wachstum",
-     "KGV 40 bei schrumpfendem Gewinn (-24 %)",
+     "KGV 42 bei schrumpfendem Gewinn (-24 %)",
      "Letzte Zahlen über Erwartung (+3,8 %), 2 von 4 Quartalen übertroffen"
     ],
-    "pe": 39.9,
-    "ps": 3.5,
+    "pe": 42.2,
+    "ps": 3.7,
     "peg": null,
     "revG": 6.2,
     "epsG": -24.4,
@@ -20607,10 +20605,10 @@
      "beats": 2,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 6489815,
+    "v": 6491000,
     "avg": 6212982,
     "rvol": 1.04,
     "rvol5": 1.29
@@ -21181,12 +21179,12 @@
    },
    "val": {
     "fund": {
-     "mc": 106247.34,
+     "mc": 104095.89,
      "gm": 66.55,
      "nm": -17.22,
      "om": -19.4,
      "dy": null,
-     "beta": 1.31,
+     "beta": 1.3,
      "revQ": 43.08,
      "epsQ": null,
      "debtEq": 4.51,
@@ -21195,11 +21193,11 @@
     "lvl": "teuer",
     "label": "🔴 Teuer / überbewertet",
     "why": [
-     "Verlust und Kurs-Umsatz-Verhältnis 17,8",
+     "Verlust und Kurs-Umsatz-Verhältnis 17,5",
      "Letzte Zahlen (Quartal 12/2026) unter Erwartung (-6,4 %)"
     ],
     "pe": null,
-    "ps": 17.8,
+    "ps": 17.5,
     "peg": null,
     "revG": 35.8,
     "epsG": null,
@@ -21211,10 +21209,10 @@
      "beats": 3,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 3511397,
+    "v": 3516200,
     "avg": 5076144,
     "rvol": 0.69,
     "rvol5": 1.52
@@ -21785,12 +21783,12 @@
    },
    "val": {
     "fund": {
-     "mc": 32616.08,
+     "mc": 31670.51,
      "gm": 73.89,
      "nm": 29.64,
      "om": 25.52,
      "dy": null,
-     "beta": 4.06,
+     "beta": 4.05,
      "revQ": 153.67,
      "epsQ": 97.03,
      "debtEq": 0.0,
@@ -21800,11 +21798,11 @@
     "label": "🟠 Ambitioniert bewertet",
     "why": [
      "PEG 2,9: Wachstum ist eingepreist",
-     "Kurs-Umsatz-Verhältnis 21,0 – nur durch sehr hohes Wachstum (115 %) gedeckt",
+     "Kurs-Umsatz-Verhältnis 20,4 – nur durch sehr hohes Wachstum (115 %) gedeckt",
      "Letzte Zahlen über Erwartung (+8,7 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 70.7,
-    "ps": 21.0,
+    "pe": 68.7,
+    "ps": 20.4,
     "peg": 2.87,
     "revG": 115.2,
     "epsG": 124.0,
@@ -21816,12 +21814,12 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 3270093,
+    "v": 3351200,
     "avg": 4957170,
-    "rvol": 0.66,
+    "rvol": 0.68,
     "rvol5": 0.87
    },
    "mm": {
@@ -22390,7 +22388,7 @@
    },
    "val": {
     "fund": {
-     "mc": 8400.09,
+     "mc": 8988.03,
      "gm": 23.78,
      "nm": 12.85,
      "om": 18.14,
@@ -22404,11 +22402,11 @@
     "lvl": "fair",
     "label": "🟢 Fair bewertet",
     "why": [
-     "KGV 15, PEG 0,21, Wachstum 93 %",
+     "KGV 16, PEG 0,21, Wachstum 93 %",
      "Letzte Zahlen über Erwartung (+21,1 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 15.2,
-    "ps": 1.9,
+    "pe": 16.2,
+    "ps": 2.1,
     "peg": 0.21,
     "revG": 93.1,
     "epsG": 74.6,
@@ -22420,10 +22418,10 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 548603,
+    "v": 550500,
     "avg": 889308,
     "rvol": 0.62,
     "rvol5": 0.76
@@ -22449,7 +22447,7 @@
     "lo": 244.34,
     "rs": -34.9,
     "spxRs": 0.8,
-    "rsRank": 22
+    "rsRank": 24
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
@@ -22994,12 +22992,12 @@
    },
    "val": {
     "fund": {
-     "mc": 262398.6,
+     "mc": 270933.06,
      "gm": 57.96,
      "nm": 15.98,
      "om": 15.04,
      "dy": 4.28,
-     "beta": 0.74,
+     "beta": 0.73,
      "revQ": 4.73,
      "epsQ": 24.91,
      "debtEq": 1.8,
@@ -23011,8 +23009,8 @@
      "PEG 2,5: Wachstum ist eingepreist",
      "Letzte Zahlen über Erwartung (+2,2 %), 3 von 4 Quartalen übertroffen"
     ],
-    "pe": 23.5,
-    "ps": 3.8,
+    "pe": 24.3,
+    "ps": 3.9,
     "peg": 2.54,
     "revG": 6.8,
     "epsG": 40.2,
@@ -23024,10 +23022,10 @@
      "beats": 3,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 6894209,
+    "v": 6899000,
     "avg": 5371954,
     "rvol": 1.28,
     "rvol5": 1.62
@@ -23598,12 +23596,12 @@
    },
    "val": {
     "fund": {
-     "mc": 55594.13,
+     "mc": 56427.77,
      "gm": 32.33,
      "nm": 13.53,
      "om": 13.09,
      "dy": 0.0,
-     "beta": 3.69,
+     "beta": 3.72,
      "revQ": 138.1,
      "epsQ": null,
      "debtEq": 1.38,
@@ -23612,11 +23610,11 @@
     "lvl": "fair",
     "label": "🟢 Fair bewertet",
     "why": [
-     "KGV 107, PEG 0,05, Wachstum 2.094 %",
+     "KGV 109, PEG 0,05, Wachstum 2.094 %",
      "Letzte Zahlen über Erwartung (+34,0 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 107.3,
-    "ps": 14.5,
+    "pe": 108.9,
+    "ps": 14.7,
     "peg": 0.05,
     "revG": 110.6,
     "epsG": 2094.2,
@@ -23628,12 +23626,12 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 10484595,
+    "v": 10688100,
     "avg": 17003718,
-    "rvol": 0.62,
+    "rvol": 0.63,
     "rvol5": 0.78
    },
    "mm": {
@@ -24202,12 +24200,12 @@
    },
    "val": {
     "fund": {
-     "mc": 13427.97,
+     "mc": 14890.91,
      "gm": 25.29,
      "nm": 67.09,
      "om": -333.94,
      "dy": null,
-     "beta": 3.49,
+     "beta": 3.5,
      "revQ": 336.04,
      "epsQ": null,
      "debtEq": 0.0,
@@ -24216,11 +24214,11 @@
     "lvl": "ambitioniert",
     "label": "🟠 Ambitioniert bewertet",
     "why": [
-     "Kurs-Umsatz-Verhältnis 35,3 – nur durch sehr hohes Wachstum (377 %) gedeckt",
+     "Kurs-Umsatz-Verhältnis 39,1 – nur durch sehr hohes Wachstum (377 %) gedeckt",
      "Letzte Zahlen über Erwartung (+25,3 %), 3 von 4 Quartalen übertroffen"
     ],
-    "pe": 52.6,
-    "ps": 35.3,
+    "pe": 58.3,
+    "ps": 39.1,
     "peg": null,
     "revG": 376.5,
     "epsG": null,
@@ -24232,12 +24230,12 @@
      "beats": 3,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 31669358,
+    "v": 31881400,
     "avg": 25897440,
-    "rvol": 1.22,
+    "rvol": 1.23,
     "rvol5": 2.08
    },
    "mm": {
@@ -24807,12 +24805,12 @@
    },
    "val": {
     "fund": {
-     "mc": 3820.72,
+     "mc": 4027.09,
      "gm": null,
      "nm": -0.18,
      "om": 0.64,
      "dy": null,
-     "beta": 3.72,
+     "beta": 3.73,
      "revQ": null,
      "epsQ": null,
      "debtEq": 0.83,
@@ -24821,10 +24819,10 @@
     "lvl": "teuer",
     "label": "🔴 Teuer / überbewertet",
     "why": [
-     "KGV 48 bei schrumpfendem Gewinn (-22 %)",
+     "KGV 51 bei schrumpfendem Gewinn (-22 %)",
      "Letzte Zahlen über Erwartung (+712,5 %), 1 von 4 Quartalen übertroffen"
     ],
-    "pe": 48.5,
+    "pe": 51.1,
     "ps": 0.1,
     "peg": null,
     "revG": null,
@@ -24837,13 +24835,13 @@
      "beats": 1,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 12516702,
+    "v": 12549600,
     "avg": 8673928,
-    "rvol": 1.44,
-    "rvol5": 1.26
+    "rvol": 1.45,
+    "rvol5": 1.27
    },
    "mm": {
     "c": [
@@ -25392,7 +25390,7 @@
    "sma200": 114.1953,
    "asOf": "2026-12-09",
    "currency": "USD",
-   "earn": null,
+   "earn": "2027-02-22",
    "action": {
     "lvl": "danger",
     "label": "🚨 Dringend: Verkauf / Stop prüfen",
@@ -25412,7 +25410,7 @@
    },
    "val": {
     "fund": {
-     "mc": 9308.77,
+     "mc": 9521.16,
      "gm": 54.66,
      "nm": 3.11,
      "om": 7.07,
@@ -25426,11 +25424,11 @@
     "lvl": "teuer",
     "label": "🔴 Teuer / überbewertet",
     "why": [
-     "KGV 272 bei schrumpfendem Gewinn (-89 %)",
+     "KGV 278 bei schrumpfendem Gewinn (-89 %)",
      "Letzte Zahlen über Erwartung (+38,9 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 271.7,
-    "ps": 8.4,
+    "pe": 277.9,
+    "ps": 8.6,
     "peg": null,
     "revG": 27.6,
     "epsG": -88.6,
@@ -25442,10 +25440,10 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 1342279,
+    "v": 1342900,
     "avg": 3089892,
     "rvol": 0.43,
     "rvol5": 0.53
@@ -26017,12 +26015,12 @@
    },
    "val": {
     "fund": {
-     "mc": 36113.68,
+     "mc": 36695.14,
      "gm": 36.21,
      "nm": -25.73,
      "om": -31.4,
      "dy": null,
-     "beta": 3.23,
+     "beta": 3.22,
      "revQ": 72.71,
      "epsQ": null,
      "debtEq": 0.0,
@@ -26031,11 +26029,11 @@
     "lvl": "teuer",
     "label": "🔴 Teuer / überbewertet",
     "why": [
-     "Verlust und Kurs-Umsatz-Verhältnis 40,9",
+     "Verlust und Kurs-Umsatz-Verhältnis 41,6",
      "Letzte Zahlen (Quartal 09/2026) unter Erwartung (-12,0 %)"
     ],
     "pe": null,
-    "ps": 40.9,
+    "ps": 41.6,
     "peg": null,
     "revG": 59.0,
     "epsG": null,
@@ -26047,10 +26045,10 @@
      "beats": 2,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 12195201,
+    "v": 12285800,
     "avg": 18816394,
     "rvol": 0.65,
     "rvol5": 0.62
@@ -26621,12 +26619,12 @@
    },
    "val": {
     "fund": {
-     "mc": 25153.56,
+     "mc": 24953.36,
      "gm": 66.75,
      "nm": -25.56,
      "om": -0.76,
      "dy": null,
-     "beta": 3.36,
+     "beta": 3.35,
      "revQ": 168.27,
      "epsQ": null,
      "debtEq": 11.81,
@@ -26651,12 +26649,12 @@
      "beats": 2,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 45530425,
+    "v": 45965000,
     "avg": 61133532,
-    "rvol": 0.74,
+    "rvol": 0.75,
     "rvol5": 0.8
    },
    "mm": {
@@ -27225,7 +27223,7 @@
    },
    "val": {
     "fund": {
-     "mc": 3906.84,
+     "mc": 3946.15,
      "gm": 20.22,
      "nm": -54.17,
      "om": -35.58,
@@ -27244,7 +27242,7 @@
     ],
     "pe": null,
     "ps": 4.6,
-    "peg": -0.19,
+    "peg": -0.18,
     "revG": 457.0,
     "epsG": null,
     "last": {
@@ -27255,12 +27253,12 @@
      "beats": 0,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 30118492,
+    "v": 30408700,
     "avg": 28198016,
-    "rvol": 1.07,
+    "rvol": 1.08,
     "rvol5": 1.02
    },
    "mm": {
@@ -27829,7 +27827,7 @@
    },
    "val": {
     "fund": {
-     "mc": 247650.0,
+     "mc": 251078.38,
      "gm": 49.99,
      "nm": 29.29,
      "om": 32.19,
@@ -27846,8 +27844,8 @@
      "KGV 25, PEG 0,99, Wachstum 46 %",
      "Letzte Zahlen über Erwartung (+0,6 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 24.5,
-    "ps": 7.2,
+    "pe": 24.9,
+    "ps": 7.3,
     "peg": 0.99,
     "revG": 21.4,
     "epsG": 45.6,
@@ -27859,13 +27857,13 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 5574559,
+    "v": 5610000,
     "avg": 7819142,
-    "rvol": 0.71,
-    "rvol5": 0.76
+    "rvol": 0.72,
+    "rvol5": 0.77
    },
    "mm": {
     "c": [
@@ -28433,7 +28431,7 @@
    },
    "val": {
     "fund": {
-     "mc": 29588.38,
+     "mc": 28955.69,
      "gm": 39.34,
      "nm": 9.34,
      "om": 12.52,
@@ -28450,7 +28448,7 @@
      "KGV 24, PEG 1,9, Wachstum 10 %",
      "Letzte Zahlen über Erwartung (+1,9 %), 3 von 4 Quartalen übertroffen"
     ],
-    "pe": 24.0,
+    "pe": 23.5,
     "ps": 2.2,
     "peg": 1.92,
     "revG": 10.0,
@@ -28463,10 +28461,10 @@
      "beats": 3,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 660622,
+    "v": 664400,
     "avg": 486752,
     "rvol": 1.36,
     "rvol5": 1.74
@@ -29037,7 +29035,7 @@
    },
    "val": {
     "fund": {
-     "mc": 1816.16,
+     "mc": 2028.07,
      "gm": -79.5,
      "nm": -411.23,
      "om": -383.36,
@@ -29051,11 +29049,11 @@
     "lvl": null,
     "label": "⚪ Bewertung: keine klare Einstufung",
     "why": [
-     "Verlust – KGV nicht aussagekräftig, Kurs-Umsatz-Verhältnis 2,5",
+     "Verlust – KGV nicht aussagekräftig, Kurs-Umsatz-Verhältnis 2,8",
      "Letzte Zahlen über Erwartung (+1.164,0 %), 1 von 4 Quartalen übertroffen"
     ],
     "pe": null,
-    "ps": 2.5,
+    "ps": 2.8,
     "peg": null,
     "revG": -22.1,
     "epsG": 388.0,
@@ -29067,10 +29065,10 @@
      "beats": 1,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 60054728,
+    "v": 60136600,
     "avg": 37959296,
     "rvol": 1.58,
     "rvol5": 1.16
@@ -29641,12 +29639,12 @@
    },
    "val": {
     "fund": {
-     "mc": 1215.28,
+     "mc": 1316.88,
      "gm": 40.63,
      "nm": -171.21,
      "om": -153.24,
-     "dy": 2.5,
-     "beta": 3.88,
+     "dy": 2.31,
+     "beta": 3.89,
      "revQ": -45.92,
      "epsQ": null,
      "debtEq": 5.19,
@@ -29655,11 +29653,11 @@
     "lvl": null,
     "label": "⚪ Bewertung: keine klare Einstufung",
     "why": [
-     "Verlust – KGV nicht aussagekräftig, Kurs-Umsatz-Verhältnis 2,1",
+     "Verlust – KGV nicht aussagekräftig, Kurs-Umsatz-Verhältnis 2,3",
      "Letzte Zahlen über Erwartung (+117,2 %), 1 von 4 Quartalen übertroffen"
     ],
     "pe": null,
-    "ps": 2.1,
+    "ps": 2.3,
     "peg": null,
     "revG": -24.8,
     "epsG": null,
@@ -29671,10 +29669,10 @@
      "beats": 1,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 23054980,
+    "v": 23140000,
     "avg": 19563590,
     "rvol": 1.18,
     "rvol5": 1.09
@@ -30245,12 +30243,12 @@
    },
    "val": {
     "fund": {
-     "mc": 6509.44,
+     "mc": 6633.25,
      "gm": 23.86,
      "nm": -210.79,
      "om": -210.53,
      "dy": null,
-     "beta": 3.92,
+     "beta": 3.93,
      "revQ": 0.66,
      "epsQ": -95.87,
      "debtEq": 0.31,
@@ -30259,11 +30257,11 @@
     "lvl": "ambitioniert",
     "label": "🟠 Ambitioniert bewertet",
     "why": [
-     "Kurs-Umsatz-Verhältnis 9,6",
+     "Kurs-Umsatz-Verhältnis 9,8",
      "Letzte Zahlen über Erwartung (+103,1 %), 1 von 4 Quartalen übertroffen"
     ],
     "pe": null,
-    "ps": 9.6,
+    "ps": 9.8,
     "peg": null,
     "revG": 6.0,
     "epsG": -95.9,
@@ -30275,10 +30273,10 @@
      "beats": 1,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 17908590,
+    "v": 17949500,
     "avg": 22625642,
     "rvol": 0.79,
     "rvol5": 0.81
@@ -30849,12 +30847,12 @@
    },
    "val": {
     "fund": {
-     "mc": 503.92,
+     "mc": 498.38,
      "gm": -34.47,
      "nm": -118.35,
      "om": -96.63,
      "dy": null,
-     "beta": 2.44,
+     "beta": 2.43,
      "revQ": -2.72,
      "epsQ": null,
      "debtEq": 0.8,
@@ -30879,10 +30877,10 @@
      "beats": 0,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 15331053,
+    "v": 15346100,
     "avg": 10207196,
     "rvol": 1.5,
     "rvol5": 1.04
@@ -31453,12 +31451,12 @@
    },
    "val": {
     "fund": {
-     "mc": 3615.49,
+     "mc": 3586.49,
      "gm": 41.24,
      "nm": -18.62,
      "om": -73.89,
      "dy": null,
-     "beta": 4.37,
+     "beta": 4.35,
      "revQ": 187.12,
      "epsQ": null,
      "debtEq": 1438.71,
@@ -31483,12 +31481,12 @@
      "beats": 2,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 15828073,
+    "v": 15982700,
     "avg": 16091772,
-    "rvol": 0.98,
+    "rvol": 0.99,
     "rvol5": 0.77
    },
    "mm": {
@@ -32057,12 +32055,12 @@
    },
    "val": {
     "fund": {
-     "mc": 1315.46,
+     "mc": 1249.05,
      "gm": null,
      "nm": -2235.22,
      "om": -2212.47,
-     "dy": 4.88,
-     "beta": 13.77,
+     "dy": 5.14,
+     "beta": 13.81,
      "revQ": 74.72,
      "epsQ": null,
      "debtEq": 0.0,
@@ -32071,11 +32069,11 @@
     "lvl": "teuer",
     "label": "🔴 Teuer / überbewertet",
     "why": [
-     "Verlust und Kurs-Umsatz-Verhältnis 136,3",
+     "Verlust und Kurs-Umsatz-Verhältnis 129,4",
      "Letzte Zahlen über Erwartung (+241,0 %), 1 von 3 Quartalen übertroffen"
     ],
     "pe": null,
-    "ps": 136.3,
+    "ps": 129.4,
     "peg": null,
     "revG": 359.8,
     "epsG": null,
@@ -32087,10 +32085,10 @@
      "beats": 1,
      "of": 3
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 345572,
+    "v": 346600,
     "avg": 313677,
     "rvol": 1.1,
     "rvol5": 1.29
@@ -32272,11 +32270,11 @@
    },
    "val": {
     "fund": {
-     "mc": 214867.11,
+     "mc": 218112.1,
      "gm": 37.92,
      "nm": 10.94,
      "om": 5.06,
-     "dy": 3.51,
+     "dy": 3.46,
      "beta": 0.5,
      "revQ": 9.57,
      "epsQ": 197.97,
@@ -32289,8 +32287,8 @@
      "KGV 12, PEG 0,48",
      "Letzte Zahlen (Quartal 09/2026) unter Erwartung (-28,9 %)"
     ],
-    "pe": 12.3,
-    "ps": 1.3,
+    "pe": 12.5,
+    "ps": 1.4,
     "peg": 0.48,
     "revG": 5.6,
     "epsG": -8.7,
@@ -32302,13 +32300,13 @@
      "beats": 0,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 7691300,
+    "v": 8464800,
     "avg": 10389252,
-    "rvol": 0.74,
-    "rvol5": 0.68
+    "rvol": 0.81,
+    "rvol5": 0.7
    },
    "mm": {
     "c": [
@@ -32849,26 +32847,26 @@
    ]
   },
   "HYNIX": {
-   "price": 1229000.0,
-   "chg": -3.23,
+   "price": 1268000.0,
+   "chg": 3.17,
    "hi52": 2919000.0,
    "lo52": 530000.0,
-   "sma50": 1333920.0,
-   "sma200": 1550530.0,
-   "asOf": "2026-12-09",
+   "sma50": 1323980.0,
+   "sma200": 1552470.0,
+   "asOf": "2026-12-10",
    "currency": "KRW",
    "earn": null,
    "action": {
     "lvl": "danger",
     "label": "🚨 Dringend: Verkauf / Stop prüfen",
     "why": [
-     "Abwärtstrend, 58 % unter 52W-Hoch"
+     "Abwärtstrend, 57 % unter 52W-Hoch"
     ],
     "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
     "stop": null,
-    "rsi": 48.8,
-    "p20": -3.76,
-    "dd": -57.9,
+    "rsi": 51.5,
+    "p20": 1.12,
+    "dd": -56.56,
     "trend": "ab",
     "ev": [],
     "prevLvl": "danger",
@@ -32876,10 +32874,10 @@
    },
    "val": null,
    "vol": {
-    "v": 2189951,
-    "avg": 3786762,
-    "rvol": 0.58,
-    "rvol5": 0.94
+    "v": 4024797,
+    "avg": 3764506,
+    "rvol": 1.07,
+    "rvol5": 0.97
    },
    "mm": {
     "c": [
@@ -32894,13 +32892,13 @@
     ],
     "n": 4,
     "of": 8,
-    "s50": 1333920.0,
-    "s150": 1730513.3333,
-    "s200": 1550530.0,
-    "s200m": 1512020.0,
+    "s50": 1323980.0,
+    "s150": 1730393.3333,
+    "s200": 1552470.0,
+    "s200m": 1514660.0,
     "hi": 2919000.0,
     "lo": 530000.0,
-    "rs": 11.7,
+    "rs": 15.0,
     "spxRs": 0.8,
     "rsRank": 72
    },
@@ -32909,18 +32907,14 @@
     "ev": null,
     "sc": -2,
     "conf": "niedrig",
-    "ud": 1.08,
+    "ud": 1.23,
     "bh": 1526000.0,
     "bl": 1030000.0,
     "w": 48.2,
-    "pre": -49.9,
+    "pre": -52.6,
     "rng": false
    },
    "hist": [
-    [
-     "10.06",
-     2048000.0
-    ],
     [
      "11.06",
      2101000.0
@@ -33416,16 +33410,20 @@
     [
      "09.12",
      1229000.0
+    ],
+    [
+     "10.12",
+     1268000.0
     ]
    ]
   },
   "LNVGY": {
-   "price": 48.85,
-   "chg": 0.0,
+   "price": 48.84,
+   "chg": -0.02,
    "hi52": 95.82,
    "lo52": 22.31,
-   "sma50": 58.9038,
-   "sma200": 53.7291,
+   "sma50": 58.9036,
+   "sma200": 53.729,
    "asOf": "2026-12-09",
    "currency": "USD",
    "earn": null,
@@ -33438,8 +33436,8 @@
     "idea": "Halten bzw. abwarten",
     "stop": null,
     "rsi": 47.8,
-    "p20": 2.41,
-    "dd": -49.02,
+    "p20": 2.39,
+    "dd": -49.03,
     "trend": "seitwärts",
     "ev": [],
     "prevLvl": "hold",
@@ -33447,12 +33445,12 @@
    },
    "val": {
     "fund": {
-     "mc": 235357.92,
+     "mc": 244849.2,
      "gm": 16.03,
      "nm": -0.18,
      "om": 1.72,
      "dy": 3.96,
-     "beta": 0.03,
+     "beta": 0.02,
      "revQ": 47.85,
      "epsQ": null,
      "debtEq": 0.96,
@@ -33461,12 +33459,12 @@
     "lvl": "ambitioniert",
     "label": "🟠 Ambitioniert bewertet",
     "why": [
-     "PEG 2,1: Wachstum ist eingepreist",
+     "PEG 2,2: Wachstum ist eingepreist",
      "Letzte Zahlen (Quartal 09/2026) unter Erwartung (-1.468,4 %)"
     ],
-    "pe": 15.7,
+    "pe": 16.4,
     "ps": 0.3,
-    "peg": 2.09,
+    "peg": 2.18,
     "revG": 34.5,
     "epsG": 7.5,
     "last": {
@@ -33477,13 +33475,13 @@
      "beats": 2,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 14843,
+    "v": 99100,
     "avg": 158538,
-    "rvol": 0.09,
-    "rvol5": 0.73
+    "rvol": 0.63,
+    "rvol5": 0.83
    },
    "mm": {
     "c": [
@@ -33498,9 +33496,9 @@
     ],
     "n": 4,
     "of": 8,
-    "s50": 58.9038,
+    "s50": 58.9036,
     "s150": 62.9611,
-    "s200": 53.7291,
+    "s200": 53.729,
     "s200m": 51.3647,
     "hi": 95.82,
     "lo": 22.31,
@@ -33513,7 +33511,7 @@
     "ev": null,
     "sc": -1,
     "conf": "mittel",
-    "ud": 0.81,
+    "ud": 0.79,
     "bh": 74.3,
     "bl": 39.8,
     "w": 86.7,
@@ -34019,32 +34017,32 @@
     ],
     [
      "09.12",
-     48.85
+     48.84
     ]
    ]
   },
   "EZJ": {
-   "price": 6.93,
-   "chg": -0.09,
+   "price": 6.932,
+   "chg": 0.03,
    "hi52": 6.948,
    "lo52": 3.397,
-   "sma50": 6.8506,
-   "sma200": 5.5724,
-   "asOf": "2026-12-09",
+   "sma50": 6.8538,
+   "sma200": 5.5833,
+   "asOf": "2026-12-10",
    "currency": "GBP",
    "earn": null,
    "action": {
     "lvl": "buy",
     "label": "🚀 Chance: Einstieg prüfen",
     "why": [
-     "Aufwärtstrend, 0,3 % unter 52W-Hoch",
+     "Aufwärtstrend, 0,2 % unter 52W-Hoch",
      "Rücksetzer an SMA 50 im Aufwärtstrend"
     ],
     "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,85 (-1,1 %)",
-    "stop": 6.8506,
-    "rsi": 62.4,
-    "p20": 0.58,
-    "dd": -0.26,
+    "stop": 6.8538,
+    "rsi": 62.9,
+    "p20": 0.49,
+    "dd": -0.23,
     "trend": "auf",
     "ev": [
      "high"
@@ -34076,13 +34074,13 @@
     "revG": null,
     "epsG": null,
     "last": null,
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 3041286,
-    "avg": 3203990,
-    "rvol": 0.95,
-    "rvol5": 0.5
+    "v": 168120,
+    "avg": 3151534,
+    "rvol": 0.05,
+    "rvol5": 0.47
    },
    "mm": {
     "c": [
@@ -34097,33 +34095,29 @@
     ],
     "n": 8,
     "of": 8,
-    "s50": 6.8506,
-    "s150": 6.1702,
-    "s200": 5.5724,
-    "s200m": 5.3525,
+    "s50": 6.8538,
+    "s150": 6.1923,
+    "s200": 5.5833,
+    "s200m": 5.3631,
     "hi": 6.948,
     "lo": 3.397,
-    "rs": 34.8,
+    "rs": 35.1,
     "spxRs": 0.8,
     "rsRank": 85
    },
    "wyk": {
-    "ph": "Re-Akkumulation – Pause im Aufwärtstrend",
+    "ph": "Seitwärts nach Anstieg – Richtung offen",
     "ev": null,
-    "sc": 1,
-    "conf": "mittel",
-    "ud": 1.22,
-    "bh": 6.918,
+    "sc": 0,
+    "conf": "niedrig",
+    "ud": 1.07,
+    "bh": 6.93,
     "bl": 6.79,
-    "w": 1.9,
-    "pre": 26.6,
+    "w": 2.1,
+    "pre": 19.0,
     "rng": true
    },
    "hist": [
-    [
-     "17.06",
-     5.04
-    ],
     [
      "18.06",
      5.094
@@ -34619,6 +34613,10 @@
     [
      "09.12",
      6.93
+    ],
+    [
+     "10.12",
+     6.932
     ]
    ]
   },
@@ -34631,7 +34629,7 @@
    "sma200": 54.6531,
    "asOf": "2026-12-09",
    "currency": "USD",
-   "earn": null,
+   "earn": "2027-02-22",
    "action": {
     "lvl": "danger",
     "label": "🚨 Dringend: Verkauf / Stop prüfen",
@@ -34651,12 +34649,12 @@
    },
    "val": {
     "fund": {
-     "mc": 5584.19,
+     "mc": 5736.69,
      "gm": 23.02,
      "nm": 1.34,
      "om": 0.39,
      "dy": null,
-     "beta": 1.24,
+     "beta": 1.23,
      "revQ": 35.73,
      "epsQ": null,
      "debtEq": 0.06,
@@ -34665,12 +34663,12 @@
     "lvl": "teuer",
     "label": "🔴 Teuer / überbewertet",
     "why": [
-     "PEG 769,2: KGV 254 deutlich über dem Gewinnwachstum (0 %)",
+     "PEG 790,2: KGV 261 deutlich über dem Gewinnwachstum (0 %)",
      "Letzte Zahlen über Erwartung (+15,0 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 253.8,
-    "ps": 3.4,
-    "peg": 769.17,
+    "pe": 260.8,
+    "ps": 3.5,
+    "peg": 790.18,
     "revG": 28.2,
     "epsG": 0.3,
     "last": {
@@ -34681,12 +34679,12 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 4843756,
+    "v": 4883500,
     "avg": 4598634,
-    "rvol": 1.05,
+    "rvol": 1.06,
     "rvol5": 0.74
    },
    "mm": {
@@ -35256,7 +35254,7 @@
    },
    "val": {
     "fund": {
-     "mc": 27447.88,
+     "mc": 27103.72,
      "gm": 76.0,
      "nm": 5.69,
      "om": -25.25,
@@ -35270,11 +35268,11 @@
     "lvl": "teuer",
     "label": "🔴 Teuer / überbewertet",
     "why": [
-     "KGV 220 bei schrumpfendem Gewinn (-45 %)",
+     "KGV 218 bei schrumpfendem Gewinn (-45 %)",
      "Letzte Zahlen über Erwartung (+143,4 %), 4 von 4 Quartalen übertroffen"
     ],
-    "pe": 220.5,
-    "ps": 12.5,
+    "pe": 217.7,
+    "ps": 12.4,
     "peg": null,
     "revG": 549.2,
     "epsG": -45.2,
@@ -35286,12 +35284,12 @@
      "beats": 4,
      "of": 4
     },
-    "asOf": "2026-12-09"
+    "asOf": "2026-12-10"
    },
    "vol": {
-    "v": 21125918,
+    "v": 21503900,
     "avg": 26784242,
-    "rvol": 0.79,
+    "rvol": 0.8,
     "rvol5": 0.88
    },
    "mm": {
