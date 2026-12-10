@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T08:03:11+00:00",
+"updated": "2026-12-10T08:33:13+00:00",
 "av": {
 "date": "2026-12-10",
 "used": 2,
@@ -13,25 +13,25 @@
 "msg": "OVERVIEW: nur mit Bezahl-Zugang"
 },
 "reddit": {
-"asOf": "2026-12-10T07:33+00:00",
+"asOf": "2026-12-10T08:33+00:00",
 "src": "ApeWisdom (Reddit)",
-"n": 800,
+"n": 796,
 "top": [
 {
 "tk": "NVDA",
 "rank": 1,
-"m": 1157,
-"m24": 933,
-"up": 10848,
+"m": 1152,
+"m24": 937,
+"up": 11035,
 "r24": 1,
 "name": "NVIDIA"
 },
 {
 "tk": "SPY",
 "rank": 2,
-"m": 272,
-"m24": 217,
-"up": 538,
+"m": 274,
+"m24": 218,
+"up": 547,
 "r24": 2,
 "name": "SPDR S&amp;P 500 ETF Trust"
 },
@@ -40,16 +40,16 @@
 "rank": 3,
 "m": 219,
 "m24": 42,
-"up": 465,
+"up": 462,
 "r24": 18,
 "name": "Broadcom"
 },
 {
 "tk": "MU",
 "rank": 4,
-"m": 215,
-"m24": 86,
-"up": 420,
+"m": 218,
+"m24": 85,
+"up": 421,
 "r24": 5,
 "name": "Micron Technology"
 },
@@ -58,17 +58,17 @@
 "rank": 5,
 "m": 125,
 "m24": 151,
-"up": 302,
+"up": 344,
 "r24": 3,
 "name": "Invesco QQQ ETF"
 },
 {
 "tk": "DTE",
 "rank": 6,
-"m": 70,
+"m": 75,
 "m24": 36,
-"up": 188,
-"r24": 16,
+"up": 204,
+"r24": 15,
 "name": "DTE Energy"
 },
 {
@@ -76,91 +76,91 @@
 "rank": 7,
 "m": 68,
 "m24": 53,
-"up": 175,
+"up": 181,
 "r24": 11,
 "name": "Energy Transfer Partners"
 },
 {
-"tk": "MSFT",
-"rank": 8,
-"m": 60,
-"m24": 66,
-"up": 105,
-"r24": 7,
-"name": "Microsoft"
-},
-{
 "tk": "GOOGL",
-"rank": 9,
+"rank": 8,
 "m": 59,
-"m24": 56,
-"up": 132,
+"m24": 55,
+"up": 133,
 "r24": 12,
 "name": "Alphabet (Google)"
 },
 {
-"tk": "AMD",
+"tk": "ADBE",
+"rank": 9,
+"m": 58,
+"m24": 1,
+"up": 86,
+"r24": 195,
+"name": "Adobe"
+},
+{
+"tk": "MSFT",
 "rank": 10,
+"m": 58,
+"m24": 67,
+"up": 108,
+"r24": 7,
+"name": "Microsoft"
+},
+{
+"tk": "AMD",
+"rank": 11,
 "m": 57,
-"m24": 79,
-"up": 81,
+"m24": 78,
+"up": 82,
 "r24": 6,
 "name": "AMD"
 },
 {
-"tk": "ADBE",
-"rank": 11,
-"m": 57,
-"m24": 1,
-"up": 86,
-"r24": 198,
-"name": "Adobe"
+"tk": "TSLA",
+"rank": 12,
+"m": 45,
+"m24": 54,
+"up": 72,
+"r24": 10,
+"name": "Tesla"
 },
 {
 "tk": "GOOG",
-"rank": 12,
+"rank": 13,
 "m": 45,
-"m24": 57,
+"m24": 56,
 "up": 80,
 "r24": 9,
 "name": "Alphabet (Google)"
-},
-{
-"tk": "TSLA",
-"rank": 13,
-"m": 45,
-"m24": 54,
-"up": 69,
-"r24": 10,
-"name": "Tesla"
 },
 {
 "tk": "GME",
 "rank": 14,
 "m": 41,
 "m24": 18,
-"up": 1642,
-"r24": 28,
+"up": 1694,
+"r24": 29,
 "name": "GameStop"
 },
 {
 "tk": "SNDK",
 "rank": 15,
-"m": 41,
-"m24": 25,
-"up": 93,
-"r24": 27,
+"m": 40,
+"m24": 24,
+"up": 81,
+"r24": 25,
 "name": "Sandisk"
 }
 ],
 "hot": [
 {
 "tk": "ADBE",
-"rank": 11,
-"m": 57,
+"rank": 9,
+"m": 58,
 "m24": 1,
 "up": 86,
-"r24": 198,
+"r24": 195,
 "name": "Adobe"
 },
 {
@@ -168,16 +168,16 @@
 "rank": 3,
 "m": 219,
 "m24": 42,
-"up": 465,
+"up": 462,
 "r24": 18,
 "name": "Broadcom"
 },
 {
 "tk": "MU",
 "rank": 4,
-"m": 215,
-"m24": 86,
-"up": 420,
+"m": 218,
+"m24": 85,
+"up": 421,
 "r24": 5,
 "name": "Micron Technology"
 },
@@ -186,41 +186,48 @@
 "rank": 23,
 "m": 24,
 "m24": 12,
-"up": 38,
+"up": 39,
 "r24": 42,
 "name": "Amazon"
 }
 ]
 },
 "batch": [
-"ABNB",
-"AFRM",
-"AMD",
-"COIN",
-"DDOG",
-"HOOD",
-"IDXX",
-"LRCX",
-"NET",
-"NVDA",
-"ORLY",
-"PTC",
-"RDDT",
-"S"
+"AKAM",
+"ALAB",
+"AXON",
+"BE",
+"DELL",
+"FTNT",
+"IBM",
+"IREN",
+"MRVL",
+"MU",
+"SNOW",
+"SOFI",
+"STRL",
+"TSM"
 ],
 "stocks": {
 "MU": {
 "rd": {
 "rank": 4,
-"m": 215,
-"m24": 86,
-"up": 420,
+"m": 218,
+"m24": 85,
+"up": 421,
 "r24": 5,
 "name": "Micron Technology",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "MU",
 "news": [
+{
+"id": "d83d1604-fadf-3078-ad00-709c5726be5a",
+"t": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html",
+"ts": 1796880300
+},
 {
 "id": "e3bf9051-d023-3bba-afdb-30686d3d1bc6",
 "t": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
@@ -232,6 +239,13 @@
 "r": 3
 },
 {
+"id": "add3a015-62a3-3987-92de-97ced7624871",
+"t": "Take-Two Interactive and Sprouts Farmers have been highlighted as Zacks Bull and Bear of the Day",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-sprouts-farmers-highlighted-045900481.html",
+"ts": 1796878740
+},
+{
 "id": "84ba2b04-2d0f-34c2-b70c-4acf510fd420",
 "t": "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
 "src": "Investing.com",
@@ -240,6 +254,13 @@
 "de": "Asiatische Börsen steigen, Techwerte erholen sich; Fokus auf den falkenhaften Ausblick der Fed.",
 "s": "o",
 "r": 2
+},
+{
+"id": "75ae9127-96fc-3751-bef9-620ee7a5c58b",
+"t": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-buy-1-010202731.html",
+"ts": 1796864522
 },
 {
 "id": "e3fd8bc8-e33d-354f-938b-0eb574867919",
@@ -282,47 +303,14 @@
 "r": 3
 },
 {
-"id": "f6552937-5da5-359d-a183-f5ab4d3706ef",
-"t": "Why Micron Stock Just Jumped",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-just-jumped-232802095.html",
-"ts": 1796858882,
-"de": "Warum die Micron-Aktie gerade gestiegen ist",
-"s": "p",
-"r": 3
-},
-{
-"id": "bbbf82a2-0ca8-3fd6-9b55-402888743f1a",
-"t": "Strong Fundamentals, Shaky Sentiment: Navigating the Market-Earnings Divide",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/strong-fundamentals-shaky-sentiment-navigating-224700522.html",
-"ts": 1796856420,
-"de": "Starke Fundamentaldaten, wackelige Stimmung: Die Kluft zwischen Markt und Zahlen",
-"s": "o",
-"r": 2
-},
-{
-"id": "c7a4acaa-1cfb-3b26-bd9b-0cfa53224327",
-"t": "Strong Fundamentals, Shaky Sentiment: Navigating the Market-Earnings Divide",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/strong-fundamentals-shaky-sentiment-navigating-224100695.html",
-"ts": 1796856060,
-"de": "Starke Fundamentaldaten, wackelige Stimmung: Die Kluft zwischen Markt und Zahlen",
-"s": "o",
-"r": 2
-},
-{
-"id": "6463ab25-8694-3511-bac3-00fa30f1b26f",
-"t": "Micron Stock Is Rallying Today — What Top Analysts See Ahead of December 17 Earnings",
-"src": "TipRanks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rallying-today-top-223843423.html",
-"ts": 1796855923,
-"de": "Micron-Aktie steigt heute: Was Top-Analysten vor den Zahlen am 17. Dezember erwarten",
-"s": "p",
-"r": 3
+"id": "dcaf6889-536b-3b8a-9b6b-176979c7eba3",
+"t": "Micron, Sandisk or Western Digital? Only One Memory Stock Gets My Money Through 2027",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/micron-sandisk-western-digital-only-234559091.html",
+"ts": 1796859959
 }
 ],
-"newsAsOf": "2026-12-10T06:03+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -438,17 +426,17 @@
 "mean": 1.3674,
 "n": 45
 },
-"at": "2026-12-10T06:03+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "NVDA": {
 "rd": {
 "rank": 1,
-"m": 1157,
-"m24": 933,
-"up": 10848,
+"m": 1152,
+"m24": 937,
+"up": 11035,
 "r24": 1,
 "name": "NVIDIA",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "NVDA",
 "news": [
@@ -673,13 +661,13 @@
 },
 "AMD": {
 "rd": {
-"rank": 10,
+"rank": 11,
 "m": 57,
-"m24": 79,
-"up": 81,
+"m24": 78,
+"up": 82,
 "r24": 6,
 "name": "AMD",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "AMD",
 "news": [
@@ -904,16 +892,37 @@
 },
 "TSM": {
 "rd": {
-"rank": 79,
+"rank": 90,
 "m": 5,
 "m24": 2,
 "up": 11,
-"r24": 142,
+"r24": 144,
 "name": "TSMC",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "TSM",
 "news": [
+{
+"id": "3b8ae59d-cca8-3501-a6a2-927f41779cd7",
+"t": "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-november-sales-jumps-64-071745655.html",
+"ts": 1796887065
+},
+{
+"id": "75ae9127-96fc-3751-bef9-620ee7a5c58b",
+"t": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-buy-1-010202731.html",
+"ts": 1796864522
+},
+{
+"id": "db68a38e-0665-3ffd-bbb8-0ac241bd5c7a",
+"t": "Meet My Top 5 AI Stocks for 2027",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/meet-top-5-ai-stocks-232802194.html",
+"ts": 1796858882
+},
 {
 "id": "aa659636-c0c5-45fc-8b77-02d08c6a5a32",
 "t": "How Nvidia's chips move across the world",
@@ -933,6 +942,13 @@
 "de": "Ostasiatische Technologieaktien: Ausblick, Bewertungen und Risiken",
 "s": "o",
 "r": 2
+},
+{
+"id": "5c74e410-eda2-33c6-ab2c-38407177071b",
+"t": "Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-over-two-trillion-202256731.html",
+"ts": 1796847776
 },
 {
 "id": "ff1e9486-70e8-315e-82dd-e03c289c3422",
@@ -955,6 +971,13 @@
 "r": 2
 },
 {
+"id": "fh144469565",
+"t": "ValuEngine Markets Strategy Note: What Will 23-Hour Trading Mean For Investors And Active Traders",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=5fea4814df2371d4d488cb38cdfa3bfa59e5ab73bb96a9e6aec11f81cea940cb",
+"ts": 1796833200
+},
+{
 "id": "2d4981c6-1f29-3c7e-a969-69cebbd3949d",
 "t": "Opinion: Nvidia “May Not Grow 75% Next Year,” per Gil Luria. 50% Would Still Be a Monster Year",
 "src": "TIKR",
@@ -963,46 +986,9 @@
 "de": "TSMC-Aktie: Gil Luria meint, Nvidia wachse nächstes Jahr womöglich nicht mehr 75 %; 50 % wären ein starkes Jahr.",
 "s": "n",
 "r": 2
-},
-{
-"id": "3a7094be-27e8-3efb-b6fe-03a9c75c26ad",
-"t": "Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/harsh-nvidia-dead-money-probably-120300677.html",
-"ts": 1796817780,
-"de": "TSMC-Aktie: Jason Snipe sieht Nvidia für wohl die nächsten Quartale als toten Kapitalwert.",
-"s": "n",
-"r": 2
-},
-{
-"id": "0ea3e895-fe41-380d-96cf-34bcb2279a3e",
-"t": "Where Does Your Gemini Question Go?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/technology/ai/articles/where-does-gemini-113654166.html",
-"ts": 1796816214
-},
-{
-"id": "fh144466917",
-"t": "Semis And AI: This Train Wreck Has Gone Way Too Far",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=0b0549ca38d5f4040dce740dabccc1a822d56bb1c291d77e0a3c9ac684f377ca",
-"ts": 1796815296,
-"de": "Halbleiter und KI: Dieser Zusammenbruch ist viel zu weit gegangen",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144463223",
-"t": "Broadcom And The Fight For The Inside Of The Rack (Rating Upgrade)",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=a9567528a51dc01c4da711765ae6d16bb70bec2c224222ae53445335e91fee77",
-"ts": 1796805000,
-"de": "Broadcom und der Kampf um das Innere des Racks (Hochstufung)",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-10T06:03+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -1118,17 +1104,17 @@
 "mean": null,
 "n": 20
 },
-"at": "2026-12-10T06:03+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "ASML": {
 "rd": {
-"rank": 272,
+"rank": 271,
 "m": 1,
 "m24": 4,
 "up": 6,
-"r24": 101,
+"r24": 105,
 "name": "ASML",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "ASML",
 "news": [
@@ -1307,13 +1293,13 @@
 },
 "AAPL": {
 "rd": {
-"rank": 27,
+"rank": 29,
 "m": 19,
 "m24": 29,
-"up": 27,
+"up": 26,
 "r24": 22,
 "name": "Apple",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "AAPL",
 "news": [
@@ -1535,10 +1521,10 @@
 "rank": 23,
 "m": 24,
 "m24": 12,
-"up": 38,
+"up": 39,
 "r24": 42,
 "name": "Amazon",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "AMZN",
 "news": [
@@ -1763,13 +1749,13 @@
 },
 "GOOGL": {
 "rd": {
-"rank": 9,
+"rank": 8,
 "m": 59,
-"m24": 56,
-"up": 132,
+"m24": 55,
+"up": 133,
 "r24": 12,
 "name": "Alphabet (Google)",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "GOOGL",
 "news": [
@@ -1980,13 +1966,13 @@
 },
 "TSLA": {
 "rd": {
-"rank": 13,
+"rank": 12,
 "m": 45,
 "m24": 54,
-"up": 69,
+"up": 72,
 "r24": 10,
 "name": "Tesla",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "TSLA",
 "news": [
@@ -2180,9 +2166,9 @@
 "m": 1,
 "m24": 7,
 "up": 2,
-"r24": 60,
+"r24": 59,
 "name": "Netflix",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "NFLX",
 "news": [
@@ -2407,13 +2393,13 @@
 },
 "ORCL": {
 "rd": {
-"rank": 32,
+"rank": 33,
 "m": 17,
 "m24": 15,
 "up": 34,
 "r24": 31,
 "name": "Oracle",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "ORCL",
 "news": [
@@ -2628,9 +2614,9 @@
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 196,
+"r24": 193,
 "name": "Cisco",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "CSCO",
 "news": [
@@ -2855,13 +2841,13 @@
 },
 "INTC": {
 "rd": {
-"rank": 55,
+"rank": 61,
 "m": 9,
-"m24": 7,
-"up": 25,
-"r24": 80,
+"m24": 6,
+"up": 26,
+"r24": 65,
 "name": "Intel",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "INTC",
 "news": [
@@ -3051,13 +3037,13 @@
 },
 "UNH": {
 "rd": {
-"rank": 248,
+"rank": 247,
 "m": 1,
 "m24": 6,
 "up": 2,
-"r24": 66,
+"r24": 69,
 "name": "UnitedHealth",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "UNH",
 "news": [
@@ -3426,12 +3412,12 @@
 "SNDK": {
 "rd": {
 "rank": 15,
-"m": 41,
-"m24": 25,
-"up": 93,
-"r24": 27,
+"m": 40,
+"m24": 24,
+"up": 81,
+"r24": 25,
 "name": "Sandisk",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "SNDK",
 "news": [
@@ -3659,7 +3645,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "FROG",
 "news": [
@@ -3837,7 +3823,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "TTD",
 "news": [
@@ -4037,7 +4023,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "S",
 "news": [
@@ -4266,9 +4252,9 @@
 "m": 1,
 "m24": 1,
 "up": 6,
-"r24": 579,
+"r24": 581,
 "name": "Affirm",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "AFRM",
 "news": [
@@ -4472,13 +4458,13 @@
 },
 "NET": {
 "rd": {
-"rank": 33,
-"m": 16,
+"rank": 31,
+"m": 17,
 "m24": 17,
-"up": 24,
+"up": 25,
 "r24": 32,
 "name": "Cloudflare",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "NET",
 "news": [
@@ -4703,13 +4689,13 @@
 },
 "DDOG": {
 "rd": {
-"rank": 309,
+"rank": 307,
 "m": 1,
 "m24": 2,
 "up": 2,
-"r24": 151,
+"r24": 153,
 "name": "Datadog",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "DDOG",
 "news": [
@@ -4934,13 +4920,13 @@
 },
 "HOOD": {
 "rd": {
-"rank": 75,
+"rank": 72,
 "m": 6,
 "m24": 4,
 "up": 11,
-"r24": 73,
+"r24": 77,
 "name": "Robinhood",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "HOOD",
 "news": [
@@ -5168,7 +5154,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "PTC",
 "news": [
@@ -5369,9 +5355,9 @@
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 248,
+"r24": 244,
 "name": "Lam Research",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "LRCX",
 "news": [
@@ -5579,9 +5565,9 @@
 "m": 1,
 "m24": 0,
 "up": 2,
-"r24": 513,
+"r24": 579,
 "name": "Coinbase",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "COIN",
 "news": [
@@ -5806,13 +5792,13 @@
 },
 "RDDT": {
 "rd": {
-"rank": 52,
+"rank": 49,
 "m": 10,
 "m24": 15,
 "up": 28,
-"r24": 29,
+"r24": 30,
 "name": "Reddit",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "RDDT",
 "news": [
@@ -6040,10 +6026,17 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "FTNT",
 "news": [
+{
+"id": "ebc4d2c0-4f1f-3eb7-983c-f6a0fb9aef85",
+"t": "Fortinet Sees AI and Post-Quantum Security Fueling Growth, but Upgrades Will Take Time",
+"src": "MarketBeat",
+"url": "https://finance.yahoo.com/technology/ai/articles/fortinet-sees-ai-post-quantum-081209773.html",
+"ts": 1796890329
+},
 {
 "id": "df1f01bd-9eb1-3ebb-b33c-bb353b61af17",
 "t": "Fortinet (FTNT) Unveils New AI Security Tools For Cloud Workloads",
@@ -6065,6 +6058,34 @@
 "r": 3
 },
 {
+"id": "60c6c07d-b824-370c-8400-aa1341d13ff4",
+"t": "Could You Have Seen Fortinet Stock's Run Coming?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/could-seen-fortinet-stocks-run-201518220.html",
+"ts": 1796847318
+},
+{
+"id": "fh144470548",
+"t": "S&P 500 Top Movers: Synopsys and Micron Lead Dec. 9 Gains, Okta and Adobe Fall",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=6d0c625b80e4e188b51e5da6a150b8cd31b5da194e0648e7431c0b78ca54cc47",
+"ts": 1796846773
+},
+{
+"id": "fh144470543",
+"t": "S&P 500 Top Movers Today: Micron, Coinbase, Synopsys Lead Gainers",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=a5b0361d4daf2cb032488c6b5ee4fbf922d1900ec59b685f10acaaea13d45651",
+"ts": 1796837775
+},
+{
+"id": "74d43ad2-028f-32a2-8f1b-29218bf8ebff",
+"t": "Michael Burry Revealed a CrowdStrike Short on Tuesday. A 60-Year-Old Who Bought 1,000 Shares at $129 Just Watched It Fall 3%. Here’s What’s Left of His $122,000 Gain",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-revealed-crowdstrike-short-145651039.html",
+"ts": 1796828211
+},
+{
 "id": "6e732a24-bbe5-320b-a75e-ba9200df3981",
 "t": "Cybersecurity: PANW, CRWD, and FTNT compared on platforms, margins, and valuations",
 "src": "Investing.com",
@@ -6075,6 +6096,13 @@
 "r": 2
 },
 {
+"id": "fh144463214",
+"t": "S&P 500 Premarket Decliners: LULU, TPL, OKTA Among Losers",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=2c5fd93743819f3af3f0b96b67f39e29a2f6854548064bbc8c2d671d6d41e81e",
+"ts": 1796823360
+},
+{
 "id": "0cff2095-4277-3ec6-aafd-596d72cdbe34",
 "t": "Why Did Fortinet Stock Jump?",
 "src": "Trefis",
@@ -6083,69 +6111,9 @@
 "de": "Warum ist die Fortinet-Aktie gestiegen?",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144463149",
-"t": "Fortinet: My Top 2027 Long Idea, For Many Reasons",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=791c281ad895899c724f71e6c306f0cd516b561bdb315e2bb1449b4ca59577ab",
-"ts": 1796804146,
-"de": "Fortinet: Meine Top-Long-Idee für 2027 aus vielen Gründen.",
-"s": "p",
-"r": 2
-},
-{
-"id": "18a33892-1266-3397-93d5-eeec937796b5",
-"t": "Fortinet (FTNT) Jumps 10% Ahead of Business Updates Next Week",
-"src": "Insider Monkey",
-"url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-jumps-10-ahead-052241877.html",
-"ts": 1796794541,
-"de": "Fortinet (FTNT) springt 10% vor Geschäftsupdates nächste Woche.",
-"s": "p",
-"r": 4
-},
-{
-"id": "4a1379b3-e7f8-35d3-adc5-36b9612f58da",
-"t": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
-"src": "Investor's Business Daily",
-"url": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow%27s.html",
-"ts": 1796765976,
-"de": "Börse heute: Dow legt über 300 Punkte zu; Cybersicherheitswerte gefragt",
-"s": "p",
-"r": 2
-},
-{
-"id": "758c0134-67d5-3248-bad2-48d1cddb8bbd",
-"t": "How to Play the Rally in Fortinet Stock",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/markets/stocks/articles/play-rally-fortinet-stock-212440757.html",
-"ts": 1796765080,
-"de": "So kann man von der Fortinet-Rally profitieren.",
-"s": "p",
-"r": 2
-},
-{
-"id": "29557996-47b3-37ed-a6c1-ca71bf924a4a",
-"t": "Fortinet to Host OT Security Deep Dive Webcast for Investors",
-"src": "GlobeNewswire",
-"url": "https://finance.yahoo.com/technology/articles/fortinet-host-ot-security-deep-210500578.html",
-"ts": 1796763900,
-"de": "Fortinet lädt Investoren zu einem Webcast-Deep-Dive zur OT-Sicherheit ein",
-"s": "o",
-"r": 3
-},
-{
-"id": "7ad18c2f-8e44-3a95-b973-313a630b4c5d",
-"t": "Why Fortinet Stock Rallied on Tuesday",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/why-fortinet-stock-rallied-tuesday-183455061.html",
-"ts": 1796754895,
-"de": "Warum die Fortinet-Aktie am Dienstag gestiegen ist",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-10T05:32+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 3,
 "buy": 9,
@@ -6240,13 +6208,13 @@
 "pv": 4131,
 "cv": 2934,
 "po": 27182,
-"co": 33927,
+"co": 33991,
 "exp": 4,
 "asOf": "2026-12-10"
 },
 "yfund": {
 "pf": 45.0631,
-"pe": 57.4543,
+"pe": 55.1129,
 "mc": 129169317888.0,
 "nm": 28.96,
 "gm": 79.75,
@@ -6261,7 +6229,7 @@
 "mean": 2.8605,
 "n": 37
 },
-"at": "2026-12-10T05:32+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "SOFI": {
 "rd": {
@@ -6271,10 +6239,38 @@
 "up": 16,
 "r24": 132,
 "name": "SoFi",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "SOFI",
 "news": [
+{
+"id": "b043e07a-5ade-39bb-acb1-5295c135a0fc",
+"t": "Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging?",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-down-more-40-good-223105508.html",
+"ts": 1796855465
+},
+{
+"id": "85a08d88-57cb-3eba-b837-84482dd0a5b5",
+"t": "Is 20,000 XRP Enough to Retire On by 2035?",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/crypto/articles/20-000-xrp-enough-retire-211937925.html",
+"ts": 1796851177
+},
+{
+"id": "4084fe92-8a02-39bf-b01e-316e0d88d93d",
+"t": "Nu vs. SoFi Technologies: Which Stock Is a Better Buy for 2027?",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nu-vs-sofi-technologies-stock-210202381.html",
+"ts": 1796850122
+},
+{
+"id": "fe9599c0-3246-3c62-8797-8875ce574360",
+"t": "CME vs. SoFi Technologies: Which Stock Is a Better Buy for 2027?",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cme-vs-sofi-technologies-stock-202002776.html",
+"ts": 1796847602
+},
 {
 "id": "b12e0e8e-0b54-3e7d-b6a9-f70604426112",
 "t": "The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan?",
@@ -6284,6 +6280,27 @@
 "de": "Die Krypto-Regel für 401(k) ist final: Wann könnte Bitcoin in der Altersvorsorge auftauchen?",
 "s": "o",
 "r": 2
+},
+{
+"id": "50752614-ab41-3483-871f-a616ab17491b",
+"t": "SoFi, Nu Holdings or Robinhood? Only One Fintech Stock Gets My Money Through 2027",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/sofi-nu-holdings-robinhood-only-192923547.html",
+"ts": 1796844563
+},
+{
+"id": "24aa8ad7-bed8-33be-84f1-00a1b131b12c",
+"t": "‘Godfather of Crypto’ Michael Terpin Predicted This Bitcoin Crash. Here’s Where He Sees BTC Going Next.",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/crypto/articles/godfather-crypto-michael-terpin-predicted-182235852.html",
+"ts": 1796840555
+},
+{
+"id": "b47a2053-a510-34f9-896d-1b371a53f58a",
+"t": "Ryan Cohen’s Bitcoin Bet Is Over: GameStop Sold Every Coin",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/crypto/articles/ryan-cohen-bitcoin-bet-over-164318354.html",
+"ts": 1796834598
 },
 {
 "id": "8776cc84-f79d-32ce-8d4f-b142265f664e",
@@ -6304,79 +6321,9 @@
 "de": "Block hat ein Bruttogewinn-Ökosystem von 3,24 Mrd. Dollar, SoFis Charter spart jährlich 745 Mio. Dollar",
 "s": "p",
 "r": 3
-},
-{
-"id": "fh144466466",
-"t": "Upstart Sinks 21% and SoFi 19% in a Month. Upstart’s CEO: “Macro Comes and Goes, but Alpha Compounds”",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=b0d9ed5ed230c7f727dfac75b7f93e247343d6fb4cd0ffe057f03870236732c1",
-"ts": 1796828118,
-"de": "Upstart fällt in einem Monat um 21 %, SoFi um 19 %. Upstart-CEO: Makro kommt und geht, Alpha bleibt.",
-"s": "n",
-"r": 3
-},
-{
-"id": "fh144429758",
-"t": "Could Credit Card Rate Caps Alter The Investment Case For SoFi Stock?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=a75dad8323b78e44e201a8ccbdc6bcf650f34904e8735bbe43d613d5409c6bc9",
-"ts": 1796780169,
-"de": "Könnten Kreditkarten-Zinsobergrenzen die Anlagethese für die SoFi-Aktie verändern?",
-"s": "o",
-"r": 3
-},
-{
-"id": "fh144429759",
-"t": "SoFi Technologies, Inc. (SOFI) Outpaces Stock Market Gains: What You Should Know",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=c00b6f3dd8656348904547492da33820b32eef31772581527c9ab76f770f19ad",
-"ts": 1796766303,
-"de": "SoFi Technologies übertrifft die Marktgewinne: Das sollten Sie wissen.",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144422065",
-"t": "SoFi Added 1.2M Members in One Quarter While PayPal Stagnates—Growth Crushes Value Traps",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=bc732797e42de4f91ad6c19bbc67caa941b7029af9a811a220a548357a8b526e",
-"ts": 1796751953,
-"de": "SoFi gewann in einem Quartal 1,2 Mio. Mitglieder, während PayPal stagniert",
-"s": "p",
-"r": 4
-},
-{
-"id": "fh144423717",
-"t": "SoFi: The Hangover Is Getting Worse (Downgrade)",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=86c5f92c007879334cfcb7e1a3bd1c3715f3b2e903fe5498cb1d1f520e0d2d92",
-"ts": 1796746432,
-"de": "SoFi: Der Kater wird schlimmer (Abstufung)",
-"s": "n",
-"r": 5
-},
-{
-"id": "fh144415428",
-"t": "Coinbase Has $22B in USDC While Strategy Bleeds Leverage—Balance-Sheet Durability Wins the Cycle",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=d3166e89642429d6c2beaad4ab7688a9886e3e414ac39d4e46b5696f5c37cd34",
-"ts": 1796732100,
-"de": "Coinbase hält 22 Mrd. $ in USDC, während Strategy Hebel abbaut; Bilanzstärke gewinnt.",
-"s": "p",
-"r": 2
-},
-{
-"id": "45be5832-8ddf-34d4-9300-82565dc4bf68",
-"t": "SOFI Joins FICO's Preferred Program: Can It Boost Mortgage Lending?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/real-estate/articles/sofi-joins-ficos-preferred-program-172200192.html",
-"ts": 1796664120,
-"de": "SoFi tritt FICOs Preferred-Programm bei: Kann das die Hypothekenvergabe ankurbeln?",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-10T05:32+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 10,
@@ -6478,17 +6425,17 @@
 "mean": 2.5417,
 "n": 22
 },
-"at": "2026-12-10T05:32+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "AXON": {
 "rd": {
-"rank": 625,
+"rank": 624,
 "m": 1,
 "m24": 1,
 "up": 4,
-"r24": 617,
+"r24": 618,
 "name": "Axon Enterprise",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "AXON",
 "news": [
@@ -6501,6 +6448,13 @@
 "de": "Axon handelt mit 47-fachem Forward-KGV: Kaufen vor 2027?",
 "s": "o",
 "r": 2
+},
+{
+"id": "ef218e4a-c147-3a6e-97ea-3107c64acab8",
+"t": "Axon Enterprise vs. Snowflake: Which Stock Is a Better Buy for 2027?",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/axon-enterprise-vs-snowflake-stock-163502664.html",
+"ts": 1796834102
 },
 {
 "id": "933b3809-4420-37a6-afa1-44c93fb5cc4a",
@@ -6533,6 +6487,13 @@
 "r": 2
 },
 {
+"id": "ef9d0ceb-2f4b-3efb-9efb-32f0d5bfcaf8",
+"t": "AppLovin Corp. (APP) Gets Double Boost From Investors, Analyst",
+"src": "Insider Monkey",
+"url": "https://finance.yahoo.com/markets/stocks/articles/applovin-corp-app-gets-double-051618216.html",
+"ts": 1796794578
+},
+{
 "id": "6c8e98f1-c7fa-3dae-9fcc-4cdfc2dfaa20",
 "t": "AppLovin Soars 10% on Stifel Top-Pick Call as CEO Touts Model Update: “A New Period of Prosperity”",
 "src": "TIKR",
@@ -6563,37 +6524,14 @@
 "r": 2
 },
 {
-"id": "623c2737-bbbb-3512-ae79-c9066055086f",
-"t": "22% Below Fair Value As Axon Enterprise (AXON) Reshapes Its Board",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/22-below-fair-value-axon-020947119.html",
-"ts": 1796695787,
-"de": "Axon Enterprise: 22 % unter fairem Wert, während Axon seinen Verwaltungsrat umgestaltet.",
-"s": "o",
-"r": 2
-},
-{
-"id": "987df55b-4f6a-3f17-b71f-2ef426699a80",
-"t": "Does Software Growth Change The Bull Case For Axon (AXON)?",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/does-software-growth-change-bull-011052728.html",
-"ts": 1796692252,
-"de": "Axon Enterprise: Verändert das Softwarewachstum das Bullen-Szenario für Axon?",
-"s": "p",
-"r": 3
-},
-{
-"id": "fh144406779",
-"t": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
-"src": "ChartMill",
-"url": "https://finnhub.io/api/news?id=b12773636dca0662a33e9a9cacc9202545ea67c2b354ae2dd4487c345dad0173",
-"ts": 1796673952,
-"de": "Axon Enterprise: S&P-500-Spitzenreiter und -Verlierer: Gewinner und Verlierer der heutigen US-Sitzung.",
-"s": "o",
-"r": 2
+"id": "685eecc5-1a44-39ec-91b4-9332a4bc8076",
+"t": "Motorola Solutions Stock Is Up Nearly 48% This Year and Its Dividend Just Got an 11% Raise",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/motorola-solutions-stock-nearly-48-174745118.html",
+"ts": 1796752065
 }
 ],
-"newsAsOf": "2026-12-10T05:32+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 15,
@@ -6681,20 +6619,34 @@
 "mean": 1.7143,
 "n": 19
 },
-"at": "2026-12-10T05:32+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "IREN": {
 "rd": {
-"rank": 650,
+"rank": 649,
 "m": 1,
 "m24": 8,
 "up": 1,
-"r24": 49,
+"r24": 57,
 "name": "Iris Energy",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "IREN",
 "news": [
+{
+"id": "5b60ce2d-5cd3-3fd4-a2c4-704e09bbe1a6",
+"t": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-funding-risks-explained-coreweave-073547926.html",
+"ts": 1796888147
+},
+{
+"id": "f030b96f-6ec2-30b1-bff9-a22facf46529",
+"t": "Neocloud stocks fall after-hours as Nscale delays $45 bln Anthropic project",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html",
+"ts": 1796882731
+},
 {
 "id": "a60561f1-232a-353b-8aff-5dd2ec560fa9",
 "t": "CRWV, IREN, NBIS Dip As Nvidia Warns Neocloud Funding Risks, Says ‘Adverse Market Conditions’ Could Further Constrain Financing",
@@ -6746,57 +6698,28 @@
 "r": 4
 },
 {
-"id": "06552058-7e7c-320f-a844-1bfe4423a017",
-"t": "Dell Has a $5.8 Billion IREN Order as Bloomberg Sees Neoclouds “Taper Off Sharply”",
+"id": "b2a5d39c-14b7-397c-ad2a-2b47780de61c",
+"t": "Riot Platforms Dropped 11% in a Week: Northland Says It Could Double in the Next 12 Months",
 "src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dell-5-8-billion-iren-153615039.html",
-"ts": 1796830575,
-"de": "Dell hat einen IREN-Auftrag über 5,8 Mrd. Dollar, während Bloomberg Neoclouds stark nachlassen sieht",
-"s": "o",
-"r": 3
+"url": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-dropped-11-week-175056204.html",
+"ts": 1796838656
 },
 {
-"id": "222d4c2d-a348-31ca-aa0d-a7b32f3fd920",
-"t": "Applied Digital vs. IREN: Which AI Stock Comes Out Ahead?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-vs-iren-ai-150129304.html",
-"ts": 1796828489,
-"de": "Applied Digital vs. IREN: Welche KI-Aktie liegt vorne?",
-"s": "o",
-"r": 2
+"id": "5c9bbba0-b178-31fe-a3e4-6f1b1643c99b",
+"t": "Canaccord’s Kingsley Crane Just Set a $190 Target on Nebius. The Stock Is Up 4%. Here’s What It Means for a 65-Year-Old With $150,000 in Nebius",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/canaccord-kingsley-crane-just-set-175023763.html",
+"ts": 1796838623
 },
 {
-"id": "04d4b6f3-0ccc-3d11-9a9a-3bd1a2f197b6",
-"t": "Dell Is the Real Winner as Nvidia Says It Was Able to “Block Several Super Micro Opportunities”",
+"id": "64a1006a-7811-3766-841c-6c4cf92c7abf",
+"t": "Nebius Sinks 7% in a Week as Bloomberg Intelligence Warns “Nearly Every Enabling Condition Has Since Weakened.” Time to Buy?",
 "src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dell-real-winner-nvidia-says-122646542.html",
-"ts": 1796819206,
-"de": "Dell ist der eigentliche Gewinner, da Nvidia mehrere Super-Micro-Chancen blockieren konnte",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144462753",
-"t": "Boost Run: Why This 90% Crash Is A Value Trap, Not A Turnaround Play",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=78620deb60f596012f328048e1eae19823b381e920cce064fe5183e24178ff20",
-"ts": 1796799474,
-"de": "Boost Run: Warum dieser 90-%-Absturz eine Wertfalle und keine Wende ist.",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144471987",
-"t": "Why Hut 8, Galaxy Digital, Cipher Digital could be part of ERCOT’s first fully approved Batch Zero loads",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=2d5911edbf962f77e92e4d150f5b44ff28e71c1cacb793e4eb89798ee7a6a367",
-"ts": 1796770625,
-"de": "Hut 8, Galaxy Digital und Cipher Digital könnten Teil der ersten vollständig genehmigten ERCOT-Batch-Zero-Lasten sein.",
-"s": "p",
-"r": 2
+"url": "https://finance.yahoo.com/markets/stocks/articles/nebius-sinks-7-week-bloomberg-172056511.html",
+"ts": 1796836856
 }
 ],
-"newsAsOf": "2026-12-10T05:32+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 15,
@@ -6869,20 +6792,34 @@
 "mean": 1.5454,
 "n": 21
 },
-"at": "2026-12-10T05:32+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "MRVL": {
 "rd": {
-"rank": 299,
+"rank": 297,
 "m": 1,
-"m24": 3,
+"m24": 1,
 "up": -1,
-"r24": 123,
+"r24": 122,
 "name": "Marvell Technology Group",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "MRVL",
 "news": [
+{
+"id": "2b9032ac-c99a-3090-b1cd-04d4e8ea1fdc",
+"t": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/morningstar-sees-value-avgo-mrvl-073810356.html",
+"ts": 1796888290
+},
+{
+"id": "56babb2b-0293-4daa-ba6c-8429cf0d797a",
+"t": "Adobe stock sinks as 2027 revenue forecast disappoints",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
+"ts": 1796869434
+},
 {
 "id": "bb7cb127-2f50-339d-bdec-1ab004aa7319",
 "t": "Investors are bailing on Marvell, but its CEO isn't",
@@ -6924,6 +6861,27 @@
 "r": 4
 },
 {
+"id": "a84a746e-de14-3eb0-9b87-164290e4c4d5",
+"t": "G Squared’s Victoria Greene Says Broadcom Needs ‘a Beat and a Raise and a Solid Raise’ Ahead of Earnings. Here’s What It Means for a 65-Year-Old With $200,000 in Broadcom",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/g-squared-victoria-greene-says-185222157.html",
+"ts": 1796842342
+},
+{
+"id": "e11a808a-5e83-3748-b6ee-d2574a03ad25",
+"t": "This Stock Has a Realistic Path to 100% Upside. Here’s the Case",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/stock-realistic-path-100-upside-183347573.html",
+"ts": 1796841227
+},
+{
+"id": "ef55a85c-e4b3-3325-b7eb-2cae7f1ab64d",
+"t": "Prediction: This Stock Could Be the Next Broadcom",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/prediction-stock-could-next-broadcom-173312117.html",
+"ts": 1796837592
+},
+{
 "id": "355860a3-eb19-33ba-89a0-d3fe0800039d",
 "t": "Astera Labs Rises 4% as Canaccord Starts It at Buy, Says “Fear Is a Poor Appraiser”",
 "src": "TIKR",
@@ -6932,59 +6890,9 @@
 "de": "Astera Labs steigt um 4%, nachdem Canaccord die Aktie mit Kaufempfehlung aufgenommen hat.",
 "s": "p",
 "r": 4
-},
-{
-"id": "99e188b5-7d28-322d-9770-43807f7dac96",
-"t": "A 60-Year-Old Who Bought 1,000 Marvell Shares at $92 Just Watched It Rise 3% After CEO Matt Murphy Defended the Lumentum Deal to Jim Cramer. Here’s How Much His Gain Has Grown",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/60-old-bought-1-000-155656582.html",
-"ts": 1796831816,
-"de": "Ein 60-Jähriger, der 2017 Marvell-Aktien zu 92 Dollar kaufte, sieht Gewinn steigen, nachdem CEO Matt Murphy den Lumentum-Deal verteidigte.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fd197ae7-3c60-301b-a975-d0b76299125f",
-"t": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims “Industry’s Longest Copper Reach.” Time to Buy?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/credo-sinks-22-week-ai-155205383.html",
-"ts": 1796831525,
-"de": "Credo fällt binnen einer Woche um 22%, Marvell wirbt mit der „längsten Kupferreichweite der Branche“. Zeit zum Kauf?",
-"s": "o",
-"r": 2
-},
-{
-"id": "83de37b6-7307-30d2-b34d-8d2ac5ac9704",
-"t": "Big Tech Can’t Quit Broadcom—It’s Paying $100 Billion to Stay Locked In",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/big-tech-t-quit-broadcom-154511548.html",
-"ts": 1796831111,
-"de": "Big Tech kommt von Broadcom nicht los: 100 Mrd. Dollar für den Verbleib",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144466336",
-"t": "Marvell Rises 3% as CEO Defends Lumentum Deal on Mad Money",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=64f17abf0bbf731f0b27c514bf0bcbb89da9b41baa253f59352f1bdabf6cce46",
-"ts": 1796829511,
-"de": "Marvell steigt 3%, da CEO bei Mad Money den Lumentum-Deal verteidigt",
-"s": "p",
-"r": 3
-},
-{
-"id": "fh144468516",
-"t": "Marvell Technology, Inc. (MRVL) Presents at Barclays 24th Annual Global Technology Conference Transcript",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=380b7013caaf950dde74af600e6778f84a0d3117a462b751ea547e82d6ccb931",
-"ts": 1796826909,
-"de": "Marvell Technology präsentiert auf der Barclays 24. Global Technology Conference: Transkript",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-10T05:32+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 33,
@@ -7002,7 +6910,7 @@
 "asOf": "2026-12-10"
 },
 "tgt": {
-"a": 254.3305,
+"a": 254.3306,
 "md": 250.0,
 "h": 370.0,
 "l": 145.0,
@@ -7084,8 +6992,8 @@
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": 17.7827,
-"pe": 96.175,
+"pf": 17.5806,
+"pe": 47.7888,
 "mc": 138488610816.0,
 "nm": 13.595,
 "gm": 52.532,
@@ -7100,20 +7008,34 @@
 "mean": 1.4524,
 "n": 38
 },
-"at": "2026-12-10T05:32+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "DELL": {
 "rd": {
-"rank": 113,
+"rank": 110,
 "m": 3,
-"m24": 3,
+"m24": 2,
 "up": 5,
-"r24": 124,
+"r24": 123,
 "name": "Dell",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "DELL",
 "news": [
+{
+"id": "6e9fed1e-5620-3da1-a846-ef7c929acf29",
+"t": "Dell Technologies’ $132 Billion Backlog Highlights Surging AI Demand as PC Outlook Weakens",
+"src": "MarketBeat",
+"url": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-132-billion-backlog-071207025.html",
+"ts": 1796886727
+},
+{
+"id": "fa5d07c3-45cb-3278-9763-7f0d3e8b4d15",
+"t": "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/markets/stocks/articles/michael-dell-sends-urgent-message-033300181.html",
+"ts": 1796873580
+},
 {
 "id": "55e59754-1d24-35fb-b728-369353d260de",
 "t": "Is Dell Technologies (DELL) Becoming A Bigger Force In AI Infrastructure?",
@@ -7123,6 +7045,20 @@
 "de": "Wird Dell Technologies (DELL) zu einer größeren Kraft in der KI-Infrastruktur?",
 "s": "p",
 "r": 2
+},
+{
+"id": "aa659636-c0c5-45fc-8b77-02d08c6a5a32",
+"t": "How Nvidia's chips move across the world",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html",
+"ts": 1796851786
+},
+{
+"id": "2800be77-67e7-3b00-8110-b01b52a36d3a",
+"t": "As NVIDIA & Fed Rattle Markets, Buy These 3 Earnings Growth Stocks Now",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-fed-rattle-markets-buy-190000402.html",
+"ts": 1796842800
 },
 {
 "id": "fh144469457",
@@ -7173,49 +7109,9 @@
 "de": "Josh Brown zu Dell: 200 Mrd. Dollar Umsatz in diesem Jahr, dennoch eine fallende Aktie. Zeit zum Kauf?",
 "s": "o",
 "r": 2
-},
-{
-"id": "68e4d61a-8a46-3379-ab5e-3d03474532f5",
-"t": "HPQ vs DELL: growth momentum against valuation and income",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/hpq-vs-dell-growth-momentum-135233341.html",
-"ts": 1796824353,
-"de": "HPQ vs. DELL: Wachstumsdynamik gegen Bewertung und Ertrag",
-"s": "o",
-"r": 2
-},
-{
-"id": "04d4b6f3-0ccc-3d11-9a9a-3bd1a2f197b6",
-"t": "Dell Is the Real Winner as Nvidia Says It Was Able to “Block Several Super Micro Opportunities”",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dell-real-winner-nvidia-says-122646542.html",
-"ts": 1796819206,
-"de": "Dell ist der eigentliche Gewinner, da Nvidia mehrere Super-Micro-Chancen blockieren konnte",
-"s": "p",
-"r": 2
-},
-{
-"id": "2a757aa0-61c5-3138-87e0-6e5e173f1228",
-"t": "Sandisk’s CEO: DRAM Is “20 to 40x More Expensive Than NAND.” Good News for Sandisk, Less So for Micron",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-ceo-dram-20-40x-102406712.html",
-"ts": 1796811846,
-"de": "Sandisk-CEO: DRAM ist 20- bis 40-mal teurer als NAND; gut für Sandisk, weniger für Micron.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144464258",
-"t": "Michael Dell Says 2027 Is the Year AI Goes From 'Answering Questions' to 'Getting Work Done,' Warns 'Nothing Else Will Matter' If Firms Get AI Wrong",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=ea8679b83f82317f14b71ef4cbb4fbb8d0895c790baa591c33ea70727e3861ae",
-"ts": 1796804378,
-"de": "Michael Dell: 2027 wird das Jahr, in dem KI von Fragenbeantwortung zur Arbeitserledigung übergeht; Fehler warnen ihn.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-10T05:32+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 17,
@@ -7315,8 +7211,8 @@
 "asOf": "2026-12-10"
 },
 "yfund": {
-"pf": 10.1781,
-"pe": 14.9245,
+"pf": 10.1258,
+"pe": 14.5803,
 "mc": 225084080128.0,
 "nm": 8.655,
 "gm": 20.121,
@@ -7331,7 +7227,7 @@
 "mean": 1.8621,
 "n": 25
 },
-"at": "2026-12-10T05:32+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "AKAM": {
 "rd": {
@@ -7341,7 +7237,7 @@
 "up": 5,
 "r24": 0,
 "name": "Akamai",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "AKAM",
 "news": [
@@ -7366,6 +7262,13 @@
 "r": 2
 },
 {
+"id": "bcc59bd9-e889-33c1-a82e-9185ba328566",
+"t": "Will Rising AI Traffic Create New Growth Opportunities for Cloudflare?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/technology/ai/articles/rising-ai-traffic-create-growth-134200518.html",
+"ts": 1796823720
+},
+{
 "id": "8a4468d7-6f21-32b7-ae18-b55b4ea79b9b",
 "t": "Insiders Are Buying These 3 Large Cap Stocks",
 "src": "Zacks",
@@ -7374,6 +7277,13 @@
 "de": "Akamai Technologies: Insider kaufen diese drei Large-Cap-Aktien",
 "s": "p",
 "r": 2
+},
+{
+"id": "d610b5bd-0ba6-36f5-aba4-07af8b53d445",
+"t": "LYFT or AKAM: Which Is the Better Value Stock Right Now?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/lyft-akam-better-value-stock-154002261.html",
+"ts": 1796744402
 },
 {
 "id": "fh144423410",
@@ -7424,29 +7334,9 @@
 "de": "Produktive KI-Skalierung, Echtzeit-Edge-Analytik und Cloud-Migrationen treiben Akamai-Cloud-Adoption weltweit.",
 "s": "p",
 "r": 2
-},
-{
-"id": "fh144401288",
-"t": "Akamai Announces New Enterprise Customer Deployments And Capacity Expansions Across Cloud Computing Platform Amid Growing AI Demand",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=55e1bc81cd0b9556e7a5ef4f2acd5519abbfdc05b992fd692b570a04f4f81cee",
-"ts": 1796628776,
-"de": "Akamai kündigt neue Enterprise-Kundenbereitstellungen und Kapazitätserweiterungen bei wachsender KI-Nachfrage an.",
-"s": "p",
-"r": 4
-},
-{
-"id": "fh144400639",
-"t": "Why Is Akamai Technologies Stock Soaring Monday?",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=4f98c50ed085e7bbb600866f75654fb2a5402140d2556bbd17725c60ce698c53",
-"ts": 1796627971,
-"de": "Warum die Akamai-Aktie am Montag stark steigt.",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-10T05:32+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 12,
@@ -7540,7 +7430,7 @@
 },
 "yfund": {
 "pf": 16.4709,
-"pe": 41.8382,
+"pe": 41.685,
 "mc": 16413280256.0,
 "nm": 8.836,
 "gm": 56.393,
@@ -7555,20 +7445,34 @@
 "mean": 2.0,
 "n": 22
 },
-"at": "2026-12-10T05:32+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "SNOW": {
 "rd": {
-"rank": 441,
+"rank": 439,
 "m": 1,
 "m24": 4,
 "up": 1,
-"r24": 106,
+"r24": 108,
 "name": "Snowflake",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "SNOW",
 "news": [
+{
+"id": "7fed9006-4a97-3c23-8fe8-f6ede566a07f",
+"t": "Palantir Stock Has Another 50% Rally Potential",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-another-50-rally-170310575.html",
+"ts": 1796835790
+},
+{
+"id": "ef218e4a-c147-3a6e-97ea-3107c64acab8",
+"t": "Axon Enterprise vs. Snowflake: Which Stock Is a Better Buy for 2027?",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/axon-enterprise-vs-snowflake-stock-163502664.html",
+"ts": 1796834102
+},
 {
 "id": "1311cbf2-1a54-3567-946b-43a22a231992",
 "t": "Snowflake CEO: “The Value Builds Up in the Data Layer,” Not the Model. Its Margins Have to Prove It",
@@ -7648,29 +7552,9 @@
 "de": "Snowflake-Aktie: Hat sich das Bullenszenario nach angehobener Prognose verändert?",
 "s": "p",
 "r": 4
-},
-{
-"id": "9bc3149f-62cf-3a1d-918d-a1d5d3721fe8",
-"t": "Snowflake (SNOW) Appoints Brad Floering As CFO After Brian Robins Departure",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-snow-appoints-brad-floering-020724944.html",
-"ts": 1796782044,
-"de": "Snowflake ernennt Brad Floering zum CFO nach Abgang von Brian Robins.",
-"s": "o",
-"r": 3
-},
-{
-"id": "173aac6f-82fa-3c17-ba29-00124aa852e0",
-"t": "Mizuho’s top large-cap software stock",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-top-large-cap-software-193859640.html",
-"ts": 1796758739,
-"de": "Mizuhos Top-Pick unter den Software-Large-Caps",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-10T05:32+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 35,
@@ -7688,11 +7572,11 @@
 "asOf": "2026-12-10"
 },
 "tgt": {
-"a": 430.1491,
+"a": 433.4133,
 "md": 440.0,
 "h": 540.0,
-"l": 280.0,
-"n": 47,
+"l": 300.0,
+"n": 46,
 "src": "Yahoo",
 "asOf": "2026-12-10"
 },
@@ -7783,20 +7667,20 @@
 },
 "yrec": {
 "key": "strong_buy",
-"mean": 1.38,
-"n": 47
+"mean": 1.3878,
+"n": 46
 },
-"at": "2026-12-10T05:32+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "ALAB": {
 "rd": {
-"rank": 741,
+"rank": 738,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 719,
+"r24": 723,
 "name": "Astera Labs",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "ALAB",
 "news": [
@@ -7901,7 +7785,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-10T05:32+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 15,
@@ -7996,7 +7880,7 @@
 "pv": 4288,
 "cv": 8159,
 "po": 28573,
-"co": 44484,
+"co": 44571,
 "exp": 4,
 "asOf": "2026-12-10"
 },
@@ -8014,17 +7898,17 @@
 },
 "yrec": {
 "key": "buy",
-"mean": 1.8,
+"mean": 1.7692,
 "n": 22
 },
-"at": "2026-12-10T05:32+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "STRL": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "STRL",
 "news": [
@@ -8129,7 +8013,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-10T05:32+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 9,
@@ -8180,7 +8064,7 @@
 "oi": 0.87,
 "pv": 242,
 "cv": 302,
-"po": 3845,
+"po": 3850,
 "co": 4421,
 "exp": 1,
 "asOf": "2026-12-10"
@@ -8202,17 +8086,14 @@
 "mean": 1.1111,
 "n": 8
 },
-"at": "2026-12-10T05:32+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "IBM": {
 "rd": {
-"rank": 92,
-"m": 4,
-"m24": 6,
-"up": 15,
-"r24": 81,
-"name": "IBM",
-"asOf": "2026-12-10T07:33+00:00"
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "IBM",
 "news": [
@@ -8317,7 +8198,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-10T05:32+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 8,
@@ -8390,17 +8271,17 @@
 "mean": 2.2692,
 "n": 24
 },
-"at": "2026-12-10T05:32+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "BE": {
 "rd": {
-"rank": 95,
+"rank": 100,
 "m": 4,
-"m24": 10,
+"m24": 9,
 "up": 3,
-"r24": 43,
+"r24": 44,
 "name": "Bloom Energy",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "BE",
 "news": [
@@ -8505,7 +8386,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-10T05:32+00:00",
+"newsAsOf": "2026-12-10T08:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -8597,7 +8478,7 @@
 "pc": {
 "vol": 0.61,
 "oi": 0.98,
-"pv": 23797,
+"pv": 23794,
 "cv": 39037,
 "po": 129152,
 "co": 131837,
@@ -8606,7 +8487,7 @@
 },
 "yfund": {
 "pf": 36.1576,
-"pe": 117.3273,
+"pe": 109.9943,
 "mc": 57236180992.0,
 "nm": 13.533,
 "gm": 31.768,
@@ -8621,17 +8502,17 @@
 "mean": 2.1379,
 "n": 26
 },
-"at": "2026-12-10T05:32+00:00"
+"at": "2026-12-10T08:33+00:00"
 },
 "IONQ": {
 "rd": {
-"rank": 646,
+"rank": 645,
 "m": 1,
 "m24": 4,
 "up": 4,
-"r24": 110,
+"r24": 133,
 "name": "IonQ",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "IONQ",
 "news": [
@@ -8816,7 +8697,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "GLXY",
 "news": [
@@ -9044,7 +8925,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "DOCN",
 "news": [
@@ -9249,13 +9130,13 @@
 },
 "RKLB": {
 "rd": {
-"rank": 68,
+"rank": 66,
 "m": 7,
 "m24": 9,
 "up": 25,
-"r24": 48,
+"r24": 50,
 "name": "Rocket Lab USA",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "RKLB",
 "news": [
@@ -9480,13 +9361,13 @@
 },
 "CRWV": {
 "rd": {
-"rank": 54,
-"m": 10,
-"m24": 12,
-"up": 18,
-"r24": 39,
+"rank": 43,
+"m": 11,
+"m24": 11,
+"up": 19,
+"r24": 41,
 "name": "CoreWeave",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "CRWV",
 "news": [
@@ -9717,7 +9598,7 @@
 "up": 7,
 "r24": 134,
 "name": "Applied Blockchain",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "APLD",
 "news": [
@@ -9946,9 +9827,9 @@
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 209,
+"r24": 206,
 "name": "Applied Materials",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "AMAT",
 "news": [
@@ -10131,7 +10012,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "ULTA",
 "news": [
@@ -10328,13 +10209,13 @@
 },
 "MARA": {
 "rd": {
-"rank": 632,
+"rank": 631,
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 622,
+"r24": 623,
 "name": "Marathon Digital Holdings",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "MARA",
 "news": [
@@ -10562,7 +10443,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "CLSK",
 "news": [
@@ -10776,7 +10657,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "RIOT",
 "news": [
@@ -10969,7 +10850,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "HIVE",
 "news": [
@@ -11102,7 +10983,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "CORZ",
 "news": [
@@ -11330,7 +11211,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "SATS",
 "news": [
@@ -11483,13 +11364,13 @@
 },
 "BABA": {
 "rd": {
-"rank": 271,
+"rank": 270,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 290,
+"r24": 286,
 "name": "Alibaba",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "BABA",
 "news": [
@@ -11836,7 +11717,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "LNVGY",
 "news": [
@@ -12082,13 +11963,13 @@
 },
 "KTOS": {
 "rd": {
-"rank": 142,
+"rank": 148,
 "m": 2,
 "m24": 1,
 "up": 5,
-"r24": 321,
+"r24": 318,
 "name": "Kratos Defense &amp; Security Solutions",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "KTOS",
 "news": [
@@ -12313,13 +12194,13 @@
 },
 "NBIS": {
 "rd": {
-"rank": 40,
+"rank": 37,
 "m": 13,
-"m24": 24,
+"m24": 23,
 "up": 30,
 "r24": 26,
 "name": "Nebius Group",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "NBIS",
 "news": [
@@ -12547,7 +12428,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "REGN",
 "news": [
@@ -12775,7 +12656,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "ORLY",
 "news": [
@@ -12973,7 +12854,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "ROP",
 "news": [
@@ -13198,13 +13079,13 @@
 },
 "PANW": {
 "rd": {
-"rank": 115,
+"rank": 112,
 "m": 3,
 "m24": 13,
 "up": 4,
-"r24": 35,
+"r24": 33,
 "name": "Palo Alto Networks",
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "PANW",
 "news": [
@@ -13432,7 +13313,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "ABNB",
 "news": [
@@ -13660,7 +13541,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "ADP",
 "news": [
@@ -13888,7 +13769,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "CCEP",
 "news": [
@@ -14043,7 +13924,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T07:33+00:00"
+"asOf": "2026-12-10T08:33+00:00"
 },
 "tk": "IDXX",
 "news": [
