@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T15:05+00:00",
+"updated": "2026-12-10T15:35+00:00",
 "weights": {
 "tech": 25,
 "fund": 20,
@@ -29,7 +29,7 @@
 "ana": 67,
 "ins": 65,
 "pos": 56,
-"sent": 52,
+"sent": 47,
 "mkt": 50
 },
 "cov": 100,
@@ -154,42 +154,41 @@
 ]
 },
 "AMZN": {
-"t": 55,
-"lbl": "neutral",
+"t": 57,
+"lbl": "positiv",
 "parts": {
 "tech": 64,
 "fund": 54,
 "ana": 62,
 "ins": 46,
-"pos": 44,
-"sent": 45,
+"pos": 56,
+"sent": 58,
 "mkt": 50
 },
 "cov": 100,
-"chg": -2,
+"chg": 0,
 "why": [
 "Technik: Minervini 7/8, rel. Stärke 68/99, RSI 50",
 "Bewertung: fair",
 "SEC: Umsatz +12 %, FCF-Marge 21 %",
 "Kursziel +27 %",
-"Abgeordnete: 2 Käufe/3 Verkäufe",
-"News überwiegend negativ"
+"Abgeordnete: 2 Käufe/3 Verkäufe"
 ]
 },
 "GOOGL": {
-"t": 50,
+"t": 52,
 "lbl": "neutral",
 "parts": {
 "tech": 31,
 "fund": 55,
 "ana": 66,
 "ins": 42,
-"pos": 50,
-"sent": 68,
+"pos": 60,
+"sent": 85,
 "mkt": 50
 },
 "cov": 100,
-"chg": -1,
+"chg": 1,
 "why": [
 "Technik: Minervini 1/8, rel. Stärke 43/99, RSI 44",
 "Bewertung: guenstig",
@@ -434,19 +433,19 @@
 ]
 },
 "S": {
-"t": 63,
+"t": 62,
 "lbl": "positiv",
 "parts": {
 "tech": 90,
 "fund": 66,
 "ana": 43,
 "ins": 50,
-"pos": 51,
+"pos": 35,
 "sent": 62,
 "mkt": 50
 },
 "cov": 100,
-"chg": 2,
+"chg": 1,
 "why": [
 "Technik: Minervini 8/8, rel. Stärke 99/99, nahe 52W-Hoch, RSI 71",
 "SEC: Umsatz +22 %, FCF-Marge 6 %",
@@ -455,19 +454,19 @@
 ]
 },
 "AFRM": {
-"t": 58,
+"t": 57,
 "lbl": "positiv",
 "parts": {
 "tech": 43,
 "fund": 67,
 "ana": 67,
 "ins": 50,
-"pos": 62,
-"sent": 72,
+"pos": 56,
+"sent": 73,
 "mkt": 50
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
 "Technik: Minervini 3/8, rel. Stärke 56/99, RSI 45",
 "Bewertung: guenstig",
@@ -484,8 +483,8 @@
 "fund": 58,
 "ana": 53,
 "ins": 42,
-"pos": 41,
-"sent": 52,
+"pos": 28,
+"sent": 66,
 "mkt": 50
 },
 "cov": 100,
@@ -495,30 +494,30 @@
 "Bewertung: teuer",
 "SEC: Umsatz +39 %, FCF-Marge 13 %",
 "Analysten stufen hoch",
-"Kursziel -1 %"
+"Kursziel -1 %",
+"News überwiegend positiv"
 ]
 },
 "DDOG": {
-"t": 56,
+"t": 55,
 "lbl": "neutral",
 "parts": {
 "tech": 50,
 "fund": 62,
 "ana": 67,
 "ins": 46,
-"pos": 50,
-"sent": 61,
+"pos": 48,
+"sent": 59,
 "mkt": 50
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
 "Technik: Minervini 4/8, rel. Stärke 60/99, RSI 47",
 "Bewertung: teuer",
 "SEC: Umsatz +35 %, FCF-Marge 29 %",
 "Kursziel +45 %",
-"Abgeordnete: 2 Käufe/1 Verkäufe",
-"News überwiegend positiv"
+"Abgeordnete: 2 Käufe/1 Verkäufe"
 ]
 },
 "HOOD": {
@@ -529,8 +528,8 @@
 "fund": 52,
 "ana": 65,
 "ins": 65,
-"pos": 52,
-"sent": 55,
+"pos": 50,
+"sent": 53,
 "mkt": 50
 },
 "cov": 100,
@@ -573,8 +572,8 @@
 "fund": 68,
 "ana": 64,
 "ins": 62,
-"pos": 51,
-"sent": 40,
+"pos": 58,
+"sent": 33,
 "mkt": 50
 },
 "cov": 100,
@@ -584,7 +583,8 @@
 "Bewertung: fair",
 "SEC: Umsatz +54 %, FCF-Marge 29 %",
 "Kursziel +85 %",
-"Abgeordnete: 3 Käufe/0 Verkäufe"
+"Abgeordnete: 3 Käufe/0 Verkäufe",
+"News überwiegend negativ"
 ]
 },
 "COIN": {
@@ -595,8 +595,8 @@
 "fund": 56,
 "ana": 65,
 "ins": 50,
-"pos": 42,
-"sent": 54,
+"pos": 36,
+"sent": 61,
 "mkt": 50
 },
 "cov": 100,
@@ -606,23 +606,24 @@
 "Bewertung: fair",
 "SEC: Umsatz -35 %, FCF-Marge 25 %",
 "Kursziel +67 %",
-"Leerverkauf 13 %"
+"Leerverkauf 13 %",
+"News überwiegend positiv"
 ]
 },
 "RDDT": {
-"t": 48,
+"t": 49,
 "lbl": "neutral",
 "parts": {
 "tech": 26,
 "fund": 69,
 "ana": 61,
 "ins": 50,
-"pos": 44,
+"pos": 50,
 "sent": 41,
 "mkt": 50
 },
 "cov": 100,
-"chg": 0,
+"chg": 1,
 "why": [
 "Technik: Minervini 1/8, rel. Stärke 17/99, RSI 42",
 "Bewertung: fair",
@@ -950,7 +951,7 @@
 "ana": 68,
 "ins": 65,
 "pos": 56,
-"sent": 36,
+"sent": 38,
 "mkt": 50
 },
 "cov": 100,
@@ -1351,19 +1352,19 @@
 ]
 },
 "ORLY": {
-"t": 51,
+"t": 50,
 "lbl": "neutral",
 "parts": {
 "tech": 54,
 "fund": 51,
 "ana": 57,
 "ins": 50,
-"pos": 36,
-"sent": 52,
+"pos": 34,
+"sent": 48,
 "mkt": 50
 },
 "cov": 100,
-"chg": 1,
+"chg": 0,
 "why": [
 "Technik: Minervini 4/8, Golden Cross, RSI 48",
 "Bewertung: ambitioniert",
@@ -1420,7 +1421,7 @@
 "fund": 55,
 "ana": 50,
 "ins": 42,
-"pos": 60,
+"pos": 59,
 "sent": 72,
 "mkt": 50
 },
@@ -1538,13 +1539,13 @@
 "2026-12-07": 53,
 "2026-12-08": 58,
 "2026-12-09": 57,
-"2026-12-10": 55
+"2026-12-10": 57
 },
 "GOOGL": {
 "2026-12-07": 51,
 "2026-12-08": 49,
 "2026-12-09": 51,
-"2026-12-10": 50
+"2026-12-10": 52
 },
 "TSLA": {
 "2026-12-07": 53,
@@ -1616,13 +1617,13 @@
 "2026-12-07": 53,
 "2026-12-08": 63,
 "2026-12-09": 61,
-"2026-12-10": 63
+"2026-12-10": 62
 },
 "AFRM": {
 "2026-12-07": 57,
 "2026-12-08": 59,
 "2026-12-09": 58,
-"2026-12-10": 58
+"2026-12-10": 57
 },
 "NET": {
 "2026-12-07": 58,
@@ -1634,7 +1635,7 @@
 "2026-12-07": 53,
 "2026-12-08": 56,
 "2026-12-09": 56,
-"2026-12-10": 56
+"2026-12-10": 55
 },
 "HOOD": {
 "2026-12-07": 43,
@@ -1664,7 +1665,7 @@
 "2026-12-07": 48,
 "2026-12-08": 49,
 "2026-12-09": 48,
-"2026-12-10": 48
+"2026-12-10": 49
 },
 "FTNT": {
 "2026-12-07": 50,
@@ -1883,7 +1884,7 @@
 },
 "ORLY": {
 "2026-12-09": 50,
-"2026-12-10": 51
+"2026-12-10": 50
 },
 "IDXX": {
 "2026-12-09": 56,
