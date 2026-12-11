@@ -75,29 +75,29 @@
   "risiken": "Die Bewertung ist gestreckt, da das Wachstum laut PEG bereits eingepreist ist. Der Analystenkonsens liegt mit 14 Halten unter dem aktuellen Kurs, und die Verschuldung je Eigenkapital liegt bei 0,98."
  },
  "AFRM": {
-  "asOf": "2026-12-10T08:35+00:00",
-  "basis": "2026-12-09",
-  "bilanz": "Netto-Cash, hohe Margen",
+  "asOf": "2026-12-11T22:26+00:00",
+  "basis": "2026-12-11",
+  "bilanz": "hohe Verschuldung, aber sehr profitabel",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Letztes Quartal Gewinn 21,9 % über Erwartung",
+    "text": "Umsatz im Quartal um 35 % gestiegen",
     "typ": "ok"
    },
    {
-    "text": "Kurs unter SMA 50 und 200",
+    "text": "Beta 3,73, starke Kursschwankungen möglich",
     "typ": "warn"
    },
    {
-    "text": "Beta 3,77, stark schwankungsanfällig",
-    "typ": "bad"
+    "text": "Letztes Quartal Gewinn über Erwartung",
+    "typ": "ok"
    }
   ],
-  "fazit": "Affirm notiert bei 62,40 USD, rund 27 % unter dem 52-Wochen-Hoch, und liegt unter SMA 50 und 200, der Trend ist angeschlagen. Die Aktie wirkt günstig bewertet mit einem KGV von etwa 11 und einem Analysten-Kursziel von im Schnitt 96,08 USD, was rund 54 % Potenzial entspricht. Die letzten Quartalszahlen übertrafen die Erwartungen deutlich, Umsatz und Gewinn wuchsen zweistellig. Das wichtigste Thema ist das starke Weihnachtsgeschäft laut CFO.",
-  "lvl": "hold",
+  "fazit": "Affirm notiert bei 66,17 USD nach einem Tagesplus von 7,35 % und liegt 22,9 % unter dem 52-Wochen-Hoch; der Trend ist seitwärts, das Volumen deutlich erhöht. Die Bewertung wirkt mit einem KGV von 10,4 günstig, die Analysten sehen im Durchschnitt 96,29 USD Kursziel (45,5 % Potenzial) bei überwiegend Kaufempfehlungen. Im Mittelpunkt der News stehen die FDIC-Genehmigung für eine eigene Bank und die positive Einschätzung von Wells Fargo und RBC.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Aktie ist sehr schwankungsanfällig mit einem Beta von 3,77. Die Verschuldung im Verhältnis zum Eigenkapital liegt bei 1,78, und das Marktumfeld ist gemischt mit einem Nasdaq 100 deutlich unter seiner 200-Tage-Linie."
+  "risiken": "Die Aktie ist sehr schwankungsanfällig mit einem Beta von 3,73. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,78 hoch."
  },
  "AKAM": {
   "asOf": "2026-12-11T15:35+00:00",
@@ -1775,29 +1775,29 @@
   "risiken": "Die Aktie schwankt stark (Beta 3,39) und ist seit dem Hoch deutlich gefallen. Insider haben in den letzten 90 Tagen Aktien im Wert von rund 111 Mio. USD verkauft, ohne Käufe."
  },
  "SNOW": {
-  "asOf": "2026-12-09T07:34+00:00",
-  "basis": "2026-12-08",
-  "bilanz": "Netto-Cash 5,4 Mrd. USD, hohe Verschuldung",
+  "asOf": "2026-12-11T22:26+00:00",
+  "basis": "2026-12-11",
+  "bilanz": "Netto-Cash, aber Verluste",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Umsatz im Quartal 43 % über Vorjahr",
+    "text": "Umsatz im Quartal plus 43 % zum Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "Bewertung teuer, Kurs-Umsatz 17,8",
+    "text": "Hohe Insiderverkäufe, 467,6 Mio. USD in 90 Tagen",
     "typ": "warn"
    },
    {
-    "text": "Nettomarge -17,2 %, Gewinn unter Erwartung",
+    "text": "Gewinn verfehlt Erwartung um 6,4 %",
     "typ": "bad"
    }
   ],
-  "fazit": "Snowflake liegt mit 298,28 USD rund 19 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist laut Scanner intakt (RSI 52,8). Die Bewertung wird als teuer eingestuft (Kurs-Umsatz 17,8, erwartetes KGV 94,8). Analysten sehen im Schnitt 430 USD Kursziel, rund 44 % über dem Kurs, bei 50 von 47 Stimmen mit Kauf-Tendenz. Das wichtigste Thema sind der CFO-Wechsel und das leicht unter Erwartung liegende Quartal.",
-  "lvl": "hold",
+  "fazit": "Snowflake notiert bei 265,0 USD, 28 % unter dem 52-Wochen-Hoch, nach einem Tagesminus von 5,15 % auf 4,5-fachem Handelsvolumen. Der Trend ist laut Scanner noch aufwärts gerichtet, das Signal lautet Beobachten. Die Bewertung gilt als teuer, mit einem KUV von 16,7 und einem erwarteten KGV von rund 84. Analysten sehen im Schnitt ein Kursziel von 433 USD, was 63,6 % Potenzial entspricht. Das wichtigste Thema sind Insiderverkäufe und ein CEO-Kommentar, dass Snowpark nicht gut lief.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Nettomarge ist mit -17,2 % negativ und die Verschuldung (Schulden/Eigenkapital 4,51) hoch. Der Gewinn je Aktie verfehlte zuletzt die Erwartung um 6,4 %, zudem gab es 88 Insider-Verkäufe über 424 Mio. USD in 90 Tagen."
+  "risiken": "Die Nettomarge liegt bei minus 17,2 %, und der Quartalsgewinn je Aktie verfehlte die Erwartung um 6,4 %. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 4,51 hoch."
  },
  "SOFI": {
   "asOf": "2026-12-10T08:35+00:00",
