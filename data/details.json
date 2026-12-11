@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T04:33:01+00:00",
+"updated": "2026-12-11T05:02:58+00:00",
 "av": {
 "date": "2026-12-11",
 "used": 2,
@@ -184,20 +184,20 @@
 ]
 },
 "batch": [
-"AKAM",
-"ALAB",
-"AMD",
-"AXON",
-"BE",
-"DELL",
-"FTNT",
-"IBM",
-"IREN",
-"MRVL",
-"MU",
-"SNOW",
-"SOFI",
-"STRL"
+"ADP",
+"APLD",
+"ASML",
+"CRWV",
+"DOCN",
+"GILD",
+"GLXY",
+"IONQ",
+"NFLX",
+"ORCL",
+"REGN",
+"RKLB",
+"ROP",
+"TSM"
 ],
 "stocks": {
 "MU": {
@@ -906,6 +906,26 @@
 "tk": "TSM",
 "news": [
 {
+"id": "b1c4786e-04c7-3f9b-9118-b4af567bbe45",
+"t": "Asia stocks tumble as AI funding fears hammer chipmakers",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html",
+"ts": 1796960798,
+"de": "Asien-Aktien stürzen ab, da KI-Finanzierungssorgen Chipwerte belasten",
+"s": "n",
+"r": 4
+},
+{
+"id": "0cf652f0-645f-38a4-8963-564653cb3207",
+"t": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tsla-spcx-slip-overnight-terafab-024704975.html",
+"ts": 1796957224,
+"de": "TSLA und SPCX geben über Nacht nach; Terafab, Samsung und TSMC werben um Chiptalente",
+"s": "o",
+"r": 2
+},
+{
 "id": "ce67ade5-5de3-3599-8366-f8dd85e94b86",
 "t": "77% Upside for Applied Materials? Citi Thinks So, and Here’s How",
 "src": "TIKR",
@@ -984,29 +1004,9 @@
 "de": "Börsen-Ausverkauf vernichtet 1,5 Billionen Dollar an der Wall Street, Nvidia auf Novembertief",
 "s": "n",
 "r": 2
-},
-{
-"id": "0b0bedde-d2a7-3144-9114-0faea420f174",
-"t": "Taiwan Semiconductor Manufacturing (NYSE:TSM) Puts 1,536 Core HPC Chip Into Production",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-nyse-tsm-171215292.html",
-"ts": 1796922735,
-"de": "Taiwan Semiconductor (NYSE: TSM) bringt den HPC-Chip 1.536 Core in die Produktion.",
-"s": "p",
-"r": 4
-},
-{
-"id": "fh144512918",
-"t": "TSMC's November sales slip from October, but Wedbush sees fourth-quarter growth on track",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=524fd59926bb5786cff5b5dd894493e98809863458d68ee7cf2d1a7aba63b64b",
-"ts": 1796916000,
-"de": "TSMCs Umsatz im November sinkt gegenüber Oktober, Wedbush sieht Wachstum im vierten Quartal auf Kurs",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-11T03:03+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -1122,7 +1122,7 @@
 "mean": null,
 "n": 20
 },
-"at": "2026-12-11T03:03+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "ASML": {
 "rd": {
@@ -1197,6 +1197,16 @@
 "r": 2
 },
 {
+"id": "6f9481b4-18cf-3344-9936-69828c16ab90",
+"t": "Applied Materials Keeps Sliding: Why Needham Still Sees 41% Upside",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-keeps-sliding-why-142501392.html",
+"ts": 1796912701,
+"de": "Applied Materials rutscht weiter: Needham sieht 41 % Kurspotenzial",
+"s": "p",
+"r": 2
+},
+{
 "id": "8054b8e1-534b-3d4a-a573-73f75cc33170",
 "t": "China Vows Retaliation Over US Chip, AI Curbs in Defense Bill",
 "src": "Bloomberg",
@@ -1225,19 +1235,9 @@
 "de": "Europäische Aktien geben nach, da die Fed weitere Zinserhöhungen signalisiert; Technologiewerte belasten",
 "s": "n",
 "r": 4
-},
-{
-"id": "fh144501573",
-"t": "ASML: Buy But Its Biggest Threat Is Not China, It's Washington",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=431c0498ecf7ac827ec6fd2dfea7a07d886ec27154510136d3047ade8e4a03fd",
-"ts": 1796890332,
-"de": "ASML: Kaufen, aber die größte Bedrohung ist nicht China, sondern Washington.",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-11T03:03+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 28,
@@ -1255,10 +1255,10 @@
 "asOf": "2026-12-11"
 },
 "tgt": {
-"a": 2061.3052,
-"md": 2137.399,
-"h": 2832.2,
-"l": 833.574,
+"a": 2061.972,
+"md": 2138.09,
+"h": 2833.116,
+"l": 833.8435,
 "n": 16,
 "src": "Yahoo",
 "asOf": "2026-12-11"
@@ -1310,7 +1310,7 @@
 "mean": 1.3659,
 "n": 16
 },
-"at": "2026-12-11T03:03+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "AAPL": {
 "rd": {
@@ -2300,7 +2300,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-11T02:32+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 13,
 "buy": 26,
@@ -2416,7 +2416,7 @@
 "mean": 1.9423,
 "n": 44
 },
-"at": "2026-12-11T02:32+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "ORCL": {
 "rd": {
@@ -2430,6 +2430,16 @@
 },
 "tk": "ORCL",
 "news": [
+{
+"id": "3b54f88c-f99a-382d-8af3-c44381771d50",
+"t": "ORCL Stock Near 3-Year Low: ‘Customer Concentration Risk Is Real,’ Say Analysts Ahead Of Earnings",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/orcl-stock-near-3-low-031340456.html",
+"ts": 1796958820,
+"de": "ORCL-Aktie nahe 3-Jahrestief: Analysten warnen vor Kundenkonzentrationsrisiko vor Zahlen",
+"s": "n",
+"r": 4
+},
 {
 "id": "5cd8bd78-6a95-3eef-bf1d-94fe02b71903",
 "t": "Guggenheim’s $400 Target Says Oracle’s Selloff Went Too Far",
@@ -2519,19 +2529,9 @@
 "de": "Die Kreditmärkte werden 2027 wirklich zu beißen beginnen",
 "s": "n",
 "r": 2
-},
-{
-"id": "1d88f3dc-260f-38f6-8b4b-4f7df9f3c6ea",
-"t": "After CoreWeave Halved in 3 Months This Wall Street Analyst Says It Will Triple in Price",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-halved-3-months-wall-154558410.html",
-"ts": 1796917558,
-"de": "Nach Halbierung von CoreWeave in drei Monaten: Analyst sagt Verdreifachung des Kurses voraus",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-11T02:32+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 25,
@@ -2618,7 +2618,7 @@
 },
 "yfund": {
 "pf": 8.7646,
-"pe": 14.8405,
+"pe": 15.2378,
 "mc": 301669449728.0,
 "nm": 26.36,
 "gm": 63.957,
@@ -2633,7 +2633,7 @@
 "mean": 1.4884,
 "n": 41
 },
-"at": "2026-12-11T02:32+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "CSCO": {
 "rd": {
@@ -8579,7 +8579,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-11T02:32+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 12,
@@ -8637,7 +8637,7 @@
 },
 "yfund": {
 "pf": -21.1297,
-"pe": 16.7709,
+"pe": 17.9761,
 "mc": 13895714816.0,
 "nm": 67.091,
 "gm": 25.29,
@@ -8652,7 +8652,7 @@
 "mean": 1.3333,
 "n": 15
 },
-"at": "2026-12-11T02:32+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "GLXY": {
 "rd": {
@@ -8663,6 +8663,16 @@
 },
 "tk": "GLXY",
 "news": [
+{
+"id": "5841232f-77d8-36dd-b1d0-7817318cb89c",
+"t": "Jim Cramer: Neoclouds Are “the Most Endangered” in AI. CoreWeave and Nebius Have Nowhere to Hide",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-neoclouds-most-endangered-014525612.html",
+"ts": 1796953525,
+"de": "Cramer: Neoclouds sind im KI-Bereich am stärksten gefährdet; CoreWeave und Nebius",
+"s": "n",
+"r": 2
+},
 {
 "id": "2862ded7-7a6d-3dff-9432-fa1cfc6be004",
 "t": "Bit Digital Sells $50 Million in Staked Ether to Fully Repay Galaxy Loan",
@@ -8752,19 +8762,9 @@
 "de": "Handelsstopp: Die IPO-Aktie wurde zur Notierung freigegeben, Handel wieder aufgenommen.",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144463548",
-"t": "Galaxy Digital Stock Gains as Bitcoin Bounces Back Above $49,000",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=315f66bc5279a4c8da9dfaa1baa34ce4f156b5a18317b186ff237263d064261b",
-"ts": 1796809835,
-"de": "Galaxy-Digital-Aktie steigt, da Bitcoin sich über 49.000 $ erholt.",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-11T02:32+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 13,
@@ -8880,7 +8880,7 @@
 "mean": 1.4375,
 "n": 16
 },
-"at": "2026-12-11T02:32+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "DOCN": {
 "rd": {
@@ -8962,7 +8962,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-11T02:32+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -9078,7 +9078,7 @@
 "mean": 1.4706,
 "n": 15
 },
-"at": "2026-12-11T02:32+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "RKLB": {
 "rd": {
@@ -9092,6 +9092,26 @@
 },
 "tk": "RKLB",
 "news": [
+{
+"id": "2e45f84f-4fd5-35ff-b34b-33a4837e5907",
+"t": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/spcx-shakes-off-tesla-merger-041755999.html",
+"ts": 1796962675,
+"de": "SPCX trotzt Tesla-Fusionsfolgen und überholt RKLB diese Woche",
+"s": "n",
+"r": 2
+},
+{
+"id": "caffc1bd-f96e-3ee2-b68b-04e64114107a",
+"t": "RKLB Stock In Spotlight As Lockheed Books Missile Defense Test — Rocket Lab Revisits Iridium’s FCC Clash With SpaceX",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/rklb-stock-spotlight-lockheed-books-030301794.html",
+"ts": 1796958181,
+"de": "RKLB im Fokus, da Lockheed einen Raketenabwehr-Test bucht",
+"s": "p",
+"r": 3
+},
 {
 "id": "194c58dd-03aa-384b-8381-377d3e31a505",
 "t": "Musk: Starship Launches From Cape Canaveral “Next Month.” BNP Paribas Says Wall Street Is Too Optimistic. Who’s Right?",
@@ -9171,29 +9191,9 @@
 "de": "Morgan Stanley: SpaceX bräuchte womöglich 1 Billion Dollar Vorsprung vor Tesla, um Fusionsgespräche neu zu beleben",
 "s": "o",
 "r": 2
-},
-{
-"id": "37712ef9-3ee6-3d16-ae88-970f682daccb",
-"t": "Cathie Wood Owns These 2 Space and eVTOL Stocks. Here's the One I'd Buy First.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-owns-2-space-152002403.html",
-"ts": 1796916002,
-"de": "Cathie Wood besitzt zwei Raumfahrt- und eVTOL-Aktien; welche würde ich zuerst kaufen?",
-"s": "o",
-"r": 2
-},
-{
-"id": "6fd7823e-4ebd-3104-a713-7c1372cbc8d6",
-"t": "One Iridium Twist Could Turn Rocket Lab Into a $100 Stock in 2027",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/one-iridium-twist-could-turn-121525158.html",
-"ts": 1796904925,
-"de": "Ein Iridium-Schritt könnte Rocket Lab 2027 zu einer 100-Dollar-Aktie machen.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-11T02:32+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -9309,7 +9309,7 @@
 "mean": null,
 "n": 22
 },
-"at": "2026-12-11T02:32+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "CRWV": {
 "rd": {
@@ -9323,6 +9323,16 @@
 },
 "tk": "CRWV",
 "news": [
+{
+"id": "a74f3caa-2a94-3ae9-b834-7ef163aae8eb",
+"t": "CRWV, NBIS, IREN In Focus: Broadcom Says It Won’t Pursue Standalone Neocloud Deals Unless Top 5 Chip Customers Are Behind Demand",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-iren-focus-broadcom-043055731.html",
+"ts": 1796963455,
+"de": "CRWV, NBIS, IREN im Fokus: Broadcom will ohne Top-5-Chipkunden keine eigenständigen Neocloud-Deals",
+"s": "n",
+"r": 3
+},
 {
 "id": "5841232f-77d8-36dd-b1d0-7817318cb89c",
 "t": "Jim Cramer: Neoclouds Are “the Most Endangered” in AI. CoreWeave and Nebius Have Nowhere to Hide",
@@ -9364,6 +9374,16 @@
 "r": 4
 },
 {
+"id": "fh144516125",
+"t": "CoreWeave Needs To Thread The Needle",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=a841fcdda3459f9283affcdbdcd1fd3082d644fc327ed254786f2bb19921febf",
+"ts": 1796940908,
+"de": "CoreWeave muss den Balanceakt schaffen",
+"s": "o",
+"r": 2
+},
+{
 "id": "ed6a3bfc-4f17-32e1-b94e-3b6d324e02fb",
 "t": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
 "src": "Reuters",
@@ -9384,6 +9404,16 @@
 "r": 4
 },
 {
+"id": "fh144516256",
+"t": "MSFT Stock Has the Most at Stake as OpenAI’s Sales Stall. Sam Altman Warned ‘Someone Is Going to Lose a Phenomenal Amount of Money’ on AI.",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=237bdb8a6e23c09281c4307f63072fb1d7313ecce6e2d12dd311d9767a35d30d",
+"ts": 1796938615,
+"de": "MSFT hat am meisten zu verlieren, da OpenAI-Umsätze stocken; Altman warnt vor Verlusten",
+"s": "n",
+"r": 2
+},
+{
 "id": "d2c56fd1-ca87-48a2-bbcf-f03c1174c3e3",
 "t": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
 "src": "Yahoo Finance",
@@ -9392,39 +9422,9 @@
 "de": "Nvidia-Aktie fällt 5%, da Chips und Neoclouds unter restriktiver Fed und Finanzierungssorgen leiden",
 "s": "n",
 "r": 3
-},
-{
-"id": "4aa10b6b-5b01-477e-9a46-056ca911663f",
-"t": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
-"ts": 1796936580,
-"de": "Börse heute: Dow fällt um 1.500 Punkte, S&P 500 und Nasdaq brechen ein, da Fed und KI-Sorgen zurückkehren.",
-"s": "n",
-"r": 2
-},
-{
-"id": "e7470eb3-3f63-376c-9623-4e27647706c0",
-"t": "Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/crypto/articles/riot-platforms-falls-5-mara-204633544.html",
-"ts": 1796935593,
-"de": "Riot Platforms fällt um 5 %, MARA um 7 %, da Bitcoin unter 50.000 USD nach hawkischer Fed rutscht.",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144509356",
-"t": "CoreWeave, Nebius and Iren Shares Fall as Nvidia Flags Neocloud Risks",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=88d47188be03130a82790b21a18601a78081d1ffbaff28217b4ee8a5f9e6b44f",
-"ts": 1796934927,
-"de": "CoreWeave, Nebius und Iren fallen, nachdem Nvidia Risiken bei Neoclouds nennt",
-"s": "n",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-11T02:32+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -9540,7 +9540,7 @@
 "mean": 1.7954,
 "n": 41
 },
-"at": "2026-12-11T02:32+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "APLD": {
 "rd": {
@@ -9655,7 +9655,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-11T02:32+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 17,
@@ -9771,7 +9771,7 @@
 "mean": 1.375,
 "n": 16
 },
-"at": "2026-12-11T02:32+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "AMAT": {
 "rd": {
@@ -12539,7 +12539,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-11T02:32+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 18,
@@ -12655,7 +12655,7 @@
 "mean": 1.7931,
 "n": 28
 },
-"at": "2026-12-11T02:32+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "GILD": {
 "rd": {
@@ -12737,7 +12737,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-11T02:32+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 21,
@@ -12853,7 +12853,7 @@
 "mean": 1.7241,
 "n": 26
 },
-"at": "2026-12-11T02:32+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "ROP": {
 "rd": {
@@ -12965,7 +12965,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-11T02:32+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 5,
@@ -13066,7 +13066,7 @@
 },
 "yfund": {
 "pf": 19.2307,
-"pe": 18.8121,
+"pe": 19.2567,
 "mc": 46800654336.0,
 "nm": 30.713,
 "gm": 69.671,
@@ -13081,7 +13081,7 @@
 "mean": null,
 "n": 14
 },
-"at": "2026-12-11T02:32+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "ABNB": {
 "rd": {
@@ -13421,7 +13421,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-11T02:32+00:00",
+"newsAsOf": "2026-12-11T05:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 4,
@@ -13522,7 +13522,7 @@
 },
 "yfund": {
 "pf": 23.3965,
-"pe": 28.023,
+"pe": 28.5284,
 "mc": 124893986816.0,
 "nm": 20.328,
 "gm": 48.826,
@@ -13537,7 +13537,7 @@
 "mean": 2.55,
 "n": 17
 },
-"at": "2026-12-11T02:32+00:00"
+"at": "2026-12-11T05:02+00:00"
 },
 "MDLZ": {
 "rd": {
