@@ -1,155 +1,156 @@
 {
-"updated": "2026-12-11T00:03:18+00:00",
+"updated": "2026-12-11T00:33:09+00:00",
 "av": {
 "date": "2026-12-11",
-"used": 1,
+"used": 2,
 "ok": [],
 "key": true,
-"last": "2026-12-11T00:04+00:00",
+"last": "2026-12-11T00:34+00:00",
 "premium": [
-"NEWS_SENTIMENT"
+"NEWS_SENTIMENT",
+"OVERVIEW"
 ],
-"msg": "NEWS_SENTIMENT: nur mit Bezahl-Zugang"
+"msg": "OVERVIEW: nur mit Bezahl-Zugang"
 },
 "reddit": {
-"asOf": "2026-12-10T23:32+00:00",
+"asOf": "2026-12-11T00:33+00:00",
 "src": "ApeWisdom (Reddit)",
-"n": 799,
+"n": 797,
 "top": [
 {
 "tk": "NVDA",
 "rank": 1,
-"m": 1008,
-"m24": 1240,
-"up": 4796,
+"m": 1032,
+"m24": 1235,
+"up": 4967,
 "r24": 1,
 "name": "NVIDIA"
 },
 {
 "tk": "SPY",
 "rank": 2,
-"m": 550,
+"m": 554,
 "m24": 260,
-"up": 1275,
+"up": 1349,
 "r24": 2,
 "name": "SPDR S&amp;P 500 ETF Trust"
 },
 {
 "tk": "QQQ",
 "rank": 3,
-"m": 206,
-"m24": 114,
-"up": 788,
-"r24": 5,
+"m": 211,
+"m24": 110,
+"up": 810,
+"r24": 4,
 "name": "Invesco QQQ ETF"
 },
 {
 "tk": "MU",
 "rank": 4,
-"m": 132,
-"m24": 224,
-"up": 304,
+"m": 131,
+"m24": 220,
+"up": 317,
 "r24": 3,
 "name": "Micron Technology"
 },
 {
 "tk": "AVGO",
 "rank": 5,
-"m": 97,
-"m24": 201,
-"up": 225,
+"m": 95,
+"m24": 202,
+"up": 224,
 "r24": 6,
 "name": "Broadcom"
 },
 {
 "tk": "DTE",
 "rank": 6,
-"m": 83,
-"m24": 54,
-"up": 287,
+"m": 87,
+"m24": 52,
+"up": 309,
 "r24": 12,
 "name": "DTE Energy"
 },
 {
 "tk": "VOO",
 "rank": 7,
-"m": 73,
-"m24": 39,
-"up": 189,
-"r24": 13,
+"m": 77,
+"m24": 40,
+"up": 203,
+"r24": 14,
 "name": "Vanguard S&amp;P 500 ETF"
 },
 {
 "tk": "GME",
 "rank": 8,
-"m": 66,
-"m24": 36,
-"up": 1043,
-"r24": 24,
+"m": 75,
+"m24": 38,
+"up": 1441,
+"r24": 18,
 "name": "GameStop"
 },
 {
-"tk": "TSLA",
+"tk": "AMD",
 "rank": 9,
-"m": 65,
-"m24": 39,
-"up": 114,
-"r24": 16,
-"name": "Tesla"
+"m": 69,
+"m24": 61,
+"up": 133,
+"r24": 10,
+"name": "AMD"
 },
 {
-"tk": "AMD",
+"tk": "TSLA",
 "rank": 10,
-"m": 63,
-"m24": 63,
-"up": 128,
-"r24": 11,
-"name": "AMD"
+"m": 67,
+"m24": 40,
+"up": 118,
+"r24": 15,
+"name": "Tesla"
 },
 {
 "tk": "GOOG",
 "rank": 11,
-"m": 59,
-"m24": 50,
-"up": 124,
-"r24": 10,
+"m": 63,
+"m24": 49,
+"up": 130,
+"r24": 11,
 "name": "Alphabet (Google)"
 },
 {
 "tk": "SPCX",
 "rank": 12,
-"m": 52,
+"m": 57,
 "m24": 21,
-"up": 78,
-"r24": 20,
+"up": 85,
+"r24": 26,
 "name": "SpaceX"
 },
 {
 "tk": "GOOGL",
 "rank": 13,
 "m": 49,
-"m24": 61,
+"m24": 58,
 "up": 135,
-"r24": 7,
+"r24": 8,
 "name": "Alphabet (Google)"
 },
 {
-"tk": "MSFT",
+"tk": "IT",
 "rank": 14,
 "m": 45,
-"m24": 56,
-"up": 189,
-"r24": 9,
-"name": "Microsoft"
+"m24": 26,
+"up": 116,
+"r24": 25,
+"name": "Gartner"
 },
 {
-"tk": "IT",
+"tk": "ET",
 "rank": 15,
-"m": 43,
-"m24": 28,
-"up": 111,
-"r24": 27,
-"name": "Gartner"
+"m": 44,
+"m24": 70,
+"up": 101,
+"r24": 7,
+"name": "Energy Transfer Partners"
 }
 ],
 "hot": [
@@ -159,67 +160,86 @@
 "m": 17,
 "m24": 3,
 "up": 24,
-"r24": 97,
+"r24": 116,
 "name": "Costco"
 },
 {
 "tk": "SPCX",
 "rank": 12,
-"m": 52,
+"m": 57,
 "m24": 21,
-"up": 78,
-"r24": 20,
+"up": 85,
+"r24": 26,
 "name": "SpaceX"
 },
 {
+"tk": "PANW",
+"rank": 47,
+"m": 13,
+"m24": 5,
+"up": 19,
+"r24": 62,
+"name": "Palo Alto Networks"
+},
+{
 "tk": "CRWV",
-"rank": 35,
-"m": 17,
+"rank": 36,
+"m": 18,
 "m24": 7,
-"up": 31,
-"r24": 53,
+"up": 33,
+"r24": 58,
 "name": "CoreWeave"
 },
 {
-"tk": "PANW",
-"rank": 51,
-"m": 12,
-"m24": 6,
-"up": 19,
-"r24": 68,
-"name": "Palo Alto Networks"
+"tk": "NBIS",
+"rank": 32,
+"m": 20,
+"m24": 10,
+"up": 40,
+"r24": 54,
+"name": "Nebius Group"
 }
 ]
 },
 "batch": [
-"ADP",
-"APLD",
-"CRWV",
-"DOCN",
-"GILD",
-"GLXY",
-"IONQ",
-"NFLX",
-"NVDA",
-"ORCL",
-"REGN",
-"RKLB",
-"ROP",
-"TSLA"
+"AMAT",
+"AMD",
+"BABA",
+"CLSK",
+"CORZ",
+"CSCO",
+"HIVE",
+"INTC",
+"MARA",
+"MU",
+"RIOT",
+"SATS",
+"ULTA",
+"UNH"
 ],
 "stocks": {
 "MU": {
 "rd": {
 "rank": 4,
-"m": 132,
-"m24": 224,
-"up": 304,
+"m": 131,
+"m24": 220,
+"up": 317,
 "r24": 3,
 "name": "Micron Technology",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "MU",
 "news": [
+{
+"id": "884c7eaf-6740-3559-80ea-765fb5025d1e",
+"t": "Stocks to Watch Recap: Broadcom, Adobe, Nvidia",
+"src": "The Wall Street Journal",
+"url": "https://finance.yahoo.com/m/884c7eaf-6740-3559-80ea-765fb5025d1e/stocks-to-watch-recap%3A.html",
+"ts": 1796940780,
+"de": "Börsen-Überblick: Broadcom, Adobe und Nvidia im Fokus",
+"s": "o",
+"r": 2
+},
 {
 "id": "264859ac-3db7-3b05-af08-33cf267a2ee6",
 "t": "A Humanoid Robot Needs “Like 10x” an Autonomous Vehicle’s Memory, Heard on CNBC. Musk’s Optimus Plans Make That Micron’s Business",
@@ -239,6 +259,16 @@
 "de": "Micron-Aktie fiel trotz eines 35-Milliarden-Dollar-Aktienrückkaufs um 4%.",
 "s": "n",
 "r": 4
+},
+{
+"id": "03e7ffdc-d8ec-4549-98e7-182429ba0005",
+"t": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+"ts": 1796938316,
+"de": "Nvidia löst Ausverkauf am Aktienmarkt aus und vernichtet 1,9 Billionen Dollar an der Wall Street",
+"s": "n",
+"r": 2
 },
 {
 "id": "d2c56fd1-ca87-48a2-bbcf-f03c1174c3e3",
@@ -299,29 +329,9 @@
 "de": "SK hynix steigt um 3,17%, nachdem die Hälfte eines Intraday-Anstiegs von 6,75% abgegeben wurde.",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144507808",
-"t": "NVIDIA Falls 5% and Is Down 30% in a Month as Bloomberg Says Nscale’s Cash Crunch Is Hitting Market Sentiment",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=2c4f2eb1a137e9ece789fe62f674d3423330cdf0fde4806dce11380d8425778d",
-"ts": 1796929608,
-"de": "Nvidia fällt 5% und verliert binnen eines Monats 30%, Stimmung durch Nscale-Liquiditätsprobleme belastet.",
-"s": "n",
-"r": 2
-},
-{
-"id": "71b8cfdd-3787-360f-aa00-1eaeb3dec91a",
-"t": "AI Hardware “Trades at a Discount for a Good Reason”, per Paul Kedrosky. Micron’s Low Multiple Isn’t a Gift",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/ai-hardware-trades-discount-good-190621026.html",
-"ts": 1796929581,
-"de": "KI-Hardware wird aus gutem Grund mit Abschlag gehandelt; Micron-Multiplikator sei kein Geschenk.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-10T22:30+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -336,16 +346,16 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "tgt": {
-"a": 1450.5778,
+"a": 1431.6888,
 "md": 1500.0,
 "h": 3000.0,
 "l": 361.0,
 "n": 45,
 "src": "Yahoo",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 0,
@@ -399,7 +409,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": 2.16,
@@ -408,7 +418,7 @@
 "prev": 23385015,
 "ins": 0.237,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
 "vol": 0.64,
@@ -418,7 +428,7 @@
 "po": 482205,
 "co": 509472,
 "exp": 4,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": 3.4862,
@@ -430,24 +440,24 @@
 "beta": 2.46,
 "de": 3.743,
 "cur": "USD",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3674,
 "n": 45
 },
-"at": "2026-12-10T22:30+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "NVDA": {
 "rd": {
 "rank": 1,
-"m": 1008,
-"m24": 1240,
-"up": 4796,
+"m": 1032,
+"m24": 1235,
+"up": 4967,
 "r24": 1,
 "name": "NVIDIA",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "NVDA",
 "news": [
@@ -672,16 +682,36 @@
 },
 "AMD": {
 "rd": {
-"rank": 10,
-"m": 63,
-"m24": 63,
-"up": 128,
-"r24": 11,
+"rank": 9,
+"m": 69,
+"m24": 61,
+"up": 133,
+"r24": 10,
 "name": "AMD",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "AMD",
 "news": [
+{
+"id": "09475dee-e87f-3f9c-9286-af51d2d5dcbf",
+"t": "AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/amd-lost-17-week-ai-231647119.html",
+"ts": 1796944607,
+"de": "AMD verlor in einer Woche 17 % wegen Sorgen über KI-Ausgaben; Citi sieht weiterhin 720 Dollar",
+"s": "o",
+"r": 4
+},
+{
+"id": "6e985c09-f447-3529-830b-5ee722b29606",
+"t": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214503062.html",
+"ts": 1796939103,
+"de": "Advanced Micro Devices verliert stärker als der Gesamtmarkt: Wichtige Erkenntnisse",
+"s": "n",
+"r": 2
+},
 {
 "id": "8ce33632-c5c1-30ca-9a80-9f64ca320d9c",
 "t": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic’s $45 Billion Data Center",
@@ -743,14 +773,14 @@
 "r": 2
 },
 {
-"id": "9def5a03-ff46-396b-a306-224cea349be5",
+"id": "fh144506488",
 "t": "Lisa Su Puts “Godmother Of AI” Fei-Fei Li In Charge Of AMD Research, As Cathie Wood Adds $10.83 Million More AMD Stock",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/lisa-su-puts-godmother-ai-173513717.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=3f617159a3e3a16df872addfc6fabaa56ac4ac57fbff6b419e8715ab14f4dcc1",
 "ts": 1796924113,
-"de": "Lisa Su setzt Fei-Fei Li an die Spitze der AMD-Forschung, während Cathie Wood AMD-Aktien für 10,83 Mio. $ aufstockt",
+"de": "Lisa Su holt Fei-Fei Li an die Spitze der AMD-Forschung; Cathie Wood kauft AMD-Aktien für 10,83 Mio. $",
 "s": "p",
-"r": 2
+"r": 3
 },
 {
 "id": "78dd3879-fdb9-34bf-9fa9-91e10e425417",
@@ -761,29 +791,9 @@
 "de": "AMD fällt 4 %, obwohl Broadcom nach starkem Quartalsbericht 4 % gewinnt",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144507877",
-"t": "Nvidia’s “75 Percent, 70 Percent Gross Margins” Invite Competition, per Dan Greenhouse. Good News for AMD",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=ae8582a8f048e0f05f3ee3a69a8195adde0449067e1ec843e6790967777ccc39",
-"ts": 1796919162,
-"de": "Nvidias Bruttomargen von 75 und 70 Prozent laden zu Konkurrenz ein; gute Nachricht für AMD.",
-"s": "p",
-"r": 3
-},
-{
-"id": "50d10ff6-9cc2-3ca5-b3c5-ecbab5364ac8",
-"t": "Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-tumbled-wednesday-night-145220472.html",
-"ts": 1796914340,
-"de": "Aktienfutures nach Fed-Zinserhöhung am Mittwochabend gefallen",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-10T22:30+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 34,
@@ -798,16 +808,16 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "tgt": {
-"a": 646.8245,
+"a": 646.1918,
 "md": 650.0,
 "h": 1250.0,
 "l": 500.0,
 "n": 49,
 "src": "Yahoo",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 0,
@@ -861,7 +871,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": 2.73,
@@ -870,7 +880,7 @@
 "prev": 38603935,
 "ins": 0.446,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
 "vol": 0.75,
@@ -880,7 +890,7 @@
 "po": 333835,
 "co": 407208,
 "exp": 4,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": 23.1425,
@@ -892,24 +902,24 @@
 "beta": 2.573,
 "de": 13.469,
 "cur": "USD",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3333,
 "n": 49
 },
-"at": "2026-12-10T22:30+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "TSM": {
 "rd": {
-"rank": 109,
+"rank": 107,
 "m": 4,
 "m24": 5,
-"up": 102,
-"r24": 115,
+"up": 109,
+"r24": 100,
 "name": "TSMC",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "TSM",
 "news": [
@@ -1134,13 +1144,13 @@
 },
 "ASML": {
 "rd": {
-"rank": 128,
+"rank": 129,
 "m": 3,
 "m24": 1,
 "up": 7,
-"r24": 117,
+"r24": 149,
 "name": "ASML",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "ASML",
 "news": [
@@ -1322,13 +1332,13 @@
 },
 "AAPL": {
 "rd": {
-"rank": 18,
-"m": 35,
+"rank": 17,
+"m": 37,
 "m24": 22,
-"up": 67,
-"r24": 25,
+"up": 71,
+"r24": 27,
 "name": "Apple",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "AAPL",
 "news": [
@@ -1554,12 +1564,12 @@
 "AMZN": {
 "rd": {
 "rank": 24,
-"m": 27,
-"m24": 19,
-"up": 39,
+"m": 29,
+"m24": 20,
+"up": 43,
 "r24": 29,
 "name": "Amazon",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "AMZN",
 "news": [
@@ -1783,11 +1793,11 @@
 "rd": {
 "rank": 13,
 "m": 49,
-"m24": 61,
+"m24": 58,
 "up": 135,
-"r24": 7,
+"r24": 8,
 "name": "Alphabet (Google)",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "GOOGL",
 "news": [
@@ -1998,13 +2008,13 @@
 },
 "TSLA": {
 "rd": {
-"rank": 9,
-"m": 65,
-"m24": 39,
-"up": 114,
-"r24": 16,
+"rank": 10,
+"m": 67,
+"m24": 40,
+"up": 118,
+"r24": 15,
 "name": "Tesla",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "TSLA",
 "news": [
@@ -2198,9 +2208,9 @@
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 186,
+"r24": 180,
 "name": "Netflix",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "NFLX",
 "news": [
@@ -2425,13 +2435,13 @@
 },
 "ORCL": {
 "rd": {
-"rank": 53,
-"m": 12,
-"m24": 16,
-"up": 45,
-"r24": 30,
+"rank": 49,
+"m": 13,
+"m24": 17,
+"up": 47,
+"r24": 31,
 "name": "Oracle",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "ORCL",
 "news": [
@@ -2646,9 +2656,9 @@
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 184,
+"r24": 178,
 "name": "Cisco",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "CSCO",
 "news": [
@@ -2693,7 +2703,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-10T22:02+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -2708,7 +2718,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "tgt": {
 "a": 129.0417,
@@ -2717,15 +2727,15 @@
 "l": 109.0,
 "n": 24,
 "src": "Yahoo",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 32,
+"sN": 31,
 "sP": 7,
-"sV": 47913577,
+"sV": 47718156,
 "last": [
 {
 "n": "Subaiya Thimaya K.",
@@ -2771,7 +2781,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": 1.84,
@@ -2780,7 +2790,7 @@
 "prev": 61005700,
 "ins": 0.08,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
 "vol": 1.23,
@@ -2790,7 +2800,7 @@
 "po": 125715,
 "co": 129904,
 "exp": 4,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": 19.1888,
@@ -2802,27 +2812,47 @@
 "beta": 1.014,
 "de": 60.965,
 "cur": "USD",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "buy",
-"mean": 1.7857,
+"mean": 1.8214,
 "n": 24
 },
-"at": "2026-12-10T22:02+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "INTC": {
 "rd": {
-"rank": 72,
-"m": 9,
-"m24": 12,
-"up": 31,
-"r24": 39,
+"rank": 65,
+"m": 10,
+"m24": 11,
+"up": 35,
+"r24": 40,
 "name": "Intel",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "INTC",
 "news": [
+{
+"id": "f96e2b0c-256e-3e81-9c7a-af0ab192affd",
+"t": "Citi’s $90 Target Says Intel’s 63% Plunge Went Too Far. It All Comes Down to 2028",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/citi-90-target-says-intel-225411101.html",
+"ts": 1796943251,
+"de": "Citi sieht mit 90 Dollar Kursziel Intels Kursverlust von 63 % als übertrieben an",
+"s": "p",
+"r": 4
+},
+{
+"id": "c656d202-7abb-3928-bd97-7d017d62e4b2",
+"t": "Here's Why Intel (INTC) Fell More Than Broader Market",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-intel-intc-fell-214505722.html",
+"ts": 1796939105,
+"de": "Warum Intel stärker fiel als der breite Markt",
+"s": "n",
+"r": 2
+},
 {
 "id": "d2c56fd1-ca87-48a2-bbcf-f03c1174c3e3",
 "t": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
@@ -2874,7 +2904,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-10T22:02+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 13,
@@ -2889,16 +2919,16 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "tgt": {
-"a": 88.9524,
+"a": 88.7143,
 "md": 85.0,
 "h": 160.0,
 "l": 60.0,
 "n": 42,
 "src": "Yahoo",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 1,
@@ -2917,7 +2947,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": 3.37,
@@ -2926,7 +2956,7 @@
 "prev": 152855264,
 "ins": 12.909,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
 "vol": 1.15,
@@ -2936,7 +2966,7 @@
 "po": 671186,
 "co": 1026362,
 "exp": 4,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": 29.7938,
@@ -2948,27 +2978,47 @@
 "beta": 2.437,
 "de": 38.108,
 "cur": "USD",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.5,
 "n": 42
 },
-"at": "2026-12-10T22:02+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "UNH": {
 "rd": {
-"rank": 278,
+"rank": 279,
 "m": 1,
-"m24": 3,
-"up": 1,
-"r24": 99,
+"m24": 2,
+"up": 2,
+"r24": 102,
 "name": "UnitedHealth",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "UNH",
 "news": [
+{
+"id": "208aa23b-cec6-3114-8908-70cf2b5f8e66",
+"t": "UnitedHealth Group (UNH) Stock Gets Fair Value Trim After Guidance And Medicare Update",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-group-unh-stock-gets-231626230.html",
+"ts": 1796944586,
+"de": "UnitedHealth Group: Fair-Value-Kürzung nach Prognose und Medicare-Update",
+"s": "n",
+"r": 4
+},
+{
+"id": "7e606e85-340a-378d-9587-7f0eaea5b00f",
+"t": "UnitedHealth Group (UNH) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-sees-more-215005863.html",
+"ts": 1796939405,
+"de": "UnitedHealth fällt stärker als der Gesamtmarkt: Einige Fakten",
+"s": "n",
+"r": 2
+},
 {
 "id": "76395038-69ec-3e9b-bfbc-54e9dab5efb2",
 "t": "Humana Stock Rises—the Medicare Advantage Turnaround Continues",
@@ -3048,19 +3098,9 @@
 "de": "Sanders spricht über Medicare for All nach Ausverkauf bei Krankenversicherern",
 "s": "n",
 "r": 3
-},
-{
-"id": "8afe92e6-e279-3c49-a65e-90fe64cec2f6",
-"t": "Mark Farrah Associates Assesses Enrollment Trends for the Employer-Group Medicare Advantage Market",
-"src": "Business Wire",
-"url": "https://finance.yahoo.com/healthcare/articles/mark-farrah-associates-assesses-enrollment-191400062.html",
-"ts": 1796757240,
-"de": "Mark Farrah Associates analysiert Einschreibetrends im Medicare-Advantage-Markt für Arbeitgebergruppen",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-10T22:02+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 20,
@@ -3075,7 +3115,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "tgt": {
 "a": 471.9627,
@@ -3084,7 +3124,7 @@
 "l": 354.03,
 "n": 26,
 "src": "Yahoo",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 0,
@@ -3095,7 +3135,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": 1.55,
@@ -3104,7 +3144,7 @@
 "prev": 13963759,
 "ins": 0.268,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
 "vol": 0.78,
@@ -3114,7 +3154,7 @@
 "po": 90772,
 "co": 79675,
 "exp": 4,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": 14.7501,
@@ -3126,14 +3166,14 @@
 "beta": 0.557,
 "de": 70.426,
 "cur": "USD",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.5185,
 "n": 26
 },
-"at": "2026-12-10T22:02+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "ALV": {
 "tk": "ALV",
@@ -3313,13 +3353,13 @@
 },
 "SNDK": {
 "rd": {
-"rank": 22,
-"m": 29,
-"m24": 47,
+"rank": 21,
+"m": 33,
+"m24": 45,
 "up": 39,
-"r24": 15,
+"r24": 13,
 "name": "Sandisk",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "SNDK",
 "news": [
@@ -3547,7 +3587,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "FROG",
 "news": [
@@ -3725,7 +3765,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "TTD",
 "news": [
@@ -3925,7 +3965,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "S",
 "news": [
@@ -4133,7 +4173,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "AFRM",
 "news": [
@@ -4339,11 +4379,11 @@
 "rd": {
 "rank": 61,
 "m": 10,
-"m24": 27,
-"up": 120,
-"r24": 23,
+"m24": 24,
+"up": 128,
+"r24": 22,
 "name": "Cloudflare",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "NET",
 "news": [
@@ -4568,13 +4608,13 @@
 },
 "DDOG": {
 "rd": {
-"rank": 154,
+"rank": 158,
 "m": 2,
 "m24": 1,
 "up": 3,
-"r24": 307,
+"r24": 306,
 "name": "Datadog",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "DDOG",
 "news": [
@@ -4779,13 +4819,13 @@
 },
 "HOOD": {
 "rd": {
-"rank": 85,
-"m": 7,
-"m24": 7,
-"up": 12,
-"r24": 74,
+"rank": 79,
+"m": 8,
+"m24": 6,
+"up": 13,
+"r24": 79,
 "name": "Robinhood",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "HOOD",
 "news": [
@@ -5013,7 +5053,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "PTC",
 "news": [
@@ -5210,13 +5250,13 @@
 },
 "LRCX": {
 "rd": {
-"rank": 258,
+"rank": 259,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 232,
+"r24": 226,
 "name": "Lam Research",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "LRCX",
 "news": [
@@ -5420,13 +5460,13 @@
 },
 "COIN": {
 "rd": {
-"rank": 630,
+"rank": 632,
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 584,
+"r24": 590,
 "name": "Coinbase",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "COIN",
 "news": [
@@ -5651,13 +5691,13 @@
 },
 "RDDT": {
 "rd": {
-"rank": 123,
+"rank": 121,
 "m": 4,
 "m24": 9,
-"up": -4,
-"r24": 44,
+"up": -2,
+"r24": 57,
 "name": "Reddit",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "RDDT",
 "news": [
@@ -5885,7 +5925,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "FTNT",
 "news": [
@@ -6110,13 +6150,13 @@
 },
 "SOFI": {
 "rd": {
-"rank": 643,
+"rank": 645,
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 599,
+"r24": 605,
 "name": "SoFi",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "SOFI",
 "news": [
@@ -6297,13 +6337,13 @@
 },
 "AXON": {
 "rd": {
-"rank": 664,
+"rank": 665,
 "m": 1,
 "m24": 1,
 "up": 4,
-"r24": 620,
+"r24": 626,
 "name": "Axon Enterprise",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "AXON",
 "news": [
@@ -6460,13 +6500,13 @@
 },
 "IREN": {
 "rd": {
-"rank": 182,
+"rank": 184,
 "m": 2,
-"m24": 2,
+"m24": 1,
 "up": 4,
-"r24": 89,
+"r24": 109,
 "name": "Iris Energy",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "IREN",
 "news": [
@@ -6648,13 +6688,13 @@
 },
 "MRVL": {
 "rd": {
-"rank": 153,
+"rank": 157,
 "m": 2,
 "m24": 1,
 "up": 3,
-"r24": 298,
+"r24": 296,
 "name": "Marvell Technology Group",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "MRVL",
 "news": [
@@ -6879,13 +6919,10 @@
 },
 "DELL": {
 "rd": {
-"rank": 114,
-"m": 4,
-"m24": 2,
-"up": 11,
-"r24": 327,
-"name": "Dell",
-"asOf": "2026-12-10T23:32+00:00"
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "DELL",
 "news": [
@@ -7114,9 +7151,9 @@
 "m": 1,
 "m24": 1,
 "up": 5,
-"r24": 195,
+"r24": 189,
 "name": "Akamai",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "AKAM",
 "news": [
@@ -7334,13 +7371,13 @@
 },
 "SNOW": {
 "rd": {
-"rank": 471,
+"rank": 469,
 "m": 1,
 "m24": 1,
 "up": 5,
-"r24": 435,
+"r24": 437,
 "name": "Snowflake",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "SNOW",
 "news": [
@@ -7568,7 +7605,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "ALAB",
 "news": [
@@ -7796,7 +7833,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "STRL",
 "news": [
@@ -7981,7 +8018,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "IBM",
 "news": [
@@ -8163,13 +8200,13 @@
 },
 "BE": {
 "rd": {
-"rank": 104,
+"rank": 103,
 "m": 5,
-"m24": 7,
-"up": 3,
-"r24": 84,
+"m24": 6,
+"up": 1,
+"r24": 87,
 "name": "Bloom Energy",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "BE",
 "news": [
@@ -8394,13 +8431,13 @@
 },
 "IONQ": {
 "rd": {
-"rank": 689,
+"rank": 690,
 "m": 1,
 "m24": 5,
 "up": 3,
-"r24": 88,
+"r24": 92,
 "name": "IonQ",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "IONQ",
 "news": [
@@ -8585,7 +8622,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "GLXY",
 "news": [
@@ -8813,7 +8850,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "DOCN",
 "news": [
@@ -9008,13 +9045,13 @@
 },
 "RKLB": {
 "rd": {
-"rank": 84,
+"rank": 86,
 "m": 7,
 "m24": 10,
 "up": 20,
-"r24": 38,
+"r24": 39,
 "name": "Rocket Lab USA",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "RKLB",
 "news": [
@@ -9239,13 +9276,13 @@
 },
 "CRWV": {
 "rd": {
-"rank": 35,
-"m": 17,
+"rank": 36,
+"m": 18,
 "m24": 7,
-"up": 31,
-"r24": 53,
+"up": 33,
+"r24": 58,
 "name": "CoreWeave",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "CRWV",
 "news": [
@@ -9470,13 +9507,13 @@
 },
 "APLD": {
 "rd": {
-"rank": 83,
+"rank": 85,
 "m": 7,
 "m24": 1,
-"up": 11,
-"r24": 676,
+"up": 7,
+"r24": 682,
 "name": "Applied Blockchain",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "APLD",
 "news": [
@@ -9701,13 +9738,13 @@
 },
 "AMAT": {
 "rd": {
-"rank": 144,
+"rank": 148,
 "m": 2,
 "m24": 1,
 "up": 0,
-"r24": 198,
+"r24": 192,
 "name": "Applied Materials",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "AMAT",
 "news": [
@@ -9802,7 +9839,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-10T22:02+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -9817,16 +9854,16 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "tgt": {
-"a": 557.1429,
-"md": 570.0,
+"a": 555.5714,
+"md": 560.0,
 "h": 900.0,
 "l": 370.0,
 "n": 35,
 "src": "Yahoo",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 0,
@@ -9845,7 +9882,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": 2.77,
@@ -9854,7 +9891,7 @@
 "prev": 14452231,
 "ins": 0.372,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
 "vol": 2.03,
@@ -9864,7 +9901,7 @@
 "po": 62190,
 "co": 65501,
 "exp": 4,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": 11.9062,
@@ -9876,24 +9913,24 @@
 "beta": 1.711,
 "de": 25.021,
 "cur": "USD",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.45,
 "n": 35
 },
-"at": "2026-12-10T22:02+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "ULTA": {
 "rd": {
-"rank": 274,
+"rank": 275,
 "m": 1,
 "m24": 0,
 "up": 1,
-"r24": 245,
+"r24": 241,
 "name": "ULTA Beauty",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "ULTA",
 "news": [
@@ -9998,7 +10035,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-10T22:02+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 16,
@@ -10013,7 +10050,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "tgt": {
 "a": 696.2,
@@ -10022,33 +10059,61 @@
 "l": 520.0,
 "n": 25,
 "src": "Yahoo",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 2,
-"sP": 2,
-"sV": 1414153,
+"sN": 7,
+"sP": 3,
+"sV": 9078966,
 "last": [
 {
 "n": "Steelman Kecia",
-"d": "2026-09-17",
+"d": "2026-12-08",
 "c": "S",
-"sh": -2000,
-"p": 545.8828
+"sh": -440,
+"p": 661.56
+},
+{
+"n": "Steelman Kecia",
+"d": "2026-12-08",
+"c": "S",
+"sh": -5289,
+"p": 660.78
+},
+{
+"n": "Ryan Anita Jane",
+"d": "2026-12-08",
+"c": "S",
+"sh": -240,
+"p": 662.97
+},
+{
+"n": "Ryan Anita Jane",
+"d": "2026-12-08",
+"c": "S",
+"sh": -3254,
+"p": 662.26
+},
+{
+"n": "Ryan Anita Jane",
+"d": "2026-12-08",
+"c": "S",
+"sh": -2043,
+"p": 660.96
 },
 {
 "n": "Nagler Lorna",
-"d": "2026-09-11",
+"d": "2026-12-08",
 "c": "S",
-"sh": -600,
-"p": 537.3126
+"sh": -800,
+"p": 671.0001
 }
 ],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": 5.05,
@@ -10057,7 +10122,7 @@
 "prev": 2036084,
 "ins": 0.269,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
 "vol": 0.72,
@@ -10067,7 +10132,7 @@
 "po": 8319,
 "co": 5587,
 "exp": 4,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": 19.6597,
@@ -10079,27 +10144,37 @@
 "beta": 0.826,
 "de": 116.988,
 "cur": "USD",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.75,
 "n": 25
 },
-"at": "2026-12-10T22:02+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "MARA": {
 "rd": {
-"rank": 672,
+"rank": 673,
 "m": 1,
 "m24": 3,
 "up": 1,
-"r24": 628,
+"r24": 133,
 "name": "Marathon Digital Holdings",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "MARA",
 "news": [
+{
+"id": "66c263aa-c37f-3581-937a-47981422313d",
+"t": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/crypto/articles/strategy-sinks-8-hawkish-fed-204634565.html",
+"ts": 1796935594,
+"de": "Strategy fällt 8 %: Hawkishe Fed löscht Bitcoins Quanten-Rally; Gundlach sagt, Bitcoin gehe auf null",
+"s": "n",
+"r": 2
+},
 {
 "id": "e7470eb3-3f63-376c-9623-4e27647706c0",
 "t": "Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
@@ -10189,19 +10264,9 @@
 "de": "Strategy fällt um 4 Prozent, Bitcoin rutscht vor erwarteter Fed-Zinserhöhung; Saylor: Angst zum Schnäppchen nutzen",
 "s": "n",
 "r": 2
-},
-{
-"id": "afe7f943-8f01-3282-90b9-f4edaeada98b",
-"t": "MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued?",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/mara-holdings-mara-sold-off-151208891.html",
-"ts": 1796742728,
-"de": "MARA Holdings fiel mit Bitcoin: Ist die Aktie noch unterbewertet?",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-10T22:02+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 10,
@@ -10216,7 +10281,7 @@
 "sell": 2,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "tgt": {
 "a": 15.7631,
@@ -10225,7 +10290,7 @@
 "l": 9.0,
 "n": 13,
 "src": "Yahoo",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 0,
@@ -10279,7 +10344,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": 34.35,
@@ -10288,7 +10353,7 @@
 "prev": 112939212,
 "ins": 0.715,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
 "vol": 1.08,
@@ -10298,7 +10363,7 @@
 "po": 213664,
 "co": 406790,
 "exp": 4,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": -8.4199,
@@ -10310,21 +10375,21 @@
 "beta": 5.241,
 "de": 125.679,
 "cur": "USD",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.1333,
 "n": 13
 },
-"at": "2026-12-10T22:02+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "CLSK": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "CLSK",
 "news": [
@@ -10429,7 +10494,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-10T22:02+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 15,
@@ -10444,7 +10509,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "tgt": {
 "a": 17.7,
@@ -10453,7 +10518,7 @@
 "l": 9.5,
 "n": 15,
 "src": "Yahoo",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 0,
@@ -10493,7 +10558,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": 46.12,
@@ -10502,7 +10567,7 @@
 "prev": 78727139,
 "ins": 4.156,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
 "vol": 0.76,
@@ -10512,7 +10577,7 @@
 "po": 39192,
 "co": 201232,
 "exp": 4,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": -2.3604,
@@ -10524,21 +10589,21 @@
 "beta": 3.723,
 "de": 519.954,
 "cur": "USD",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3333,
 "n": 15
 },
-"at": "2026-12-10T22:02+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "RIOT": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "RIOT",
 "news": [
@@ -10643,7 +10708,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-10T22:02+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -10658,7 +10723,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "tgt": {
 "a": 32.8809,
@@ -10667,7 +10732,7 @@
 "l": 23.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 0,
@@ -10686,7 +10751,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": 15.08,
@@ -10695,7 +10760,7 @@
 "prev": 53172939,
 "ins": 6.828,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
 "vol": 0.04,
@@ -10705,7 +10770,7 @@
 "po": 302694,
 "co": 690727,
 "exp": 4,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": -19.7177,
@@ -10717,21 +10782,21 @@
 "beta": 3.775,
 "de": 32.311,
 "cur": "USD",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3636,
 "n": 22
 },
-"at": "2026-12-10T22:02+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "HIVE": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "HIVE",
 "news": [
@@ -10786,7 +10851,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-10T22:02+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -10801,7 +10866,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "tgt": {
 "a": 5.1667,
@@ -10810,7 +10875,7 @@
 "l": 2.5,
 "n": 9,
 "src": "Yahoo",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 0,
@@ -10829,7 +10894,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": null,
@@ -10838,7 +10903,7 @@
 "prev": 58334463,
 "ins": 1.325,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
 "vol": 0.33,
@@ -10848,7 +10913,7 @@
 "po": 4675,
 "co": 41835,
 "exp": 4,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": 12.7,
@@ -10860,21 +10925,21 @@
 "beta": 3.584,
 "de": 102.635,
 "cur": "USD",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": 9
 },
-"at": "2026-12-10T22:02+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "CORZ": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "CORZ",
 "news": [
@@ -10979,7 +11044,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-10T22:02+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -10994,7 +11059,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "tgt": {
 "a": 27.2381,
@@ -11003,16 +11068,23 @@
 "l": 16.0,
 "n": 21,
 "src": "Yahoo",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 1,
 "bP": 1,
 "bV": 97980,
-"sN": 15,
+"sN": 16,
 "sP": 1,
-"sV": 1579604,
+"sV": 1691837,
 "last": [
+{
+"n": "Duchene Todd M",
+"d": "2026-12-07",
+"c": "S",
+"sh": -10000,
+"p": 11.2233
+},
 {
 "n": "Duchene Todd M",
 "d": "2026-11-30",
@@ -11047,17 +11119,10 @@
 "c": "S",
 "sh": -2100,
 "p": 12.6999
-},
-{
-"n": "Duchene Todd M",
-"d": "2026-11-09",
-"c": "S",
-"sh": -7900,
-"p": 12.3897
 }
 ],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": 26.22,
@@ -11066,7 +11131,7 @@
 "prev": 73008055,
 "ins": 1.472,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
 "vol": 0.91,
@@ -11076,7 +11141,7 @@
 "po": 132618,
 "co": 328529,
 "exp": 4,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": 61.4336,
@@ -11088,21 +11153,21 @@
 "beta": 5.449,
 "de": null,
 "cur": "USD",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3182,
 "n": 21
 },
-"at": "2026-12-10T22:02+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "SATS": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "SATS",
 "news": [
@@ -11187,7 +11252,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-10T22:02+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 8,
@@ -11202,7 +11267,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 0,
@@ -11213,7 +11278,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": null,
@@ -11222,17 +11287,17 @@
 "prev": 29206,
 "ins": 0.0,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
-"vol": 0.56,
-"oi": 0.77,
-"pv": 5578,
-"cv": 9917,
-"po": 75661,
-"co": 97968,
-"exp": 1,
-"asOf": "2026-12-10"
+"vol": 0.55,
+"oi": 0.61,
+"pv": 7208,
+"cv": 13095,
+"po": 99387,
+"co": 163636,
+"exp": 2,
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": null,
@@ -11244,24 +11309,24 @@
 "beta": 13.266,
 "de": 0.122,
 "cur": "USD",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": null
 },
-"at": "2026-12-10T22:02+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "BABA": {
 "rd": {
-"rank": 304,
+"rank": 305,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 270,
+"r24": 268,
 "name": "Alibaba",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "BABA",
 "news": [
@@ -11366,7 +11431,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-10T22:02+00:00",
+"newsAsOf": "2026-12-11T00:33+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11381,16 +11446,16 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "tgt": {
-"a": 157.4509,
-"md": 160.144,
-"h": 205.1845,
-"l": 77.972,
+"a": 157.2402,
+"md": 159.9257,
+"h": 204.9049,
+"l": 77.8657,
 "n": 40,
 "src": "Yahoo",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "ins": {
 "bN": 0,
@@ -11430,7 +11495,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "short": {
 "pf": 1.67,
@@ -11439,7 +11504,7 @@
 "prev": 37472127,
 "ins": 1.773,
 "date": "2026-11-30",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "pc": {
 "vol": 2.91,
@@ -11449,7 +11514,7 @@
 "po": 190270,
 "co": 307965,
 "exp": 4,
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yfund": {
 "pf": 9.3689,
@@ -11461,14 +11526,14 @@
 "beta": 0.431,
 "de": 21.571,
 "cur": "CNY",
-"asOf": "2026-12-10"
+"asOf": "2026-12-11"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.325,
 "n": 40
 },
-"at": "2026-12-10T22:02+00:00"
+"at": "2026-12-11T00:33+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
@@ -11608,7 +11673,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "LNVGY",
 "news": [
@@ -11854,13 +11919,13 @@
 },
 "KTOS": {
 "rd": {
-"rank": 334,
+"rank": 335,
 "m": 1,
 "m24": 3,
 "up": 1,
-"r24": 119,
+"r24": 123,
 "name": "Kratos Defense &amp; Security Solutions",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "KTOS",
 "news": [
@@ -12085,13 +12150,13 @@
 },
 "NBIS": {
 "rd": {
-"rank": 36,
-"m": 17,
-"m24": 11,
-"up": 34,
-"r24": 45,
+"rank": 32,
+"m": 20,
+"m24": 10,
+"up": 40,
+"r24": 54,
 "name": "Nebius Group",
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "NBIS",
 "news": [
@@ -12319,7 +12384,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "REGN",
 "news": [
@@ -12527,7 +12592,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "GILD",
 "news": [
@@ -12725,7 +12790,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "ROP",
 "news": [
@@ -12953,7 +13018,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "ABNB",
 "news": [
@@ -13181,7 +13246,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "ADP",
 "news": [
@@ -13409,7 +13474,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "MDLZ",
 "news": [
@@ -13586,7 +13651,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "CCEP",
 "news": [
@@ -13741,7 +13806,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-10T23:32+00:00"
+"asOf": "2026-12-11T00:33+00:00"
 },
 "tk": "IDXX",
 "news": [
