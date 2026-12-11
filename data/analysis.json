@@ -150,29 +150,29 @@
   "risiken": "Die Aktie hat ein sehr hohes Beta von 4,06 und reagiert damit stark auf Marktschwankungen. Das Bewertungsniveau ist anspruchsvoll, falls das Wachstum nachlässt, und der Abwärtstrend ist noch intakt."
  },
  "ALV": {
-  "asOf": "2026-12-08T07:35+00:00",
-  "basis": "2026-12-04",
-  "bilanz": "Moderate Verschuldung, geringe Marge",
+  "asOf": "2026-12-11T08:05+00:00",
+  "basis": "2026-12-10",
+  "bilanz": "moderat verschuldet, geringe Marge",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Dividendenrendite von 2,65 %",
+    "text": "Fair bewertet, KGV etwa 14",
     "typ": "ok"
    },
    {
-    "text": "Quartalsgewinn unter Erwartung",
+    "text": "Quartalsgewinn 6,2 % unter Erwartung",
     "typ": "warn"
    },
    {
-    "text": "Kursziel liegt knapp unter Kurs",
-    "typ": "warn"
+    "text": "Gewinn je Aktie im Quartal -6,8 %",
+    "typ": "bad"
    }
   ],
-  "fazit": "Die Allianz-Aktie notiert bei 467,50 EUR und liegt 2,0 % unter dem 52-Wochen-Hoch in einem Aufwärtstrend (RSI 58,6); der Scanner sieht eine Einstiegsprüfung. Mit einem KGV von 14 gilt sie als fair bewertet. Die 17 Analysten stufen sie im Konsens auf Hold ein, das Durchschnittskursziel von 459 EUR liegt knapp unter dem Kurs. Das letzte Quartal verfehlte die Gewinnerwartung um 6,2 %; das wichtigste Umfeldthema sind die deutlichen Marktschwankungen laut aktuellen Berichten.",
+  "fazit": "Die Allianz-Aktie notiert bei 462,40 EUR, 3,1 % unter dem 52-Wochen-Hoch, im Aufwärtstrend mit RSI 51,7; das Signal lautet Einstieg prüfen. Mit einem KGV von 14 gilt sie als fair bewertet. Das Analysten-Kursziel von 458,43 EUR liegt knapp unter dem Kurs, der Konsens lautet Hold. Das Quartal bis 09/2026 blieb mit 6,2 % unter den Erwartungen, und die Schlagzeile zu erhöhter Marktvolatilität prägt das Umfeld.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Das letzte Quartal blieb mit 6,2 % unter den Gewinnerwartungen, und Gewinn je Aktie sowie Umsatz lagen im Vorjahresvergleich leicht im Minus. Die Nettomarge von 5,6 % ist dünn, und der hohe Marktunsicherheits-Indikator VIX bei 23,3 erhöht das Schwankungsrisiko."
+  "risiken": "Der Gewinn je Aktie sank im letzten Quartal um 6,8 % gegenüber dem Vorjahr, der Umsatz stagnierte. Der Markt ist mit VIX 26,2 deutlich nervös, und die Aktie hat mit Beta 1,38 eine erhöhte Schwankungsbreite."
  },
  "AMAT": {
   "asOf": "2026-12-10T09:04+00:00",
@@ -650,29 +650,29 @@
   "risiken": "Die Bewertung ist mit KGV ttm 261 sehr hoch, und die Aktie reagiert mit Beta 1,55 stark auf Marktbewegungen. Das Insider-Verkaufsvolumen von 101,2 Mio. USD in 90 Tagen und ein Put/Call-Verhältnis von 1,05 deuten auf Skepsis hin."
  },
  "DELL": {
-  "asOf": "2026-12-08T07:35+00:00",
-  "basis": "2026-12-07",
-  "bilanz": "hohe Verschuldung, geringe Liquidität",
+  "asOf": "2026-12-11T08:05+00:00",
+  "basis": "2026-12-10",
+  "bilanz": "hohe Verschuldung, knappe Liquidität",
   "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Letztes Quartal Gewinn je Aktie 40,6 % über Erwartung",
+    "text": "Letzte vier Quartale über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Kurs 43 % unter 52-Wochen-Hoch",
+    "text": "Kurs unter SMA 50 und 200",
     "typ": "warn"
    },
    {
-    "text": "Schulden zu Eigenkapital bei 5,36",
+    "text": "Insider verkauften für 432 Mio. USD",
     "typ": "bad"
    }
   ],
-  "fazit": "Dell notiert bei 334,14 USD und damit unter SMA 50 und 200, der Trend gilt als angeschlagen, der RSI liegt bei 44,7. Die Bewertung wird als günstig eingestuft (KGV 14, PEG 0,45), die letzten Zahlen übertrafen die Erwartungen deutlich. Analysten sehen im Schnitt ein Kursziel von 477,24 USD, rund 43 % über dem Kurs, 27 von 37 Empfehlungen lauten auf Kaufen. Das wichtigste Thema sind die Sorgen um den KI-Chip-Ausverkauf, die auch Dell im Umfeld belasten.",
+  "fazit": "Dell notiert bei 329,74 USD und liegt 44 % unter dem 52-Wochen-Hoch; Kurs unter SMA 50 und 200, Trend angeschlagen. Die Bewertung wirkt günstig (KGV 14,4, PEG 0,45), die letzten Quartale wurden deutlich übertroffen. Analysten sehen im Ø 477,24 USD Kursziel rund 45 % Potenzial, bei 27 Kaufempfehlungen und 10 Halten. Das wichtigste Thema sind die Sorgen um KI-Serverwerte nach einer Zinserhöhung und gesenkten KI-Serverprognosen, die den Kurs am Vortag um 6,9 % drückten.",
   "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Der Kurs liegt 43 % unter dem 52-Wochen-Hoch, die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 5,36 hoch. Zudem hat das Marktumfeld mit VIX 23,3 und einem Zinsanstieg auf 5,00 % zuletzt zugenommen."
+  "risiken": "Die Verschuldung ist hoch (Schulden/Eigenkapital 5,36) und die Liquidität knapp (current ratio 1,05). Zudem belasten Verkäufe von Insidern in Höhe von 432 Mio. USD und die Abhängigkeit vom KI-Servergeschäft."
  },
  "DOCN": {
   "asOf": "2026-12-10T08:35+00:00",
