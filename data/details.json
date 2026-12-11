@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T20:33:27+00:00",
+"updated": "2026-12-11T21:03:11+00:00",
 "av": {
 "date": "2026-12-11",
 "used": 2,
@@ -238,20 +238,20 @@
 ]
 },
 "batch": [
-"AMAT",
-"AMD",
-"BABA",
-"CLSK",
-"CORZ",
-"CSCO",
-"HIVE",
-"INTC",
-"MARA",
-"MU",
-"RIOT",
-"SATS",
-"ULTA",
-"UNH"
+"ALV",
+"CCEP",
+"EZJ",
+"FROG",
+"HYNIX",
+"KTOS",
+"LNVGY",
+"MDLZ",
+"NBIS",
+"RHM",
+"SNDK",
+"TSLA",
+"TSM",
+"TTD"
 ],
 "stocks": {
 "MU": {
@@ -960,6 +960,16 @@
 "tk": "TSM",
 "news": [
 {
+"id": "58669625-b2da-3a8b-be7b-79fa53a8bcab",
+"t": "Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/custom-hbm-brings-higher-value-192027339.html",
+"ts": 1797016827,
+"de": "Custom-HBM bringt laut Micron-CEO „höheren Wert, höhere Margen“. Bernsteins Abstufung bewertet den heutigen Mix.",
+"s": "o",
+"r": 2
+},
+{
 "id": "8af4d584-aff1-36e7-8ff6-9e7950c4bfe8",
 "t": "Nvidia Missed Its Quarterly Report Deadline. Prof G Markets Calls Its Late Filing a Red Flag",
 "src": "TIKR",
@@ -1048,19 +1058,9 @@
 "de": "Broadcom sichert sich still 460.000 Einheiten der knappsten TSMC-Ressource",
 "s": "p",
 "r": 3
-},
-{
-"id": "12d56f31-9bb8-3cc9-82b8-657b00f43d1f",
-"t": "Amazon Is in Talks With SK Hynix and Samsung for Trainium4 Memory. Where’s Micron?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/amazon-talks-sk-hynix-samsung-145203295.html",
-"ts": 1797000723,
-"de": "Amazon verhandelt mit SK Hynix und Samsung über Speicher für Trainium4; Micron bleibt außen vor.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-11T19:04+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -1150,19 +1150,19 @@
 "asOf": "2026-12-11"
 },
 "pc": {
-"vol": 0.62,
+"vol": 0.93,
 "oi": 1.09,
-"pv": 26712,
-"cv": 43268,
+"pv": 44656,
+"cv": 47789,
 "po": 249474,
 "co": 227894,
 "exp": 4,
 "asOf": "2026-12-11"
 },
 "yfund": {
-"pf": 14.1553,
-"pe": 21.4809,
-"mc": 1719056465920.0,
+"pf": 14.1207,
+"pe": 21.4284,
+"mc": 1714855477248.0,
 "nm": 51.116,
 "gm": 65.846,
 "rg": 50.9,
@@ -1176,7 +1176,7 @@
 "mean": 1.3809,
 "n": 20
 },
-"at": "2026-12-11T19:04+00:00"
+"at": "2026-12-11T21:03+00:00"
 },
 "ASML": {
 "rd": {
@@ -2058,43 +2058,73 @@
 "tk": "TSLA",
 "news": [
 {
-"id": "fh144542727",
+"id": "3d714895-c49f-3fe2-a933-b3963af48d3a",
+"t": "Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade",
+"src": "TipRanks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/uber-stock-faces-robotaxi-squeeze-200241634.html",
+"ts": 1797019361,
+"de": "Uber-Aktie steht unter Robotaxi-Druck durch Waymo und Tesla, warnt Wells Fargo in einer Abstufung.",
+"s": "o",
+"r": 2
+},
+{
+"id": "a98975ff-da0c-35ea-bdf8-ff8e66a6c10c",
+"t": "Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still at Risk.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-given-back-entire-merger-195334332.html",
+"ts": 1797018814,
+"de": "Tesla hat seinen gesamten Fusionsspekulations-Anstieg abgegeben, doch 70 bis 85 % der Bewertung bleiben gefährdet.",
+"s": "n",
+"r": 2
+},
+{
+"id": "e970c5d2-7a69-4b91-aa86-287d7460b171",
+"t": "Move over, humans: Waymo robotaxis have 95% fewer injury claims than human drivers, Swiss Re finds",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/stocks/article/move-over-humans-waymo-robotaxis-have-95-fewer-injury-claims-than-human-drivers-swiss-re-finds-185955505.html",
+"ts": 1797015595,
+"de": "Waymo-Robotaxis haben laut Swiss Re 95 % weniger Verletzungsansprüche als menschliche Fahrer.",
+"s": "p",
+"r": 2
+},
+{
+"id": "1c2d87cf-f4a8-396b-b5a1-c8bf67555d42",
 "t": "Wells Fargo Says Tesla Could Break Uber and Lyft's Duopoly",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=cba6aef4d1466d42e0b71b1aa0ef8d51f77352738e63ee6d1772f87406171013",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-says-tesla-could-174153426.html",
 "ts": 1797010913,
-"de": "Wells Fargo sagt, Tesla könnte das Duopol von Uber und Lyft brechen.",
+"de": "Wells Fargo sagt, Tesla könnte das Duopol von Uber und Lyft im Robotaxi-Geschäft aufbrechen.",
 "s": "p",
 "r": 3
 },
 {
-"id": "fh144542801",
+"id": "a482d5f5-53cf-3d43-bd61-3721df9beccd",
 "t": "TSLA Stock On Track For Worst Week In 4 Months: Wells Fargo Says Tesla Will Make $9 Per Robotaxi Trip In Future",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=f3355353a2082722b3e1a77463329797d0de53c6331f69b2e31809144c8ef6bb",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tsla-stock-track-worst-week-173849333.html",
 "ts": 1797010729,
-"de": "TSLA-Aktie auf dem Weg zur schlechtesten Woche seit vier Monaten; Wells Fargo erwartet 9 Dollar Gewinn pro Robotaxi-Fahrt.",
-"s": "n",
+"de": "TSLA-Aktie vor schwächster Woche seit vier Monaten: Wells Fargo sieht Tesla künftig 9 $ pro Robotaxi-Fahrt.",
+"s": "o",
 "r": 3
 },
 {
-"id": "fh144542802",
+"id": "912547b0-d081-3022-9151-4a6d90b6e041",
 "t": "Tesla Solar Factory Advances With 1,345-Acre Fort Bend Buy",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=b03faf2344dd5a3a31eb0a5019567935baad6d94135e30c08f668aa7748e161d",
+"src": "CRE Daily",
+"url": "https://finance.yahoo.com/real-estate/articles/tesla-solar-factory-advances-1-171046657.html",
 "ts": 1797009046,
-"de": "Tesla-Solarfabrik wächst durch Kauf von 1.345 Acres Land in Fort Bend.",
+"de": "Tesla-Solarfabrik wächst mit dem Kauf von 1.345 Acres in Fort Bend.",
 "s": "p",
 "r": 3
 },
 {
-"id": "fh144542732",
+"id": "fa3e8569-f6c2-3aaf-8594-573051bd15ff",
 "t": "Wells Fargo Slashes Uber Stock Target Over Tesla Threat",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=ccdb4668ca4a642a7c9c2a53d4c6589c70566430661dd5461848e9508072bf19",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-slashes-uber-stock-170244175.html",
 "ts": 1797008564,
-"de": "Wells Fargo senkt kursziel für Uber-Aktie wegen der Bedrohung durch Tesla.",
-"s": "n",
+"de": "Wells Fargo senkt das Uber-Kursziel wegen der Bedrohung durch Tesla.",
+"s": "o",
 "r": 2
 },
 {
@@ -2126,39 +2156,9 @@
 "de": "Tesla-Robotaxis könnten bis 2028 13 % des Ride-Hailing-Marktes übernehmen.",
 "s": "p",
 "r": 3
-},
-{
-"id": "fh144542807",
-"t": "Tesla’s Optimus ambitions are already priced into the stock, Wells Fargo says",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=95ff5e42193cb9fa4b3ae245037f34e4c8b010577e1c8a8b8964483ecc21450b",
-"ts": 1797005367,
-"de": "Wells Fargo: Teslas Optimus-Ambitionen sind bereits im Aktienkurs eingepreist.",
-"s": "o",
-"r": 3
-},
-{
-"id": "fh144541847",
-"t": "The Tesla-SpaceX Merger Is Off. Or Is It?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=24bc0736cd480feaf6d7e574006c217da72d9e5aa8e82d0d41b46ddd644e4211",
-"ts": 1797005102,
-"de": "Die Fusion Tesla-SpaceX ist abgesagt. Oder doch nicht?",
-"s": "o",
-"r": 4
-},
-{
-"id": "fh144541366",
-"t": "Sell Tesla Above $350: Why Musk’s Delayed Optimus Timeline Leaves a $20B Spending Gap",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=8c4c0325d868e39c4d265eff57b41c94cb67c8b9f67c3d2791813e657f4ee05d",
-"ts": 1797003927,
-"de": "Verkaufen unter 350 Dollar: Verzögerter Optimus-Zeitplan lässt eine Ausgabenlücke von 20 Milliarden Dollar.",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-11T19:04+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 21,
@@ -2213,19 +2213,19 @@
 "asOf": "2026-12-11"
 },
 "pc": {
-"vol": 0.71,
+"vol": 0.77,
 "oi": 0.92,
-"pv": 535187,
-"cv": 751323,
+"pv": 735738,
+"cv": 955293,
 "po": 701716,
 "co": 760624,
 "exp": 4,
 "asOf": "2026-12-11"
 },
 "yfund": {
-"pf": 162.3149,
-"pe": 390.4556,
-"mc": 1389038665728.0,
+"pf": 161.2802,
+"pe": 387.9667,
+"mc": 1380184621056.0,
 "nm": 3.107,
 "gm": 19.286,
 "rg": -0.2,
@@ -2239,7 +2239,7 @@
 "mean": 2.3043,
 "n": 42
 },
-"at": "2026-12-11T19:04+00:00"
+"at": "2026-12-11T21:03+00:00"
 },
 "NFLX": {
 "rd": {
@@ -3328,7 +3328,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-11T18:33+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "tgt": {
 "a": 458.426,
 "md": 446.19,
@@ -3355,11 +3355,21 @@
 "mean": 2.9412,
 "n": 17
 },
-"at": "2026-12-11T18:33+00:00"
+"at": "2026-12-11T21:03+00:00"
 },
 "RHM": {
 "tk": "RHM",
 "news": [
+{
+"id": "756f0f01-d420-3242-8cd8-2adf9df093f5",
+"t": "Military Ground Robots Market Forecast to Grow from $4.44 Billion (2026) to $6.63 Billion by 2030, Profiling General Dynamics, Lockheed Martin, BAE Systems, Rheinmetall & 20 Other Key Players",
+"src": "GlobeNewswire",
+"url": "https://finance.yahoo.com/technology/articles/military-ground-robots-market-forecast-143400349.html",
+"ts": 1796999640,
+"de": "Markt für Militär-Bodenroboter soll von 4,44 Mrd. $ (2026) auf 6,63 Mrd. $ (2030) wachsen; Rheinmetall genannt.",
+"s": "p",
+"r": 2
+},
 {
 "id": "27444bc0-fc3c-303c-99d3-e2b04703ec05",
 "t": "Remote Weapon Systems Market Forecast to Grow from $14.77 Billion (2026) to $20.4 Billion by 2030, Profiling BAE Systems, Leonardo, Thales, Rheinmetall & 19 Other Key Players",
@@ -3421,7 +3431,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-11T18:33+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3448,7 +3458,7 @@
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-11T18:33+00:00"
+"at": "2026-12-11T21:03+00:00"
 },
 "SNDK": {
 "rd": {
@@ -3462,6 +3472,26 @@
 },
 "tk": "SNDK",
 "news": [
+{
+"id": "03e5010b-2955-378b-8c90-111b11c94721",
+"t": "SanDisk Is Down 20% in a Month as TrendForce Forecasts NAND Prices Will Start Falling in 2027. What Will It Take to Get SNDK Stock Back to $100?",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-down-20-month-trendforce-190714889.html",
+"ts": 1797016034,
+"de": "SanDisk ist in einem Monat 20 % gefallen, da TrendForce für 2027 fallende NAND-Preise erwartet. Was braucht es für 100 $?",
+"s": "n",
+"r": 3
+},
+{
+"id": "3c2c619c-a9a8-33d0-8c77-b6a65f847b0a",
+"t": "Harsh: Western Digital’s CFO Says Memory Makers Exploited the Shortage. So Where Does That Leave Micron and Sandisk?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/harsh-western-digital-cfo-says-185037650.html",
+"ts": 1797015037,
+"de": "Western-Digital-CFO: Speicherhersteller nutzten Knappheit aus. Was bedeutet das für Micron und Sandisk?",
+"s": "o",
+"r": 2
+},
 {
 "id": "ea6c7078-f0c7-3dad-a23d-3876bd893b69",
 "t": "Sandisk Sinks 16% in a Week as Bernstein Sees Memory Prices “Peak in 6/12 Months.” Is the Selling Overdone?",
@@ -3503,14 +3533,14 @@
 "r": 3
 },
 {
-"id": "9ca8708d-6265-3f95-9d21-22b31a417f18",
+"id": "fh144541388",
 "t": "Sandisk’s CEO on Its Biggest Buyers: “They Don’t Ask Us About Our Margins.” Pricing Power, Spelled Out",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-ceo-biggest-buyers-don-143605008.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=5acb38387a3cf242c705dd227eb87daae3766ddcc107fa43ae9a819206c7f2b1",
 "ts": 1796999765,
-"de": "Sandisk-CEO zu seinen größten Kunden: „Sie fragen nicht nach unseren Margen.“ Preismacht erklärt.",
+"de": "Sandisk-CEO zu größten Kunden: „Sie fragen uns nicht nach unseren Margen“. Preissetzungsmacht erklärt.",
 "s": "p",
-"r": 4
+"r": 3
 },
 {
 "id": "fh144541389",
@@ -3541,29 +3571,9 @@
 "de": "Speicherknappheit: Qualcomm-Manager sieht im nächsten Jahr „eine gewisse Nachfragereduktion“",
 "s": "n",
 "r": 3
-},
-{
-"id": "ec3efafa-1ead-3f6c-9d89-055c79c6849d",
-"t": "Micron Is Up 149% in 2026. Its CEO Sees 2027 and 2028 “Tighter Than ’26.” Take Profits, or Buy More?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/micron-149-2026-ceo-sees-051525541.html",
-"ts": 1796966125,
-"de": "Micron legt 2026 um 149 % zu; CEO sieht 2027 und 2028 enger als 2026. Gewinne mitnehmen oder nachkaufen?",
-"s": "o",
-"r": 2
-},
-{
-"id": "63f4ffac-f9c3-3900-8616-7a89f8f5623c",
-"t": "SNDK Stock Extends Slide Overnight: SanDisk’s Consumer Demand Outlook Turns Cautious, CEO Says Growth Has ‘Turned Around’",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sndk-stock-extends-slide-overnight-015030372.html",
-"ts": 1796953830,
-"de": "SanDisk-Aktie gibt nach: Verbraucherausblick wird vorsichtig, CEO sagt Wachstum habe sich gedreht",
-"s": "n",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-11T18:33+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3653,19 +3663,19 @@
 "asOf": "2026-12-11"
 },
 "pc": {
-"vol": 0.82,
+"vol": 0.7,
 "oi": 0.78,
-"pv": 137111,
-"cv": 166582,
+"pv": 158104,
+"cv": 225131,
 "po": 737338,
 "co": 943744,
 "exp": 4,
 "asOf": "2026-12-11"
 },
 "yfund": {
-"pf": 2.4256,
-"pe": 5.5775,
-"mc": 97963491328.0,
+"pf": 2.4124,
+"pe": 5.547,
+"mc": 97428365312.0,
 "nm": 67.039,
 "gm": 79.952,
 "rg": 377.9,
@@ -3679,7 +3689,7 @@
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-11T18:33+00:00"
+"at": "2026-12-11T21:03+00:00"
 },
 "FROG": {
 "rd": {
@@ -3739,19 +3749,9 @@
 "de": "JFrog (FROG) gewinnt Unternehmenskunden: Ist der Aufschwung schon eingepreist?",
 "s": "o",
 "r": 2
-},
-{
-"id": "284d3a38-dfc5-306e-b59c-b2cfbd48fbb4",
-"t": "These Backpedaling IBD 50 Stocks Grapple With Sell Signals",
-"src": "Investor's Business Daily",
-"url": "https://finance.yahoo.com/m/284d3a38-dfc5-306e-b59c-b2cfbd48fbb4/these-backpedaling-ibd-50.html",
-"ts": 1795807501,
-"de": "Diese zurückfallenden IBD-50-Aktien kämpfen mit Verkaufssignalen.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-11T18:33+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3841,19 +3841,19 @@
 "asOf": "2026-12-11"
 },
 "pc": {
-"vol": 2.31,
+"vol": 2.18,
 "oi": 0.71,
-"pv": 1553,
-"cv": 671,
+"pv": 1558,
+"cv": 716,
 "po": 7326,
 "co": 10250,
 "exp": 2,
 "asOf": "2026-12-11"
 },
 "yfund": {
-"pf": 79.2229,
+"pf": 77.7089,
 "pe": null,
-"mc": 13172598784.0,
+"mc": 12920861696.0,
 "nm": -3.284,
 "gm": 78.444,
 "rg": 30.9,
@@ -3867,7 +3867,7 @@
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-11T18:33+00:00"
+"at": "2026-12-11T21:03+00:00"
 },
 "TTD": {
 "rd": {
@@ -3979,7 +3979,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-11T18:33+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -4041,19 +4041,19 @@
 "asOf": "2026-12-11"
 },
 "pc": {
-"vol": 0.51,
+"vol": 0.3,
 "oi": 0.34,
-"pv": 2122,
-"cv": 4167,
+"pv": 2812,
+"cv": 9331,
 "po": 37813,
 "co": 112478,
 "exp": 4,
 "asOf": "2026-12-11"
 },
 "yfund": {
-"pf": 12.4622,
-"pe": 21.8309,
-"mc": 7020019712.0,
+"pf": 12.4832,
+"pe": 21.8676,
+"mc": 7031841792.0,
 "nm": 11.029,
 "gm": 75.7,
 "rg": -0.5,
@@ -4067,7 +4067,7 @@
 "mean": 3.0571,
 "n": 30
 },
-"at": "2026-12-11T18:33+00:00"
+"at": "2026-12-11T21:03+00:00"
 },
 "S": {
 "rd": {
@@ -11760,6 +11760,36 @@
 "tk": "HYNIX",
 "news": [
 {
+"id": "58669625-b2da-3a8b-be7b-79fa53a8bcab",
+"t": "Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/custom-hbm-brings-higher-value-192027339.html",
+"ts": 1797016827,
+"de": "Custom-HBM bringt laut Micron-CEO „höheren Wert, höhere Margen“. Bernsteins Abstufung bewertet den heutigen Mix.",
+"s": "o",
+"r": 2
+},
+{
+"id": "3c2c619c-a9a8-33d0-8c77-b6a65f847b0a",
+"t": "Harsh: Western Digital’s CFO Says Memory Makers Exploited the Shortage. So Where Does That Leave Micron and Sandisk?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/harsh-western-digital-cfo-says-185037650.html",
+"ts": 1797015037,
+"de": "Western-Digital-CFO: Speicherhersteller nutzten Knappheit aus. Was bedeutet das für Micron und Sandisk?",
+"s": "o",
+"r": 2
+},
+{
+"id": "e961dd48-4a3d-319b-87b3-1d10726d673c",
+"t": "Nvidia’s LPX Rack Carries “12 TB of DDR5,” per SemiAnalysis. Bernstein’s Conventional DRAM Worry Looks Overdone for Micron",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-lpx-rack-carries-12-182124212.html",
+"ts": 1797013284,
+"de": "Nvidias LPX-Rack trägt laut SemiAnalysis „12 TB DDR5“; Bernsteins DRAM-Sorge für Micron wirkt übertrieben.",
+"s": "p",
+"r": 2
+},
+{
 "id": "262c76d7-4cc4-30da-9dd3-b57b580ff24d",
 "t": "SK hynix Stocks Fall 8.12% as Buyback Support Nears Its End",
 "src": "GuruFocus.com",
@@ -11828,39 +11858,9 @@
 "de": "Amazon verhandelt mit SK Hynix und Samsung über Trainium4-Speicher; wo bleibt Micron?",
 "s": "p",
 "r": 4
-},
-{
-"id": "de259f3a-f07a-3ea9-9825-c711b898cc57",
-"t": "Stock market sell-off extends globally as AI fears mount",
-"src": "CNN Business",
-"url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-sell-off-extends-112226151.html",
-"ts": 1796988146,
-"de": "Ausverkauf am Aktienmarkt weitet sich global aus, da KI-Ängste wachsen",
-"s": "n",
-"r": 2
-},
-{
-"id": "b1c4786e-04c7-3f9b-9118-b4af567bbe45",
-"t": "Asia stocks tumble as AI funding fears hammer chipmakers",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html",
-"ts": 1796960798,
-"de": "Asiatische Aktien fallen, da Sorgen über KI-Finanzierung Chipwerte belasten.",
-"s": "n",
-"r": 3
-},
-{
-"id": "16a242b3-f509-3077-8503-82ebc4a6e116",
-"t": "SK Hynix Sinks 7%, GE Vernova Down 7% as AI Financing Fears and YMTC Expansion Hit Memory",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-sinks-7-ge-214135270.html",
-"ts": 1796938895,
-"de": "SK hynix fällt 7%, GE Vernova 7% im Minus wegen KI-Finanzierungssorgen und YMTC-Ausbau.",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-11T18:33+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "tgt": {
 "a": 2758434.5,
 "md": 2900000.0,
@@ -11887,7 +11887,7 @@
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-11T18:33+00:00"
+"at": "2026-12-11T21:03+00:00"
 },
 "LNVGY": {
 "rd": {
@@ -11959,7 +11959,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-11T18:33+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -11997,9 +11997,9 @@
 "asOf": "2026-12-11"
 },
 "yfund": {
-"pf": 6.1268,
+"pf": 6.0749,
 "pe": null,
-"mc": 28050558976.0,
+"mc": 27813275648.0,
 "nm": -0.18,
 "gm": 16.025,
 "rg": 47.8,
@@ -12013,7 +12013,7 @@
 "mean": null,
 "n": 1
 },
-"at": "2026-12-11T18:33+00:00"
+"at": "2026-12-11T21:03+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -12119,7 +12119,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-11T18:33+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "tgt": {
 "a": 6.7179,
 "md": 7.15,
@@ -12146,7 +12146,7 @@
 "mean": 2.9286,
 "n": 14
 },
-"at": "2026-12-11T18:33+00:00"
+"at": "2026-12-11T21:03+00:00"
 },
 "KTOS": {
 "rd": {
@@ -12261,7 +12261,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-11T18:33+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12351,19 +12351,19 @@
 "asOf": "2026-12-11"
 },
 "pc": {
-"vol": 0.39,
+"vol": 0.26,
 "oi": 0.4,
-"pv": 892,
-"cv": 2303,
+"pv": 913,
+"cv": 3497,
 "po": 5716,
 "co": 14431,
 "exp": 4,
 "asOf": "2026-12-11"
 },
 "yfund": {
-"pf": 29.6252,
-"pe": 274.9167,
-"mc": 6211143168.0,
+"pf": 29.1043,
+"pe": 270.0833,
+"mc": 6101944320.0,
 "nm": 1.336,
 "gm": 23.022,
 "rg": 35.7,
@@ -12377,7 +12377,7 @@
 "mean": 1.32,
 "n": 25
 },
-"at": "2026-12-11T18:33+00:00"
+"at": "2026-12-11T21:03+00:00"
 },
 "NBIS": {
 "rd": {
@@ -12462,6 +12462,26 @@
 "r": 2
 },
 {
+"id": "c31de05b-4b35-32a0-a0c7-cd3724b12528",
+"t": "TeraWulf Is Down 19% in a Month. Its CEO Pushes Back: \"Don't Put Me in the NeoCloud ETF\"",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-down-19-month-ceo-141801976.html",
+"ts": 1796998681,
+"de": "TeraWulf ist in einem Monat 19 % gefallen; CEO wehrt sich: „Steckt mich nicht in den NeoCloud-ETF“.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144541306",
+"t": "TeraWulf Is Down 19% in a Month. Its CEO Pushes Back: “Don’t Put Me in the NeoCloud ETF”",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=d760b62b115348d49af737c0db2abab44ec80e67e929d1aac170488eae98c1a4",
+"ts": 1796998681,
+"de": "TeraWulf ist in einem Monat 19 % gefallen; CEO wehrt sich: „Steckt mich nicht in den NeoCloud-ETF“.",
+"s": "o",
+"r": 2
+},
+{
 "id": "fh144541874",
 "t": "CoreWeave Sinks 20% in a Week on OpenAI Worries as Michael Burry Warns of a “Rapidly Tightening Lending Environment”",
 "src": "Yahoo",
@@ -12470,29 +12490,9 @@
 "de": "CoreWeave fällt in einer Woche um 20% wegen OpenAI-Sorgen; Michael Burry warnt vor straffer werdenden Kreditbedingungen.",
 "s": "n",
 "r": 4
-},
-{
-"id": "cec0c418-1ff6-30af-a693-c17fe28182c1",
-"t": "After a 70% Crash, Leopold Aschenbrenner’s 5.6% Stake Makes Nebius a Buy Under $95",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/70-crash-leopold-aschenbrenner-5-134541129.html",
-"ts": 1796996741,
-"de": "Nach 70% Kurssturz macht Leopold Aschenbrenners 5,6%-Beteiligung Nebius unter 95 $ zum Kauf.",
-"s": "p",
-"r": 2
-},
-{
-"id": "64332a3e-c9bd-3328-a619-59d8c902aea3",
-"t": "Wall Street futures edge higher as AI sector recovers ground",
-"src": "Reuters",
-"url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
-"ts": 1796991850,
-"de": "US-Futures legen leicht zu, da sich der KI-Sektor erholt",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-11T18:33+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12582,19 +12582,19 @@
 "asOf": "2026-12-11"
 },
 "pc": {
-"vol": 0.81,
+"vol": 0.69,
 "oi": 0.7,
-"pv": 64189,
-"cv": 79241,
+"pv": 68249,
+"cv": 98877,
 "po": 174133,
 "co": 249767,
 "exp": 4,
 "asOf": "2026-12-11"
 },
 "yfund": {
-"pf": -29.6455,
+"pf": -29.0021,
 "pe": null,
-"mc": 25236471808.0,
+"mc": 24688744448.0,
 "nm": 5.685,
 "gm": 75.998,
 "rg": 571.3,
@@ -12608,7 +12608,7 @@
 "mean": 1.75,
 "n": 22
 },
-"at": "2026-12-11T18:33+00:00"
+"at": "2026-12-11T21:03+00:00"
 },
 "REGN": {
 "rd": {
@@ -14037,7 +14037,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-11T18:33+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 9,
@@ -14055,10 +14055,10 @@
 "asOf": "2026-12-11"
 },
 "tgt": {
-"a": 117.4152,
-"md": 117.3639,
-"h": 129.2852,
-"l": 95.3164,
+"a": 117.4658,
+"md": 117.4145,
+"h": 129.341,
+"l": 95.3576,
 "n": 12,
 "src": "Yahoo",
 "asOf": "2026-12-11"
@@ -14087,16 +14087,16 @@
 "vol": null,
 "oi": 0.03,
 "pv": 41,
-"cv": 18,
+"cv": 22,
 "po": 120,
 "co": 3916,
 "exp": 2,
 "asOf": "2026-12-11"
 },
 "yfund": {
-"pf": 21.3963,
-"pe": 22.5943,
-"mc": 52003028992.0,
+"pf": 21.1582,
+"pe": 22.3429,
+"mc": 51424342016.0,
 "nm": 9.349,
 "gm": 35.572,
 "rg": 4.4,
@@ -14110,7 +14110,7 @@
 "mean": 2.0769,
 "n": 12
 },
-"at": "2026-12-11T18:33+00:00"
+"at": "2026-12-11T21:03+00:00"
 },
 "MDLZ": {
 "rd": {
@@ -14122,6 +14122,16 @@
 "tk": "MDLZ",
 "news": [
 {
+"id": "9ceaf342-e961-33d8-8526-0b2a18a87160",
+"t": "YouTuber’s Joyride candy brand says Mondelēz lawsuit seeks to ‘shut down fair competition’",
+"src": "Food Dive",
+"url": "https://finance.yahoo.com/small-business/articles/youtuber-joyride-candy-brand-says-190000696.html",
+"ts": 1797015600,
+"de": "Süßwarenmarke Joyride sagt, Mondelēz-Klage wolle „fairen Wettbewerb ausschalten“.",
+"s": "n",
+"r": 3
+},
+{
 "id": "b8056b45-62ea-392c-a1e2-080ed3e8a04d",
 "t": "Mondelēz International Declares Regular Quarterly Dividend of $0.52 per share",
 "src": "GlobeNewswire",
@@ -14129,6 +14139,16 @@
 "ts": 1797011280,
 "de": "Mondelēz International erklärt reguläre Quartalsdividende von 0,52 $ je Aktie.",
 "s": "p",
+"r": 4
+},
+{
+"id": "fh144544593",
+"t": "Mondelez: Solid Progress, But Still A Low-Growth Story At A Full Price - Sell",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=5e2768674a5ac4fc3a487cefb77091d07dfcc674beec5e5757160ca4b26f7159",
+"ts": 1797003847,
+"de": "Mondelez: Solide Fortschritte, aber weiter wenig Wachstum zu vollem Preis – Analyst empfiehlt Verkauf.",
+"s": "n",
 "r": 4
 },
 {
@@ -14200,29 +14220,9 @@
 "de": "Mondelez International: Michael Burry shortete Coca-Cola; PepsiCos Dividendenrendite ist fast doppelt so hoch, Mondelez zahlt ebenfalls mehr.",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144363852",
-"t": "Mondelez: 3 Key Takeaways for Long-Term Investors",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=d681e1cb708d64405ac3a22aa3a0c6ea23e6bef74363940e223ffc4fe5ccfaaa",
-"ts": 1796393195,
-"de": "Mondelez: drei zentrale Erkenntnisse für langfristige Anleger.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144323191",
-"t": "Mondelez (MDLZ) Stock Still Looks Cheap Against Fair Value",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=4fa4dee703c8443f18cab9faf4b2273bcd5160399fce14a204b2ecfda25a986c",
-"ts": 1796289161,
-"de": "Mondelez (MDLZ)-Aktie wirkt im Vergleich zum fairen Wert immer noch günstig.",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-11T18:33+00:00",
+"newsAsOf": "2026-12-11T21:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 14,
@@ -14293,17 +14293,17 @@
 "pc": {
 "vol": 0.26,
 "oi": 0.48,
-"pv": 244,
-"cv": 952,
+"pv": 268,
+"cv": 1049,
 "po": 10249,
 "co": 21449,
 "exp": 4,
 "asOf": "2026-12-11"
 },
 "yfund": {
-"pf": 19.4954,
-"pe": 20.4875,
-"mc": 82988359680.0,
+"pf": 19.207,
+"pe": 20.1844,
+"mc": 81760493568.0,
 "nm": 10.221,
 "gm": 34.26,
 "rg": 2.3,
@@ -14317,7 +14317,7 @@
 "mean": 1.8261,
 "n": 22
 },
-"at": "2026-12-11T18:33+00:00"
+"at": "2026-12-11T21:03+00:00"
 }
 }
 }
