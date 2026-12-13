@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T16:03:11+00:00",
+"updated": "2026-12-13T16:33:05+00:00",
 "av": {
 "date": "2026-12-13",
 "used": 2,
@@ -13,16 +13,16 @@
 "msg": "NEWS_SENTIMENT: nur mit Bezahl-Zugang"
 },
 "reddit": {
-"asOf": "2026-12-13T15:32+00:00",
+"asOf": "2026-12-13T16:33+00:00",
 "src": "ApeWisdom (Reddit)",
-"n": 632,
+"n": 630,
 "top": [
 {
 "tk": "NVDA",
 "rank": 1,
-"m": 109,
-"m24": 410,
-"up": 606,
+"m": 111,
+"m24": 350,
+"up": 709,
 "r24": 1,
 "name": "NVIDIA"
 },
@@ -30,160 +30,200 @@
 "tk": "SPY",
 "rank": 2,
 "m": 48,
-"m24": 190,
-"up": 110,
+"m24": 174,
+"up": 113,
 "r24": 2,
 "name": "SPDR S&amp;P 500 ETF Trust"
 },
 {
 "tk": "QQQ",
 "rank": 3,
-"m": 40,
-"m24": 82,
-"up": 642,
+"m": 35,
+"m24": 78,
+"up": 668,
 "r24": 5,
 "name": "Invesco QQQ ETF"
 },
 {
 "tk": "MU",
 "rank": 4,
-"m": 27,
-"m24": 80,
-"up": 75,
+"m": 26,
+"m24": 59,
+"up": 80,
 "r24": 4,
 "name": "Micron Technology"
 },
 {
 "tk": "ORCL",
 "rank": 5,
-"m": 19,
+"m": 18,
 "m24": 28,
-"up": 52,
-"r24": 17,
+"up": 41,
+"r24": 18,
 "name": "Oracle"
 },
 {
-"tk": "VOO",
+"tk": "DTE",
 "rank": 6,
-"m": 16,
-"m24": 15,
-"up": 60,
+"m": 18,
+"m24": 41,
+"up": 268,
+"r24": 7,
+"name": "DTE Energy"
+},
+{
+"tk": "TSLA",
+"rank": 7,
+"m": 15,
+"m24": 24,
+"up": 79,
+"r24": 11,
+"name": "Tesla"
+},
+{
+"tk": "VOO",
+"rank": 8,
+"m": 15,
+"m24": 12,
+"up": 65,
 "r24": 30,
 "name": "Vanguard S&amp;P 500 ETF"
 },
 {
 "tk": "VTI",
-"rank": 7,
-"m": 16,
-"m24": 6,
-"up": 245,
-"r24": 69,
-"name": "Vanguard Total Stock Market ETF"
-},
-{
-"tk": "TSLA",
-"rank": 8,
-"m": 15,
-"m24": 27,
-"up": 79,
-"r24": 12,
-"name": "Tesla"
-},
-{
-"tk": "DTE",
 "rank": 9,
 "m": 15,
-"m24": 49,
-"up": 259,
-"r24": 7,
-"name": "DTE Energy"
+"m24": 6,
+"up": 307,
+"r24": 79,
+"name": "Vanguard Total Stock Market ETF"
 },
 {
 "tk": "RKLB",
 "rank": 10,
 "m": 13,
-"m24": 17,
-"up": 318,
-"r24": 27,
+"m24": 11,
+"up": 355,
+"r24": 26,
 "name": "Rocket Lab USA"
 },
 {
 "tk": "CRWV",
 "rank": 11,
-"m": 13,
-"m24": 23,
-"up": 126,
-"r24": 21,
+"m": 12,
+"m24": 22,
+"up": 161,
+"r24": 20,
 "name": "CoreWeave"
 },
 {
 "tk": "AMD",
 "rank": 12,
 "m": 11,
-"m24": 32,
-"up": 19,
-"r24": 8,
+"m24": 30,
+"up": 13,
+"r24": 9,
 "name": "AMD"
 },
 {
-"tk": "SPCX",
+"tk": "AAA",
 "rank": 13,
 "m": 10,
-"m24": 33,
-"up": 22,
-"r24": 15,
-"name": "SpaceX"
-},
-{
-"tk": "AAA",
-"rank": 14,
-"m": 10,
-"m24": 9,
-"up": 22,
-"r24": 70,
+"m24": 10,
+"up": 23,
+"r24": 52,
 "name": "Listed Funds Trust - AAF First Priority CLO Bond ETF"
 },
 {
-"tk": "SGOV",
-"rank": 15,
+"tk": "ASTS",
+"rank": 14,
 "m": 10,
-"m24": 2,
-"up": 52,
-"r24": 85,
-"name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF"
+"m24": 12,
+"up": 130,
+"r24": 33,
+"name": "AST SpaceMobile"
+},
+{
+"tk": "SPCX",
+"rank": 15,
+"m": 9,
+"m24": 28,
+"up": 19,
+"r24": 17,
+"name": "SpaceX"
 }
 ],
 "hot": []
 },
 "batch": [
-"AAPL",
-"ABNB",
-"ASML",
-"COIN",
-"DDOG",
-"FER",
-"HOOD",
-"IDXX",
-"LRCX",
-"NET",
-"NXPI",
-"PTC",
-"RDDT",
-"SHOP"
+"AKAM",
+"ALAB",
+"AXON",
+"BE",
+"DELL",
+"FTNT",
+"IBM",
+"IREN",
+"MRVL",
+"MU",
+"NVDA",
+"SNOW",
+"SOFI",
+"STRL"
 ],
 "stocks": {
 "MU": {
 "rd": {
 "rank": 4,
-"m": 27,
-"m24": 80,
-"up": 75,
+"m": 26,
+"m24": 59,
+"up": 80,
 "r24": 4,
 "name": "Micron Technology",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "MU",
 "news": [
+{
+"id": "bd6522a7-9001-31b8-b807-1ab3eb435c92",
+"t": "“There Is a Financial Guarantee”: Sandisk’s CFO Says Customers Who Quit Contracts Pay a Penalty. The Floors Have Teeth",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/financial-guarantee-sandisk-cfo-says-160642250.html",
+"ts": 1797178002,
+"de": "Sandisk-Finanzchef: Kunden, die Verträge kündigen, müssen eine Strafe zahlen – es gibt eine finanzielle Garantie.",
+"s": "p",
+"r": 3
+},
+{
+"id": "c3260b87-ff54-37b1-815b-81f270271daf",
+"t": "Opinion: Korea’s Chip Export Growth “May Have Topped”, per Ryan Detrick. SK Hynix Owners Should Watch the Comps",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/opinion-korea-chip-export-growth-153547751.html",
+"ts": 1797176147,
+"de": "Meinung: Wachstum der koreanischen Chipexporte könnte seinen Höhepunkt überschritten haben, laut Ryan Detrick.",
+"s": "n",
+"r": 2
+},
+{
+"id": "d547b99d-6fb8-3bef-add3-06cc78039f54",
+"t": "US Leveraged Chip ETFs Repeat Korea's $12 Billion Wipeout",
+"src": "BeInCrypto",
+"url": "https://finance.yahoo.com/markets/options/articles/us-leveraged-chip-etfs-repeat-152928804.html",
+"ts": 1797175768,
+"de": "Gehebelte US-Chip-ETFs erleiden ähnlichen Einbruch wie Koreas Chipwerte mit 12 Milliarden Dollar Verlust.",
+"s": "n",
+"r": 2
+},
+{
+"id": "86deb018-f0cc-3021-a88e-127b97513622",
+"t": "Micron Could Buy Back $150 Billion of Its Own Stock by the End of 2027. Should You Buy the Stock Before It Does?",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/micron-could-buy-back-150-142602122.html",
+"ts": 1797171962,
+"de": "Micron könnte bis Ende 2027 eigene Aktien im Wert von 150 Milliarden Dollar zurückkaufen.",
+"s": "p",
+"r": 3
+},
 {
 "id": "c098a5d0-5f18-3ad3-9746-2afd63666f0d",
 "t": "Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead",
@@ -243,49 +283,9 @@
 "de": "SLC-NAND könnte laut Sandisk-CEO Dutzende Exabyte Nachfrage treiben",
 "s": "p",
 "r": 3
-},
-{
-"id": "206bd896-8e1f-443e-af07-152902bef537",
-"t": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
-"ts": 1797159600,
-"de": "Der KI-Infrastruktur-Handel steht vor zwei wichtigen Gegenargumenten, da Lutnick in den Kongress geht: Was diese Woche zu beobachten ist.",
-"s": "o",
-"r": 2
-},
-{
-"id": "092a1ca6-29eb-37b0-94e3-df3efce80698",
-"t": "Street Calls of the Week",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/street-calls-week-103003104.html",
-"ts": 1797157803,
-"de": "Analysteneinschätzungen der Woche.",
-"s": "o",
-"r": 2
-},
-{
-"id": "4f476fcb-719d-35ea-a6ca-54d2782e25db",
-"t": "What To Expect In Markets This Week: ORCL, MU, NKE, BB, ACN Earnings, Fed Speeches, PPI And More",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/expect-markets-week-orcl-mu-093858795.html",
-"ts": 1797154738,
-"de": "Was Anleger diese Woche erwartet: ORCL, MU, NKE, BB, ACN Zahlen, Fed-Reden, PPI und mehr",
-"s": "o",
-"r": 2
-},
-{
-"id": "4cfa7a20-479a-30d8-a5de-06b6220584a3",
-"t": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html",
-"ts": 1797154202,
-"de": "Fünf große KI-Analystenbewegungen: Micron und Tesla herabgestuft, Top-Picks für 2027 vorgestellt",
-"s": "n",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-13T14:33+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -379,7 +379,7 @@
 "oi": 0.93,
 "pv": 161169,
 "cv": 198738,
-"po": 395971,
+"po": 396002,
 "co": 423623,
 "exp": 4,
 "asOf": "2026-12-13"
@@ -401,20 +401,80 @@
 "mean": 1.3674,
 "n": 45
 },
-"at": "2026-12-13T14:33+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "NVDA": {
 "rd": {
 "rank": 1,
-"m": 109,
-"m24": 410,
-"up": 606,
+"m": 111,
+"m24": 350,
+"up": 709,
 "r24": 1,
 "name": "NVIDIA",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "NVDA",
 "news": [
+{
+"id": "38a2cb74-8377-3995-8ee3-43e22bd6f600",
+"t": "No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/no-nvidia-chip-renter-trade-154923448.html",
+"ts": 1797176963,
+"de": "Jim Chanos warnt: Nvidia-Chipmieter sollten nicht mit höheren Bewertungen handeln als Nvidia, Risiko für AMD und Broadcom.",
+"s": "n",
+"r": 2
+},
+{
+"id": "fba0b355-d2ac-3b67-b77c-7b3be222391a",
+"t": "AI Demand Comes From “a Handful of Entities Operating on Unshakable Conviction,” per François Chollet. That’s Good News for Nvidia",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/ai-demand-comes-handful-entities-152117106.html",
+"ts": 1797175277,
+"de": "KI-Nachfrage kommt laut François Chollet von wenigen Akteuren mit unerschütterlicher Überzeugung – gute Nachricht für Nvidia.",
+"s": "p",
+"r": 2
+},
+{
+"id": "fae33823-65c2-3876-8768-7f47814c5c1e",
+"t": "Why 1 Wall Street Analyst Calls Amazon a Top Pick Heading Into 2027",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-1-wall-street-analyst-145502246.html",
+"ts": 1797173702,
+"de": "Warum ein Wall-Street-Analyst Amazon als Top-Wert für 2027 sieht.",
+"s": "p",
+"r": 2
+},
+{
+"id": "4c47da73-a6ec-30b1-be07-aa481eeb1d33",
+"t": "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ai-leverage-sits-outside-banking-145051571.html",
+"ts": 1797173451,
+"de": "KI-Hebel liegt laut Danny Moses außerhalb des Bankensystems – das entlastet JPMorgan, nicht CoreWeave.",
+"s": "n",
+"r": 2
+},
+{
+"id": "86deb018-f0cc-3021-a88e-127b97513622",
+"t": "Micron Could Buy Back $150 Billion of Its Own Stock by the End of 2027. Should You Buy the Stock Before It Does?",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/micron-could-buy-back-150-142602122.html",
+"ts": 1797171962,
+"de": "Micron könnte bis Ende 2027 eigene Aktien im Wert von 150 Milliarden Dollar zurückkaufen. Sollte man vorher kaufen?",
+"s": "p",
+"r": 2
+},
+{
+"id": "fh144583058",
+"t": "Prediction: Alphabet Will Pass Apple as the World's Most Valuable Company by This Date",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=c3a492b789ea1fcdf797380fac9931c2c436d3223090e86dc9bef3a711c762b8",
+"ts": 1797171962,
+"de": "Prognose: Alphabet wird Apple bis zu diesem Datum als wertvollstes Unternehmen der Welt überholen.",
+"s": "o",
+"r": 2
+},
 {
 "id": "a828e396-9153-4366-b017-ebf0193d66c8",
 "t": "As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day",
@@ -454,69 +514,9 @@
 "de": "Dow-Jones-Futures vor schwachem Markt wegen Oracle- und Micron-Zahlen",
 "s": "o",
 "r": 2
-},
-{
-"id": "456069aa-6ed5-3049-b501-b827ebb2cb4b",
-"t": "The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/fed-raised-rates-december-history-132002395.html",
-"ts": 1797168002,
-"de": "Die Fed erhöhte im Dezember die Zinsen; was laut Historie danach am Aktienmarkt passiert",
-"s": "n",
-"r": 2
-},
-{
-"id": "652c84bf-d67b-3771-aa7d-56738e0e3f71",
-"t": "Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/economy/policy/articles/wall-street-pricing-more-fed-132002521.html",
-"ts": 1797168002,
-"de": "Wall Street preist weitere Zinserhöhungen der Fed 2027 ein",
-"s": "n",
-"r": 2
-},
-{
-"id": "d91113d5-4622-37e6-9929-b115e8f26222",
-"t": "Opinion: Chips Will “Beat the S&P 500” Over Any 2 to 5 Years, per Adam Parker. Time to Buy Nvidia?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/opinion-chips-beat-p-500-130608978.html",
-"ts": 1797167168,
-"de": "Meinung: Chips werden laut Adam Parker den S&P 500 über 2 bis 5 Jahre schlagen",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144582275",
-"t": "Memory Margins Needn’t “Fall Before NVIDIA’s”, per SemiAnalysis. So Who Gives Up Margin First?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=6ee13f5494ccbc6aa18e8b9a81edec4929055f9f56c99e4ccd5eb4775aef0b0d",
-"ts": 1797166337,
-"de": "Speicher-Margen müssen laut SemiAnalysis nicht vor Nvidias Margen fallen",
-"s": "o",
-"r": 3
-},
-{
-"id": "fh144581708",
-"t": "The FCC Just Approved 1 Million SpaceX AI Satellites. Here's What It Means for Rocket Lab and AST SpaceMobile.",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=3925bf5e3d34601513f3a8d479e28e940ae3d4127fd85a66df3d946882756755",
-"ts": 1797165782,
-"de": "FCC genehmigt eine Million KI-Satelliten von SpaceX",
-"s": "o",
-"r": 2
-},
-{
-"id": "90738022-7036-388b-a442-635f321eb207",
-"t": "Open Models Are “an Endangered Species in Washington,” Says David Sacks. That’s a Problem for Nvidia",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/open-models-endangered-species-washington-121813031.html",
-"ts": 1797164293,
-"de": "Open-Source-Modelle sind laut David Sacks in Washington eine „bedrohte Art“. Das ist ein Problem für Nvidia.",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-13T14:33+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 21,
 "buy": 37,
@@ -611,7 +611,7 @@
 "pv": 608785,
 "cv": 1054709,
 "po": 1629361,
-"co": 2328152,
+"co": 2328172,
 "exp": 4,
 "asOf": "2026-12-13"
 },
@@ -632,17 +632,17 @@
 "mean": 1.6615,
 "n": 58
 },
-"at": "2026-12-13T14:33+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "AMD": {
 "rd": {
 "rank": 12,
 "m": 11,
-"m24": 32,
-"up": 19,
-"r24": 8,
+"m24": 30,
+"up": 13,
+"r24": 9,
 "name": "AMD",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "AMD",
 "news": [
@@ -867,13 +867,13 @@
 },
 "TSM": {
 "rd": {
-"rank": 91,
+"rank": 88,
 "m": 1,
 "m24": 6,
 "up": 1,
 "r24": 46,
 "name": "TSMC",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "TSM",
 "news": [
@@ -1098,13 +1098,13 @@
 },
 "ASML": {
 "rd": {
-"rank": 184,
+"rank": 180,
 "m": 1,
 "m24": 1,
 "up": 0,
-"r24": 263,
+"r24": 260,
 "name": "ASML",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "ASML",
 "news": [
@@ -1286,13 +1286,13 @@
 },
 "AAPL": {
 "rd": {
-"rank": 21,
+"rank": 20,
 "m": 7,
-"m24": 8,
-"up": 0,
+"m24": 6,
+"up": -1,
 "r24": 31,
 "name": "Apple",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "AAPL",
 "news": [
@@ -1517,13 +1517,13 @@
 },
 "AMZN": {
 "rd": {
-"rank": 28,
-"m": 5,
-"m24": 12,
-"up": 14,
-"r24": 24,
+"rank": 47,
+"m": 3,
+"m24": 9,
+"up": 5,
+"r24": 28,
 "name": "Amazon",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "AMZN",
 "news": [
@@ -1748,13 +1748,13 @@
 },
 "GOOGL": {
 "rd": {
-"rank": 38,
-"m": 5,
-"m24": 42,
-"up": 9,
+"rank": 43,
+"m": 4,
+"m24": 33,
+"up": 6,
 "r24": 6,
 "name": "Alphabet (Google)",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "GOOGL",
 "news": [
@@ -1965,13 +1965,13 @@
 },
 "TSLA": {
 "rd": {
-"rank": 8,
+"rank": 7,
 "m": 15,
-"m24": 27,
+"m24": 24,
 "up": 79,
-"r24": 12,
+"r24": 11,
 "name": "Tesla",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "TSLA",
 "news": [
@@ -2161,13 +2161,13 @@
 },
 "NFLX": {
 "rd": {
-"rank": 100,
+"rank": 97,
 "m": 1,
 "m24": 29,
 "up": 1,
-"r24": 18,
+"r24": 16,
 "name": "Netflix",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "NFLX",
 "news": [
@@ -2393,12 +2393,12 @@
 "ORCL": {
 "rd": {
 "rank": 5,
-"m": 19,
+"m": 18,
 "m24": 28,
-"up": 52,
-"r24": 17,
+"up": 41,
+"r24": 18,
 "name": "Oracle",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "ORCL",
 "news": [
@@ -2609,13 +2609,13 @@
 },
 "CSCO": {
 "rd": {
-"rank": 97,
+"rank": 94,
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 155,
+"r24": 152,
 "name": "Cisco",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "CSCO",
 "news": [
@@ -2840,13 +2840,13 @@
 },
 "INTC": {
 "rd": {
-"rank": 92,
+"rank": 89,
 "m": 1,
-"m24": 9,
+"m24": 7,
 "up": 4,
 "r24": 40,
 "name": "Intel",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "INTC",
 "news": [
@@ -3016,13 +3016,13 @@
 },
 "UNH": {
 "rd": {
-"rank": 164,
+"rank": 161,
 "m": 1,
-"m24": 4,
+"m24": 3,
 "up": 2,
-"r24": 77,
+"r24": 74,
 "name": "UnitedHealth",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "UNH",
 "news": [
@@ -3350,13 +3350,13 @@
 },
 "SNDK": {
 "rd": {
-"rank": 47,
+"rank": 45,
 "m": 4,
-"m24": 19,
+"m24": 16,
 "up": 16,
 "r24": 22,
 "name": "Sandisk",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "SNDK",
 "news": [
@@ -3584,7 +3584,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "FROG",
 "news": [
@@ -3749,13 +3749,13 @@
 },
 "TTD": {
 "rd": {
-"rank": 191,
+"rank": 188,
 "m": 1,
 "m24": 0,
 "up": 2,
 "r24": 0,
 "name": "The Trade Desk",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "TTD",
 "news": [
@@ -3952,13 +3952,13 @@
 },
 "S": {
 "rd": {
-"rank": 479,
+"rank": 475,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 598,
+"r24": 595,
 "name": "SentinelOne",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "S",
 "news": [
@@ -4186,7 +4186,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "AFRM",
 "news": [
@@ -4390,13 +4390,13 @@
 },
 "NET": {
 "rd": {
-"rank": 312,
+"rank": 310,
 "m": 1,
 "m24": 9,
 "up": 11,
-"r24": 37,
+"r24": 36,
 "name": "Cloudflare",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "NET",
 "news": [
@@ -4621,13 +4621,13 @@
 },
 "DDOG": {
 "rd": {
-"rank": 211,
+"rank": 209,
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 294,
+"r24": 291,
 "name": "Datadog",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "DDOG",
 "news": [
@@ -4852,13 +4852,13 @@
 },
 "HOOD": {
 "rd": {
-"rank": 473,
+"rank": 469,
 "m": 1,
-"m24": 6,
+"m24": 5,
 "up": 1,
-"r24": 52,
+"r24": 53,
 "name": "Robinhood",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "HOOD",
 "news": [
@@ -5086,7 +5086,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "PTC",
 "news": [
@@ -5297,13 +5297,13 @@
 },
 "LRCX": {
 "rd": {
-"rank": 141,
+"rank": 137,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 207,
+"r24": 204,
 "name": "Lam Research",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "LRCX",
 "news": [
@@ -5510,7 +5510,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "COIN",
 "news": [
@@ -5735,13 +5735,13 @@
 },
 "RDDT": {
 "rd": {
-"rank": 41,
+"rank": 38,
 "m": 5,
 "m24": 9,
-"up": 11,
+"up": 12,
 "r24": 45,
 "name": "Reddit",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "RDDT",
 "news": [
@@ -5969,10 +5969,20 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "FTNT",
 "news": [
+{
+"id": "fh144582774",
+"t": "Palo Alto & CrowdStrike Stocks Are Soaring on AI Cyber Fears: Here’s Why Cramer & Burry Aren’t Buying",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=27fe876aa2cc3e59c513dc019510c81dcee82d3cfb36d33f00b747b8855d83c4",
+"ts": 1797100807,
+"de": "Palo Alto und CrowdStrike steigen stark wegen KI-Cyberängsten; Cramer und Burry kaufen nicht.",
+"s": "o",
+"r": 2
+},
 {
 "id": "ee750414-d004-31a7-b060-dfabf0f399af",
 "t": "Cybersecurity Stocks Are Rallying, but Here’s Why Jim Cramer Isn’t Chasing",
@@ -6062,19 +6072,9 @@
 "de": "Palo-Alto-CEO warnt: Bedrohungslage wie nie zuvor; Cybersicherheitsaktien steigen wegen Angriffen.",
 "s": "p",
 "r": 3
-},
-{
-"id": "fh144501945",
-"t": "Cybersecurity’s Profitability Divide: Why Momentum Alone No Longer Justifies the Premium",
-"src": "ChartMill",
-"url": "https://finnhub.io/api/news?id=ea940837da684fe11a64f515bf8aceabe43fe2558b0d7e11278dcfb15200d7aa",
-"ts": 1796909759,
-"de": "Cybersicherheit: Rentabilitätsspaltung – warum Momentum allein die Prämie nicht mehr rechtfertigt",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-13T14:03+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 3,
 "buy": 9,
@@ -6190,17 +6190,17 @@
 "mean": 2.8605,
 "n": 37
 },
-"at": "2026-12-13T14:03+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "SOFI": {
 "rd": {
-"rank": 475,
+"rank": 471,
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 592,
+"r24": 589,
 "name": "SoFi",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "SOFI",
 "news": [
@@ -6295,7 +6295,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-13T14:03+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 10,
@@ -6397,14 +6397,14 @@
 "mean": 2.5,
 "n": 22
 },
-"at": "2026-12-13T14:03+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "AXON": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "AXON",
 "news": [
@@ -6509,7 +6509,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-13T14:03+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 15,
@@ -6590,20 +6590,30 @@
 "mean": 1.7273,
 "n": 20
 },
-"at": "2026-12-13T14:03+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "IREN": {
 "rd": {
-"rank": 25,
-"m": 6,
+"rank": 37,
+"m": 5,
 "m24": 8,
-"up": 92,
+"up": 124,
 "r24": 34,
 "name": "Iris Energy",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "IREN",
 "news": [
+{
+"id": "fh144582773",
+"t": "Neocloud Stocks Face a Double Threat From Nvidia's New Model and a Texas Report on Key Risks",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=611b297dee575b1f2ea1b6c4a5b3a1502aaeafccab362d3ecf20a05d0417adda",
+"ts": 1797101405,
+"de": "Neocloud-Aktien stehen unter doppeltem Druck durch Nvidias neues Modell und einen Bericht aus Texas zu Risiken.",
+"s": "n",
+"r": 2
+},
 {
 "id": "f0b2d03e-a53c-3e50-9eb8-64916b7188ef",
 "t": "Nebius Is Down 4% in a Year Despite 571% Revenue Growth. Is It Really “a Hyperscaler Model”?",
@@ -6693,19 +6703,9 @@
 "de": "IREN fällt 8%, nachdem Broadcom Neoclouds abweist: „Wir sind nicht interessiert“",
 "s": "n",
 "r": 5
-},
-{
-"id": "bfc8bd43-19a6-30d5-a65a-0f1145237e2b",
-"t": "CoreWeave, Nebius and IREN: Which AI Cloud Stock Is Most Vulnerable to the Financing Crunch?",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-iren-ai-cloud-161847035.html",
-"ts": 1797005927,
-"de": "CoreWeave, Nebius und IREN: Welche KI-Cloud-Aktie ist am anfälligsten für die Finanzierungsklemme?",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-13T14:03+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 15,
@@ -6778,17 +6778,17 @@
 "mean": 1.5454,
 "n": 21
 },
-"at": "2026-12-13T14:03+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "MRVL": {
 "rd": {
-"rank": 203,
+"rank": 200,
 "m": 1,
 "m24": 1,
-"up": 1,
-"r24": 283,
+"up": 2,
+"r24": 280,
 "name": "Marvell Technology Group",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "MRVL",
 "news": [
@@ -6893,7 +6893,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-13T14:03+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 33,
@@ -7009,17 +7009,17 @@
 "mean": 1.4524,
 "n": 38
 },
-"at": "2026-12-13T14:03+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "DELL": {
 "rd": {
-"rank": 230,
+"rank": 228,
 "m": 1,
-"m24": 11,
+"m24": 7,
 "up": 5,
 "r24": 29,
 "name": "Dell",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "DELL",
 "news": [
@@ -7124,7 +7124,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-13T14:03+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 17,
@@ -7240,14 +7240,14 @@
 "mean": 1.8621,
 "n": 25
 },
-"at": "2026-12-13T14:03+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "AKAM": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "AKAM",
 "news": [
@@ -7352,7 +7352,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-13T14:03+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 12,
@@ -7461,17 +7461,17 @@
 "mean": 2.0,
 "n": 22
 },
-"at": "2026-12-13T14:03+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "SNOW": {
 "rd": {
-"rank": 334,
+"rank": 332,
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 426,
+"r24": 422,
 "name": "Snowflake",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "SNOW",
 "news": [
@@ -7576,7 +7576,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-13T14:03+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 35,
@@ -7692,14 +7692,14 @@
 "mean": 1.3878,
 "n": 46
 },
-"at": "2026-12-13T14:03+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "ALAB": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "ALAB",
 "news": [
@@ -7804,7 +7804,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-13T14:03+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 15,
@@ -7920,14 +7920,14 @@
 "mean": 1.7692,
 "n": 22
 },
-"at": "2026-12-13T14:03+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "STRL": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "STRL",
 "news": [
@@ -8032,7 +8032,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-13T14:03+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 9,
@@ -8105,17 +8105,17 @@
 "mean": 1.1111,
 "n": 8
 },
-"at": "2026-12-13T14:03+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "IBM": {
 "rd": {
-"rank": 105,
+"rank": 102,
 "m": 1,
-"m24": 6,
+"m24": 5,
 "up": 2,
-"r24": 53,
+"r24": 55,
 "name": "IBM",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "IBM",
 "news": [
@@ -8220,7 +8220,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-13T14:03+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 8,
@@ -8293,7 +8293,7 @@
 "mean": 2.2308,
 "n": 24
 },
-"at": "2026-12-13T14:03+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "BE": {
 "rd": {
@@ -8301,9 +8301,9 @@
 "m": 2,
 "m24": 4,
 "up": 6,
-"r24": 58,
+"r24": 76,
 "name": "Bloom Energy",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "BE",
 "news": [
@@ -8408,7 +8408,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-13T14:03+00:00",
+"newsAsOf": "2026-12-13T16:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -8524,17 +8524,17 @@
 "mean": 2.1035,
 "n": 26
 },
-"at": "2026-12-13T14:03+00:00"
+"at": "2026-12-13T16:33+00:00"
 },
 "IONQ": {
 "rd": {
-"rank": 512,
+"rank": 507,
 "m": 1,
-"m24": 2,
+"m24": 1,
 "up": 2,
-"r24": 138,
+"r24": 135,
 "name": "IonQ",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "IONQ",
 "news": [
@@ -8727,7 +8727,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "GLXY",
 "news": [
@@ -8955,7 +8955,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "DOCN",
 "news": [
@@ -9152,11 +9152,11 @@
 "rd": {
 "rank": 10,
 "m": 13,
-"m24": 17,
-"up": 318,
-"r24": 27,
+"m24": 11,
+"up": 355,
+"r24": 26,
 "name": "Rocket Lab USA",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "RKLB",
 "news": [
@@ -9382,12 +9382,12 @@
 "CRWV": {
 "rd": {
 "rank": 11,
-"m": 13,
-"m24": 23,
-"up": 126,
-"r24": 21,
+"m": 12,
+"m24": 22,
+"up": 161,
+"r24": 20,
 "name": "CoreWeave",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "CRWV",
 "news": [
@@ -9612,13 +9612,13 @@
 },
 "APLD": {
 "rd": {
-"rank": 58,
+"rank": 55,
 "m": 3,
 "m24": 1,
-"up": 88,
-"r24": 143,
+"up": 122,
+"r24": 139,
 "name": "Applied Blockchain",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "APLD",
 "news": [
@@ -9843,13 +9843,13 @@
 },
 "AMAT": {
 "rd": {
-"rank": 113,
+"rank": 110,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 118,
+"r24": 114,
 "name": "Applied Materials",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "AMAT",
 "news": [
@@ -10042,7 +10042,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "ULTA",
 "news": [
@@ -10260,7 +10260,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "MARA",
 "news": [
@@ -10488,7 +10488,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "CLSK",
 "news": [
@@ -10702,7 +10702,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "RIOT",
 "news": [
@@ -10895,7 +10895,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "HIVE",
 "news": [
@@ -11038,7 +11038,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "CORZ",
 "news": [
@@ -11266,7 +11266,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "SATS",
 "news": [
@@ -11439,13 +11439,13 @@
 },
 "BABA": {
 "rd": {
-"rank": 183,
+"rank": 179,
 "m": 1,
-"m24": 2,
+"m24": 1,
 "up": 2,
-"r24": 120,
+"r24": 117,
 "name": "Alibaba",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "BABA",
 "news": [
@@ -11792,7 +11792,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "LNVGY",
 "news": [
@@ -12071,7 +12071,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "KTOS",
 "news": [
@@ -12296,13 +12296,13 @@
 },
 "NBIS": {
 "rd": {
-"rank": 27,
+"rank": 29,
 "m": 6,
-"m24": 21,
-"up": 91,
-"r24": 20,
+"m24": 13,
+"up": 125,
+"r24": 15,
 "name": "Nebius Group",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "NBIS",
 "news": [
@@ -12530,7 +12530,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "REGN",
 "news": [
@@ -12755,13 +12755,13 @@
 },
 "ABNB": {
 "rd": {
-"rank": 441,
+"rank": 439,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 555,
+"r24": 551,
 "name": "Airbnb",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "ABNB",
 "news": [
@@ -12986,13 +12986,13 @@
 },
 "SHOP": {
 "rd": {
-"rank": 280,
+"rank": 278,
 "m": 1,
 "m24": 1,
 "up": 3,
-"r24": 358,
+"r24": 354,
 "name": "Shopify",
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "SHOP",
 "news": [
@@ -13177,7 +13177,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "ADP",
 "news": [
@@ -13405,7 +13405,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "IDXX",
 "news": [
@@ -13633,7 +13633,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "CCEP",
 "news": [
@@ -13788,7 +13788,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "NXPI",
 "news": [
@@ -14002,7 +14002,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T15:32+00:00"
+"asOf": "2026-12-13T16:33+00:00"
 },
 "tk": "FER",
 "news": [
