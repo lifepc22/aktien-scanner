@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T10:02:55+00:00",
+"updated": "2026-12-13T10:33:01+00:00",
 "av": {
 "date": "2026-12-13",
 "used": 2,
@@ -13,25 +13,25 @@
 "msg": "NEWS_SENTIMENT: nur mit Bezahl-Zugang"
 },
 "reddit": {
-"asOf": "2026-12-13T09:32+00:00",
+"asOf": "2026-12-13T10:33+00:00",
 "src": "ApeWisdom (Reddit)",
-"n": 686,
+"n": 675,
 "top": [
 {
 "tk": "NVDA",
 "rank": 1,
-"m": 112,
-"m24": 559,
-"up": 621,
+"m": 110,
+"m24": 537,
+"up": 568,
 "r24": 1,
 "name": "NVIDIA"
 },
 {
 "tk": "SPY",
 "rank": 2,
-"m": 50,
-"m24": 266,
-"up": 168,
+"m": 49,
+"m24": 256,
+"up": 171,
 "r24": 2,
 "name": "SPDR S&amp;P 500 ETF Trust"
 },
@@ -39,17 +39,17 @@
 "tk": "QQQ",
 "rank": 3,
 "m": 46,
-"m24": 92,
-"up": 608,
+"m24": 90,
+"up": 622,
 "r24": 5,
 "name": "Invesco QQQ ETF"
 },
 {
 "tk": "MU",
 "rank": 4,
-"m": 23,
-"m24": 113,
-"up": 97,
+"m": 24,
+"m24": 112,
+"up": 106,
 "r24": 4,
 "name": "Micron Technology"
 },
@@ -58,17 +58,17 @@
 "rank": 5,
 "m": 20,
 "m24": 30,
-"up": 112,
-"r24": 16,
+"up": 114,
+"r24": 17,
 "name": "Oracle"
 },
 {
 "tk": "AAA",
 "rank": 6,
-"m": 14,
+"m": 15,
 "m24": 3,
-"up": 290,
-"r24": 533,
+"up": 294,
+"r24": 530,
 "name": "Listed Funds Trust - AAF First Priority CLO Bond ETF"
 },
 {
@@ -76,31 +76,40 @@
 "rank": 7,
 "m": 13,
 "m24": 17,
-"up": 26,
-"r24": 26,
+"up": 29,
+"r24": 27,
 "name": "Vanguard S&amp;P 500 ETF"
 },
 {
 "tk": "CRWV",
 "rank": 8,
-"m": 12,
-"m24": 25,
-"up": 24,
-"r24": 24,
+"m": 13,
+"m24": 24,
+"up": 29,
+"r24": 22,
 "name": "CoreWeave"
 },
 {
-"tk": "AMD",
+"tk": "MSTR",
 "rank": 9,
+"m": 12,
+"m24": 39,
+"up": 17,
+"r24": 10,
+"name": "MicroStrategy"
+},
+{
+"tk": "AMD",
+"rank": 10,
 "m": 11,
-"m24": 49,
-"up": 20,
+"m24": 48,
+"up": 21,
 "r24": 8,
 "name": "AMD"
 },
 {
 "tk": "DTE",
-"rank": 10,
+"rank": 11,
 "m": 11,
 "m24": 60,
 "up": 226,
@@ -108,19 +117,10 @@
 "name": "DTE Energy"
 },
 {
-"tk": "MSTR",
-"rank": 11,
-"m": 11,
-"m24": 39,
-"up": 17,
-"r24": 11,
-"name": "MicroStrategy"
-},
-{
 "tk": "TSLA",
 "rank": 12,
 "m": 10,
-"m24": 38,
+"m24": 37,
 "up": 76,
 "r24": 13,
 "name": "Tesla"
@@ -131,16 +131,16 @@
 "m": 10,
 "m24": 31,
 "up": 30,
-"r24": 17,
+"r24": 16,
 "name": "SpaceX"
 },
 {
 "tk": "SCHD",
 "rank": 14,
 "m": 10,
-"m24": 2,
+"m24": 1,
 "up": 21,
-"r24": 117,
+"r24": 114,
 "name": "Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF"
 },
 {
@@ -148,42 +148,72 @@
 "rank": 15,
 "m": 10,
 "m24": 5,
-"up": 59,
-"r24": 77,
+"up": 63,
+"r24": 75,
 "name": "Vanguard Total Stock Market ETF"
 }
 ],
 "hot": []
 },
 "batch": [
-"AAPL",
-"ALV",
-"AMAT",
-"ASML",
-"BABA",
-"CLSK",
-"CORZ",
-"HIVE",
-"INTC",
-"MARA",
-"RIOT",
-"SATS",
-"ULTA",
-"UNH"
+"AFRM",
+"CCEP",
+"EZJ",
+"FROG",
+"HYNIX",
+"KTOS",
+"LNVGY",
+"MU",
+"NBIS",
+"NVDA",
+"RHM",
+"S",
+"SNDK",
+"TTD"
 ],
 "stocks": {
 "MU": {
 "rd": {
 "rank": 4,
-"m": 23,
-"m24": 113,
-"up": 97,
+"m": 24,
+"m24": 112,
+"up": 106,
 "r24": 4,
 "name": "Micron Technology",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "MU",
 "news": [
+{
+"id": "4f476fcb-719d-35ea-a6ca-54d2782e25db",
+"t": "What To Expect In Markets This Week: ORCL, MU, NKE, BB, ACN Earnings, Fed Speeches, PPI And More",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/expect-markets-week-orcl-mu-093858795.html",
+"ts": 1797154738,
+"de": "Was Anleger diese Woche erwartet: ORCL, MU, NKE, BB, ACN Zahlen, Fed-Reden, PPI und mehr",
+"s": "o",
+"r": 2
+},
+{
+"id": "4cfa7a20-479a-30d8-a5de-06b6220584a3",
+"t": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html",
+"ts": 1797154202,
+"de": "Fünf große KI-Analystenbewegungen: Micron und Tesla herabgestuft, Top-Picks für 2027 vorgestellt",
+"s": "n",
+"r": 5
+},
+{
+"id": "d348f0ae-19bd-3138-8c9d-8de9dd492211",
+"t": "Jim Cramer: “You Could Do Worse Than Paying Four Times Next Year’s Earnings” for Micron. Time to Buy?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-could-worse-paying-082321017.html",
+"ts": 1797150201,
+"de": "Jim Cramer: Für Micron könnte man Schlechteres tun, als das Vierfache der nächstjährigen Gewinne zu zahlen",
+"s": "p",
+"r": 3
+},
 {
 "id": "0527a149-010c-3704-88ee-884900b5f021",
 "t": "Will Micron Be the Next Memory Stock to Split Its Shares?",
@@ -253,39 +283,9 @@
 "de": "Dow-Jones-Futures: Markt angeschlagen, aber Anthropic und Meta stark; Oracle- und Micron-Zahlen stehen an",
 "s": "o",
 "r": 3
-},
-{
-"id": "bfeffc90-1015-3b02-b16a-b965e2eea5e2",
-"t": "“You Have to Be Thinking Two Years Out” on Memory, Says Amazon’s Devices Chief. Micron’s Pricing Power Lasts",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/thinking-two-years-memory-says-125121778.html",
-"ts": 1797079881,
-"de": "Amazon-Gerätechef: Bei Speicherchips muss man zwei Jahre vorausdenken; Micron behält seine Preissetzungsmacht.",
-"s": "p",
-"r": 3
-},
-{
-"id": "e06fcaef-1211-3854-b1ff-3f1828b1b87d",
-"t": "Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-lam-research-target-111404621.html",
-"ts": 1797074044,
-"de": "Citi senkt Kursziel für Lam Research auf 335 € von 435; Aufwärtspotenzial von 88 % bleibt",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144573230",
-"t": "The Neocloud Panic Has Chips Oversold",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=a1922c9f91f47609d86db76e5b8d098fe62401546c59dc77d86f6421081eeca3",
-"ts": 1797073244,
-"de": "Die Neocloud-Panik hat Chipwerte überverkauft.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-13T08:32+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -401,20 +401,60 @@
 "mean": 1.3674,
 "n": 45
 },
-"at": "2026-12-13T08:32+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "NVDA": {
 "rd": {
 "rank": 1,
-"m": 112,
-"m24": 559,
-"up": 621,
+"m": 110,
+"m24": 537,
+"up": 568,
 "r24": 1,
 "name": "NVIDIA",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "NVDA",
 "news": [
+{
+"id": "23a26eaf-23fb-3aeb-95ef-5ceb3de90b04",
+"t": "This One \"Magnificent Seven\" Stock Is Down 30% From Its High. Here's Why It's Worth Buying Before 2027.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/one-magnificent-seven-stock-down-102501620.html",
+"ts": 1797157501,
+"de": "Dieser Magnificent-Seven-Wert ist 30% unter Hoch: Warum sich der Kauf vor 2027 lohnen könnte",
+"s": "p",
+"r": 2
+},
+{
+"id": "db3e3abc-1608-324d-bbe6-3c017b5ddad8",
+"t": "Nvidia “Has Its Problems Right Now. Broadcom Does Not,” per Stephanie Link. Is It Time to Switch?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-problems-now-broadcom-does-095036272.html",
+"ts": 1797155436,
+"de": "Nvidia hat aktuell Probleme, Broadcom nicht, laut Stephanie Link: Zeit zum Wechsel?",
+"s": "n",
+"r": 3
+},
+{
+"id": "5a0dec09-3c12-3b4c-b3b9-4d69e27a8372",
+"t": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ai-capex-running-lot-own-083604890.html",
+"ts": 1797150964,
+"de": "KI-Investitionen laufen laut CNBC-Gast in eigene Reibungen; Nvidia verkauft trotzdem",
+"s": "n",
+"r": 3
+},
+{
+"id": "9a0cb16a-9162-3398-bab5-750684aa19ca",
+"t": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvda-amd-avgo-stocks-focus-083050434.html",
+"ts": 1797150650,
+"de": "NVDA, AMD, AVGO im Fokus: USA schließen drei Schlupflöcher für China-KI-Chips",
+"s": "n",
+"r": 4
+},
 {
 "id": "b7967c1b-85a2-325d-91c8-d03f0a82030d",
 "t": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
@@ -446,12 +486,12 @@
 "r": 2
 },
 {
-"id": "201be0b8-c1e8-3fa1-827d-dadf3616158b",
+"id": "fh144579151",
 "t": "Dan Ives says Jensen Huang's time at Nvidia may be running out",
-"src": "TheStreet",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-jensen-huangs-020300923.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=d7a3e3c66a6ac3394d472190d464ea9fb1593b7f8c178832ed9a33ce6887b5de",
 "ts": 1797127380,
-"de": "Dan Ives sagt, Jensen Huangs Zeit bei Nvidia könnte ablaufen.",
+"de": "Dan Ives: Jensen Huangs Zeit bei Nvidia könnte ablaufen",
 "s": "n",
 "r": 3
 },
@@ -474,49 +514,9 @@
 "de": "Anthropic hebt wenige Wochen vor dem Training seines nächsten Modells eine rote Flagge.",
 "s": "n",
 "r": 2
-},
-{
-"id": "70167ef6-7fb1-3817-943f-b0cf7e84e89a",
-"t": "Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-might-only-earn-003524922.html",
-"ts": 1797122124,
-"de": "Meinung: Nvidia könnte laut George Noble nur 1,25 Dollar je Aktie verdienen; Wall Street widerspricht.",
-"s": "n",
-"r": 3
-},
-{
-"id": "0527a149-010c-3704-88ee-884900b5f021",
-"t": "Will Micron Be the Next Memory Stock to Split Its Shares?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/micron-next-memory-stock-split-002802697.html",
-"ts": 1797121682,
-"de": "Wird Micron als nächste Speicheraktie ihre Aktien splitten?",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144576140",
-"t": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=f85ca23ce662e1c9de19ed927b02b6206a4bc444ef82f2d837890412e8f84ca5",
-"ts": 1797115880,
-"de": "Nvidia stieg von 9,75 Mrd. Dollar Gewinn vor vier Jahren auf rund 120 Mrd. Dollar. Halten die Margen?",
-"s": "o",
-"r": 3
-},
-{
-"id": "432d06c5-86f0-3947-b5b8-ce2151e4aa81",
-"t": "Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-abigail-johnson-fidelity-reported-213311449.html",
-"ts": 1797111191,
-"de": "Fidelity meldet ein 13F-Portfolio von 2,3 Billionen $, Nvidia macht davon 9,2% aus.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-13T08:32+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "rec": {
 "strongBuy": 21,
 "buy": 37,
@@ -632,17 +632,17 @@
 "mean": 1.6615,
 "n": 58
 },
-"at": "2026-12-13T08:32+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "AMD": {
 "rd": {
-"rank": 9,
+"rank": 10,
 "m": 11,
-"m24": 49,
-"up": 20,
+"m24": 48,
+"up": 21,
 "r24": 8,
 "name": "AMD",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "AMD",
 "news": [
@@ -867,13 +867,13 @@
 },
 "TSM": {
 "rd": {
-"rank": 99,
+"rank": 98,
 "m": 1,
 "m24": 8,
 "up": 1,
-"r24": 44,
+"r24": 48,
 "name": "TSMC",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "TSM",
 "news": [
@@ -1098,13 +1098,13 @@
 },
 "ASML": {
 "rd": {
-"rank": 198,
+"rank": 196,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 275,
+"r24": 273,
 "name": "ASML",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "ASML",
 "news": [
@@ -1286,13 +1286,13 @@
 },
 "AAPL": {
 "rd": {
-"rank": 19,
+"rank": 20,
 "m": 8,
 "m24": 14,
-"up": 7,
-"r24": 28,
+"up": 6,
+"r24": 30,
 "name": "Apple",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "AAPL",
 "news": [
@@ -1517,13 +1517,13 @@
 },
 "AMZN": {
 "rd": {
-"rank": 40,
+"rank": 41,
 "m": 4,
-"m24": 19,
+"m24": 18,
 "up": 13,
 "r24": 25,
 "name": "Amazon",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "AMZN",
 "news": [
@@ -1748,13 +1748,13 @@
 },
 "GOOGL": {
 "rd": {
-"rank": 37,
+"rank": 38,
 "m": 5,
-"m24": 76,
+"m24": 74,
 "up": 8,
 "r24": 6,
 "name": "Alphabet (Google)",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "GOOGL",
 "news": [
@@ -1967,11 +1967,11 @@
 "rd": {
 "rank": 12,
 "m": 10,
-"m24": 38,
+"m24": 37,
 "up": 76,
 "r24": 13,
 "name": "Tesla",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "TSLA",
 "news": [
@@ -2161,13 +2161,13 @@
 },
 "NFLX": {
 "rd": {
-"rank": 107,
+"rank": 106,
 "m": 1,
 "m24": 30,
 "up": 1,
 "r24": 18,
 "name": "Netflix",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "NFLX",
 "news": [
@@ -2395,10 +2395,10 @@
 "rank": 5,
 "m": 20,
 "m24": 30,
-"up": 112,
-"r24": 16,
+"up": 114,
+"r24": 17,
 "name": "Oracle",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "ORCL",
 "news": [
@@ -2609,13 +2609,13 @@
 },
 "CSCO": {
 "rd": {
-"rank": 104,
+"rank": 103,
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 169,
+"r24": 166,
 "name": "Cisco",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "CSCO",
 "news": [
@@ -2840,13 +2840,13 @@
 },
 "INTC": {
 "rd": {
-"rank": 100,
+"rank": 99,
 "m": 1,
-"m24": 11,
+"m24": 9,
 "up": 5,
-"r24": 34,
+"r24": 35,
 "name": "Intel",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "INTC",
 "news": [
@@ -3016,13 +3016,13 @@
 },
 "UNH": {
 "rd": {
-"rank": 175,
+"rank": 173,
 "m": 1,
 "m24": 4,
 "up": 2,
-"r24": 84,
+"r24": 85,
 "name": "UnitedHealth",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "UNH",
 "news": [
@@ -3319,7 +3319,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-13T08:02+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3346,20 +3346,40 @@
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-13T08:02+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "SNDK": {
 "rd": {
-"rank": 62,
-"m": 3,
+"rank": 52,
+"m": 4,
 "m24": 23,
-"up": 8,
-"r24": 22,
+"up": 10,
+"r24": 23,
 "name": "Sandisk",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "SNDK",
 "news": [
+{
+"id": "9251d86a-1db7-3c2b-8ce9-962ccaf70f9b",
+"t": "Sandisk (SNDK) Stock Sees Modest Fair Value Cut As Analysts Debate AI Demand",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-stock-sees-modest-080757355.html",
+"ts": 1797149277,
+"de": "Sandisk: Fairer Wert leicht gesenkt, da Analysten über die KI-Nachfrage streiten",
+"s": "n",
+"r": 4
+},
+{
+"id": "fh144580717",
+"t": "Sell Sandisk As AI 'Shovel And Picks' Trade Is Over",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=b1b3452cee2065f225deb324310bfb01462442d3e69af854d549008b58270308",
+"ts": 1797138193,
+"de": "Sandisk verkaufen, da der KI-Trade „Schaufeln und Spitzhacken“ vorbei ist",
+"s": "n",
+"r": 3
+},
 {
 "id": "0527a149-010c-3704-88ee-884900b5f021",
 "t": "Will Micron Be the Next Memory Stock to Split Its Shares?",
@@ -3439,29 +3459,9 @@
 "de": "Barclays: Mit 288-Dollar-Ziel ging der Sandisk-Ausverkauf zu weit.",
 "s": "p",
 "r": 5
-},
-{
-"id": "bf3b773c-eabb-3ede-99fd-1486bc26d78d",
-"t": "Time to Buy the Dip in SanDisk (SNDK)? 5 Reasons to Believe So",
-"src": "TipRanks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/time-buy-dip-sandisk-sndk-212600181.html",
-"ts": 1797024360,
-"de": "Zeit, den Rückgang bei SanDisk zu kaufen? Fünf Gründe dafür.",
-"s": "p",
-"r": 2
-},
-{
-"id": "03e5010b-2955-378b-8c90-111b11c94721",
-"t": "SanDisk Is Down 20% in a Month as TrendForce Forecasts NAND Prices Will Start Falling in 2027. What Will It Take to Get SNDK Stock Back to $100?",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-down-20-month-trendforce-190714889.html",
-"ts": 1797016034,
-"de": "SanDisk ist in einem Monat 20 % gefallen, da TrendForce für 2027 fallende NAND-Preise erwartet. Was braucht es für 100 $?",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-13T08:02+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3553,16 +3553,16 @@
 "pc": {
 "vol": 0.89,
 "oi": 0.82,
-"pv": 100555,
-"cv": 112794,
-"po": 627609,
-"co": 766323,
+"pv": 100558,
+"cv": 112791,
+"po": 627630,
+"co": 766469,
 "exp": 4,
 "asOf": "2026-12-13"
 },
 "yfund": {
 "pf": 2.4124,
-"pe": 5.547,
+"pe": 5.2477,
 "mc": 97428365312.0,
 "nm": 67.039,
 "gm": 79.952,
@@ -3577,14 +3577,14 @@
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-13T08:02+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "FROG": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "FROG",
 "news": [
@@ -3629,7 +3629,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-13T08:02+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3724,7 +3724,7 @@
 "pv": 1448,
 "cv": 728,
 "po": 7326,
-"co": 10250,
+"co": 10327,
 "exp": 2,
 "asOf": "2026-12-13"
 },
@@ -3745,17 +3745,17 @@
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-13T08:02+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "TTD": {
 "rd": {
-"rank": 206,
+"rank": 204,
 "m": 1,
 "m24": 0,
 "up": 1,
 "r24": 0,
 "name": "The Trade Desk",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "TTD",
 "news": [
@@ -3860,7 +3860,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-13T08:02+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -3948,17 +3948,17 @@
 "mean": 3.0571,
 "n": 30
 },
-"at": "2026-12-13T08:02+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "S": {
 "rd": {
-"rank": 515,
+"rank": 505,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 633,
+"r24": 629,
 "name": "SentinelOne",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "S",
 "news": [
@@ -4063,7 +4063,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-13T08:02+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4158,12 +4158,12 @@
 "pv": 2566,
 "cv": 8443,
 "po": 14272,
-"co": 30648,
+"co": 30669,
 "exp": 4,
 "asOf": "2026-12-13"
 },
 "yfund": {
-"pf": 67.4101,
+"pf": 64.3218,
 "pe": null,
 "mc": 10778698752.0,
 "nm": -27.766,
@@ -4179,14 +4179,14 @@
 "mean": 2.0588,
 "n": 30
 },
-"at": "2026-12-13T08:02+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "AFRM": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "AFRM",
 "news": [
@@ -4291,7 +4291,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-13T08:02+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4386,17 +4386,17 @@
 "mean": 1.4286,
 "n": 33
 },
-"at": "2026-12-13T08:02+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "NET": {
 "rd": {
-"rank": 335,
+"rank": 330,
 "m": 1,
 "m24": 12,
-"up": 8,
-"r24": 37,
+"up": 9,
+"r24": 39,
 "name": "Cloudflare",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "NET",
 "news": [
@@ -4621,13 +4621,13 @@
 },
 "DDOG": {
 "rd": {
-"rank": 228,
+"rank": 226,
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 309,
+"r24": 307,
 "name": "Datadog",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "DDOG",
 "news": [
@@ -4852,13 +4852,13 @@
 },
 "HOOD": {
 "rd": {
-"rank": 509,
+"rank": 500,
 "m": 1,
 "m24": 7,
 "up": 1,
-"r24": 50,
+"r24": 55,
 "name": "Robinhood",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "HOOD",
 "news": [
@@ -5086,7 +5086,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "PTC",
 "news": [
@@ -5297,13 +5297,13 @@
 },
 "LRCX": {
 "rd": {
-"rank": 151,
+"rank": 149,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 219,
+"r24": 217,
 "name": "Lam Research",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "LRCX",
 "news": [
@@ -5510,7 +5510,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "COIN",
 "news": [
@@ -5735,13 +5735,13 @@
 },
 "RDDT": {
 "rd": {
-"rank": 29,
+"rank": 30,
 "m": 6,
-"m24": 9,
+"m24": 8,
 "up": 19,
-"r24": 43,
+"r24": 44,
 "name": "Reddit",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "RDDT",
 "news": [
@@ -5969,7 +5969,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "FTNT",
 "news": [
@@ -6194,13 +6194,13 @@
 },
 "SOFI": {
 "rd": {
-"rank": 510,
+"rank": 501,
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 627,
+"r24": 623,
 "name": "SoFi",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "SOFI",
 "news": [
@@ -6404,7 +6404,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "AXON",
 "news": [
@@ -6594,13 +6594,13 @@
 },
 "IREN": {
 "rd": {
-"rank": 86,
+"rank": 85,
 "m": 2,
 "m24": 12,
 "up": 3,
-"r24": 36,
+"r24": 37,
 "name": "Iris Energy",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "IREN",
 "news": [
@@ -6782,13 +6782,13 @@
 },
 "MRVL": {
 "rd": {
-"rank": 218,
+"rank": 216,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 298,
+"r24": 296,
 "name": "Marvell Technology Group",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "MRVL",
 "news": [
@@ -7013,13 +7013,13 @@
 },
 "DELL": {
 "rd": {
-"rank": 247,
+"rank": 245,
 "m": 1,
 "m24": 15,
 "up": 5,
-"r24": 29,
+"r24": 28,
 "name": "Dell",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "DELL",
 "news": [
@@ -7247,7 +7247,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "AKAM",
 "news": [
@@ -7465,13 +7465,13 @@
 },
 "SNOW": {
 "rd": {
-"rank": 359,
+"rank": 352,
 "m": 1,
 "m24": 1,
-"up": 1,
-"r24": 443,
+"up": 2,
+"r24": 440,
 "name": "Snowflake",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "SNOW",
 "news": [
@@ -7696,13 +7696,13 @@
 },
 "ALAB": {
 "rd": {
-"rank": 632,
+"rank": 622,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 783,
+"r24": 780,
 "name": "Astera Labs",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "ALAB",
 "news": [
@@ -7930,7 +7930,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "STRL",
 "news": [
@@ -8112,13 +8112,13 @@
 },
 "IBM": {
 "rd": {
-"rank": 114,
+"rank": 113,
 "m": 1,
 "m24": 6,
 "up": 2,
 "r24": 67,
 "name": "IBM",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "IBM",
 "news": [
@@ -8300,13 +8300,13 @@
 },
 "BE": {
 "rd": {
-"rank": 346,
+"rank": 340,
 "m": 1,
-"m24": 8,
+"m24": 7,
 "up": 4,
-"r24": 48,
+"r24": 47,
 "name": "Bloom Energy",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "BE",
 "news": [
@@ -8531,13 +8531,13 @@
 },
 "IONQ": {
 "rd": {
-"rank": 551,
+"rank": 540,
 "m": 1,
 "m24": 2,
 "up": 2,
-"r24": 155,
+"r24": 154,
 "name": "IonQ",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "IONQ",
 "news": [
@@ -8730,7 +8730,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "GLXY",
 "news": [
@@ -8958,7 +8958,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "DOCN",
 "news": [
@@ -9153,13 +9153,13 @@
 },
 "RKLB": {
 "rd": {
-"rank": 36,
+"rank": 37,
 "m": 5,
 "m24": 16,
-"up": 200,
-"r24": 31,
+"up": 199,
+"r24": 29,
 "name": "Rocket Lab USA",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "RKLB",
 "news": [
@@ -9385,12 +9385,12 @@
 "CRWV": {
 "rd": {
 "rank": 8,
-"m": 12,
-"m24": 25,
-"up": 24,
-"r24": 24,
+"m": 13,
+"m24": 24,
+"up": 29,
+"r24": 22,
 "name": "CoreWeave",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "CRWV",
 "news": [
@@ -9615,13 +9615,13 @@
 },
 "APLD": {
 "rd": {
-"rank": 588,
+"rank": 577,
 "m": 1,
 "m24": 2,
 "up": 1,
-"r24": 160,
+"r24": 159,
 "name": "Applied Blockchain",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "APLD",
 "news": [
@@ -9846,13 +9846,13 @@
 },
 "AMAT": {
 "rd": {
-"rank": 122,
+"rank": 121,
 "m": 1,
 "m24": 2,
 "up": 1,
 "r24": 130,
 "name": "Applied Materials",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "AMAT",
 "news": [
@@ -10045,7 +10045,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "ULTA",
 "news": [
@@ -10263,7 +10263,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "MARA",
 "news": [
@@ -10491,7 +10491,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "CLSK",
 "news": [
@@ -10705,7 +10705,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "RIOT",
 "news": [
@@ -10898,7 +10898,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "HIVE",
 "news": [
@@ -11041,7 +11041,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "CORZ",
 "news": [
@@ -11259,7 +11259,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "SATS",
 "news": [
@@ -11382,13 +11382,13 @@
 },
 "BABA": {
 "rd": {
-"rank": 196,
+"rank": 194,
 "m": 1,
 "m24": 2,
 "up": 2,
-"r24": 106,
+"r24": 133,
 "name": "Alibaba",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "BABA",
 "news": [
@@ -11701,7 +11701,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-13T08:02+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "tgt": {
 "a": 2734075.5,
 "md": 2621000.0,
@@ -11728,14 +11728,14 @@
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-13T08:02+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "LNVGY": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "LNVGY",
 "news": [
@@ -11810,7 +11810,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-13T08:02+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -11864,7 +11864,7 @@
 "mean": null,
 "n": 1
 },
-"at": "2026-12-13T08:02+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -11970,7 +11970,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-13T08:02+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "tgt": {
 "a": 6.7179,
 "md": 7.15,
@@ -11981,7 +11981,7 @@
 "asOf": "2026-12-13"
 },
 "yfund": {
-"pf": 11.4631,
+"pf": 12.5985,
 "pe": 232.8,
 "mc": 5220723200.0,
 "nm": 0.186,
@@ -11997,14 +11997,14 @@
 "mean": 2.9286,
 "n": 14
 },
-"at": "2026-12-13T08:02+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "KTOS": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "KTOS",
 "news": [
@@ -12109,7 +12109,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-13T08:02+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12225,17 +12225,17 @@
 "mean": 1.32,
 "n": 25
 },
-"at": "2026-12-13T08:02+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "NBIS": {
 "rd": {
-"rank": 50,
+"rank": 51,
 "m": 4,
 "m24": 30,
 "up": 10,
-"r24": 19,
+"r24": 21,
 "name": "Nebius Group",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "NBIS",
 "news": [
@@ -12340,7 +12340,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-13T08:02+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12456,17 +12456,17 @@
 "mean": 1.75,
 "n": 22
 },
-"at": "2026-12-13T08:02+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "REGN": {
 "rd": {
-"rank": 167,
+"rank": 165,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 236,
+"r24": 234,
 "name": "Regeneron Pharmaceuticals",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "REGN",
 "news": [
@@ -12691,13 +12691,13 @@
 },
 "ABNB": {
 "rd": {
-"rank": 475,
+"rank": 465,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 586,
+"r24": 583,
 "name": "Airbnb",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "ABNB",
 "news": [
@@ -12922,13 +12922,13 @@
 },
 "SHOP": {
 "rd": {
-"rank": 297,
+"rank": 294,
 "m": 1,
 "m24": 1,
 "up": 3,
-"r24": 377,
+"r24": 374,
 "name": "Shopify",
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "SHOP",
 "news": [
@@ -13113,7 +13113,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "ADP",
 "news": [
@@ -13341,7 +13341,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "IDXX",
 "news": [
@@ -13569,7 +13569,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "CCEP",
 "news": [
@@ -13644,7 +13644,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-13T08:02+00:00",
+"newsAsOf": "2026-12-13T10:33+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 9,
@@ -13691,18 +13691,18 @@
 "asOf": "2026-12-13"
 },
 "pc": {
-"vol": null,
+"vol": 0.05,
 "oi": 0.03,
 "pv": 41,
-"cv": 23,
-"po": 120,
+"cv": 872,
+"po": 117,
 "co": 3916,
 "exp": 2,
 "asOf": "2026-12-13"
 },
 "yfund": {
-"pf": 21.1582,
-"pe": 22.3429,
+"pf": 21.1631,
+"pe": 22.6448,
 "mc": 51424342016.0,
 "nm": 9.349,
 "gm": 35.572,
@@ -13717,14 +13717,14 @@
 "mean": 2.0769,
 "n": 12
 },
-"at": "2026-12-13T08:02+00:00"
+"at": "2026-12-13T10:33+00:00"
 },
 "NXPI": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "NXPI",
 "news": [
@@ -13938,7 +13938,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-13T09:32+00:00"
+"asOf": "2026-12-13T10:33+00:00"
 },
 "tk": "FER",
 "news": [
