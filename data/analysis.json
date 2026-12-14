@@ -1,6 +1,6 @@
 {
  "AAPL": {
-  "asOf": "2026-12-11T21:35+00:00",
+  "asOf": "2026-12-14T22:05+00:00",
   "basis": "2026-12-11",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
@@ -11,18 +11,18 @@
    },
    {
     "text": "Bewertung: PEG 3,1, teuer",
-    "typ": "bad"
+    "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 168,8 Mio. USD",
-    "typ": "warn"
+    "text": "Insider verkauften 169,6 Mio. USD",
+    "typ": "bad"
    }
   ],
-  "fazit": "Apple notiert bei 338,65 USD, rund 5,5 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist intakt (RSI 40,6). Die Aktie gilt nach der Regel als teuer: KGV 37,9 und PEG 3,1 liegen deutlich über dem Gewinnwachstum von 20 %. Analysten sehen im Schnitt ein Kursziel von 349,41 USD, also 3,2 % Potenzial, bei 33 Kaufen gegenüber 5 Verkaufsempfehlungen. Das wichtigste Thema sind die Insider-Verkäufe von Tim Cook und weiteren Managern für 167,5 Mio. Dollar, die oft geplant sind.",
+  "fazit": "Apple notiert bei 338,65 USD, rund 5,5 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist intakt (RSI 40,6). Die Aktie gilt mit KGV 37,5 und PEG 3,1 als teuer. Analysten sehen im Schnitt ein Kursziel von 350,33 USD, also etwa 3,4 % Potenzial. Wichtigstes Thema sind die Meldungen zur Verschiebung der KI-Hörfunktionen der Apple Watch.",
   "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist hoch, und der Abstand zum PEG-Niveau spricht gegen zusätzliche Kursfantasie. Der Nasdaq 100 liegt 6,7 % unter seiner 200-Tage-Linie, und das Put/Call-Verhältnis von 1,16 zeigt vorsichtige Optionsanleger."
+  "risiken": "Die Bewertung ist hoch, das KGV liegt deutlich über dem erwarteten Gewinnwachstum. Die Umsatzdynamik hat sich zuletzt abgeschwächt, und das Marktumfeld ist mit VIX 24,6 und Nasdaq 100 rund 8 % unter der 200-Tage-Linie unruhig."
  },
  "ABNB": {
   "asOf": "2026-12-12T07:34+00:00",
@@ -629,29 +629,29 @@
   "risiken": "Die Verschuldung ist mit Schulden/Eigenkapital 1,31 hoch, die Liquidität mit current ratio 0,84 knapp. Die Bewertung lässt wenig Spielraum, falls das Gewinnwachstum nachlässt."
  },
  "DDOG": {
-  "asOf": "2026-12-11T21:35+00:00",
+  "asOf": "2026-12-14T22:05+00:00",
   "basis": "2026-12-11",
-  "bilanz": "Netto-Cash, solide Liquidität, profitabel",
+  "bilanz": "Netto-Cash, solide Liquidität",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "4 von 4 Quartalen Gewinn übertroffen",
+    "text": "Netto-Cash 5,2 Mrd. USD, Free-Cashflow-Marge 28,7 %",
     "typ": "ok"
    },
    {
-    "text": "Bewertung klar über dem Gewinnwachstum",
-    "typ": "warn"
+    "text": "KGV 230, als teuer eingestuft",
+    "typ": "bad"
    },
    {
-    "text": "Insider verkauften für 95,8 Mio. USD",
-    "typ": "bad"
+    "text": "Put/Call 3,12, vorsichtige Stimmung",
+    "typ": "warn"
    }
   ],
-  "fazit": "Datadog notiert bei 165,35 USD und liegt 43,6 % unter dem 52-Wochen-Hoch; das Signal steht auf Beobachten bei seitwärtigem Trend und RSI 39,2, am Tag mit starkem Verkaufsdruck bei 3,6-fachem Handelsvolumen. Bewertet als teuer (KGV 243, PEG 26,1), obwohl das letzte Quartal den Gewinn je Aktie um 21,5 % über den Erwartungen schlug. Die 48 Analysten sehen im Schnitt ein Kursziel von 268,24 USD (rund 62 % Potenzial), 36 davon raten zum Kauf. Das wichtigste Thema aus den News ist die Einordnung als KI-Datenaktie mit Wachstumsausblick.",
+  "fazit": "Datadog notiert mit 165,35 USD klar unter dem 52-Wochen-Hoch von 293,26 USD und zeigt ein seitwärts laufendes Bild mit Verkaufsdruck nach einem Kursminus von 5,19 % bei stark erhöhtem Volumen. Die Bewertung gilt als teuer, da das KGV von 230 deutlich über dem erwarteten Gewinnwachstum liegt, obwohl die letzten vier Quartale die Erwartungen übertroffen haben. Analysten sehen im Schnitt ein Kursziel von 268,24 USD, also rund 62 % Potenzial, bei 52 Empfehlungen überwiegend Kauf. Im Vordergrund stehen aktuell Erholungsbewegungen im Softwaresektor und die Frage, wie stark der größte KI-Kunde seine Nutzung zurückfährt.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist mit einem KGV von rund 243 sehr hoch, und der Markt ist derzeit angespannt, der Nasdaq 100 liegt 6,7 % unter seiner 200-Tage-Linie. Zudem verkauften Insider in den letzten 90 Tagen Aktien für 95,8 Mio. USD ohne Gegenkäufe."
+  "risiken": "Der Verlust eines großen KI-Kunden könnte das Wachstum belasten, während die Bewertung hoch bleibt. Das Put/Call-Verhältnis von 3,12 zeigt eine deutlich vorsichtige Anlegerstimmung am Optionsmarkt."
  },
  "DELL": {
   "asOf": "2026-12-14T15:35+00:00",
@@ -729,54 +729,54 @@
   "risiken": "Die Nettomarge liegt nur bei 0,2 %, und der Kurs liegt über dem Analystenmittel. Der Markt ist insgesamt gemischt, der VIX steht bei 23,2 und der Nasdaq 100 liegt 6,7 % unter seiner 200-Tage-Linie."
  },
  "FER": {
-  "asOf": "2026-12-11T21:35+00:00",
+  "asOf": "2026-12-14T22:05+00:00",
   "basis": "2026-12-11",
-  "bilanz": "hohe Verschuldung, gedämpfte Marge",
+  "bilanz": "Hohe Verschuldung, solide Margen",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Bewertung klar über dem Analystenschnitt",
+    "text": "Teuer bewertet, KGV 66",
+    "typ": "bad"
+   },
+   {
+    "text": "Letztes Quartal unter Erwartung",
     "typ": "warn"
    },
    {
     "text": "Hohes Volumen bei Kursplus",
     "typ": "ok"
-   },
-   {
-    "text": "Quartalsgewinn deutlich unter Erwartung",
-    "typ": "bad"
    }
   ],
-  "fazit": "Ferrovial notiert bei 60,77 USD und liegt 18,3 % unter dem 52-Wochen-Hoch; das Handelsvolumen ist deutlich über dem Schnitt bei Kursplus, der Trend ist laut Signal nicht eindeutig bestimmt. Die Aktie gilt nach Regel als teuer, das KGV liegt bei 67 bei nur 5 % Umsatzwachstum und das letzte Quartal blieb 17,6 % unter den Erwartungen. Analysten sehen im Schnitt ein Kursziel von 67,65 USD, rund 11 % über dem Kurs, bei überwiegend Halten-Einstufungen. Das wichtigste Thema aus den News ist der Infrastruktur-Ausblick mit einer Investitionswelle, die gerade erst begonnen habe.",
+  "fazit": "Ferrovial notiert bei 60,77 USD und liegt 18,3 % unter dem 52-Wochen-Hoch; das Handelsvolumen war zuletzt etwa elffach über dem Schnitt bei einem Kursplus, was auf starkes Kaufinteresse hindeutet, der Trend ist laut Signal nicht eindeutig. Die Aktie gilt nach der Regel als teuer, das KGV liegt bei 66 bei schwachem Gewinnwachstum. Analysten sehen im Schnitt ein Kursziel von 67,35 USD, rund 11 % über dem Kurs, bei überwiegend Halten-Einstufungen. Aktuelles Thema ist die Aufnahme in den Russell 1000 Index, nachdem das letzte Quartal die Gewinnerwartungen verfehlt hat.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die hohe Bewertung erhöht das Rückschlagrisiko, während der Gewinn je Aktie im Quartal um rund 52 % gefallen ist. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,86 hoch."
+  "risiken": "Der letzte Quartalsgewinn je Aktie lag 17,6 % unter Erwartung und der Gewinn schrumpfte deutlich. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,86 hoch."
  },
  "FROG": {
-  "asOf": "2026-12-11T21:35+00:00",
+  "asOf": "2026-12-14T22:05+00:00",
   "basis": "2026-12-11",
-  "bilanz": "Netto-Cash, hohe Bruttomarge",
+  "bilanz": "Netto-Cash, starke Marge",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatz im Quartal um 30,9 % gewachsen",
+    "text": "Free-Cashflow-Marge 32,3 %, Netto-Cash 0,9 Mrd. USD",
     "typ": "ok"
    },
    {
-    "text": "Hohes Verkaufsvolumen bei Kursrückgang",
+    "text": "Kurs-Umsatz-Verhältnis 20,1, sehr hoch",
     "typ": "warn"
    },
    {
-    "text": "Kurs-Umsatz-Verhältnis von 20,7 sehr hoch",
+    "text": "Insider verkauften 64,9 Mio. USD, keine Käufe",
     "typ": "bad"
    }
   ],
-  "fazit": "JFrog notiert bei 103,68 USD, 13,7 % unter dem 52-Wochen-Hoch, nach einem Rücksetzer an der 50-Tage-Linie im intakten Aufwärtstrend; der Scanner sieht die Aktie als beobachtenswert. Bewertet ist sie als teuer (Kurs-Umsatz 20,7, KGV erwartet 77,7). Analysten sehen im Schnitt ein Kursziel von 117,90 USD, rund 13,7 % über dem Kurs. Das wichtigste Thema ist der Insider-Verkauf über 18,3 Mio. USD, während die letzten Zahlen mit 35 % Gewinnübertreffer deutlich über den Erwartungen lagen.",
+  "fazit": "JFrog notiert bei 103,68 USD, rund 13,7 % unter dem 52-Wochen-Hoch, nach einem Rücksetzer an der SMA 50 im intakten Aufwärtstrend; das Signal lautet Beobachten, der Kurs fiel zuletzt bei stark erhöhtem Volumen. Bewertet ist die Aktie als teuer mit einem Kurs-Umsatz-Verhältnis von 20,1. Die 21 Analysten sehen ein Kursziel von im Schnitt 117,90 USD, und das letzte Quartal übertraf die Gewinnerwartungen deutlich. Das wichtigste Thema aktuell sind positive Nachrichten zu KI-Sicherheitsregeln und eine Kursziel-Erhöhung durch KeyBanc auf 130 Dollar.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist sehr hoch, und die Nettomarge liegt mit -3,28 % im negativen Bereich. Zudem fiel der Kurs zuletzt mit mehr als 4,5-fachem Handelsvolumen, was auf starken Verkaufsdruck hindeutet."
+  "risiken": "Die hohe Bewertung lässt wenig Spielraum bei Enttäuschungen, und die Insider verkauften in 90 Tagen für rund 64,9 Mio. USD ohne Gegenkäufe. Das Put/Call-Verhältnis von 3,77 zeigt eine deutlich vorsichtige Optionsstimmung."
  },
  "FTNT": {
   "asOf": "2026-12-12T16:05+00:00",
@@ -1329,29 +1329,29 @@
   "risiken": "Der Gewinn schrumpft laut Fakten um 45 %, und die Free-Cashflow-Marge liegt bei minus 695 %. Die Leerverkaufsquote von 21,6 % des Streubesitzes ist hoch."
  },
  "NET": {
-  "asOf": "2026-12-11T21:35+00:00",
+  "asOf": "2026-12-14T22:05+00:00",
   "basis": "2026-12-11",
-  "bilanz": "Netto-Cash, aber Nettoverlust",
+  "bilanz": "Netto-Cash, hohe Bruttomarge",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Kurs unter 50-Tage-Linie, Verkaufsdruck",
+    "text": "Schluss unter 50-Tage-Linie, Volumen 5,2-fach",
     "typ": "warn"
    },
    {
-    "text": "Umsatz im Quartal plus 39 Prozent",
+    "text": "Letzte 4 Quartale über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Kurs-Umsatz-Verhältnis 43,9, sehr teuer",
+    "text": "Kurs-Umsatz-Verhältnis 41,6, teuer",
     "typ": "bad"
    }
   ],
-  "fazit": "Cloudflare notiert bei 309,62 USD und liegt damit unter der 50-Tage-Linie, der kurzfristige Trend ist gebrochen; das Handelsvolumen ist bei dem Tagesminus deutlich erhöht. Die Bewertung ist mit einem Kurs-Umsatz-Verhältnis von 43,9 sehr hoch. Die Analysten sehen im Schnitt ein Kursziel von 352,14 USD, rund 13,7 % über dem Kurs. Das wichtigste Thema sind die Hochstufung durch Jefferies und die Erwartung eines KI-getriebenen Wachstumsschubs.",
+  "fazit": "Cloudflare notiert nach einem Tagesminus von 6,48 % unter dem 50-Tage-Schnitt, das Handelsvolumen liegt deutlich über dem Schnitt, was auf starken Verkaufsdruck hindeutet. Mit einem Kurs-Umsatz-Verhältnis von 41,6 gilt die Aktie als teuer, die letzten Zahlen übertrafen jedoch die Erwartungen. Analysten sehen im Schnitt ein Kursziel von 353,70 USD, rund 14 % über dem Kurs. Wichtigstes Thema sind die Vereinbarungen über mehr als 8,6 Mrd. Dollar mit einem KI-Unternehmen.",
   "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Hohe Bewertung bei gleichzeitig negativer Nettomarge und hoher Verschuldung im Verhältnis zum Eigenkapital. Zudem belasten 113 Insider-Verkäufe über 87 Mio. USD sowie Berichte über Hackergerüchte die Stimmung."
+  "risiken": "Die Bewertung ist sehr hoch, und der Kursrückgang kommt bei hohem Volumen. Die Verschuldung im Verhältnis zum Eigenkapital ist mit 3,03 hoch, und die Nettomarge ist negativ."
  },
  "NFLX": {
   "asOf": "2026-12-13T09:04+00:00",
@@ -1404,9 +1404,9 @@
   "risiken": "Der Abwärtstrend und ein hohes Beta von 2,42 verstärken Kursschwankungen. Insider haben in den letzten 90 Tagen Aktien für rund 320 Mio. USD verkauft, und das Marktumfeld ist mit VIX 23,2 und einem schwächeren Nasdaq 100 angespannt."
  },
  "NXPI": {
-  "asOf": "2026-12-11T21:35+00:00",
+  "asOf": "2026-12-14T22:05+00:00",
   "basis": "2026-12-11",
-  "bilanz": "Solide Margen, moderate Verschuldung",
+  "bilanz": "Solide Marge, moderate Verschuldung",
   "bilanzKlasse": "g",
   "chips": [
    {
@@ -1414,19 +1414,19 @@
     "typ": "ok"
    },
    {
-    "text": "Exportsorgen drücken den Kurs zuletzt",
+    "text": "Hohes Handelsvolumen, kein klarer Trend",
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften 1,57 Mio. USD, keine Käufe",
-    "typ": "warn"
+    "text": "Analysten mehrheitlich positiv eingestuft",
+    "typ": "ok"
    }
   ],
-  "fazit": "NXP notiert bei 252,0 USD, rund 24 % unter dem 52-Wochen-Hoch, und das Signal ist laut Scanner unauffällig mit erhöhtem Handelsvolumen von 2,0× dem Schnitt. Die Bewertung gilt als fair mit einem KGV von 20 und einem PEG von 0,97. Analysten sehen ein Kursziel von rund 301 USD, etwa 19 % über dem Kurs, bei überwiegend positiven Empfehlungen. Das wichtigste Thema in den News sind Exportsorgen, die die Aktie am 10.12. um 3,9 % drücken ließen.",
+  "fazit": "NXP notiert bei 252,00 USD und liegt 24,2 % unter dem 52-Wochen-Hoch. Das Handelsvolumen ist mit dem 2,6-fachen des Schnitts auffällig hoch, ein klares Trendsignal fehlt jedoch. Die Bewertung gilt als fair (KGV 19,6, PEG 0,97). Analysten sehen ein Kursziel von im Schnitt 301,25 USD, rund 19,5 % über dem Kurs. Das wichtigste News-Thema ist die Garantie von bis zu 480 Mio. USD für VSMC-Kreditverpflichtungen.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Exportbeschränkungen belasten laut aktuellen Schlagzeilen die Aktie. Der Kurs ist mit einem Beta von 1,85 deutlich schwankungsanfällig, und das Marktumfeld ist gemischt mit einem VIX von 23,5."
+  "risiken": "Der Aktienkurs schwankt stark (Beta 1,85) und der Markt ist unsicher (VIX 24,6, Nasdaq 100 acht Prozent unter der 200-Tage-Linie). Zudem ist die Verschuldung mit einem Verhältnis von Schulden zu Eigenkapital von 0,91 spürbar."
  },
  "ORCL": {
   "asOf": "2026-12-13T09:04+00:00",
@@ -1729,29 +1729,29 @@
   "risiken": "Die Free-Cashflow-Marge liegt bei -627,3 % und die Nettomarge bei -2235 %, die Bruttomarge ist null. Mit einem Beta von 13,58 reagiert die Aktie zudem extrem stark auf Marktbewegungen."
  },
  "SHOP": {
-  "asOf": "2026-12-11T21:35+00:00",
+  "asOf": "2026-12-14T22:05+00:00",
   "basis": "2026-12-11",
-  "bilanz": "Netto-Cash, solide Liquidität, profitabel",
+  "bilanz": "Keine Schulden, sehr liquide, profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatz im Quartal +31,6 % zum Vorjahr",
+    "text": "Keine Verschuldung, Current Ratio 4,86",
     "typ": "ok"
    },
    {
-    "text": "KGV 88,9 deutlich über dem Wachstum",
+    "text": "KGV 94, PEG 3,3 – teuer bewertet",
     "typ": "warn"
    },
    {
-    "text": "Beta 2,6, hohe Kursschwankungen möglich",
-    "typ": "warn"
+    "text": "Umsatz im Quartal +31,6 % zum Vorjahr",
+    "typ": "ok"
    }
   ],
-  "fazit": "Shopify notiert mit 161,28 USD nach einem Tagesplus von 10,3 % auf deutlich erhöhtem Volumen und liegt über SMA 50 und SMA 200, wobei der Kurs etwa 10 % unter dem 52-Wochen-Hoch bleibt. Die Aktie gilt mit einem KGV von 88,9 und einem PEG von 3,3 als teuer. Analysten sehen im Durchschnitt ein Kursziel von 177 USD, rund 10 % über dem Kurs, und 46 von 58 Empfehlungen lauten auf Kauf. Das wichtigste Thema sind aktuell die Schlagzeilen zu Morningsters Hochstufung und neuen Partnerangeboten.",
+  "fazit": "Shopify notiert nach einem Tagesplus von 10,31 % bei 161,28 USD, etwa 10 % unter dem 52-Wochen-Hoch, und liegt über SMA 50 und SMA 200. Das Handelsvolumen war 10,6-mal so hoch wie der Schnitt, was starkes Kaufinteresse zeigt. Die Bewertung gilt als teuer (KGV 94, PEG 3,3). Analysten sehen im Schnitt ein Kursziel von 176,96 USD, rund 9,7 % über dem Kurs, bei 46 Kaufempfehlungen und 11 Halten. Das wichtigste Thema sind die Quartalszahlen, die mit 0,49 USD je Aktie über den Erwartungen lagen, sowie der Kaufbericht zu Cathie Woods Engagement.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist hoch, während das Gewinnwachstum mit 21 % darunter liegt, was Rückschlagrisiken erhöht. Der Beta von 2,6 deutet auf starke Kursschwankungen hin, und das Marktumfeld ist mit einem VIX von 23,5 gemischt."
+  "risiken": "Die hohe Bewertung und ein Beta von 2,6 machen starke Rückschläge wahrscheinlicher. Ein Put/Call-Verhältnis von 1,25 zeigt vorsichtige Optionspositionierung, und das schwache Marktumfeld mit einem VIX von 24,6 erhöht das Schwankungsrisiko."
  },
  "SNDK": {
   "asOf": "2026-12-13T09:04+00:00",
@@ -1929,29 +1929,29 @@
   "risiken": "Der Gewinn je Aktie ist im letzten Quartal um rund 65 % gesunken, der Umsatz stagniert leicht. Die Leerverkaufsquote liegt bei knapp 19 % des Streubesitzes."
  },
  "ULTA": {
-  "asOf": "2026-12-11T21:35+00:00",
+  "asOf": "2026-12-14T22:05+00:00",
   "basis": "2026-12-11",
-  "bilanz": "Netto-Cash, sehr profitabel",
+  "bilanz": "Netto-Cash, solide Margen",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Quartalszahlen über Erwartung, Gewinn je Aktie +14,8 %",
+    "text": "Gewinn je Aktie über Erwartung, 3 von 4 Quartalen",
     "typ": "ok"
    },
    {
-    "text": "Insider verkauften 9,08 Mio. USD, keine Käufe",
+    "text": "Put/Call-Verhältnis 1,18, vorsichtige Stimmung",
     "typ": "warn"
    },
    {
-    "text": "Aktienanzahl im Jahresvergleich um 5,4 % gesunken",
+    "text": "Aktienanzahl sinkt um 5,36 % zum Vorjahr",
     "typ": "ok"
    }
   ],
-  "fazit": "Ulta Beauty notiert bei 637,04 USD und liegt etwa 9,9 % unter dem 52-Wochen-Hoch. Der Trend ist aufwärts, das Signal lautet Beobachten nach einem Rücksetzer an der SMA 50. Mit einem KGV von 23 gilt die Aktie als fair bewertet, und die letzten Zahlen lagen leicht über den Erwartungen. Analysten sehen im Schnitt ein Kursziel von 696,2 USD, rund 9 % über dem Kurs. Das wichtigste Thema aus den News sind Analystenstimmen und die Ausrichtung auf Duft und KI für schnelleres Gewinnwachstum.",
+  "fazit": "Ulta Beauty notiert bei 637,04 USD und liegt etwa 9,9 % unter dem 52-Wochen-Hoch. Der Trend ist aufwärts, die Aktie testet aktuell den SMA 50 als Unterstützung, das Signal lautet Beobachten. Mit einem KGV von 23 gilt sie als fair bewertet, die Analysten sehen im Durchschnitt 9,4 % Potenzial bis 696,8 USD. Aktuelles Thema sind Wellness-Erweiterung und KI-Initiativen zur Beschleunigung des Gewinnwachstums.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Insider haben in den letzten 90 Tagen Aktien für rund 9,1 Mio. USD verkauft, ohne Käufe. Der Marktrahmen ist mit VIX bei 23,5 und dem Nasdaq 100 rund 6,7 % unter der 200-Tage-Linie angespannt."
+  "risiken": "Der Put/Call-Verhältnis von 1,18 zeigt eine vorsichtige Stimmung bei Optionshändlern. Insider haben in den letzten 90 Tagen Aktien für rund 9,1 Mio. USD verkauft, ohne Käufe."
  },
  "UNH": {
   "asOf": "2026-12-13T09:04+00:00",
