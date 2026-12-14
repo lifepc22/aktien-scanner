@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T08:32:59+00:00",
+"updated": "2026-12-14T09:03:15+00:00",
 "av": {
 "date": "2026-12-14",
 "used": 2,
@@ -238,20 +238,20 @@
 ]
 },
 "batch": [
-"ALV",
-"AMAT",
-"BABA",
-"CLSK",
-"CORZ",
-"HIVE",
-"INTC",
-"MARA",
-"MU",
-"NVDA",
-"RIOT",
-"SATS",
-"ULTA",
-"UNH"
+"AFRM",
+"AMD",
+"CCEP",
+"EZJ",
+"FROG",
+"HYNIX",
+"KTOS",
+"LNVGY",
+"NBIS",
+"RHM",
+"S",
+"SNDK",
+"TSM",
+"TTD"
 ],
 "stocks": {
 "MU": {
@@ -729,6 +729,16 @@
 "tk": "AMD",
 "news": [
 {
+"id": "d969b3be-3884-352e-9610-7aa4d2ed8505",
+"t": "Jim Cramer sends a strong signal to Intel stock investors",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sends-strong-signal-001700925.html",
+"ts": 1797207420,
+"de": "Jim Cramer sendet ein starkes Signal an Intel-Aktionäre",
+"s": "o",
+"r": 2
+},
+{
 "id": "78ea369b-57d7-3fd9-9141-61ed92fcc609",
 "t": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
 "src": "Motley Fool",
@@ -817,19 +827,9 @@
 "de": "Musk lobt 'Grok Build', AMD verkürzt einen Monat Arbeit auf eine Woche; gut für SpaceX.",
 "s": "p",
 "r": 3
-},
-{
-"id": "3352b237-5773-3c1f-b3c0-01175086b7f9",
-"t": "Forget Microsoft: AMD Has More to Lose if OpenAI Is “the WeWork of AI”",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/forget-microsoft-amd-more-lose-152654825.html",
-"ts": 1797089214,
-"de": "Vergiss Microsoft: AMD hat mehr zu verlieren, falls OpenAI das „WeWork der KI“ ist",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-14T07:03+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 34,
@@ -920,11 +920,11 @@
 },
 "pc": {
 "vol": 0.69,
-"oi": 0.84,
-"pv": 61433,
-"cv": 89023,
-"po": 272993,
-"co": 326629,
+"oi": 0.83,
+"pv": 61476,
+"cv": 89291,
+"po": 276187,
+"co": 332979,
 "exp": 4,
 "asOf": "2026-12-14"
 },
@@ -945,7 +945,7 @@
 "mean": 1.3333,
 "n": 49
 },
-"at": "2026-12-14T07:03+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "TSM": {
 "rd": {
@@ -959,6 +959,16 @@
 },
 "tk": "TSM",
 "news": [
+{
+"id": "2f49e3d5-f892-3832-b2ec-a758c9c84c99",
+"t": "TSMC Reportedly Plans 10% Price Hike As Chip Demand Tightens, Stock Ticks Higher Overnight",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-reportedly-plans-10-price-081942929.html",
+"ts": 1797236382,
+"de": "TSMC soll Preiserhöhung von 10% planen, da die Chipnachfrage anzieht; Aktie im nachbörslichen Handel leicht höher",
+"s": "p",
+"r": 4
+},
 {
 "id": "105f93df-ac0e-3634-9ef3-b0611d068004",
 "t": "Asia stocks rise as chipmakers rebound; AI concerns remain",
@@ -1048,19 +1058,9 @@
 "de": "Eine Taiwan-Krise würde einen BIP-Verlust von 10 Billionen Dollar bedeuten; TSMC-Aktionäre tragen dieses Risiko",
 "s": "n",
 "r": 3
-},
-{
-"id": "5c0f2397-1f54-34c3-b5de-b77b7a36fc15",
-"t": "Tesla’s Chip Fab Targets a First Test Chip “Around June.” Volume Production Still Waits for Late 2028",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/articles/tesla-chip-fab-targets-first-120535853.html",
-"ts": 1797077135,
-"de": "Teslas Chipfabrik peilt einen ersten Testchip “etwa im Juni” an; Serienproduktion erst Ende 2028.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-14T07:03+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -1176,7 +1176,7 @@
 "mean": 1.3809,
 "n": 20
 },
-"at": "2026-12-14T07:03+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "ASML": {
 "rd": {
@@ -3431,7 +3431,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-14T06:32+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3442,9 +3442,9 @@
 "asOf": "2026-12-14"
 },
 "yfund": {
-"pf": 17.4845,
-"pe": 28.5362,
-"mc": 37847801856.0,
+"pf": 17.5405,
+"pe": 28.6277,
+"mc": 37969137664.0,
 "nm": 7.018,
 "gm": 51.983,
 "rg": 36.4,
@@ -3458,7 +3458,7 @@
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-14T06:32+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "SNDK": {
 "rd": {
@@ -3573,7 +3573,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-14T06:32+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3689,7 +3689,7 @@
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-14T06:32+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "FROG": {
 "rd": {
@@ -3751,7 +3751,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-14T06:32+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3867,7 +3867,7 @@
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-14T06:32+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "TTD": {
 "rd": {
@@ -3982,7 +3982,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-14T06:32+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -4070,7 +4070,7 @@
 "mean": 3.0571,
 "n": 30
 },
-"at": "2026-12-14T06:32+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "S": {
 "rd": {
@@ -4182,7 +4182,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-14T06:32+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4298,7 +4298,7 @@
 "mean": 2.0588,
 "n": 30
 },
-"at": "2026-12-14T06:32+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "AFRM": {
 "rd": {
@@ -4410,7 +4410,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-14T06:32+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4498,7 +4498,7 @@
 "mean": 1.4286,
 "n": 33
 },
-"at": "2026-12-14T06:32+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "NET": {
 "rd": {
@@ -11737,6 +11737,16 @@
 "tk": "HYNIX",
 "news": [
 {
+"id": "050d7d92-a16c-3f1a-a061-ce1174a51e9e",
+"t": "SK Hynix Sinks Nearly 60% From Peak — South Korea’s President Touts ‘Cheapest Time to Buy’ Local Stocks",
+"src": "Benzinga",
+"url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-sinks-nearly-60-061940686.html",
+"ts": 1797229180,
+"de": "SK Hynix fällt fast 60% vom Hoch; Südkoreas Präsident preist „günstigste Kaufzeit“ für heimische Aktien",
+"s": "n",
+"r": 3
+},
+{
 "id": "105f93df-ac0e-3634-9ef3-b0611d068004",
 "t": "Asia stocks rise as chipmakers rebound; AI concerns remain",
 "src": "Investing.com",
@@ -11825,19 +11835,9 @@
 "de": "Crash eines gehebelten SK-hynix-ETFs löst Regulierungsoffensive in ganz Asien aus",
 "s": "n",
 "r": 3
-},
-{
-"id": "825caf96-754b-3701-a920-6cf67c60c60b",
-"t": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
-"src": "Bloomberg",
-"url": "https://finance.yahoo.com/news/ai-boom-biggest-leveraged-etf-000000299.html",
-"ts": 1797120000,
-"de": "Größte gehebelte KI-ETF-Wette endet im Crash und in der Abrechnung",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-14T06:32+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "tgt": {
 "a": 2734075.5,
 "md": 2621000.0,
@@ -11848,9 +11848,9 @@
 "asOf": "2026-12-14"
 },
 "yfund": {
-"pf": 2.2435,
+"pf": 2.2341,
 "pe": null,
-"mc": 843387292876800.0,
+"mc": 839861393162240.0,
 "nm": 70.137,
 "gm": 77.381,
 "rg": 327.9,
@@ -11864,7 +11864,7 @@
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-14T06:32+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "LNVGY": {
 "rd": {
@@ -11946,7 +11946,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-14T06:32+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -12000,7 +12000,7 @@
 "mean": null,
 "n": 1
 },
-"at": "2026-12-14T06:32+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -12106,7 +12106,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-14T06:32+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "tgt": {
 "a": 6.7179,
 "md": 7.15,
@@ -12117,9 +12117,9 @@
 "asOf": "2026-12-14"
 },
 "yfund": {
-"pf": 12.5985,
-"pe": 232.8,
-"mc": 5220723200.0,
+"pf": 12.5589,
+"pe": 232.0667,
+"mc": 5204277760.0,
 "nm": 0.186,
 "gm": 32.039,
 "rg": 3.2,
@@ -12133,7 +12133,7 @@
 "mean": 2.9286,
 "n": 14
 },
-"at": "2026-12-14T06:32+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "KTOS": {
 "rd": {
@@ -12245,7 +12245,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-14T06:32+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12361,7 +12361,7 @@
 "mean": 1.32,
 "n": 25
 },
-"at": "2026-12-14T06:32+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "NBIS": {
 "rd": {
@@ -12476,7 +12476,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-14T06:32+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12592,7 +12592,7 @@
 "mean": 1.75,
 "n": 22
 },
-"at": "2026-12-14T06:32+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "REGN": {
 "rd": {
@@ -13774,7 +13774,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-14T06:32+00:00",
+"newsAsOf": "2026-12-14T09:03+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 9,
@@ -13792,10 +13792,10 @@
 "asOf": "2026-12-14"
 },
 "tgt": {
-"a": 118.3228,
-"md": 117.4018,
-"h": 129.9159,
-"l": 95.3473,
+"a": 118.1317,
+"md": 117.2122,
+"h": 129.706,
+"l": 95.1933,
 "n": 12,
 "src": "Yahoo",
 "asOf": "2026-12-14"
@@ -13847,7 +13847,7 @@
 "mean": 2.0769,
 "n": 12
 },
-"at": "2026-12-14T06:32+00:00"
+"at": "2026-12-14T09:03+00:00"
 },
 "NXPI": {
 "rd": {
