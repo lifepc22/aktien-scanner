@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T12:35+00:00",
+"updated": "2026-12-15T13:05+00:00",
 "weights": {
 "tech": 25,
 "fund": 20,
@@ -21,19 +21,19 @@
 "market": "gemischt",
 "stocks": {
 "MU": {
-"t": 61,
+"t": 59,
 "lbl": "positiv",
 "parts": {
 "tech": 54,
 "fund": 72,
 "ana": 67,
 "ins": 65,
-"pos": 58,
-"sent": 58,
+"pos": 44,
+"sent": 56,
 "mkt": 50
 },
 "cov": 100,
-"chg": 0,
+"chg": -2,
 "why": [
 "Technik: Minervini 4/8, rel. Stärke 90/99, RSI 50",
 "Bewertung: guenstig",
@@ -50,8 +50,8 @@
 "fund": 72,
 "ana": 58,
 "ins": 32,
-"pos": 59,
-"sent": 43,
+"pos": 49,
+"sent": 50,
 "mkt": 50
 },
 "cov": 100,
@@ -200,24 +200,25 @@
 ]
 },
 "TSLA": {
-"t": 46,
+"t": 45,
 "lbl": "neutral",
 "parts": {
 "tech": 38,
 "fund": 40,
 "ana": 50,
 "ins": 46,
-"pos": 60,
-"sent": 54,
+"pos": 41,
+"sent": 64,
 "mkt": 50
 },
 "cov": 100,
-"chg": -1,
+"chg": -2,
 "why": [
 "Technik: Minervini 1/8, rel. Stärke 56/99, RSI 44",
 "Bewertung: teuer",
 "SEC: Umsatz -0 %, FCF-Marge 3 %",
-"Kursziel +12 %"
+"Kursziel +12 %",
+"News überwiegend positiv"
 ]
 },
 "NFLX": {
@@ -522,26 +523,25 @@
 ]
 },
 "HOOD": {
-"t": 46,
+"t": 48,
 "lbl": "neutral",
 "parts": {
 "tech": 25,
 "fund": 52,
 "ana": 65,
 "ins": 65,
-"pos": 48,
-"sent": 34,
+"pos": 52,
+"sent": 45,
 "mkt": 50
 },
 "cov": 100,
-"chg": -1,
+"chg": 1,
 "why": [
 "Technik: Minervini 1/8, rel. Stärke 27/99, RSI 39",
 "Bewertung: ambitioniert",
 "SEC: Umsatz +12 %, FCF-Marge 60 %",
 "Kursziel +80 %",
-"Insider kaufen (1 Pers.)",
-"News überwiegend negativ"
+"Insider kaufen (1 Pers.)"
 ]
 },
 "PTC": {
@@ -566,7 +566,7 @@
 ]
 },
 "LRCX": {
-"t": 51,
+"t": 50,
 "lbl": "neutral",
 "parts": {
 "tech": 25,
@@ -574,11 +574,11 @@
 "ana": 64,
 "ins": 62,
 "pos": 48,
-"sent": 51,
+"sent": 47,
 "mkt": 50
 },
 "cov": 100,
-"chg": 1,
+"chg": 0,
 "why": [
 "Technik: Minervini 1/8, rel. Stärke 36/99, RSI 37",
 "Bewertung: fair",
@@ -588,19 +588,19 @@
 ]
 },
 "COIN": {
-"t": 42,
-"lbl": "schwach",
+"t": 43,
+"lbl": "neutral",
 "parts": {
 "tech": 16,
 "fund": 56,
 "ana": 65,
 "ins": 50,
 "pos": 44,
-"sent": 31,
+"sent": 36,
 "mkt": 50
 },
 "cov": 100,
-"chg": -1,
+"chg": 0,
 "why": [
 "Technik: Minervini 0/8, rel. Stärke 12/99, RSI 36",
 "Bewertung: fair",
@@ -619,7 +619,7 @@
 "ana": 61,
 "ins": 50,
 "pos": 50,
-"sent": 45,
+"sent": 50,
 "mkt": 50
 },
 "cov": 100,
@@ -628,7 +628,7 @@
 "Technik: Minervini 1/8, rel. Stärke 17/99, RSI 40",
 "Bewertung: fair",
 "SEC: Umsatz +53 %, FCF-Marge 39 %",
-"Kursziel +51 %",
+"Kursziel +50 %",
 "Leerverkauf 15 %"
 ]
 },
@@ -664,7 +664,7 @@
 "ana": 57,
 "ins": 50,
 "pos": 52,
-"sent": 64,
+"sent": 68,
 "mkt": 50
 },
 "cov": 100,
@@ -687,7 +687,7 @@
 "ana": 64,
 "ins": 50,
 "pos": 52,
-"sent": 59,
+"sent": 63,
 "mkt": 50
 },
 "cov": 100,
@@ -696,7 +696,8 @@
 "Technik: Minervini 3/8, rel. Stärke 46/99, RSI 58",
 "Bewertung: teuer",
 "SEC: Umsatz +28 %, FCF-Marge 2 %",
-"Kursziel +33 %"
+"Kursziel +33 %",
+"News überwiegend positiv"
 ]
 },
 "IREN": {
@@ -1380,7 +1381,7 @@
 "ana": 51,
 "ins": 42,
 "pos": 64,
-"sent": 66,
+"sent": 63,
 "mkt": 50
 },
 "cov": 100,
@@ -1488,7 +1489,7 @@
 "2026-12-12": 61,
 "2026-12-13": 61,
 "2026-12-14": 61,
-"2026-12-15": 61
+"2026-12-15": 59
 },
 "NVDA": {
 "2026-12-07": 44,
@@ -1576,7 +1577,7 @@
 "2026-12-12": 43,
 "2026-12-13": 44,
 "2026-12-14": 47,
-"2026-12-15": 46
+"2026-12-15": 45
 },
 "NFLX": {
 "2026-12-07": 45,
@@ -1741,7 +1742,7 @@
 "2026-12-12": 47,
 "2026-12-13": 47,
 "2026-12-14": 47,
-"2026-12-15": 46
+"2026-12-15": 48
 },
 "PTC": {
 "2026-12-07": 60,
@@ -1763,7 +1764,7 @@
 "2026-12-12": 49,
 "2026-12-13": 50,
 "2026-12-14": 50,
-"2026-12-15": 51
+"2026-12-15": 50
 },
 "COIN": {
 "2026-12-07": 41,
@@ -1774,7 +1775,7 @@
 "2026-12-12": 43,
 "2026-12-13": 46,
 "2026-12-14": 43,
-"2026-12-15": 42
+"2026-12-15": 43
 },
 "RDDT": {
 "2026-12-07": 48,
