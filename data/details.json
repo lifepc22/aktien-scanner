@@ -1,16 +1,15 @@
 {
-"updated": "2026-12-14T23:32:53+00:00",
+"updated": "2026-12-15T00:02:53+00:00",
 "av": {
-"date": "2026-12-14",
-"used": 2,
+"date": "2026-12-15",
+"used": 1,
 "ok": [],
 "key": true,
-"last": "2026-12-14T01:03+00:00",
+"last": "2026-12-15T00:03+00:00",
 "premium": [
-"NEWS_SENTIMENT",
-"OVERVIEW"
+"NEWS_SENTIMENT"
 ],
-"msg": "OVERVIEW: nur mit Bezahl-Zugang"
+"msg": "NEWS_SENTIMENT: nur mit Bezahl-Zugang"
 },
 "reddit": {
 "asOf": "2026-12-14T23:32+00:00",
@@ -247,20 +246,20 @@
 ]
 },
 "batch": [
-"ALV",
-"AMAT",
-"AMD",
-"BABA",
-"CLSK",
-"CORZ",
-"HIVE",
-"INTC",
-"MARA",
-"RIOT",
-"SATS",
-"TSM",
-"ULTA",
-"UNH"
+"AFRM",
+"AMZN",
+"CCEP",
+"EZJ",
+"FROG",
+"GOOGL",
+"HYNIX",
+"KTOS",
+"LNVGY",
+"NBIS",
+"RHM",
+"S",
+"SNDK",
+"TTD"
 ],
 "stocks": {
 "MU": {
@@ -1719,7 +1718,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1734,7 +1733,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "tgt": {
 "a": 327.2036,
@@ -1743,7 +1742,7 @@
 "l": 230.0,
 "n": 61,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "ins": {
 "bN": 0,
@@ -1797,7 +1796,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "short": {
 "pf": 1.03,
@@ -1806,17 +1805,17 @@
 "prev": 94358323,
 "ins": 8.86,
 "date": "2026-11-30",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "pc": {
 "vol": 0.75,
 "oi": 0.73,
-"pv": 169520,
-"cv": 226094,
-"po": 373334,
-"co": 507950,
+"pv": 74386,
+"cv": 99313,
+"po": 359627,
+"co": 494541,
 "exp": 4,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": 23.1701,
@@ -1828,14 +1827,14 @@
 "beta": 1.46,
 "de": 49.681,
 "cur": "USD",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1850,14 +1849,34 @@
 "tk": "GOOGL",
 "news": [
 {
-"id": "f34e7266-d7a1-3465-a3a4-a7468cce0c6c",
+"id": "fh144606793",
 "t": "Alphabet may have the upper hand in AI agents despite early Gemini setback: Jefferies",
-"src": "Proactive",
-"url": "https://finance.yahoo.com/technology/ai/articles/alphabet-may-upper-hand-ai-202900636.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=168def3dbe8b7344caedc54324e55e486a6620f8f9d4e68a29050b173d02762e",
 "ts": 1797280140,
-"de": "Alphabet hat bei KI-Agenten laut Jefferies trotz Gemini-Rückschlag die Nase vorn.",
+"de": "Alphabet hat trotz frühem Gemini-Rückschlag bei KI-Agenten Vorteile, laut Jefferies.",
 "s": "p",
 "r": 4
+},
+{
+"id": "fh144605788",
+"t": "Musk: Owning a Car Will Be “a Choice.” JPMorgan’s $319 Billion Robotaxi Case Needs Tesla to Own the Cars",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=6f42ac5e0884316c459ec875802e41a8df02a3735a249d1e3ef7c45902ba29b8",
+"ts": 1797276977,
+"de": "Musk: Auto besitzen wird „eine Wahl“ sein; JPMorgans Robotaxi-Fall braucht Tesla als Halter.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144605764",
+"t": "Musk: SpaceX’s Unreleased 1.7T Is “Our Best Model So Far.” Morgan Stanley Values Its AI Arm Above the Whole Stock",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=2a4ee1720825bfd4e188bc50f4744bc07a84f45546f96db54bf332ac59fbb032",
+"ts": 1797276946,
+"de": "Musk: SpaceX-Modell 1.7T ist „unser bisher bestes“; Morgan Stanley bewertet KI-Sparte höher als Gesamtaktie.",
+"s": "o",
+"r": 3
 },
 {
 "id": "fh144605792",
@@ -1928,29 +1947,9 @@
 "de": "KI-geschriebener Chipcode bedroht Nvidias Software-Burggraben, das ist gut für AMD.",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144603196",
-"t": "Google’s $199.99 Plan Buys About $10,400 of Gemini a Month in Antigravity, per SemiAnalysis. Alphabet Is Paying to Win Coding",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=86d6c84aca53c5740e7c3b6d85d8267422feaa091946fe6d3a510cba4aa24fa2",
-"ts": 1797259200,
-"de": "Googles 199,99-Dollar-Plan bietet laut SemiAnalysis Gemini-Nutzung für etwa 10.400 $ im Monat in Antigravity.",
-"s": "p",
-"r": 3
-},
-{
-"id": "fh144603214",
-"t": "JPMorgan Sees 39% Upside for Alphabet Despite AI Spending Concerns",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=35e55fdd80e063a861081e2423cc839de376a18d4b221d21aa773e0f0780b399",
-"ts": 1797258527,
-"de": "JPMorgan sieht trotz KI-Ausgabensorgen 39% Kurspotenzial für Alphabet.",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1965,7 +1964,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "tgt": {
 "a": 392.1604,
@@ -1974,7 +1973,7 @@
 "l": 300.0,
 "n": 55,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "ins": {
 "bN": 0,
@@ -2014,7 +2013,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "short": {
 "pf": 1.49,
@@ -2023,17 +2022,17 @@
 "prev": 87622276,
 "ins": 1.65,
 "date": "2026-11-30",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "pc": {
-"vol": 0.58,
+"vol": 0.64,
 "oi": 0.58,
-"pv": 99622,
-"cv": 171361,
-"po": 251627,
-"co": 431044,
+"pv": 45503,
+"cv": 71325,
+"po": 242753,
+"co": 420447,
 "exp": 4,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": 17.303,
@@ -2045,14 +2044,14 @@
 "beta": 1.197,
 "de": 22.187,
 "cur": "USD",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4167,
 "n": 55
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "TSLA": {
 "rd": {
@@ -3430,6 +3429,16 @@
 "r": 2
 },
 {
+"id": "ae29b620-b86f-3676-ac20-e73e76890c96",
+"t": "Is Exosens (ENXTPA:EXENS) Priced For Its Future Cash Flow?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/exosens-enxtpa-exens-priced-future-043505670.html",
+"ts": 1796272505,
+"de": "Ist Exosens im Hinblick auf künftigen Cashflow richtig bewertet?",
+"s": "o",
+"r": 2
+},
+{
 "id": "3f918b12-31a7-3efa-9b97-3762fcbef9e7",
 "t": "Citi sees improving investor sentiment towards European aerospace stocks as defence primes remain crowded longs",
 "src": "Proactive",
@@ -3438,19 +3447,9 @@
 "de": "Citi sieht bessere Anlegerstimmung für europäische Luftfahrtwerte, Rüstungskonzerne bleiben überfüllte Longpositionen.",
 "s": "o",
 "r": 2
-},
-{
-"id": "7bebb354-ad02-31ae-903d-43ce918b1853",
-"t": "Auto & Transport Roundup: Market Talk",
-"src": "The Wall Street Journal",
-"url": "https://finance.yahoo.com/m/7bebb354-ad02-31ae-903d-43ce918b1853/auto-%26-transport-roundup%3A.html",
-"ts": 1796075640,
-"de": "Auto- und Transport-Überblick: Marktgespräche",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3458,7 +3457,7 @@
 "l": 880.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": 17.2775,
@@ -3470,14 +3469,14 @@
 "beta": 0.549,
 "de": 57.465,
 "cur": "EUR",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "SNDK": {
 "rd": {
@@ -3491,6 +3490,16 @@
 },
 "tk": "SNDK",
 "news": [
+{
+"id": "003892d0-93b4-3601-8e88-b40b0b89dc9c",
+"t": "Why Is Sandisk (SNDK) Banking On $94 Billion Of Supply Contracts?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-sandisk-sndk-banking-94-211118060.html",
+"ts": 1797282678,
+"de": "Warum setzt Sandisk (SNDK) auf Liefervereinbarungen über 94 Mrd. $?",
+"s": "p",
+"r": 4
+},
 {
 "id": "c629c1dc-66a1-346a-a3d0-fb1a08ce74fd",
 "t": "Why Did Sandisk Stock Pop Today?",
@@ -3580,19 +3589,9 @@
 "de": "Sandisk-CEO: Rechenzentren werden Jahresende über die Hälfte des Marktes ausmachen.",
 "s": "p",
 "r": 3
-},
-{
-"id": "e0fee302-be2c-3929-bf92-11df2e398b1b",
-"t": "Apple Used to “Squeeze Component Suppliers.” AI Buyers “Cannot Secure Enough Memory,” per SemiAnalysis. Micron Holds the Leverage Now",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/apple-used-squeeze-component-suppliers-152058875.html",
-"ts": 1797261658,
-"de": "KI-Käufer können laut SemiAnalysis kaum genug Speicher sichern; Micron hat nun Hebel.",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3607,7 +3606,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "tgt": {
 "a": 233.2812,
@@ -3616,15 +3615,15 @@
 "l": 85.0,
 "n": 24,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 28,
-"sP": 5,
-"sV": 59357055,
+"sN": 27,
+"sP": 4,
+"sV": 57788225,
 "last": [
 {
 "n": "Ilkbahar Alper",
@@ -3670,7 +3669,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "short": {
 "pf": 5.12,
@@ -3679,17 +3678,17 @@
 "prev": 39289192,
 "ins": 1.083,
 "date": "2026-11-30",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "pc": {
 "vol": 0.85,
 "oi": 0.81,
-"pv": 128410,
+"pv": 128440,
 "cv": 151051,
 "po": 631452,
 "co": 781417,
 "exp": 4,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": 2.4296,
@@ -3701,14 +3700,14 @@
 "beta": null,
 "de": 1.108,
 "cur": "USD",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "FROG": {
 "rd": {
@@ -3770,7 +3769,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3785,7 +3784,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "tgt": {
 "a": 117.9048,
@@ -3794,7 +3793,7 @@
 "l": 95.0,
 "n": 21,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "ins": {
 "bN": 0,
@@ -3848,7 +3847,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "short": {
 "pf": 4.5,
@@ -3857,7 +3856,7 @@
 "prev": 7663148,
 "ins": 9.468,
 "date": "2026-11-30",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "pc": {
 "vol": 3.77,
@@ -3867,7 +3866,7 @@
 "po": 7210,
 "co": 10341,
 "exp": 2,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": 78.1586,
@@ -3879,14 +3878,14 @@
 "beta": 1.219,
 "de": 11.09,
 "cur": "USD",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "TTD": {
 "rd": {
@@ -4001,7 +4000,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -4016,7 +4015,7 @@
 "sell": 10,
 "strongSell": 2
 },
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "tgt": {
 "a": 15.0833,
@@ -4025,7 +4024,7 @@
 "l": 8.0,
 "n": 30,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "ins": {
 "bN": 0,
@@ -4051,7 +4050,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "short": {
 "pf": 18.93,
@@ -4060,7 +4059,7 @@
 "prev": 72291944,
 "ins": 2.568,
 "date": "2026-11-30",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "pc": {
 "vol": 0.36,
@@ -4070,7 +4069,7 @@
 "po": 33444,
 "co": 98898,
 "exp": 4,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": 12.2743,
@@ -4082,14 +4081,14 @@
 "beta": 0.951,
 "de": 21.509,
 "cur": "USD",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "hold",
 "mean": 3.0571,
 "n": 30
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "S": {
 "rd": {
@@ -4204,7 +4203,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4219,7 +4218,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "tgt": {
 "a": 32.5,
@@ -4228,7 +4227,7 @@
 "l": 20.0,
 "n": 30,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "ins": {
 "bN": 0,
@@ -4282,7 +4281,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "short": {
 "pf": 8.31,
@@ -4291,7 +4290,7 @@
 "prev": 33854911,
 "ins": 0.875,
 "date": "2026-11-30",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "pc": {
 "vol": 0.45,
@@ -4301,7 +4300,7 @@
 "po": 14370,
 "co": 30860,
 "exp": 4,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": 62.7898,
@@ -4313,14 +4312,14 @@
 "beta": 0.546,
 "de": 118.789,
 "cur": "USD",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.0588,
 "n": 30
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "AFRM": {
 "rd": {
@@ -4372,32 +4371,32 @@
 "r": 5
 },
 {
-"id": "b2336183-2115-347c-badd-d8853bc46bd1",
+"id": "fh144583137",
 "t": "Bank of America Cut Its Affirm Target. It Still Sees 56% Upside",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-cut-affirm-target-133723569.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=b598a54448ce3a81a7346fadac9a4175e6e511184355c1220f70b487ce73ae70",
 "ts": 1797169043,
-"de": "Bank of America senkt Affirm-Kursziel, sieht aber weiterhin 56% Aufwärtspotenzial",
-"s": "o",
+"de": "Bank of America senkt Affirm-Kursziel, sieht aber weiter 56% Kurspotenzial.",
+"s": "n",
 "r": 5
 },
 {
-"id": "458eda56-041f-3d04-a5c1-3c3a41616c3e",
+"id": "fh144546147",
 "t": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/crypto/articles/us-fintech-weekly-affirm-secures-230955878.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=888423cccf4d24421b9c555be98f9c90886d324afce9d0f38295599e566da61b",
 "ts": 1797030595,
-"de": "Affirm erhält Banklizenz, während Zinserhöhung und Krypto-Schwäche Broker belasten.",
+"de": "US-Fintech-Wochenbericht: Affirm sichert sich Banklizenz, Zinserhöhung und Krypto-Flaute belasten.",
 "s": "p",
 "r": 4
 },
 {
-"id": "c9ffd612-4c71-3467-b75d-52fc7b7d0517",
+"id": "fh144544094",
 "t": "Affirm Soars 8% as Wells Fargo Keeps It in Its “Fab 5 of Fintech”",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/affirm-soars-8-wells-fargo-195218903.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=4068ee4ddc4f61cb9067cb7a65d70bac8a536850a4522d9615d1ee2808785cd8",
 "ts": 1797018738,
-"de": "Affirm steigt um 8 %, da Wells Fargo die Aktie in den „Fab 5 of Fintech“ behält.",
+"de": "Affirm steigt 8%, da Wells Fargo die Aktie in seiner „Fab 5 of Fintech“ belässt.",
 "s": "p",
 "r": 4
 },
@@ -4412,10 +4411,10 @@
 "r": 2
 },
 {
-"id": "c54f4782-4eb3-3be6-9623-cb153704d787",
+"id": "fh144551005",
 "t": "Affirm Holdings (AFRM) Gets FDIC Approval For Affirm Bank And Deposit Funding",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/affirm-holdings-afrm-gets-fdic-162050791.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=e9175e043d2d59db4a841f3c1c353d8d51c35ab09b5f45a4337ef898743eaef3",
 "ts": 1797006050,
 "de": "Affirm Holdings (AFRM) erhält FDIC-Genehmigung für Affirm Bank und Einlagenfinanzierung.",
 "s": "p",
@@ -4432,7 +4431,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4447,7 +4446,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "tgt": {
 "a": 96.08,
@@ -4456,7 +4455,7 @@
 "l": 66.0,
 "n": 33,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "ins": {
 "bN": 0,
@@ -4482,7 +4481,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "short": {
 "pf": 5.83,
@@ -4491,7 +4490,7 @@
 "prev": 17506211,
 "ins": 4.461,
 "date": "2026-11-30",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "pc": {
 "vol": 0.46,
@@ -4501,7 +4500,7 @@
 "po": 27589,
 "co": 31658,
 "exp": 4,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": 13.2277,
@@ -4513,14 +4512,14 @@
 "beta": 3.718,
 "de": 181.69,
 "cur": "USD",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4286,
 "n": 33
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "NET": {
 "rd": {
@@ -11912,7 +11911,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "tgt": {
 "a": 2728306.2,
 "md": 2621000.0,
@@ -11920,7 +11919,7 @@
 "l": 1350000.0,
 "n": 39,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": 2.2491,
@@ -11932,14 +11931,14 @@
 "beta": 2.485,
 "de": 5.865,
 "cur": "KRW",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "LNVGY": {
 "rd": {
@@ -12011,7 +12010,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -12026,7 +12025,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "tgt": {
 "a": 64.0,
@@ -12035,7 +12034,7 @@
 "l": 64.0,
 "n": 1,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "ins": {
 "bN": 0,
@@ -12046,7 +12045,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": 6.0511,
@@ -12058,14 +12057,14 @@
 "beta": 1.137,
 "de": 84.502,
 "cur": "USD",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": 1
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -12171,7 +12170,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "tgt": {
 "a": 6.7179,
 "md": 7.15,
@@ -12179,7 +12178,7 @@
 "l": 4.5,
 "n": 14,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": 12.6274,
@@ -12191,14 +12190,14 @@
 "beta": 1.599,
 "de": 71.797,
 "cur": "GBP",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "hold",
 "mean": 2.9286,
 "n": 14
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "KTOS": {
 "rd": {
@@ -12310,7 +12309,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12325,7 +12324,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "tgt": {
 "a": 70.88,
@@ -12334,15 +12333,15 @@
 "l": 45.0,
 "n": 25,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "ins": {
 "bN": 1,
 "bP": 1,
 "bV": 201091,
-"sN": 13,
-"sP": 4,
-"sV": 1922950,
+"sN": 9,
+"sP": 3,
+"sV": 1563550,
 "last": [
 {
 "n": "Carrai Phillip D",
@@ -12388,7 +12387,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "short": {
 "pf": 6.13,
@@ -12397,7 +12396,7 @@
 "prev": 10699458,
 "ins": 1.283,
 "date": "2026-11-30",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "pc": {
 "vol": 0.24,
@@ -12407,7 +12406,7 @@
 "po": 3815,
 "co": 11242,
 "exp": 4,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": 29.266,
@@ -12419,14 +12418,14 @@
 "beta": 1.243,
 "de": 7.128,
 "cur": "USD",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.32,
 "n": 25
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "NBIS": {
 "rd": {
@@ -12440,6 +12439,26 @@
 },
 "tk": "NBIS",
 "news": [
+{
+"id": "fh144607407",
+"t": "Oracle's Second Chance At Becoming A Major Cloud Provider",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=f09e3d5c11cdef184676cbb06e3195bb677d5d74e4c4d91c0b2960d47aa283c1",
+"ts": 1797271254,
+"de": "Oracles zweite Chance, ein großer Cloud-Anbieter zu werden",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144607304",
+"t": "2027 Tech Sector Outlook: This Is The Time To Buy AI",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=3a29c87c41d05eec01daf8d78c3bd39c30d7efa2a5b9a04c992ce2e1dd63077b",
+"ts": 1797270168,
+"de": "Ausblick Tech-Sektor 2027: Jetzt ist die Zeit, in KI zu investieren",
+"s": "p",
+"r": 2
+},
 {
 "id": "05961966-a5a2-3378-8879-c35415316899",
 "t": "David Tepper’s Appaloosa Added CoreWeave Shares Last Quarter. The Stock Has Plunged 43% This Year and Is Now Getting Cut From the Nasdaq-100",
@@ -12519,29 +12538,9 @@
 "de": "Nebius Group (NBIS): New Era Energy hat sich in einem Monat fast verdreifacht. Warum das für Neocloud-Investoren wichtig ist.",
 "s": "o",
 "r": 2
-},
-{
-"id": "8305d089-8477-3f75-8f70-bee40ab38bc3",
-"t": "CoreWeave vs. Nebius: 1 Has the Bigger AI Backlog. 1 Has a Stronger Balance Sheet.",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/technology/ai/articles/coreweave-vs-nebius-1-bigger-123002683.html",
-"ts": 1797251402,
-"de": "Nebius Group (NBIS): CoreWeave vs. Nebius: Einer hat den größeren KI-Auftragsbestand, der andere die stärkere Bilanz.",
-"s": "o",
-"r": 2
-},
-{
-"id": "ee581227-0ec6-3c29-84de-c447ab64e871",
-"t": "Evercore Lowers Nvidia Price Target to $151 as Neocloud Financing Risks Increase",
-"src": "InvestorsHub",
-"url": "https://finance.yahoo.com/markets/stocks/articles/evercore-lowers-nvidia-price-target-105753913.html",
-"ts": 1797245873,
-"de": "Evercore senkt Nvidia-Kursziel auf 151 $ wegen steigender Finanzierungsrisiken bei Neoclouds",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12556,7 +12555,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "tgt": {
 "a": 224.9545,
@@ -12565,15 +12564,15 @@
 "l": 84.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "ins": {
 "bN": 11,
 "bP": 1,
 "bV": 330440,
-"sN": 57,
+"sN": 48,
 "sP": 7,
-"sV": 143433473,
+"sV": 142094761,
 "last": [
 {
 "n": "Alonso Sanchez Maria Del Dado",
@@ -12619,7 +12618,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "short": {
 "pf": 21.62,
@@ -12628,7 +12627,7 @@
 "prev": 50936747,
 "ins": 3.127,
 "date": "2026-11-30",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "pc": {
 "vol": 0.72,
@@ -12638,7 +12637,7 @@
 "po": 139415,
 "co": 205795,
 "exp": 4,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": -29.04,
@@ -12650,14 +12649,14 @@
 "beta": 1.659,
 "de": 130.875,
 "cur": "USD",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.75,
 "n": 22
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "REGN": {
 "rd": {
@@ -12967,7 +12966,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-14T21:33+00:00",
+"newsAsOf": "2026-12-15T00:02+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 9,
@@ -12982,16 +12981,16 @@
 "sell": 2,
 "strongSell": 1
 },
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "tgt": {
-"a": 117.8778,
-"md": 116.9604,
-"h": 129.4273,
-"l": 94.9887,
+"a": 117.8905,
+"md": 116.9729,
+"h": 129.4412,
+"l": 94.9989,
 "n": 12,
 "src": "Yahoo",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "ins": {
 "bN": 0,
@@ -13002,7 +13001,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "short": {
 "pf": 9.21,
@@ -13011,7 +13010,7 @@
 "prev": 13596848,
 "ins": 56.109,
 "date": "2026-11-30",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "pc": {
 "vol": 0.05,
@@ -13021,7 +13020,7 @@
 "po": 117,
 "co": 3916,
 "exp": 2,
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yfund": {
 "pf": 21.0458,
@@ -13033,14 +13032,14 @@
 "beta": 0.442,
 "de": 139.064,
 "cur": "EUR",
-"asOf": "2026-12-14"
+"asOf": "2026-12-15"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.0769,
 "n": 12
 },
-"at": "2026-12-14T21:33+00:00"
+"at": "2026-12-15T00:02+00:00"
 },
 "ABNB": {
 "rd": {
