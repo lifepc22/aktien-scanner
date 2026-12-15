@@ -325,29 +325,29 @@
   "risiken": "Culper Research wirft dem Unternehmen mutmaßliche Betrugs-Storefronts vor, was die Aktie volatil macht. Der Beta von 2,16 und das wegen hoher Zinsen angespannte Marktumfeld verstärken Kursschwankungen."
  },
  "ASML": {
-  "asOf": "2026-12-15T17:00+00:00",
+  "asOf": "2026-12-15T20:05+00:00",
   "basis": "2026-12-15",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Netto-Cash 8,9 Mrd. EUR, Nettomarge 29,5 %",
+    "text": "Netto-Cash 8,9 Mrd. EUR, Marge 29,5 %",
     "typ": "ok"
    },
    {
-    "text": "Trend unter SMA 200, Abwärtstrend",
-    "typ": "warn"
+    "text": "Kurs im Abwärtstrend, 35 % unter Hoch",
+    "typ": "bad"
    },
    {
-    "text": "Bewertung ambitioniert, KGV 43,5",
-    "typ": "bad"
+    "text": "Bewertung ambitioniert, KGV ttm 44,5",
+    "typ": "warn"
    }
   ],
-  "fazit": "ASML notiert bei 1295,82 USD und liegt 34,9 % unter dem 52-Wochen-Hoch; das Trend-Signal warnt, da die kurzfristige Trendlinie (SMA 200) unterschritten ist. Mit KGV 43,5 gilt die Aktie als ambitioniert bewertet, die letzten Zahlen übertrafen aber die Erwartungen deutlich. Die Analysten sehen im Schnitt ein Kursziel rund 53 % über dem Kurs. Das wichtigste aktuelle Thema sind mögliche US-Einschränkungen von Chipanlagen-Verkäufen nach China.",
-  "lvl": "warn",
+  "fazit": "ASML notiert bei 1288,14 USD und liegt rund 35 % unter dem 52-Wochen-Hoch; das Trend-Signal steht auf Verkauf bzw. Stop prüfen im Abwärtstrend. Mit einem KGV von 44,5 (ttm) und einem KUV von 13,1 gilt die Aktie als ambitioniert bewertet, während das erwartete KGV bei 20 liegt. Die Analysten sehen im Schnitt ein Kursziel von 1985,88 USD, das etwa 54 % über dem Kurs liegt, und das letzte Quartal übertraf die Erwartungen deutlich. Aktuell dominiert das Thema US-Exportbeschränkungen für Chipanlagen nach China, das den Kurs belastet.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Neue US-Exportbeschränkungen für Chipanlagen nach China könnten das Geschäft belasten. Der hohe Beta-Wert von 1,98 deutet auf starke Kursschwankungen hin."
+  "risiken": "Die Exportbeschränkungen für Chipanlagen nach China könnten das Geschäft belasten. Hinzu kommt der Abwärtstrend mit einem Beta von 1,98 in einem schwachen Marktumfeld, in dem der VIX bei 24,4 liegt."
  },
  "AXON": {
   "asOf": "2026-12-13T09:04+00:00",
@@ -779,29 +779,29 @@
   "risiken": "Der letzte Quartalsgewinn je Aktie lag 17,6 % unter Erwartung und der Gewinn schrumpfte deutlich. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,86 hoch."
  },
  "FROG": {
-  "asOf": "2026-12-14T22:05+00:00",
-  "basis": "2026-12-11",
-  "bilanz": "Netto-Cash, starke Marge",
+  "asOf": "2026-12-15T20:05+00:00",
+  "basis": "2026-12-15",
+  "bilanz": "Netto-Cash, keine Schulden, gute Liquidität",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Free-Cashflow-Marge 32,3 %, Netto-Cash 0,9 Mrd. USD",
+    "text": "Netto-Cash 0,9 Mrd. USD, Schulden/Eigenkapital 0",
     "typ": "ok"
    },
    {
-    "text": "Kurs-Umsatz-Verhältnis 20,1, sehr hoch",
+    "text": "Kurs-Umsatz-Verhältnis 20,2, teuer bewertet",
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften 64,9 Mio. USD, keine Käufe",
+    "text": "Insider verkauften für 64,91 Mio. USD, keine Käufe",
     "typ": "bad"
    }
   ],
-  "fazit": "JFrog notiert bei 103,68 USD, rund 13,7 % unter dem 52-Wochen-Hoch, nach einem Rücksetzer an der SMA 50 im intakten Aufwärtstrend; das Signal lautet Beobachten, der Kurs fiel zuletzt bei stark erhöhtem Volumen. Bewertet ist die Aktie als teuer mit einem Kurs-Umsatz-Verhältnis von 20,1. Die 21 Analysten sehen ein Kursziel von im Schnitt 117,90 USD, und das letzte Quartal übertraf die Gewinnerwartungen deutlich. Das wichtigste Thema aktuell sind positive Nachrichten zu KI-Sicherheitsregeln und eine Kursziel-Erhöhung durch KeyBanc auf 130 Dollar.",
-  "lvl": "watch",
+  "fazit": "JFrog notiert bei 107,23 USD und liegt etwa 10,7 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist intakt, der Scanner sieht keine Handlungssignale. Die Bewertung gilt als teuer, das Kurs-Umsatz-Verhältnis liegt bei 20,2. Analysten sehen im Schnitt ein Kursziel von 117,90 USD, rund 10 % über dem Kurs, bei 28 von 31 Empfehlungen auf Kaufen. Im Fokus stehen die Quartalszahlen mit einem Gewinn je Aktie über Erwartung und dem KI-Sicherheitsthema.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die hohe Bewertung lässt wenig Spielraum bei Enttäuschungen, und die Insider verkauften in 90 Tagen für rund 64,9 Mio. USD ohne Gegenkäufe. Das Put/Call-Verhältnis von 3,77 zeigt eine deutlich vorsichtige Optionsstimmung."
+  "risiken": "Die Bewertung ist sehr hoch, bei einer Nettomarge von -3,28 % und hohen Insider-Verkäufen über 64,91 Mio. USD in 90 Tagen. Das Put/Call-Verhältnis von 3,04 zeigt vorsichtige Optionsanleger."
  },
  "FTNT": {
   "asOf": "2026-12-15T16:05+00:00",
@@ -1354,29 +1354,29 @@
   "risiken": "Der Gewinn schrumpft laut Fakten um 45 %, und die Free-Cashflow-Marge liegt bei minus 695 %. Die Leerverkaufsquote von 21,6 % des Streubesitzes ist hoch."
  },
  "NET": {
-  "asOf": "2026-12-15T17:00+00:00",
+  "asOf": "2026-12-15T20:05+00:00",
   "basis": "2026-12-15",
-  "bilanz": "Netto-Cash, aber Verluste",
+  "bilanz": "Netto-Cash, aber hohe Verschuldung",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Umsatz wächst 39 % zum Vorjahr",
+    "text": "Umsatz im Quartal +39 % zum Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "Kurs-Umsatz-Verhältnis 41,2, sehr hoch",
+    "text": "Bewertung sehr hoch, KUV 41,2",
     "typ": "warn"
    },
    {
-    "text": "Hohe Verschuldung, Nettomarge negativ",
+    "text": "144 Insider-Verkäufe in 90 Tagen",
     "typ": "bad"
    }
   ],
-  "fazit": "Cloudflare notiert bei 333,13 USD nach einem Tagesplus von 6,9 % und liegt 13,3 % unter dem 52-Wochen-Hoch; der Aufwärtstrend ist intakt. Die Bewertung ist mit einem Kurs-Umsatz-Verhältnis von 41,2 sehr hoch. Die Analystenziele liegen im Schnitt bei 361,5 USD (8,5 % Potenzial), die Empfehlungen sind überwiegend positiv. Im Mittelpunkt stehen der KI-Infrastrukturdeal über 8,6 Mrd. USD und die Kursziel-Anhebungen danach.",
-  "lvl": "hold",
+  "fazit": "Die Aktie steigt am 15.12. deutlich um 11,8 % auf 348,44 USD und liegt 9,3 % unter dem 52-Wochen-Hoch. Das Signal ist Beobachten: Der Trend ist aufwärts, der RSI liegt bei 55,6 und das Volumen ist doppelt so hoch wie der Schnitt. Die Bewertung gilt als sehr hoch, das Kurs-Umsatz-Verhältnis liegt bei 41,2. Analysten sehen im Schnitt ein Kursziel von 361,53 USD, also rund 3,8 % Potenzial. Das wichtigste Thema ist der KI-Deal im Volumen von 8,6 Mrd. USD, den mehrere Häuser als Wendepunkt einordnen.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist hoch, das Unternehmen schreibt weiterhin Verluste mit einer Nettomarge von -8,75 %. Die Verschuldung ist mit einem Schulden-Eigenkapital-Verhältnis von 3,03 erhöht."
+  "risiken": "Die Bewertung ist sehr hoch, bei einer Nettomarge von -8,75 % und einem Kurs-Umsatz-Verhältnis von 41,2. Die Verschuldung ist mit Schulden zu Eigenkapital von 3,03 deutlich erhöht."
  },
  "NFLX": {
   "asOf": "2026-12-13T09:04+00:00",
