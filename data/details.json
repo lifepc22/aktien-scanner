@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T08:33:07+00:00",
+"updated": "2026-12-15T09:03:14+00:00",
 "av": {
 "date": "2026-12-15",
 "used": 2,
@@ -247,20 +247,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"AKAM",
-"ALAB",
-"AMGN",
-"ASML",
-"BE",
-"CSCO",
-"CTAS",
-"DELL",
-"IBM",
-"IREN",
-"MRVL",
-"SNOW",
-"STRL"
+"ADP",
+"ALV",
+"APLD",
+"CRWV",
+"DOCN",
+"GLXY",
+"INTC",
+"IONQ",
+"MU",
+"NVDA",
+"REGN",
+"RKLB",
+"TSLA",
+"UNH"
 ],
 "stocks": {
 "MU": {
@@ -275,6 +275,16 @@
 },
 "tk": "MU",
 "news": [
+{
+"id": "168e3edf-639c-3715-b2fe-d64f7a61200e",
+"t": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+"src": "Investor's Business Daily",
+"url": "https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html",
+"ts": 1797305171,
+"de": "Dow-Futures: S&P 500, Nasdaq und Nvidia fallen, Anthropic, SpaceX und Tesla steigen; Oracle legt nach Zahlen zu.",
+"s": "o",
+"r": 2
+},
 {
 "id": "890e5e94-3852-39ca-a667-db58007f2834",
 "t": "Oracle's next move could rattle more than its own stock",
@@ -364,19 +374,9 @@
 "de": "Börse heute: Dow, S&P 500 und Nasdaq geben nach, da Techwerte schwächeln; Oracle-Zahlen im Fokus",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144606832",
-"t": "Key earnings reports for the week of Dec 14–18, 2026",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=77bb0e535b5b276fdfcf5a1092ae8ccc20d412dba3966133427cf71494e9b104",
-"ts": 1797282681,
-"de": "Wichtige Quartalsberichte der Woche vom 14. bis 18. Dezember 2026.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-15T07:03+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -492,7 +492,7 @@
 "mean": 1.3674,
 "n": 45
 },
-"at": "2026-12-15T07:03+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "NVDA": {
 "rd": {
@@ -506,6 +506,56 @@
 },
 "tk": "NVDA",
 "news": [
+{
+"id": "3ae1ae83-27fe-3f22-85c8-56be56c45b73",
+"t": "Market Chatter: Nvidia Halts Shipments of Lower-End Chips to China",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-halts-shipments-084759195.html",
+"ts": 1797324479,
+"de": "Marktgerüchte: Nvidia stoppt Auslieferungen von Chips der unteren Preisklasse nach China.",
+"s": "n",
+"r": 4
+},
+{
+"id": "646c08c2-faa2-35de-815d-d3213d7842df",
+"t": "European shares fall on fresh AI headwinds from Oracle earnings",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-fall-fresh-ai-084316303.html",
+"ts": 1797324196,
+"de": "Europäische Aktien fallen wegen neuer KI-Belastungen nach den Oracle-Zahlen.",
+"s": "n",
+"r": 2
+},
+{
+"id": "230573bc-1a3a-36f6-b44b-50dcd943bdf7",
+"t": "Nvidia's Fastest-Growing Customers Aren't Microsoft or Meta. But They're Growing by 195%.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-fastest-growing-customers-arent-082202727.html",
+"ts": 1797322922,
+"de": "Nvidias am schnellsten wachsende Kunden sind nicht Microsoft oder Meta, sondern wachsen um 195%.",
+"s": "p",
+"r": 2
+},
+{
+"id": "80c3d04e-93bb-3616-8317-9bb4ecd7da43",
+"t": "Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-extends-ai-chip-074200619.html",
+"ts": 1797320520,
+"de": "Nvidia verlängert angeblich Zahlungsfristen für KI-Chips für Top-Kunden und stoppt Verkauf zugelassener Chips an chinesische Kunden.",
+"s": "n",
+"r": 4
+},
+{
+"id": "16ab2ac4-c859-3179-b291-14555c84a5bb",
+"t": "Asia stocks hit three-week low as Nvidia, Oracle add to AI worries",
+"src": "Reuters",
+"url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html",
+"ts": 1797318456,
+"de": "Asiatische Aktien erreichen Dreiwochentief, Nvidia und Oracle verstärken KI-Sorgen.",
+"s": "n",
+"r": 2
+},
 {
 "id": "50ffd4da-825a-3ae8-9550-e90846b01c3e",
 "t": "SWI Compute Selects GIGABYTE as Primary OEM for Its NVIDIA-Accelerated AI Cloud in Europe",
@@ -547,67 +597,17 @@
 "r": 4
 },
 {
-"id": "206dd7a9-e156-3e5e-b4e6-d935be76901d",
+"id": "fh144616314",
 "t": "Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/technology/ai/articles/nscale-reportedly-eyes-arrangements-google-055821533.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=39366ec16d6dd81255a99f591eae8eefb49241438852cebaf54db326d6b07857",
 "ts": 1797314301,
-"de": "Nscale strebt laut Berichten Vereinbarungen mit Google und Nvidia an, nach IPO-Verschiebung wegen Finanzierungsdruck",
+"de": "Nscale prüft angeblich Vereinbarungen mit Google und Nvidia nach verschobenem Börsengang wegen Finanzierungsdrucks.",
 "s": "o",
-"r": 2
-},
-{
-"id": "2736cab5-465b-3f3e-a3b8-b84d028ef2f5",
-"t": "Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-halts-china-shipments-ai-055304261.html",
-"ts": 1797313984,
-"de": "Nvidia stoppt Chip-Lieferungen nach China, die US-Regeln entsprechen – Reuters",
-"s": "n",
-"r": 5
-},
-{
-"id": "532427af-ea9a-3d17-a71c-39aa3f2e63e6",
-"t": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-"src": "The Wall Street Journal",
-"url": "https://finance.yahoo.com/m/532427af-ea9a-3d17-a71c-39aa3f2e63e6/china%E2%80%99s-deepseek-releases-ai.html",
-"ts": 1797313740,
-"de": "Chinas DeepSeek veröffentlicht KI-Modell-Upgrade, trainiert auf Nvidia- und Huawei-Chips",
-"s": "o",
-"r": 3
-},
-{
-"id": "157bdda1-a291-3e4c-904b-cd263536a898",
-"t": "Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
-"src": "Reuters",
-"url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
-"ts": 1797311358,
-"de": "Exklusiv: Nvidia stoppt Chip-Lieferungen nach China, die US-Exportregeln entsprechen, sagen Quellen",
-"s": "n",
-"r": 5
-},
-{
-"id": "176ddf64-ba5c-3f68-b178-acfe5034b7ce",
-"t": "Asia stocks fall as chipmakers slide, AI concerns outweigh Oracle beat",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-fall-chipmakers-slide-033148654.html",
-"ts": 1797305508,
-"de": "Asiatische Aktien fallen, da Chipwerte nachgeben; KI-Sorgen überwiegen Oracle-Zahlenbeat",
-"s": "n",
-"r": 3
-},
-{
-"id": "91d407c2-3e29-384c-b18c-4293b71f3544",
-"t": "Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-trims-032504668.html",
-"ts": 1797305104,
-"de": "Cathie Woods ARK Invest trimmt NVDA-Aktie zum zweiten Mal in Folge und kauft Gen-Editing-Firma",
-"s": "n",
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-15T07:03+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "rec": {
 "strongBuy": 21,
 "buy": 37,
@@ -723,7 +723,7 @@
 "mean": 1.6615,
 "n": 58
 },
-"at": "2026-12-15T07:03+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "AMD": {
 "rd": {
@@ -2107,6 +2107,16 @@
 "r": 2
 },
 {
+"id": "7fc0681f-5f91-3a69-a2ae-525a7c3fb35d",
+"t": "Tesla Hikes Prices Of Model Y, While Its Rivals Cut Their EV Prices",
+"src": "Investor's Business Daily",
+"url": "https://finance.yahoo.com/m/7fc0681f-5f91-3a69-a2ae-525a7c3fb35d/tesla-hikes-prices-of-model.html",
+"ts": 1797282143,
+"de": "Tesla erhöht die Preise für das Model Y, während Rivalen ihre E-Auto-Preise senken.",
+"s": "o",
+"r": 4
+},
+{
 "id": "ebb3e580-feb6-3f92-88bb-f6abd82eef85",
 "t": "Tesla Sets Up Supercharger Stations Exclusively For Robotaxi; Shares Jump",
 "src": "Investor's Business Daily",
@@ -2155,19 +2165,9 @@
 "de": "Musk: Autobesitz wird 'eine Wahl' sein; JPMorgans 319-Mrd.-Robotaxi-Fall braucht Tesla als Fahrzeugbesitzer",
 "s": "o",
 "r": 2
-},
-{
-"id": "bbb3f992-e464-34fc-9d28-76f2b0bbc542",
-"t": "Wells Fargo’s Ken Gawrelski Just Cut His SpaceX Target to $240. The Stock Is Up 11% in a Week Anyway as Goldman Sachs Sees Trillion-Dollar Opportunities",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-ken-gawrelski-just-185248866.html",
-"ts": 1797274368,
-"de": "Wells Fargo senkt SpaceX-Kursziel auf 240 $; Tesla-Aktie trotzdem +11% in einer Woche.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-15T07:03+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 21,
@@ -2248,7 +2248,7 @@
 "mean": 2.3192,
 "n": 43
 },
-"at": "2026-12-15T07:03+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "NFLX": {
 "rd": {
@@ -2942,6 +2942,16 @@
 "tk": "INTC",
 "news": [
 {
+"id": "368672c3-42bb-382c-b51a-bbb6da5b43bf",
+"t": "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 — Retail Traders Say AI Pullback Is A Buying Opportunity",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nbis-crwv-sndk-intc-tumble-062523663.html",
+"ts": 1797315923,
+"de": "NBIS, CRWV, SNDK und INTC sind im vierten Quartal um über 50% gefallen; Privatanleger sehen Kaufchance.",
+"s": "n",
+"r": 2
+},
+{
 "id": "ed23e31c-4ac7-32ed-9598-b542f003c7e1",
 "t": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year",
 "src": "24/7 Wall St.",
@@ -3030,19 +3040,9 @@
 "de": "QuickLogic meldet neuen Vertrag für Signalverarbeitungs-IP für eFPGA auf Intel 18A-P.",
 "s": "p",
 "r": 2
-},
-{
-"id": "e8df6568-5f0d-3ca3-85de-ecde13ceb10d",
-"t": "What Could Go Wrong With Intel Stock?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/could-wrong-intel-stock-114557189.html",
-"ts": 1797248757,
-"de": "Was könnte bei der Intel-Aktie schiefgehen?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-15T06:32+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 13,
@@ -3123,7 +3123,7 @@
 "mean": 2.5,
 "n": 42
 },
-"at": "2026-12-15T06:32+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "UNH": {
 "rd": {
@@ -3137,6 +3137,16 @@
 },
 "tk": "UNH",
 "news": [
+{
+"id": "8a11a497-bf86-3b3f-92db-15f27f7a4870",
+"t": "UnitedHealth Group's Rebound Has Suddenly Stalled. What's Going On?",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-groups-rebound-suddenly-stalled-072002248.html",
+"ts": 1797319202,
+"de": "Die Erholung der UnitedHealth Group ist plötzlich ins Stocken geraten. Was ist los?",
+"s": "n",
+"r": 3
+},
 {
 "id": "d0a539c6-4fe1-3809-b72d-6cf08bbf7dd9",
 "t": "UnitedHealth Group (UNH) Stock Still Looks Like A Bargain On A 31% Slide",
@@ -3226,19 +3236,9 @@
 "de": "Humana peilt 42 $ Ergebnis je Aktie 2028 an, gestützt durch Medicare-Advantage-Wachstum.",
 "s": "o",
 "r": 2
-},
-{
-"id": "4e494b6d-d976-3057-a73d-ef4ec3e9a01d",
-"t": "UnitedHealth Group (UNH) Stock Sinks As Market Gains: What You Should Know",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-stock-sinks-214503557.html",
-"ts": 1797025503,
-"de": "UnitedHealth-Aktie sinkt, während der Markt steigt: Das sollten Sie wissen.",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-15T06:32+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 20,
@@ -3311,7 +3311,7 @@
 "mean": 1.5185,
 "n": 26
 },
-"at": "2026-12-15T06:32+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "ALV": {
 "tk": "ALV",
@@ -3327,7 +3327,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-15T06:32+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "tgt": {
 "a": 458.426,
 "md": 446.19,
@@ -3338,9 +3338,9 @@
 "asOf": "2026-12-15"
 },
 "yfund": {
-"pf": 13.6299,
-"pe": 14.8965,
-"mc": 169531588608.0,
+"pf": 13.675,
+"pe": 14.9458,
+"mc": 170092576768.0,
 "nm": 9.812,
 "gm": 23.734,
 "rg": 8.2,
@@ -3354,7 +3354,7 @@
 "mean": 2.9412,
 "n": 17
 },
-"at": "2026-12-15T06:32+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "RHM": {
 "tk": "RHM",
@@ -8776,7 +8776,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-15T06:32+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 12,
@@ -8835,7 +8835,7 @@
 "oi": 0.67,
 "pv": 19973,
 "cv": 18123,
-"po": 71857,
+"po": 71879,
 "co": 107464,
 "exp": 4,
 "asOf": "2026-12-15"
@@ -8857,7 +8857,7 @@
 "mean": 1.3333,
 "n": 15
 },
-"at": "2026-12-15T06:32+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "GLXY": {
 "rd": {
@@ -8969,7 +8969,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-15T06:32+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 13,
@@ -9085,7 +9085,7 @@
 "mean": 1.4375,
 "n": 16
 },
-"at": "2026-12-15T06:32+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "DOCN": {
 "rd": {
@@ -9167,7 +9167,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-15T06:32+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -9268,7 +9268,7 @@
 },
 "yfund": {
 "pf": 38.3588,
-"pe": 260.5173,
+"pe": 251.8333,
 "mc": 8914659328.0,
 "nm": 3.107,
 "gm": 54.659,
@@ -9283,7 +9283,7 @@
 "mean": 1.4706,
 "n": 15
 },
-"at": "2026-12-15T06:32+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "RKLB": {
 "rd": {
@@ -9298,6 +9298,16 @@
 "tk": "RKLB",
 "news": [
 {
+"id": "e9acd69d-d80a-3f62-a20d-114ca9f301aa",
+"t": "Rocket Lab Just Landed a $591 Million Satellite Contract From Viasat. Here's What I Think of the Stock Now.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-just-landed-591-083401994.html",
+"ts": 1797323641,
+"de": "Rocket Lab hat einen Satellitenauftrag über 591 Millionen Dollar von Viasat gewonnen; Einschätzung zur Aktie.",
+"s": "p",
+"r": 5
+},
+{
 "id": "40bfdcea-ac4b-3375-afd7-028f7f780526",
 "t": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
 "src": "Benzinga",
@@ -9306,6 +9316,16 @@
 "de": "SpaceX bekommt neue Konkurrenz: Eric Schmidt sichert großen Amazon-Raketenvertrag",
 "s": "o",
 "r": 2
+},
+{
+"id": "fh144616536",
+"t": "Rocket Lab: Valuation Is Still Not Cheap",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=e522e222bf51c0d813ce8a09310cde3fdecc8769dfaa8a783a7ead841c6bb691",
+"ts": 1797306040,
+"de": "Rocket Lab: Die Bewertung ist weiterhin nicht günstig.",
+"s": "n",
+"r": 3
 },
 {
 "id": "78c371fd-cec8-3e07-8ba9-007b7a8bdbdd",
@@ -9376,29 +9396,9 @@
 "de": "SpaceX führt statischen Test des Boosters für Starship Flug 16 durch; Takt zählt für die Aktie",
 "s": "o",
 "r": 2
-},
-{
-"id": "876ae45f-3c47-30e9-8d1d-d03c3d4a66e7",
-"t": "Rocket Lab's Electron Completes 102nd Mission With Successful Satellite Deployment",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-apos-electron-completes-145631647.html",
-"ts": 1797260191,
-"de": "Rocket Labs Electron absolviert 102. Mission mit erfolgreicher Satellitenauslieferung",
-"s": "p",
-"r": 3
-},
-{
-"id": "b2b638da-920c-32be-92ae-2eb03a0c6e4a",
-"t": "Cathie Wood Added to Her Rocket Lab Bet This Fall. The Stock Has Sunk 20% This Year, but Viasat Just Handed It a $591 Million Satellite Order",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-added-her-rocket-145545058.html",
-"ts": 1797260145,
-"de": "Cathie Wood stockte Rocket-Lab-Position auf; Aktie seit Jahresbeginn 20 % tiefer, Viasat-Auftrag über 591 Mio. $",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-15T06:32+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -9492,7 +9492,7 @@
 "oi": 0.84,
 "pv": 15053,
 "cv": 42091,
-"po": 130376,
+"po": 130437,
 "co": 155123,
 "exp": 4,
 "asOf": "2026-12-15"
@@ -9514,7 +9514,7 @@
 "mean": null,
 "n": 22
 },
-"at": "2026-12-15T06:32+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "CRWV": {
 "rd": {
@@ -9528,6 +9528,26 @@
 },
 "tk": "CRWV",
 "news": [
+{
+"id": "230573bc-1a3a-36f6-b44b-50dcd943bdf7",
+"t": "Nvidia's Fastest-Growing Customers Aren't Microsoft or Meta. But They're Growing by 195%.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-fastest-growing-customers-arent-082202727.html",
+"ts": 1797322922,
+"de": "Nvidias am schnellsten wachsende Kunden sind nicht Microsoft oder Meta, sondern wachsen um 195%.",
+"s": "p",
+"r": 2
+},
+{
+"id": "368672c3-42bb-382c-b51a-bbb6da5b43bf",
+"t": "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 — Retail Traders Say AI Pullback Is A Buying Opportunity",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nbis-crwv-sndk-intc-tumble-062523663.html",
+"ts": 1797315923,
+"de": "NBIS, CRWV, SNDK und INTC sind im vierten Quartal um über 50% gefallen; Privatanleger sehen Kaufchance.",
+"s": "n",
+"r": 2
+},
 {
 "id": "facedca1-188a-30c0-8da1-4629d9f1d61e",
 "t": "IREN Has a $20.3 Billion Backlog. Could Its Stock Have More Room to Run?",
@@ -9607,29 +9627,9 @@
 "de": "CoreWeave unternimmt wichtigen Schritt, um die größte Sorge der Wall Street zu entschärfen",
 "s": "p",
 "r": 3
-},
-{
-"id": "50b5ebe2-7155-3bb3-a5cb-36a86bc03ad1",
-"t": "Nebius Rises 2% as CoreWeave’s “Investment-Grade” $4.3 Billion Loan Eases Neocloud Financing Fears",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nebius-rises-2-coreweave-investment-164238089.html",
-"ts": 1797266558,
-"de": "Nebius steigt 2%, da CoreWeaves 4,3-Mrd.-USD-Darlehen Finanzierungssorgen mildert",
-"s": "p",
-"r": 3
-},
-{
-"id": "dec00128-cc2e-3d6c-a64c-ccb7bf3ebac9",
-"t": "CoreWeave Secures $4.3 Billion Financing Deal for AI Expansion",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/technology/ai/articles/coreweave-secures-4-3-billion-162821273.html",
-"ts": 1797265701,
-"de": "CoreWeave sichert sich Finanzierungsvereinbarung über 4,3 Mrd. USD für KI-Ausbau",
-"s": "p",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-15T06:32+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -9720,11 +9720,11 @@
 },
 "pc": {
 "vol": 0.72,
-"oi": 0.75,
-"pv": 74195,
-"cv": 103170,
-"po": 292217,
-"co": 390114,
+"oi": 0.72,
+"pv": 74199,
+"cv": 103189,
+"po": 288919,
+"co": 400368,
 "exp": 4,
 "asOf": "2026-12-15"
 },
@@ -9745,7 +9745,7 @@
 "mean": 1.8182,
 "n": 41
 },
-"at": "2026-12-15T06:32+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "APLD": {
 "rd": {
@@ -9800,6 +9800,16 @@
 "r": 4
 },
 {
+"id": "2b856872-27e7-3edc-a48b-0b67e44f9a0f",
+"t": "TeraWulf Is Down 32% in a Month Despite Its Pivot From Bitcoin Mining to AI Data Centers. Can WULF Stock Hit KeyBanc’s $14 Target by 2028?",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-down-32-month-despite-165519759.html",
+"ts": 1797267319,
+"de": "TeraWulf fällt im Monatsvergleich um 32 % trotz Wechsel vom Bitcoin-Mining zu KI-Rechenzentren – Kann WULF KeyBanc' 14-Dollar-Ziel bis 2028 erreichen?",
+"s": "n",
+"r": 2
+},
+{
 "id": "9a80a160-22da-3b2a-a87b-527c118ec373",
 "t": "CoreWeave Rises 4% on Investment-Grade $4.3 Billion Loan: “A Clear Sign of the Confidence Lenders Have”",
 "src": "TIKR",
@@ -9848,19 +9858,9 @@
 "de": "KeyBanc nimmt Applied Digital mit Overweight auf und nennt Kursziel 27 $",
 "s": "p",
 "r": 5
-},
-{
-"id": "aaac224d-168c-3024-bd8a-a10f9f376bb2",
-"t": "Opinion: AI Borrowers Will Pay “11%, 12%, 13%, 14%, 15%,” per Chamath Palihapitiya. CoreWeave’s Bonds Already Do",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/opinion-ai-borrowers-pay-11-172059506.html",
-"ts": 1797182459,
-"de": "Meinung: KI-Kreditnehmer zahlen 11 bis 15 Prozent, CoreWeaves Anleihen tun dies bereits",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-15T06:32+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 17,
@@ -9951,11 +9951,11 @@
 },
 "pc": {
 "vol": 0.31,
-"oi": 0.47,
+"oi": 0.44,
 "pv": 13654,
-"cv": 43608,
-"po": 36990,
-"co": 78774,
+"cv": 43627,
+"po": 37888,
+"co": 85287,
 "exp": 4,
 "asOf": "2026-12-15"
 },
@@ -9976,7 +9976,7 @@
 "mean": 1.375,
 "n": 17
 },
-"at": "2026-12-15T06:32+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "AMAT": {
 "rd": {
@@ -12765,7 +12765,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-15T06:32+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 18,
@@ -12856,17 +12856,17 @@
 },
 "pc": {
 "vol": 0.95,
-"oi": 0.69,
+"oi": 0.68,
 "pv": 706,
 "cv": 747,
 "po": 5268,
-"co": 7669,
+"co": 7702,
 "exp": 4,
 "asOf": "2026-12-15"
 },
 "yfund": {
-"pf": 14.3252,
-"pe": 22.3235,
+"pf": 14.2313,
+"pe": 22.8663,
 "mc": 107013701632.0,
 "nm": 28.512,
 "gm": 46.734,
@@ -12881,7 +12881,7 @@
 "mean": 1.7931,
 "n": 28
 },
-"at": "2026-12-15T06:32+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "CCEP": {
 "rd": {
@@ -13379,7 +13379,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-15T06:32+00:00",
+"newsAsOf": "2026-12-15T09:03+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 4,
@@ -13474,7 +13474,7 @@
 "pv": 538,
 "cv": 5513,
 "po": 3604,
-"co": 5110,
+"co": 5111,
 "exp": 4,
 "asOf": "2026-12-15"
 },
@@ -13495,7 +13495,7 @@
 "mean": 2.55,
 "n": 17
 },
-"at": "2026-12-15T06:32+00:00"
+"at": "2026-12-15T09:03+00:00"
 },
 "IDXX": {
 "rd": {
