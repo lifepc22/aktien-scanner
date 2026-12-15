@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T23:02:58+00:00",
+"updated": "2026-12-15T23:32:45+00:00",
 "av": {
 "date": "2026-12-15",
 "used": 2,
@@ -184,20 +184,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"AFRM",
-"ASML",
-"CCEP",
-"DDOG",
-"EZJ",
-"HYNIX",
-"KTOS",
-"LNVGY",
-"NBIS",
-"NET",
-"ORCL",
-"S",
-"TTD"
+"AXON",
+"COIN",
+"CSCO",
+"FTNT",
+"HOOD",
+"IDXX",
+"INTC",
+"IREN",
+"LRCX",
+"MU",
+"NVDA",
+"PTC",
+"RDDT",
+"SOFI"
 ],
 "stocks": {
 "MU": {
@@ -212,6 +212,16 @@
 },
 "tk": "MU",
 "news": [
+{
+"id": "12a7da33-c906-3b10-a80f-562b60246cf9",
+"t": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html",
+"ts": 1797374297,
+"de": "Aktienmarkt heute, 15. Dez.: Oracle-Gewinne reichen nicht, um hartnäckige Inflationsdaten zu überwinden",
+"s": "n",
+"r": 2
+},
 {
 "id": "04d70da3-f23f-3a6e-a05d-4a6f0ee51b88",
 "t": "Micron earnings outlook holds despite weaker memory price forecasts",
@@ -231,6 +241,16 @@
 "de": "Micron-Aktien steigen um 2,23 %, da sich Chipwerte vor den Zahlen am Donnerstag erholen",
 "s": "p",
 "r": 4
+},
+{
+"id": "fh144627001",
+"t": "Micron At Four Times Earnings Is Still A Buy",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=87e9b684c4fd78448c10e06b062e8d475a7c325caca1bac2a9d2533f531923e0",
+"ts": 1797359837,
+"de": "Micron mit dem Vierfachen des Gewinns ist immer noch ein Kauf",
+"s": "p",
+"r": 2
 },
 {
 "id": "1367410b-35d9-3adb-a4fe-0adaae2740dc",
@@ -291,29 +311,9 @@
 "de": "Speicherpreise mit 90 % Bruttomarge laut SemiAnalysis nicht nachhaltig; Micron-Aktionäre sollten mit weniger rechnen",
 "s": "n",
 "r": 4
-},
-{
-"id": "fh144624448",
-"t": "Micron Is Down Around 39% Since June. Is It a Buy Before Dec. 17?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=e296a0b876ff01da6864ef74c3d23b1853e2bf1456b85816d8cb5521a6a7ddb6",
-"ts": 1797355202,
-"de": "Micron seit Juni rund 39% gefallen: Kaufen vor dem 17. Dezember?",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144624449",
-"t": "5-star analyst resets Micron stock price target before earnings",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=c8d6b3a962f3ee09efb729b805e5ad6921c619e40b60b4203ed5f895d328f764",
-"ts": 1797354180,
-"de": "Analyst mit 5 Sternen passt Kursziel für Micron vor den Zahlen an",
-"s": "o",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-15T21:33+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -405,9 +405,9 @@
 "pc": {
 "vol": 0.71,
 "oi": 0.97,
-"pv": 227448,
-"cv": 320935,
-"po": 434737,
+"pv": 227464,
+"cv": 320977,
+"po": 434706,
 "co": 447406,
 "exp": 4,
 "asOf": "2026-12-15"
@@ -429,7 +429,7 @@
 "mean": 1.375,
 "n": 45
 },
-"at": "2026-12-15T21:33+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "NVDA": {
 "rd": {
@@ -444,107 +444,107 @@
 "tk": "NVDA",
 "news": [
 {
-"id": "700504ae-7b81-45c2-816c-6d9ed1b32d82",
-"t": "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
-"ts": 1797370338,
-"de": "Aktienmarkt heute: Dow verliert 2026-Gewinne, S&P 500 und Nasdaq fallen mit Nvidia",
-"s": "n",
-"r": 3
-},
-{
-"id": "99ec9b08-e9e8-3c8b-a37d-90f2082aebf8",
-"t": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
+"id": "b6d32695-5725-3fdd-affc-b5d61500670b",
+"t": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
 "src": "Investor's Business Daily",
-"url": "https://finance.yahoo.com/m/99ec9b08-e9e8-3c8b-a37d-90f2082aebf8/five-resilient-dow-jones.html",
-"ts": 1797369943,
-"de": "Fünf robuste Dow-Jones-Aktien warnen, da Nvidia ein neues Tief erreicht",
+"url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-dow%2C.html",
+"ts": 1797376801,
+"de": "Dow-Jones-Futures: Dow und Nvidia erreichen neue Tiefs; Anthropic, SpaceX, Cloudflare steigen",
 "s": "n",
 "r": 2
 },
 {
-"id": "9d106664-7d42-3dc8-8098-f3a237988a8e",
-"t": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
-"src": "Investor's Business Daily",
-"url": "https://finance.yahoo.com/m/9d106664-7d42-3dc8-8098-f3a237988a8e/nvidia-stock-hits-new-low-on.html",
-"ts": 1797369383,
-"de": "Nvidia-Aktie erreicht neues Tief nach gelockerter Chipfinanzierung",
-"s": "n",
-"r": 3
-},
-{
-"id": "054242f1-1299-4b1b-b477-ff75b3e7e1ce",
-"t": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
+"id": "f1740549-387c-43e2-b296-7073fb75e143",
+"t": "Congress looks unlikely to pass annual defense bill this year, leaving chip restrictions and other business provisions in limbo",
 "src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html",
-"ts": 1797369151,
-"de": "Nvidia-Aktie fällt weiter und hat seit dem Oktoberhoch 50% Börsenwert verloren",
-"s": "n",
-"r": 4
-},
-{
-"id": "5607e77a-c3d6-3c44-85a2-6715cc7a7109",
-"t": "Fear Keeps Gripping Markets. Stocks Fell Again and The Dow Wiped Its 2026 Gains.",
-"src": "International Business Times",
-"url": "https://finance.yahoo.com/markets/stocks/articles/fear-keeps-gripping-markets-stocks-210340425.html",
-"ts": 1797368620,
-"de": "Angst treibt Märkte: Aktien fielen erneut, Dow hat 2026-Gewinne ausgelöscht",
-"s": "n",
-"r": 2
-},
-{
-"id": "54cbe2db-57dc-3fd0-b139-de3f3a08af36",
-"t": "Update: US Equity Indexes Drop Amid Sector-Wide Declines as Core Producer Prices Turn Hot, Nvidia Dives",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-amid-205741294.html",
-"ts": 1797368261,
-"de": "Update: US-Indizes fallen, Erzeugerpreise heizen sich auf, Nvidia bricht ein",
-"s": "n",
-"r": 4
-},
-{
-"id": "fh144625698",
-"t": "Nvidia Dips Below $120 as Polymarket’s ‘AI Bubble Burst’ Odds Hit 86%",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=a91cd207185efa6d6230d6482f54a7fd66a3d460296541d1287420b224709b26",
-"ts": 1797363007,
-"de": "Nvidia fällt unter 120 Dollar, Polymarket-Wette auf KI-Blase bei 86%",
+"url": "https://finance.yahoo.com/markets/article/congress-looks-unlikely-to-pass-annual-defense-bill-this-year-leaving-chip-restrictions-and-other-business-provisions-in-limbo-231357923.html",
+"ts": 1797376437,
+"de": "Kongress dürfte die jährliche Verteidigungsvorlage dieses Jahr nicht verabschieden, Chipbeschränkungen bleiben offen",
 "s": "n",
 "r": 3
 },
 {
-"id": "fh144625699",
-"t": "Update: US Equity Indexes Drop as Financials Hit Bear Market Amid Hotter Core Producer Prices, Nvidia Weighs",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=3e95c2b757b2c91d756134f208b31924f6ac2ba65958313c82c2f73a3dda6c3e",
-"ts": 1797362845,
-"de": "Update: US-Indizes fallen, Finanzwerte im Bärenmarkt, Nvidia belastet",
+"id": "902909a2-2d08-3384-bd51-9b1a0d11cd62",
+"t": "Nvidia Suspends China Shipments of Four Chips Still Cleared for Export",
+"src": "CryptoProwl",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-four-224600706.html",
+"ts": 1797374760,
+"de": "Nvidia stoppt China-Lieferungen von vier Chips, die noch für den Export freigegeben waren",
+"s": "n",
+"r": 5
+},
+{
+"id": "12a7da33-c906-3b10-a80f-562b60246cf9",
+"t": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html",
+"ts": 1797374297,
+"de": "Aktienmarkt heute, 15. Dez.: Oracle-Gewinne reichen nicht gegen hartnäckige Inflationsdaten",
+"s": "n",
+"r": 2
+},
+{
+"id": "daab09e6-5710-3426-a748-034f156a4590",
+"t": "BofA Sees Another “10 to 15 Percent Decline” in Chip Stocks. Nvidia Dip Buyers Are Early",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/bofa-sees-another-10-15-222517112.html",
+"ts": 1797373517,
+"de": "BofA sieht weiteren Rückgang von 10 bis 15 Prozent bei Chipaktien; Nvidia-Schnäppchenjäger sind früh dran",
 "s": "n",
 "r": 3
 },
 {
-"id": "6e13cc0e-e29d-39f8-99fc-5276db626ddd",
-"t": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-"src": "decrypt",
-"url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-jumps-claude-maker-191603917.html",
-"ts": 1797362163,
-"de": "Anthropic-Aktie springt, da der Claude-Hersteller einen Rechenzentrumsdeal in Australien über 1,9 Mrd. $ sichert",
-"s": "p",
+"id": "378e1f25-1e1e-42a6-aa2c-b704848e0f52",
+"t": "Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu.",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/trump-and-xi-dine-tonight-trade-truce-rare-earth-exports-and-chip-regulations-may-not-be-on-the-menu-161144114.html",
+"ts": 1797373271,
+"de": "Trump und Xi essen heute Abend; Handelswaffenstillstand, Seltene-Erden-Exporte und Chipregeln stehen womöglich nicht auf der Agenda",
+"s": "o",
+"r": 3
+},
+{
+"id": "be5c5efa-d30d-356b-b683-d58ef71c2e25",
+"t": "Trading Day: S&P 500 posts lowest close since April",
+"src": "Reuters",
+"url": "https://finance.yahoo.com/news/trading-day-p-500-posts-222000461.html",
+"ts": 1797373200,
+"de": "Handelstag: S&P 500 schließt auf dem niedrigsten Stand seit April",
+"s": "n",
 "r": 2
 },
 {
-"id": "ab0956a7-a0a1-3499-a3c8-a7ac70eb8a51",
-"t": "Cathie Wood Sold $5.26M in Nvidia Stock. Here’s What She Bought on the Same Day",
-"src": "TipRanks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sold-5-26m-191500417.html",
-"ts": 1797362100,
-"de": "Cathie Wood verkaufte Nvidia-Aktien für 5,26 Mio. $ und kaufte am selben Tag andere Werte",
+"id": "669acabe-8e0f-32a9-b504-c6731ee80a4d",
+"t": "3 AI Chip Stocks Investors May Watch Outside China",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-221201301.html",
+"ts": 1797372721,
+"de": "3 KI-Chipwerte, die Anleger außerhalb Chinas im Blick behalten könnten",
 "s": "o",
 "r": 2
+},
+{
+"id": "f0f94f9e-7dea-3076-b581-78f5bdcc2364",
+"t": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-221135684.html",
+"ts": 1797372695,
+"de": "Aktienmarkt heute, 15. Dez.: Warum die Nvidia-Aktie einbrach, während AMD und Broadcom dem Chip-Ausverkauf trotzten",
+"s": "n",
+"r": 4
+},
+{
+"id": "c02078b8-fb1d-30a3-b2db-67e261e7f788",
+"t": "Update: US Equity Indexes Drop Amid Sector-Wide Decline as Core Producer Prices Turn Hot, Nvidia Hits 52-Week Low",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-amid-221133616.html",
+"ts": 1797372693,
+"de": "Update: US-Indizes fallen mit breitem Sektorrückgang, Erzeugerpreise heiß; Nvidia auf 52-Wochen-Tief",
+"s": "n",
+"r": 4
 }
 ],
-"newsAsOf": "2026-12-15T21:33+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 21,
 "buy": 37,
@@ -636,10 +636,10 @@
 "pc": {
 "vol": 0.85,
 "oi": 0.66,
-"pv": 985340,
-"cv": 1156303,
+"pv": 985373,
+"cv": 1156506,
 "po": 1665854,
-"co": 2515306,
+"co": 2515286,
 "exp": 4,
 "asOf": "2026-12-15"
 },
@@ -660,7 +660,7 @@
 "mean": 1.6615,
 "n": 58
 },
-"at": "2026-12-15T21:33+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "AMD": {
 "rd": {
@@ -2748,7 +2748,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-15T21:33+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -2839,11 +2839,11 @@
 },
 "pc": {
 "vol": 0.42,
-"oi": 1.02,
-"pv": 6128,
+"oi": 1.04,
+"pv": 6144,
 "cv": 14632,
 "po": 123977,
-"co": 121178,
+"co": 119324,
 "exp": 4,
 "asOf": "2026-12-15"
 },
@@ -2864,7 +2864,7 @@
 "mean": 1.8214,
 "n": 24
 },
-"at": "2026-12-15T21:33+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "INTC": {
 "rd": {
@@ -2979,7 +2979,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-15T21:33+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 13,
@@ -3060,7 +3060,7 @@
 "mean": 2.5,
 "n": 42
 },
-"at": "2026-12-15T21:33+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "UNH": {
 "rd": {
@@ -4974,6 +4974,16 @@
 "tk": "HOOD",
 "news": [
 {
+"id": "e839573d-1246-3f82-9c46-fbca84f460ef",
+"t": "Robinhood Markets Insider Sold Shares Worth $4,878,807, According to a Recent SEC Filing",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-markets-insider-sold-shares-220335863.html",
+"ts": 1797372215,
+"de": "Robinhood-Markets-Insider verkaufte Aktien im Wert von 4.878.807 $ laut aktueller SEC-Meldung",
+"s": "n",
+"r": 3
+},
+{
 "id": "aef38307-8c62-3fc4-8596-b4f2aff58c68",
 "t": "Robinhood Stocks Fall 3.99% as Crypto Slide Outweighs New Buy Rating From Jones",
 "src": "GuruFocus.com",
@@ -5062,19 +5072,9 @@
 "de": "Prognosemärkte boomen, Regulierer erlassen neue Regeln für Krypto-Anleger",
 "s": "o",
 "r": 2
-},
-{
-"id": "d9b4f777-9b0d-3c2d-a6d0-453b03b04531",
-"t": "Wells Fargo Slashes Coinbase Price Target 39%, Citing Slower Crypto Trading",
-"src": "CryptoProwl",
-"url": "https://finance.yahoo.com/markets/crypto/articles/wells-fargo-slashes-coinbase-price-002500185.html",
-"ts": 1797294300,
-"de": "Wells Fargo senkt Kursziel für Coinbase um 39 Prozent wegen langsamerem Krypto-Handel",
-"s": "n",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-15T21:03+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 23,
@@ -5164,19 +5164,19 @@
 "asOf": "2026-12-15"
 },
 "pc": {
-"vol": 0.62,
+"vol": 0.61,
 "oi": 0.51,
-"pv": 36729,
-"cv": 59171,
+"pv": 37379,
+"cv": 61645,
 "po": 124843,
 "co": 244422,
 "exp": 4,
 "asOf": "2026-12-15"
 },
 "yfund": {
-"pf": 19.5797,
-"pe": 29.4654,
-"mc": 57577410560.0,
+"pf": 19.5767,
+"pe": 29.4608,
+"mc": 57568407552.0,
 "nm": 39.04,
 "gm": 90.988,
 "rg": 11.8,
@@ -5190,7 +5190,7 @@
 "mean": 1.6061,
 "n": 31
 },
-"at": "2026-12-15T21:03+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "PTC": {
 "rd": {
@@ -5272,7 +5272,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-15T21:03+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 3,
@@ -5374,7 +5374,7 @@
 "mean": 3.0,
 "n": 14
 },
-"at": "2026-12-15T21:03+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "LRCX": {
 "rd": {
@@ -5489,7 +5489,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-15T21:03+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 25,
@@ -5558,17 +5558,17 @@
 "asOf": "2026-12-15"
 },
 "pc": {
-"vol": 2.5,
+"vol": 2.44,
 "oi": 1.13,
-"pv": 20916,
-"cv": 8364,
+"pv": 21205,
+"cv": 8702,
 "po": 91918,
 "co": 81703,
 "exp": 4,
 "asOf": "2026-12-15"
 },
 "yfund": {
-"pf": 13.9557,
+"pf": 13.98,
 "pe": 25.5246,
 "mc": 213945516032.0,
 "nm": 32.34,
@@ -5584,7 +5584,7 @@
 "mean": 1.3823,
 "n": 30
 },
-"at": "2026-12-15T21:03+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "COIN": {
 "rd": {
@@ -5595,6 +5595,16 @@
 },
 "tk": "COIN",
 "news": [
+{
+"id": "a2560bed-635c-3de6-bda5-3a5fe2de344b",
+"t": "Michael Saylor’s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-strategy-bought-just-200212715.html",
+"ts": 1797364932,
+"de": "Strategy kaufte letzte Woche nur 500 Bitcoin, doch die MSTR-Aktie fiel in einem Monat um 49 % auf ein Mehrjahrestief",
+"s": "n",
+"r": 2
+},
 {
 "id": "cee3374c-7bf8-3f68-a56d-c412ee31740e",
 "t": "Coinbase Falls 4% as Bitcoin Slides Below $45,000 and Misses Tech Rebound",
@@ -5684,19 +5694,9 @@
 "de": "Coinbase startet US-Aktien-Perps und fordert traditionelle Börsenbetreiber heraus",
 "s": "p",
 "r": 4
-},
-{
-"id": "6bf0d376-f73a-3272-a328-6d73b7a263c2",
-"t": "Deutsche Bank Adjusts Coinbase Global Price Target to $120 From $190",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-adjusts-coinbase-global-145050090.html",
-"ts": 1797346250,
-"de": "Deutsche Bank senkt das Coinbase-Kursziel auf 120 $ von zuvor 190 $.",
-"s": "n",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-15T21:03+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -5786,12 +5786,12 @@
 "asOf": "2026-12-15"
 },
 "pc": {
-"vol": 1.0,
-"oi": 0.47,
-"pv": 22527,
-"cv": 22536,
-"po": 93418,
-"co": 199785,
+"vol": 1.06,
+"oi": 0.53,
+"pv": 24827,
+"cv": 23400,
+"po": 101204,
+"co": 190777,
 "exp": 4,
 "asOf": "2026-12-15"
 },
@@ -5812,7 +5812,7 @@
 "mean": 1.8205,
 "n": 35
 },
-"at": "2026-12-15T21:03+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "RDDT": {
 "rd": {
@@ -5927,7 +5927,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-15T21:03+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 12,
@@ -6017,19 +6017,19 @@
 "asOf": "2026-12-15"
 },
 "pc": {
-"vol": 0.43,
+"vol": 0.45,
 "oi": 0.57,
-"pv": 4302,
-"cv": 9937,
+"pv": 4569,
+"cv": 10098,
 "po": 27608,
 "co": 48791,
 "exp": 4,
 "asOf": "2026-12-15"
 },
 "yfund": {
-"pf": 10.5545,
-"pe": 19.602,
-"mc": 18546653184.0,
+"pf": 10.5556,
+"pe": 19.6041,
+"mc": 18548582400.0,
 "nm": 32.105,
 "gm": 91.548,
 "rg": 53.0,
@@ -6043,7 +6043,7 @@
 "mean": 2.1818,
 "n": 30
 },
-"at": "2026-12-15T21:03+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "FTNT": {
 "rd": {
@@ -6058,12 +6058,12 @@
 "tk": "FTNT",
 "news": [
 {
-"id": "fh144625885",
+"id": "812f3b7d-0d75-3697-bcec-42e920dd469b",
 "t": "The Post-Quantum ‘Y2K’: Why Hardware-First Fortinet Could Outpace Software Rivals",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=4124a677d8b14980616e0f26af716aa34452fd604db19cb47d55bcec73f40389",
+"src": "Barchart",
+"url": "https://finance.yahoo.com/technology/articles/post-quantum-y2k-why-hardware-122519091.html",
 "ts": 1797337519,
-"de": "Das Post-Quanten-„Y2K“: Warum das hardwarefokussierte Fortinet Softwarerivalen überholen könnte",
+"de": "Post-Quanten-„Y2K“: Warum das hardwarezentrierte Fortinet Software-Rivalen übertreffen könnte",
 "s": "p",
 "r": 2
 },
@@ -6078,12 +6078,12 @@
 "r": 2
 },
 {
-"id": "fh144607910",
+"id": "c71bbfd5-5431-3a9c-b0f0-77fbbe5faeae",
 "t": "Fortinet Sees $25 Billion Industrial Security Opportunity as Critical Infrastructure Threats Grow",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=30eca01b9826cfdc83753d6cb40e412ebb7715c888406d2977cd57f3a6b09909",
+"src": "MarketBeat",
+"url": "https://finance.yahoo.com/technology/ai/articles/fortinet-sees-25-billion-industrial-221215126.html",
 "ts": 1797286335,
-"de": "Fortinet sieht 25 Mrd. Dollar Chancen im Industriesicherheitsmarkt, da Bedrohungen kritischer Infrastruktur wachsen",
+"de": "Fortinet sieht 25-Mrd.-Dollar-Chance im Industrie-Sicherheitsmarkt, da Bedrohungen für kritische Infrastruktur wachsen",
 "s": "p",
 "r": 3
 },
@@ -6098,12 +6098,12 @@
 "r": 2
 },
 {
-"id": "fh144601590",
-"t": "SunPower Completes System at Fortinet HQ",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=e2c7e0c2a16625da5a5fcb2362ee207ebc3a3aa77260475446e62d346844a8a4",
-"ts": 1797249600,
-"de": "SunPower schließt System am Fortinet-Hauptsitz ab",
+"id": "8a6a1e11-a6de-319d-b0ad-971938272ae7",
+"t": "Palo Alto Networks Stocks Rise 1.11% as AI Threat Fears Lift Security Spending Bets",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-rise-170218823.html",
+"ts": 1797267738,
+"de": "Palo-Alto-Aktien steigen um 1,11%, da KI-Bedrohungsängste Wetten auf höhere Sicherheitsausgaben stützen",
 "s": "p",
 "r": 2
 },
@@ -6118,7 +6118,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-15T21:03+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 3,
 "buy": 9,
@@ -6208,10 +6208,10 @@
 "asOf": "2026-12-15"
 },
 "pc": {
-"vol": 0.68,
+"vol": 1.0,
 "oi": 0.73,
-"pv": 2559,
-"cv": 3749,
+"pv": 3810,
+"cv": 3792,
 "po": 21243,
 "co": 29044,
 "exp": 4,
@@ -6219,7 +6219,7 @@
 },
 "yfund": {
 "pf": 43.984,
-"pe": 53.7931,
+"pe": 56.0784,
 "mc": 126076198912.0,
 "nm": 28.96,
 "gm": 79.75,
@@ -6234,7 +6234,7 @@
 "mean": 2.8605,
 "n": 37
 },
-"at": "2026-12-15T21:03+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "SOFI": {
 "rd": {
@@ -6248,6 +6248,16 @@
 },
 "tk": "SOFI",
 "news": [
+{
+"id": "313a9d85-f6c8-353a-80f1-c81e8c5795a9",
+"t": "SoFi Technologies, Inc. (SOFI) Falls More Steeply Than Broader Market: What Investors Need to Know",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-inc-sofi-falls-214505753.html",
+"ts": 1797371105,
+"de": "SoFi Technologies (SOFI) fällt stärker als der breite Markt: Was Anleger wissen sollten",
+"s": "n",
+"r": 2
+},
 {
 "id": "cb0c2a60-707a-3a86-beef-71c8fddb21f4",
 "t": "What Changed BofA’s Mind on SoFi (SOFI)?",
@@ -6337,19 +6347,9 @@
 "de": "SoFi besitzt seit 2022 eine Banklizenz. Was das für die Aktie bedeutet.",
 "s": "o",
 "r": 2
-},
-{
-"id": "8e8dc2cf-048d-3f12-bbed-4b1a30d9a1a4",
-"t": "Trump and Sanders Want 10% Card Rates. Upstart’s Core Loans Often Price Near 36%",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/economy/policy/articles/trump-sanders-want-10-card-061646420.html",
-"ts": 1797229006,
-"de": "Trump und Sanders wollen 10% Kartenzinsen; Upstarts Kredite liegen oft nahe 36%.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-15T21:03+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 10,
@@ -6427,8 +6427,8 @@
 "pc": {
 "vol": 0.41,
 "oi": 0.39,
-"pv": 26195,
-"cv": 64324,
+"pv": 26936,
+"cv": 65758,
 "po": 182441,
 "co": 468700,
 "exp": 4,
@@ -6451,7 +6451,7 @@
 "mean": 2.5,
 "n": 22
 },
-"at": "2026-12-15T21:03+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "AXON": {
 "rd": {
@@ -6563,7 +6563,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-15T21:03+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 15,
@@ -6618,12 +6618,12 @@
 "asOf": "2026-12-15"
 },
 "pc": {
-"vol": 0.61,
-"oi": 0.83,
-"pv": 1002,
-"cv": 1636,
-"po": 10608,
-"co": 12706,
+"vol": 0.55,
+"oi": 0.82,
+"pv": 876,
+"cv": 1596,
+"po": 10273,
+"co": 12547,
 "exp": 4,
 "asOf": "2026-12-15"
 },
@@ -6644,7 +6644,7 @@
 "mean": 1.7273,
 "n": 20
 },
-"at": "2026-12-15T21:03+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "IREN": {
 "rd": {
@@ -6658,6 +6658,16 @@
 },
 "tk": "IREN",
 "news": [
+{
+"id": "17a6bba9-00dd-3059-bf5d-cbdfd0c3525c",
+"t": "BTIG’s $65 Target Says IREN’s 83% Selloff Went Too Far",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/btig-65-target-says-iren-225026940.html",
+"ts": 1797375026,
+"de": "BTIG sieht Kursziel von 65 Dollar: IREN-Ausverkauf von 83% sei übertrieben",
+"s": "p",
+"r": 4
+},
 {
 "id": "bcae4a5d-35ed-37a0-8192-8924dbeaf5bd",
 "t": "Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
@@ -6747,19 +6757,9 @@
 "de": "IREN fällt im Sektor-Ausverkauf, dazu eine Finanzierungslücke von 6 Mrd. $.",
 "s": "n",
 "r": 3
-},
-{
-"id": "68f0fe35-4081-3d5d-b95f-3cd9a2f2ef2a",
-"t": "Galaxy Digital Dropped 38% in a Month. Its CEO Is Buying More, Saying the Market Is “Significantly Undervaluing” It",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/galaxy-digital-dropped-38-month-185442050.html",
-"ts": 1797274482,
-"de": "Galaxy Digital fiel in einem Monat um 38 %, CEO kauft nach und sieht Aktie 'deutlich unterbewertet'",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-15T21:33+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 15,
@@ -6832,7 +6832,7 @@
 "mean": 1.5454,
 "n": 21
 },
-"at": "2026-12-15T21:33+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "MRVL": {
 "rd": {
@@ -13109,7 +13109,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-15T21:03+00:00",
+"newsAsOf": "2026-12-15T23:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 8,
@@ -13204,12 +13204,12 @@
 "pv": 452,
 "cv": 251,
 "po": 913,
-"co": 2116,
+"co": 2115,
 "exp": 2,
 "asOf": "2026-12-15"
 },
 "yfund": {
-"pf": 40.8781,
+"pf": 40.9059,
 "pe": 46.533,
 "mc": 54405853184.0,
 "nm": 25.357,
@@ -13225,7 +13225,7 @@
 "mean": 2.2143,
 "n": 12
 },
-"at": "2026-12-15T21:03+00:00"
+"at": "2026-12-15T23:32+00:00"
 },
 "AMGN": {
 "rd": {
