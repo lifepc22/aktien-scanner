@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-15T16:05+00:00",
-"indexAt": "2026-12-15T15:06+00:00",
+"updated": "2026-12-15T17:00+00:00",
+"indexAt": "2026-12-15T17:00+00:00",
 "src": "Clerk of the House (Pflichtmeldungen)",
 "done": [
 "20020055",
@@ -214,6 +214,7 @@
 "20036891",
 "20036908",
 "20037919",
+"20037936",
 "20037940",
 "20037942",
 "20037952",
@@ -224,9 +225,11 @@
 "20037961",
 "20037974",
 "20037975",
+"20037982",
 "20037987",
 "20037991",
 "20038015",
+"20038041",
 "9116141",
 "9116146",
 "9116197",
@@ -340,6 +343,39 @@
 "doc": "20037940"
 },
 {
+"tk": "C",
+"t": "S",
+"tx": "2026-11-30",
+"lo": 1001,
+"hi": 15000,
+"who": "Jonathan Jackson",
+"st": "IL01",
+"filed": "2026-12-14",
+"doc": "20037936"
+},
+{
+"tk": "ELF",
+"t": "P",
+"tx": "2026-11-30",
+"lo": 1001,
+"hi": 15000,
+"who": "Jonathan Jackson",
+"st": "IL01",
+"filed": "2026-12-14",
+"doc": "20037936"
+},
+{
+"tk": "WMB",
+"t": "S",
+"tx": "2026-11-30",
+"lo": 1001,
+"hi": 15000,
+"who": "Jonathan Jackson",
+"st": "IL01",
+"filed": "2026-12-14",
+"doc": "20037936"
+},
+{
 "tk": "CSCO",
 "t": "S",
 "tx": "2026-11-24",
@@ -450,6 +486,17 @@
 "doc": "20037974"
 },
 {
+"tk": "PANW",
+"t": "P",
+"tx": "2026-11-19",
+"lo": 15001,
+"hi": 50000,
+"who": "Jonathan Jackson",
+"st": "IL01",
+"filed": "2026-12-14",
+"doc": "20037936"
+},
+{
 "tk": "VZ",
 "t": "S",
 "tx": "2026-11-19",
@@ -481,6 +528,39 @@
 "st": "WY00",
 "filed": "2026-12-03",
 "doc": "20037952"
+},
+{
+"tk": "DDOG",
+"t": "S",
+"tx": "2026-11-17",
+"lo": 15001,
+"hi": 50000,
+"who": "Jonathan Jackson",
+"st": "IL01",
+"filed": "2026-12-14",
+"doc": "20037936"
+},
+{
+"tk": "GH",
+"t": "S",
+"tx": "2026-11-17",
+"lo": 15001,
+"hi": 50000,
+"who": "Jonathan Jackson",
+"st": "IL01",
+"filed": "2026-12-14",
+"doc": "20037936"
+},
+{
+"tk": "PANW",
+"t": "P",
+"tx": "2026-11-17",
+"lo": 50001,
+"hi": 100000,
+"who": "Jonathan Jackson",
+"st": "IL01",
+"filed": "2026-12-14",
+"doc": "20037936"
 },
 {
 "tk": "ROK",
@@ -1493,6 +1573,17 @@
 "st": "WV01",
 "filed": "2026-12-07",
 "doc": "20037987"
+},
+{
+"tk": "NVDA",
+"t": "S",
+"tx": "2026-11-02",
+"lo": 15001,
+"hi": 50000,
+"who": "Jonathan Jackson",
+"st": "IL01",
+"filed": "2026-12-14",
+"doc": "20037936"
 },
 {
 "tk": "BBIO",
@@ -12098,20 +12189,58 @@
 },
 "NVDA": {
 "bN": 4,
-"sN": 7,
+"sN": 8,
 "bLo": 4004,
 "bHi": 60000,
-"sLo": 21007,
-"sHi": 140000,
+"sLo": 36008,
+"sHi": 190000,
 "who": [
 "Maria Elvira Salazar",
 "John J Mr McGuire",
+"Jonathan Jackson",
 "Michael Rulli",
 "Daniel Meuser",
 "Gilbert Cisneros",
 "Harriet Hageman",
 "Pete Sessions",
 "Cleo Fields"
+],
+"last": "2026-11-30"
+},
+"C": {
+"bN": 0,
+"sN": 2,
+"bLo": 0,
+"bHi": 0,
+"sLo": 2002,
+"sHi": 30000,
+"who": [
+"Jonathan Jackson",
+"Maria Elvira Salazar"
+],
+"last": "2026-11-30"
+},
+"ELF": {
+"bN": 1,
+"sN": 0,
+"bLo": 1001,
+"bHi": 15000,
+"sLo": 0,
+"sHi": 0,
+"who": [
+"Jonathan Jackson"
+],
+"last": "2026-11-30"
+},
+"WMB": {
+"bN": 0,
+"sN": 1,
+"bLo": 0,
+"bHi": 0,
+"sLo": 1001,
+"sHi": 15000,
+"who": [
+"Jonathan Jackson"
 ],
 "last": "2026-11-30"
 },
@@ -12259,6 +12388,20 @@
 ],
 "last": "2026-11-20"
 },
+"PANW": {
+"bN": 2,
+"sN": 2,
+"bLo": 65002,
+"bHi": 150000,
+"sLo": 2002,
+"sHi": 30000,
+"who": [
+"Jonathan Jackson",
+"William R. Keating",
+"Harriet Hageman"
+],
+"last": "2026-11-19"
+},
 "VZ": {
 "bN": 1,
 "sN": 3,
@@ -12299,6 +12442,31 @@
 "who": [
 "Harriet Hageman",
 "Maria Elvira Salazar"
+],
+"last": "2026-11-17"
+},
+"DDOG": {
+"bN": 2,
+"sN": 2,
+"bLo": 51002,
+"bHi": 115000,
+"sLo": 16002,
+"sHi": 65000,
+"who": [
+"Jonathan Jackson",
+"Maria Elvira Salazar"
+],
+"last": "2026-11-17"
+},
+"GH": {
+"bN": 1,
+"sN": 1,
+"bLo": 15001,
+"bHi": 50000,
+"sLo": 15001,
+"sHi": 50000,
+"who": [
+"Jonathan Jackson"
 ],
 "last": "2026-11-17"
 },
@@ -12832,19 +13000,6 @@
 ],
 "last": "2026-11-06"
 },
-"PANW": {
-"bN": 0,
-"sN": 2,
-"bLo": 0,
-"bHi": 0,
-"sLo": 2002,
-"sHi": 30000,
-"who": [
-"William R. Keating",
-"Harriet Hageman"
-],
-"last": "2026-11-06"
-},
 "PNC": {
 "bN": 0,
 "sN": 1,
@@ -13350,19 +13505,6 @@
 "Josh Gottheimer"
 ],
 "last": "2026-10-26"
-},
-"DDOG": {
-"bN": 2,
-"sN": 1,
-"bLo": 51002,
-"bHi": 115000,
-"sLo": 1001,
-"sHi": 15000,
-"who": [
-"Jonathan Jackson",
-"Maria Elvira Salazar"
-],
-"last": "2026-10-22"
 },
 "CIEN": {
 "bN": 0,
@@ -14493,18 +14635,6 @@
 ],
 "last": "2026-09-28"
 },
-"GH": {
-"bN": 1,
-"sN": 0,
-"bLo": 15001,
-"bHi": 50000,
-"sLo": 0,
-"sHi": 0,
-"who": [
-"Jonathan Jackson"
-],
-"last": "2026-09-28"
-},
 "VSAT": {
 "bN": 0,
 "sN": 1,
@@ -14551,18 +14681,6 @@
 "who": [
 "Maria Elvira Salazar",
 "Kevin Hern"
-],
-"last": "2026-09-24"
-},
-"C": {
-"bN": 0,
-"sN": 1,
-"bLo": 0,
-"bHi": 0,
-"sLo": 1001,
-"sHi": 15000,
-"who": [
-"Maria Elvira Salazar"
 ],
 "last": "2026-09-24"
 },
@@ -14880,7 +14998,7 @@
 }
 },
 "read": {
-"run": 0,
+"run": 3,
 "scanned": 0,
 "left": 0
 }
