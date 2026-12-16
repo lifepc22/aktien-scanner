@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T11:45:03+00:00",
- "count": 3,
+ "updated": "2026-12-16T13:48:41+00:00",
+ "count": 7,
  "signals": [
   {
    "tk": "MU",
@@ -9,16 +9,40 @@
    "text": "Earnings am 17.12.2026 (in 1 Tagen)"
   },
   {
+   "tk": "ORCL",
+   "name": "Oracle",
+   "type": "volumen",
+   "text": "Handelsvolumen 2,8× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
+  },
+  {
+   "tk": "NET",
+   "name": "Cloudflare",
+   "type": "volumen",
+   "text": "Handelsvolumen 2,7× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
+  },
+  {
    "tk": "PTC",
    "name": "PTC Inc.",
    "type": "setup",
-   "text": "Setup: -0.2 % zum 52W-Hoch, über SMA 50/200"
+   "text": "Setup: -0.3 % zum 52W-Hoch, über SMA 50/200"
+  },
+  {
+   "tk": "ULTA",
+   "name": "Ulta Beauty",
+   "type": "trendbruch",
+   "text": "Trendbruch: Schluss unter SMA 50 (627.77)"
   },
   {
    "tk": "EZJ",
    "name": "easyJet plc",
    "type": "setup",
-   "text": "Setup: -0.3 % zum 52W-Hoch, über SMA 50/200"
+   "text": "Setup: -0.4 % zum 52W-Hoch, über SMA 50/200"
+  },
+  {
+   "tk": "EZJ",
+   "name": "easyJet plc",
+   "type": "volumen",
+   "text": "Handelsvolumen 2,6× über dem Schnitt – ungewöhnlich viel Bewegung"
   }
  ],
  "actions": [
@@ -28,13 +52,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 48 % unter 52W-Hoch"
+    "Abwärtstrend, 50 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "guenstig",
-   "rvol": 0.9
+   "rvol": 1.25
   },
   {
    "tk": "ASML",
@@ -48,7 +72,7 @@
    "stop": null,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.82
+   "rvol": 0.63
   },
   {
    "tk": "NFLX",
@@ -56,13 +80,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 45 % unter 52W-Hoch"
+    "Abwärtstrend, 46 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 1.15
+   "rvol": 1.0
   },
   {
    "tk": "ORCL",
@@ -70,13 +94,14 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 60 % unter 52W-Hoch"
+    "Abwärtstrend, 56 % unter 52W-Hoch",
+    "Handelsvolumen 2,8× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 1.97
+   "rvol": 2.75
   },
   {
    "tk": "INTC",
@@ -84,13 +109,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 63 % unter 52W-Hoch"
+    "Abwärtstrend, 64 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.73
+   "rvol": 0.75
   },
   {
    "tk": "RHM",
@@ -104,7 +129,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.3
+   "rvol": 0.4
   },
   {
    "tk": "SNDK",
@@ -112,13 +137,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 70 % unter 52W-Hoch"
+    "Abwärtstrend, 72 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "guenstig",
-   "rvol": 1.05
+   "rvol": 0.97
   },
   {
    "tk": "TTD",
@@ -126,13 +151,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 64 % unter 52W-Hoch"
+    "Abwärtstrend, 65 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.53
+   "rvol": 0.69
   },
   {
    "tk": "HOOD",
@@ -140,13 +165,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 46 % unter 52W-Hoch"
+    "Abwärtstrend, 49 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.67
+   "rvol": 0.93
   },
   {
    "tk": "LRCX",
@@ -160,7 +185,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.93
+   "rvol": 0.8
   },
   {
    "tk": "COIN",
@@ -174,7 +199,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.75
+   "rvol": 1.1
   },
   {
    "tk": "RDDT",
@@ -182,13 +207,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 64 % unter 52W-Hoch"
+    "Abwärtstrend, 63 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.67
+   "rvol": 0.86
   },
   {
    "tk": "SOFI",
@@ -196,13 +221,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 57 % unter 52W-Hoch"
+    "Abwärtstrend, 59 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 1.11
+   "rvol": 1.31
   },
   {
    "tk": "AXON",
@@ -217,7 +242,7 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.75
+   "rvol": 0.59
   },
   {
    "tk": "IREN",
@@ -231,7 +256,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 1.19
+   "rvol": 0.93
   },
   {
    "tk": "MRVL",
@@ -246,7 +271,7 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.76
+   "rvol": 0.69
   },
   {
    "tk": "ALAB",
@@ -254,13 +279,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 62 % unter 52W-Hoch"
+    "Abwärtstrend, 61 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.87
+   "rvol": 0.59
   },
   {
    "tk": "STRL",
@@ -274,7 +299,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.64
+   "rvol": 0.57
   },
   {
    "tk": "BE",
@@ -282,13 +307,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 49 % unter 52W-Hoch"
+    "Abwärtstrend, 48 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.61
+   "rvol": 0.41
   },
   {
    "tk": "IONQ",
@@ -296,13 +321,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 61 % unter 52W-Hoch"
+    "Abwärtstrend, 59 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.76
+   "rvol": 0.87
   },
   {
    "tk": "GLXY",
@@ -317,7 +342,7 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.98
+   "rvol": 0.89
   },
   {
    "tk": "DOCN",
@@ -325,14 +350,14 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 58 % unter 52W-Hoch",
+    "Abwärtstrend, 59 % unter 52W-Hoch",
     "Dazu: hoch bewertet"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.64
+   "rvol": 0.78
   },
   {
    "tk": "RKLB",
@@ -347,7 +372,7 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.86
+   "rvol": 1.01
   },
   {
    "tk": "CRWV",
@@ -355,13 +380,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 71 % unter 52W-Hoch"
+    "Abwärtstrend, 70 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.88
+   "rvol": 0.85
   },
   {
    "tk": "APLD",
@@ -375,7 +400,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.91
+   "rvol": 0.61
   },
   {
    "tk": "AMAT",
@@ -383,13 +408,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 59 % unter 52W-Hoch"
+    "Abwärtstrend, 60 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.98
+   "rvol": 0.71
   },
   {
    "tk": "MARA",
@@ -403,7 +428,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 1.06
+   "rvol": 0.71
   },
   {
    "tk": "CLSK",
@@ -411,14 +436,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Kurssturz -7,3 % unter SMA 50",
     "Abwärtstrend, 77 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.9
+   "rvol": 0.83
   },
   {
    "tk": "RIOT",
@@ -426,13 +450,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 44 % unter 52W-Hoch"
+    "Abwärtstrend, 43 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.64
+   "rvol": 0.48
   },
   {
    "tk": "HIVE",
@@ -440,13 +464,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 75 % unter 52W-Hoch"
+    "Abwärtstrend, 72 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.93
+   "rvol": 1.28
   },
   {
    "tk": "CORZ",
@@ -454,13 +478,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 65 % unter 52W-Hoch"
+    "Abwärtstrend, 64 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 1.04
+   "rvol": 1.27
   },
   {
    "tk": "BABA",
@@ -468,13 +492,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 52 % unter 52W-Hoch"
+    "Abwärtstrend, 53 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "guenstig",
-   "rvol": 0.76
+   "rvol": 1.1
   },
   {
    "tk": "HYNIX",
@@ -488,7 +512,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 1.04
+   "rvol": 0.95
   },
   {
    "tk": "KTOS",
@@ -503,7 +527,7 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.75
+   "rvol": 0.89
   },
   {
    "tk": "NBIS",
@@ -511,14 +535,14 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 71 % unter 52W-Hoch",
+    "Abwärtstrend, 70 % unter 52W-Hoch",
     "Dazu: hoch bewertet"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.77
+   "rvol": 0.59
   },
   {
    "tk": "MU",
@@ -532,7 +556,7 @@
    "stop": null,
    "new": false,
    "val": "guenstig",
-   "rvol": 1.28
+   "rvol": 1.26
   },
   {
    "tk": "TSM",
@@ -546,7 +570,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.7
+   "rvol": 0.75
   },
   {
    "tk": "GOOGL",
@@ -560,7 +584,7 @@
    "stop": null,
    "new": false,
    "val": "guenstig",
-   "rvol": 0.94
+   "rvol": 0.83
   },
   {
    "tk": "AKAM",
@@ -575,7 +599,21 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.81
+   "rvol": 0.96
+  },
+  {
+   "tk": "ULTA",
+   "name": "Ulta Beauty",
+   "lvl": "warn",
+   "label": "⚠️ Warnung: absichern",
+   "why": [
+    "Schluss unter SMA 50 – kurzfristiger Trend gebrochen"
+   ],
+   "idea": "Stop nachziehen, nächste Unterstützung SMA 200 (548,14)",
+   "stop": null,
+   "new": true,
+   "val": "fair",
+   "rvol": 1.91
   },
   {
    "tk": "PTC",
@@ -583,14 +621,14 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 0,2 % unter 52W-Hoch",
+    "Aufwärtstrend, 0,3 % unter 52W-Hoch",
     "Rücksetzer an SMA 50 im Aufwärtstrend"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 195,14 (-0,7 %)",
-   "stop": 195.1392,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 195,22 (-0,6 %)",
+   "stop": 195.22,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.45
+   "rvol": 0.49
   },
   {
    "tk": "EZJ",
@@ -598,28 +636,15 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 0,3 % unter 52W-Hoch",
-    "Rücksetzer an SMA 50 im Aufwärtstrend"
+    "Aufwärtstrend, 0,4 % unter 52W-Hoch",
+    "Rücksetzer an SMA 50 im Aufwärtstrend",
+    "Handelsvolumen 2,6× über dem Schnitt – ungewöhnlich viel Bewegung"
    ],
    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,87 (-1,5 %)",
-   "stop": 6.8695,
+   "stop": 6.8694,
    "new": false,
    "val": null,
-   "rvol": 1.49
-  },
-  {
-   "tk": "AMZN",
-   "name": "Amazon",
-   "lvl": "watch",
-   "label": "👀 Beobachten",
-   "why": [
-    "Rücksetzer an SMA 50 im Aufwärtstrend"
-   ],
-   "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
-   "stop": null,
-   "new": true,
-   "val": "fair",
-   "rvol": 0.87
+   "rvol": 2.56
   },
   {
    "tk": "ALV",
@@ -633,21 +658,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.17
-  },
-  {
-   "tk": "FROG",
-   "name": "JFrog",
-   "lvl": "watch",
-   "label": "👀 Beobachten",
-   "why": [
-    "Rücksetzer an SMA 50 im Aufwärtstrend"
-   ],
-   "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
-   "stop": null,
-   "new": true,
-   "val": "teuer",
-   "rvol": 0.96
+   "rvol": 0.27
   },
   {
    "tk": "NET",
@@ -655,27 +666,13 @@
    "lvl": "watch",
    "label": "👀 Beobachten",
    "why": [
-    "Rücksetzer an SMA 50 im Aufwärtstrend"
+    "Handelsvolumen 2,7× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
    ],
-   "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
+   "idea": "Nachrichtenlage prüfen – hohes Volumen kündigt oft größere Bewegungen an",
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 1.76
-  },
-  {
-   "tk": "ULTA",
-   "name": "Ulta Beauty",
-   "lvl": "watch",
-   "label": "👀 Beobachten",
-   "why": [
-    "Rücksetzer an SMA 50 im Aufwärtstrend"
-   ],
-   "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
-   "stop": null,
-   "new": true,
-   "val": "fair",
-   "rvol": 1.94
+   "rvol": 2.71
   }
  ],
  "note": "Regelbasierte Signale aus Kursdaten, keine Anlageberatung.",
