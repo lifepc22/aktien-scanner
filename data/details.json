@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T03:02:59+00:00",
+"updated": "2026-12-16T03:32:44+00:00",
 "av": {
 "date": "2026-12-16",
 "used": 2,
@@ -211,20 +211,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"APLD",
-"ASML",
-"CRWV",
-"DOCN",
-"FROG",
-"GLXY",
-"IONQ",
-"NFLX",
-"ORCL",
-"REGN",
-"RHM",
-"RKLB",
-"SNDK"
+"AFRM",
+"AMAT",
+"BABA",
+"CLSK",
+"CORZ",
+"HIVE",
+"MARA",
+"MU",
+"NVDA",
+"RIOT",
+"S",
+"SATS",
+"TTD",
+"ULTA"
 ],
 "stocks": {
 "MU": {
@@ -239,6 +239,26 @@
 },
 "tk": "MU",
 "news": [
+{
+"id": "94c07598-87b5-393e-af9e-0eae37dc652c",
+"t": "Micron Reports on Thursday. History Says What Sandisk Stock Usually Does the Day After.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/micron-reports-thursday-history-says-022002420.html",
+"ts": 1797387602,
+"de": "Micron legt am Donnerstag Zahlen vor. Was die Historie über die Sandisk-Aktie am Folgetag zeigt.",
+"s": "o",
+"r": 3
+},
+{
+"id": "70e0f218-70e5-3b26-91a9-239125749780",
+"t": "Micron Technology (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-stock-gets-020832616.html",
+"ts": 1797386912,
+"de": "Micron-Aktie erhält Fair-Value-Kürzung, Analysten sind sich bei der KI-Speichernachfrage uneinig.",
+"s": "n",
+"r": 3
+},
 {
 "id": "19f684a3-303c-38ec-99f1-be2a08cad1bd",
 "t": "Why Sandisk Stock Fell Today",
@@ -290,12 +310,12 @@
 "r": 2
 },
 {
-"id": "1367410b-35d9-3adb-a4fe-0adaae2740dc",
+"id": "fh144625780",
 "t": "Why Micron Stock Keeps Going Up",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-keeps-going-182701508.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=df2ca076031c684fc26f1b37469ef439d2ff45d98af73feadc047c04c6818455",
 "ts": 1797359221,
-"de": "Warum die Micron-Aktie weiter steigt",
+"de": "Warum die Micron-Aktie weiter steigt.",
 "s": "p",
 "r": 2
 },
@@ -318,29 +338,9 @@
 "de": "Chipaktien versuchen Comeback, nachdem Oracle-Zahlen den KI-Handel beflügeln",
 "s": "p",
 "r": 3
-},
-{
-"id": "fh144624445",
-"t": "Micron Just Unlocked a $35 Billion Buyback Days Before December 17 Earnings",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=15c606e722f189fbfb40d557e58292ea3a781592f55f1991d813b07f3df9b72e",
-"ts": 1797356705,
-"de": "Micron gibt vor den Zahlen am 17. Dezember einen 35-Milliarden-Dollar-Rückkauf frei",
-"s": "p",
-"r": 5
-},
-{
-"id": "479502f7-c178-32c2-95fe-b7ac042e6664",
-"t": "S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises",
-"src": "Reuters",
-"url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html",
-"ts": 1797356160,
-"de": "S&P 500 fällt, da Verluste bei Banken und Energie die KI-Gewinne bremsen; Oracle steigt",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-16T01:32+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -434,7 +434,7 @@
 "oi": 0.97,
 "pv": 227464,
 "cv": 320977,
-"po": 434737,
+"po": 434706,
 "co": 447406,
 "exp": 4,
 "asOf": "2026-12-16"
@@ -456,7 +456,7 @@
 "mean": 1.375,
 "n": 45
 },
-"at": "2026-12-16T01:32+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "NVDA": {
 "rd": {
@@ -470,6 +470,86 @@
 },
 "tk": "NVDA",
 "news": [
+{
+"id": "3b2276eb-0350-30ca-8dd1-2557d0f2ab42",
+"t": "Exclusive-Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show",
+"src": "Reuters",
+"url": "https://finance.yahoo.com/technology/ai/articles/exclusive-inspur-linked-firms-shipped-030312210.html",
+"ts": 1797390192,
+"de": "Mit Inspur verbundene Firmen lieferten nach US-Sperre Server für 4 Milliarden Dollar an ByteDance.",
+"s": "n",
+"r": 3
+},
+{
+"id": "7c530ae5-9202-3c78-8b51-21930fd196b4",
+"t": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-warning-jensen-huang-030300908.html",
+"ts": 1797390180,
+"de": "Anthropic-Chef warnt Jensen Huang und Mark Zuckerberg.",
+"s": "o",
+"r": 2
+},
+{
+"id": "495a5ed3-cb03-3005-aafc-f4e0e77248fa",
+"t": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+"src": "Reuters",
+"url": "https://finance.yahoo.com/news/nvidia-ceo-huang-disclosed-more-004536234.html",
+"ts": 1797389764,
+"de": "Nvidia-Chef Huang soll laut Quellen mehrere Affären mit Ausländerinnen eingeräumt haben.",
+"s": "n",
+"r": 2
+},
+{
+"id": "676663b2-2f44-35f4-93b4-fa4f81ad6ccc",
+"t": "Michael Burry Says 2027 Bear Market Warning ‘Sounds Familiarish’ — Jim Cramer Shares 3 Rules To Survive The Rout",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-says-2027-bear-024541804.html",
+"ts": 1797389141,
+"de": "Michael Burry warnt vor Bärenmarkt 2027; Jim Cramer nennt drei Regeln zum Überleben.",
+"s": "n",
+"r": 2
+},
+{
+"id": "439386c2-2637-3dce-9d18-efa8335e63f8",
+"t": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvda-stock-drops-20-month-021552072.html",
+"ts": 1797387352,
+"de": "NVDA-Aktie fällt auf 20-Monatstief, Huang soll mehr Affären als bisher offengelegt haben.",
+"s": "n",
+"r": 2
+},
+{
+"id": "f0c2d495-33df-3316-86e8-b35c5c17ae70",
+"t": "Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today?",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-did-nvda-stla-usar-021352080.html",
+"ts": 1797387232,
+"de": "Warum NVDA, STLA und USAR heute auf 52-Wochen-Tiefs fielen?",
+"s": "n",
+"r": 2
+},
+{
+"id": "33bdff86-b285-39fe-8d89-e035de690d47",
+"t": "Trump Says Jensen Huang Has ‘Right’ to Work for China if US Treats Him Badly Enough: ‘Things Like That Can Happen’",
+"src": "Benzinga",
+"url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-jensen-huang-china-020549127.html",
+"ts": 1797386749,
+"de": "Trump sagt, Huang habe das ‚Recht‘, für China zu arbeiten, wenn die USA ihn schlecht behandeln.",
+"s": "o",
+"r": 2
+},
+{
+"id": "4c4bb172-467f-3133-849b-10639d22d982",
+"t": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips",
+"src": "The Wall Street Journal",
+"url": "https://finance.yahoo.com/m/4c4bb172-467f-3133-849b-10639d22d982/the-chinese-military-has.html",
+"ts": 1797386400,
+"de": "Chinesisches Militär entwickelt großen Appetit auf Nvidia-Chips.",
+"s": "o",
+"r": 2
+},
 {
 "id": "cfcf8367-01cf-318d-88b1-9ea17c0a9297",
 "t": "Market Chatter: US Exports of Computer Equipment to Malaysia Surge Amid AI Boom",
@@ -489,89 +569,9 @@
 "de": "Nvidia soll Zahlungs- und Finanzierungsbedingungen für große US-Cloud-Kunden verbessert haben",
 "s": "p",
 "r": 4
-},
-{
-"id": "21aa17b8-543d-3a84-8deb-9fd364967b9f",
-"t": "Alice Huang and Megaspeed Were a Central Pipeline of Nvidia Chips for China Despite Denials: Report",
-"src": "International Business Times",
-"url": "https://finance.yahoo.com/technology/ai/articles/alice-huang-megaspeed-were-central-234802263.html",
-"ts": 1797378482,
-"de": "Alice Huang und Megaspeed waren laut Bericht trotz Dementis zentrale Nvidia-Chip-Pipeline nach China",
-"s": "n",
-"r": 4
-},
-{
-"id": "dda01f3c-b1e1-31d6-a572-649925cf2f4e",
-"t": "Nvidia investors may be mistaking a warning for an opportunity",
-"src": "TheStreet",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-investors-may-mistaking-warning-233300918.html",
-"ts": 1797377580,
-"de": "Nvidia-Anleger verwechseln womöglich eine Warnung mit einer Chance",
-"s": "o",
-"r": 2
-},
-{
-"id": "b6d32695-5725-3fdd-affc-b5d61500670b",
-"t": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
-"src": "Investor's Business Daily",
-"url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-dow%2C.html",
-"ts": 1797376801,
-"de": "Dow-Jones-Futures: Dow und Nvidia erreichen neue Tiefs; Anthropic, SpaceX, Cloudflare steigen",
-"s": "n",
-"r": 2
-},
-{
-"id": "f1740549-387c-43e2-b296-7073fb75e143",
-"t": "Congress looks unlikely to pass annual defense bill this year, leaving chip restrictions and other business provisions in limbo",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/congress-looks-unlikely-to-pass-annual-defense-bill-this-year-leaving-chip-restrictions-and-other-business-provisions-in-limbo-231357923.html",
-"ts": 1797376437,
-"de": "Kongress dürfte die jährliche Verteidigungsvorlage dieses Jahr nicht verabschieden, Chipbeschränkungen bleiben offen",
-"s": "n",
-"r": 3
-},
-{
-"id": "902909a2-2d08-3384-bd51-9b1a0d11cd62",
-"t": "Nvidia Suspends China Shipments of Four Chips Still Cleared for Export",
-"src": "CryptoProwl",
-"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-four-224600706.html",
-"ts": 1797374760,
-"de": "Nvidia stoppt China-Lieferungen von vier Chips, die noch für den Export freigegeben waren",
-"s": "n",
-"r": 5
-},
-{
-"id": "fh144627868",
-"t": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=d3adebddc68583e131892887270eef567f4a2e91e0187b991d783a43488a8e48",
-"ts": 1797374297,
-"de": "Börse heute, 15. Dez.: Oracle-Gewinne reichen nicht gegen hartnäckige Inflationsdaten",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144627874",
-"t": "BofA Sees Another “10 to 15 Percent Decline” in Chip Stocks. Nvidia Dip Buyers Are Early",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=adf8bc393fe55dda592fb66ab3f49724f3ec590fc2db71e461b4080a6bfaa934",
-"ts": 1797373517,
-"de": "BofA sieht weiteren Rückgang der Chipwerte um 10 bis 15 Prozent; Nvidia-Käufer sind früh dran",
-"s": "n",
-"r": 4
-},
-{
-"id": "378e1f25-1e1e-42a6-aa2c-b704848e0f52",
-"t": "Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu.",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/trump-and-xi-dine-tonight-trade-truce-rare-earth-exports-and-chip-regulations-may-not-be-on-the-menu-161144114.html",
-"ts": 1797373271,
-"de": "Trump und Xi essen heute Abend; Handelswaffenstillstand, Seltene-Erden-Exporte und Chipregeln stehen womöglich nicht auf der Agenda",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-16T01:32+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 21,
 "buy": 37,
@@ -666,7 +666,7 @@
 "pv": 985373,
 "cv": 1156506,
 "po": 1665854,
-"co": 2515306,
+"co": 2515286,
 "exp": 4,
 "asOf": "2026-12-16"
 },
@@ -687,7 +687,7 @@
 "mean": 1.6615,
 "n": 58
 },
-"at": "2026-12-16T01:32+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "AMD": {
 "rd": {
@@ -3995,7 +3995,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-16T01:03+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -4083,7 +4083,7 @@
 "mean": 3.0571,
 "n": 30
 },
-"at": "2026-12-16T01:03+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "S": {
 "rd": {
@@ -4198,7 +4198,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-16T01:03+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4293,12 +4293,12 @@
 "pv": 1773,
 "cv": 1992,
 "po": 14389,
-"co": 31371,
+"co": 31350,
 "exp": 4,
 "asOf": "2026-12-16"
 },
 "yfund": {
-"pf": 65.8952,
+"pf": 69.059,
 "pe": null,
 "mc": 11042355200.0,
 "nm": -27.766,
@@ -4314,7 +4314,7 @@
 "mean": 2.0588,
 "n": 30
 },
-"at": "2026-12-16T01:03+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "AFRM": {
 "rd": {
@@ -4426,7 +4426,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-16T01:32+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4514,7 +4514,7 @@
 "mean": 1.4286,
 "n": 33
 },
-"at": "2026-12-16T01:32+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "NET": {
 "rd": {
@@ -9954,6 +9954,16 @@
 "tk": "AMAT",
 "news": [
 {
+"id": "2c727cdb-1507-3ed0-b091-ac37913c5479",
+"t": "Top Research Reports for Amazon, Morgan Stanley & Applied Materials",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-amazon-morgan-214000257.html",
+"ts": 1797370800,
+"de": "Top-Research-Berichte zu Amazon, Morgan Stanley und Applied Materials.",
+"s": "o",
+"r": 2
+},
+{
 "id": "34dc5408-81db-3745-81c3-3e33f8b2e862",
 "t": "Applied Materials (AMAT): Extended Customer Visibility Anchors Long-Term Equipment Moat",
 "src": "Insider Monkey",
@@ -10042,19 +10052,9 @@
 "de": "„Was, wenn dieser schreckliche Tag nie kommt“, fragt Sandisks CEO; Anleger, die auf einen NAND-Einbruch warten, sollten zuhören.",
 "s": "p",
 "r": 2
-},
-{
-"id": "65354f11-2274-3136-bc39-06eb9cc5f4a9",
-"t": "Micron Built 1-Beta DRAM “Without EUV,” Says Its CEO. By His Own Words, Its Next Nodes Can’t Skip It",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/micron-built-1-beta-dram-145102425.html",
-"ts": 1797259862,
-"de": "Micron-CEO: 1-Beta-DRAM wurde „ohne EUV“ gebaut; seine nächsten Knoten kommen ohne EUV nicht aus.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-16T01:03+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -10114,7 +10114,7 @@
 "pv": 18439,
 "cv": 7259,
 "po": 57542,
-"co": 55529,
+"co": 55519,
 "exp": 4,
 "asOf": "2026-12-16"
 },
@@ -10135,7 +10135,7 @@
 "mean": 1.45,
 "n": 35
 },
-"at": "2026-12-16T01:03+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "ULTA": {
 "rd": {
@@ -10250,7 +10250,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-16T01:03+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 16,
@@ -10343,15 +10343,15 @@
 "vol": 1.48,
 "oi": 1.56,
 "pv": 1327,
-"cv": 899,
+"cv": 896,
 "po": 7418,
-"co": 4770,
+"co": 4767,
 "exp": 4,
 "asOf": "2026-12-16"
 },
 "yfund": {
-"pf": 18.4834,
-"pe": 21.233,
+"pf": 18.6435,
+"pe": 21.8366,
 "mc": 25157898240.0,
 "nm": 9.339,
 "gm": 43.059,
@@ -10366,7 +10366,7 @@
 "mean": 1.75,
 "n": 25
 },
-"at": "2026-12-16T01:03+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "MARA": {
 "rd": {
@@ -10478,7 +10478,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-16T01:03+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 10,
@@ -10594,7 +10594,7 @@
 "mean": 2.3125,
 "n": 14
 },
-"at": "2026-12-16T01:03+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "CLSK": {
 "rd": {
@@ -10706,7 +10706,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-16T01:03+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 15,
@@ -10785,9 +10785,9 @@
 "vol": 0.12,
 "oi": 0.19,
 "pv": 2498,
-"cv": 20161,
-"po": 39247,
-"co": 205138,
+"cv": 20159,
+"po": 38503,
+"co": 200355,
 "exp": 4,
 "asOf": "2026-12-16"
 },
@@ -10808,7 +10808,7 @@
 "mean": 1.4375,
 "n": 15
 },
-"at": "2026-12-16T01:03+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "RIOT": {
 "rd": {
@@ -10923,7 +10923,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-16T01:03+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -10982,7 +10982,7 @@
 "oi": 0.62,
 "pv": 30196,
 "cv": 80409,
-"po": 282334,
+"po": 282332,
 "co": 456091,
 "exp": 4,
 "asOf": "2026-12-16"
@@ -11004,7 +11004,7 @@
 "mean": 1.3478,
 "n": 23
 },
-"at": "2026-12-16T01:03+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "HIVE": {
 "rd": {
@@ -11066,7 +11066,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-16T01:03+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -11147,7 +11147,7 @@
 "mean": null,
 "n": 9
 },
-"at": "2026-12-16T01:03+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "CORZ": {
 "rd": {
@@ -11259,7 +11259,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-16T01:03+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -11350,16 +11350,16 @@
 },
 "pc": {
 "vol": 0.65,
-"oi": 0.41,
+"oi": 0.42,
 "pv": 12534,
 "cv": 19187,
-"po": 124625,
-"co": 307286,
+"po": 127385,
+"co": 302958,
 "exp": 4,
 "asOf": "2026-12-16"
 },
 "yfund": {
-"pf": 57.6667,
+"pf": 53.7484,
 "pe": null,
 "mc": 3354478592.0,
 "nm": -18.31,
@@ -11375,7 +11375,7 @@
 "mean": 1.3043,
 "n": 22
 },
-"at": "2026-12-16T01:03+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "SATS": {
 "rd": {
@@ -11487,7 +11487,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-16T01:03+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 8,
@@ -11551,7 +11551,7 @@
 "mean": null,
 "n": null
 },
-"at": "2026-12-16T01:03+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "BABA": {
 "rd": {
@@ -11666,7 +11666,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-16T01:03+00:00",
+"newsAsOf": "2026-12-16T03:32+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11684,10 +11684,10 @@
 "asOf": "2026-12-16"
 },
 "tgt": {
-"a": 155.3098,
-"md": 158.6103,
-"h": 204.4976,
-"l": 77.7109,
+"a": 154.8747,
+"md": 158.1659,
+"h": 203.9246,
+"l": 77.4932,
 "n": 40,
 "src": "Yahoo",
 "asOf": "2026-12-16"
@@ -11743,11 +11743,11 @@
 },
 "pc": {
 "vol": 1.16,
-"oi": 0.51,
-"pv": 24760,
-"cv": 21400,
-"po": 146606,
-"co": 285495,
+"oi": 0.56,
+"pv": 24754,
+"cv": 21396,
+"po": 158374,
+"co": 284554,
 "exp": 4,
 "asOf": "2026-12-16"
 },
@@ -11768,7 +11768,7 @@
 "mean": 1.375,
 "n": 40
 },
-"at": "2026-12-16T01:03+00:00"
+"at": "2026-12-16T03:32+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
