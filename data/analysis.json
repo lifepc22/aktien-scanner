@@ -250,29 +250,29 @@
   "risiken": "Die hohe Bewertung birgt Rückschlagrisiko, das Analysten-Kursziel liegt unter dem aktuellen Kurs. Die Verschuldung ist mit einem Schulden/Eigenkapital-Verhältnis von 3,76 hoch."
  },
  "AMZN": {
-  "asOf": "2026-12-16T16:06+00:00",
+  "asOf": "2026-12-16T22:35+00:00",
   "basis": "2026-12-16",
   "bilanz": "Netto-Cash, solide Marge",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Schluss unter SMA 200, Trend gebrochen",
-    "typ": "bad"
+    "text": "Free-Cashflow-Marge von 21,1 %",
+    "typ": "ok"
    },
    {
-    "text": "Letztes Quartal unter Gewinnerwartung",
+    "text": "Gewinn je Aktie zuletzt rückläufig",
     "typ": "warn"
    },
    {
-    "text": "Analysten mehrheitlich Kauf, Ziel 327 USD",
-    "typ": "ok"
+    "text": "Letztes Quartal unter Gewinnerwartung",
+    "typ": "bad"
    }
   ],
-  "fazit": "Amazon notiert bei 247,65 USD und liegt 12,8 % unter dem 52-Wochen-Hoch. Der Kurs hat die 200-Tage-Linie nach unten verlassen, das Trend-Signal steht auf Verkauf/Stop prüfen, der RSI liegt bei 43. Die Bewertung gilt mit KGV 20 und PEG 0,77 als fair. Analysten sehen ein Kursziel von 327 USD, rund 32 % über dem Kurs, bei 66 von 70 Empfehlungen Kauf. Das wichtigste Thema ist das Quartal bis September, das beim Gewinn je Aktie 5,6 % unter den Erwartungen lag.",
-  "lvl": "danger",
+  "fazit": "Amazon notiert bei 250,29 USD und liegt knapp 12 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist laut Signal intakt (RSI 45). Mit KGV 20 gilt die Aktie als fair bewertet, das Analystenkursziel von 327 USD liegt rund 31 % darüber, und 66 von 70 Analysten empfehlen Kauf. Das letzte Quartal verfehlte die Gewinnerwartung um 5,6 %. Aktuelles Thema sind der Laser-Lieferdeal mit STMicroelectronics für KI-Chips und die Frage, ob Big Tech die KI-Ausgaben kürzt.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie ging im Quartal gegenüber dem Vorjahr um 3,1 % zurück und verfehlte die Erwartungen. Der Kurs liegt unter der langfristigen Trendlinie, der Markt ist laut VIX (24,9) nervös."
+  "risiken": "Der Gewinn je Aktie sinkt im Vorjahresvergleich um 3,1 %, die Quartalszahlen blieben unter Erwartung. Der Liquiditätsgrad von 0,99 und das Beta von 1,47 deuten auf erhöhte Schwankungsanfälligkeit hin."
  },
  "APLD": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -904,29 +904,29 @@
   "risiken": "Der Umsatz im letzten Quartal brach um 71,6 % ein und der Gewinn sank um 36,1 %. Die hohe Beta von 3,74 und die Branchenwarnungen zu KI-Infrastruktur verstärken Kursschwankungen deutlich."
  },
  "GOOGL": {
-  "asOf": "2026-12-16T16:35+00:00",
+  "asOf": "2026-12-16T22:35+00:00",
   "basis": "2026-12-16",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Abwärtstrend, 35 % unter 52W-Hoch",
-    "typ": "bad"
-   },
-   {
-    "text": "Günstige Bewertung, KGV 13,8",
+    "text": "Netto-Cash von 139 Mrd. USD",
     "typ": "ok"
    },
    {
-    "text": "Gewinn je Aktie verfehlt Erwartung um 14 %",
+    "text": "Kurs unter 200-Tage-Linie im Abwärtstrend",
     "typ": "warn"
+   },
+   {
+    "text": "Nettomarge von 50 %, Umsatz plus 24,7 %",
+    "typ": "ok"
    }
   ],
-  "fazit": "Alphabet notiert bei 260,12 USD und damit 35 % unter dem 52-Wochen-Hoch; der Trend ist klar abwärts, der Scanner gibt ein Verkaufs- bzw. Stop-Signal. Die Bewertung ist mit einem KGV von 13,8 und einem PEG von 0,88 günstig, die letzten Quartalszahlen verfehlten jedoch die Erwartungen beim Gewinn je Aktie um 14,1 %. Analysten sehen ein Kursziel von im Schnitt 392 USD, und die große Mehrheit empfiehlt die Aktie zum Kauf. Im Fokus stehen aktuell Klagen mehrerer Staaten wegen Sicherheitsbedenken bei KI sowie ein Vergleich mit der FTC.",
-  "lvl": "danger",
+  "fazit": "Alphabet notiert bei 266,0 USD und liegt unter der 200-Tage-Linie in einem Abwärtstrend, rund 34 % unter dem 52-Wochen-Hoch. Mit einem KGV von 13,8 und einem PEG von 0,88 gilt die Aktie laut Regel als günstig bewertet. Die Analysten sehen im Durchschnitt ein Kursziel von 392 USD, das etwa 47 % über dem Kurs liegt, bei 59 von 68 Empfehlungen auf Kauf. Das wichtigste Thema sind die Zahlen des Quartals bis September, die beim Gewinn je Aktie unter den Erwartungen blieben, während der Umsatz um 24,7 % wuchs.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie ging im letzten Quartal um 25 % zurück, und der Markt ist insgesamt angespannt, mit einem VIX von 24,9 und einem Nasdaq 100 deutlich unter der 200-Tage-Linie. Regulatorischer Druck durch Staaten und Klagen wegen KI könnte die Geschäftsentwicklung zusätzlich belasten."
+  "risiken": "Der Gewinn je Aktie ist im letzten Quartal um 25 % gesunken und hat die Erwartungen verfehlt. Der Markt insgesamt ist schwach, der VIX liegt bei 23,8 und der Nasdaq 100 notiert 7 % unter seiner 200-Tage-Linie."
  },
  "HIVE": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -1804,29 +1804,29 @@
   "risiken": "Die Aktie ist stark schwankungsanfällig mit einem Beta von 3,5 und befindet sich in einem Abwärtstrend. Hohe Insider-Verkäufe von 57,8 Mio. USD und ein Put/Call-Verhältnis von 0,86 deuten auf zurückhaltende Stimmung hin."
  },
  "SNOW": {
-  "asOf": "2026-12-14T22:35+00:00",
-  "basis": "2026-12-14",
-  "bilanz": "Hohe Verschuldung, Verluste, Netto-Cash 5,4 Mrd.",
+  "asOf": "2026-12-16T22:35+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "Netto-Cash, starker Free-Cashflow, aber Verluste",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Umsatz im Quartal um 43 % gewachsen",
+    "text": "Umsatz im Quartal +43 % zum Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "Teuer bewertet, Kurs-Umsatz 15,8",
-    "typ": "warn"
+    "text": "Kurs-Umsatz-Verhältnis 16,9, als teuer eingestuft",
+    "typ": "bad"
    },
    {
-    "text": "Insider verkauften für 469 Mio. USD",
-    "typ": "bad"
+    "text": "Insider verkauften für 460 Mio. USD, keine Käufe",
+    "typ": "warn"
    }
   ],
-  "fazit": "Snowflake notiert bei 278,10 USD und damit 24,6 % unter dem 52-Wochen-Hoch. Der Trend ist laut Signal intakt, der RSI liegt bei 46,2. Die Bewertung gilt als teuer (Kurs-Umsatz 15,8, erwartetes KGV 88,2). Analysten sehen im Schnitt ein Kursziel von 433,41 USD, das wären rund 56 % Potenzial, bei 50 Empfehlungen überwiegend Kauf. Das aktuelle Thema sind die Erholung der Softwarewerte und die Frage, warum die Aktie zuletzt schwächelte, da die letzten Zahlen das Gewinnziel um 6,4 % verfehlten.",
+  "fazit": "Snowflake notiert bei 280,84 USD und liegt rund 24 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist laut Signal intakt. Die Bewertung wird als teuer eingestuft (Kurs-Umsatz-Verhältnis 16,9, erwartetes KGV 89). Analysten sehen im Ø-Kursziel von 431 USD rund 54 % Potenzial, die Empfehlungen sind überwiegend positiv. Im Vordergrund stehen die KI-Cloud-Vereinbarung in den VAE und das starke Umsatzwachstum von 43 % im Quartal.",
   "lvl": "hold",
   "model": "claude-haiku-5-5",
-  "period": "2026-12-31",
-  "risiken": "Die Nettomarge liegt bei -17,22 % und die Verschuldung ist mit einem Schulden-Eigenkapital-Verhältnis von 4,51 hoch. Zudem verfehlte der letzte Quartalsgewinn die Erwartung, und 96 Insider-Verkäufe über 469,3 Mio. USD stehen keinen Käufen gegenüber."
+  "period": null,
+  "risiken": "Die Aktie ist mit einem Kurs-Umsatz-Verhältnis von 16,9 hoch bewertet und schreibt weiter Verluste (Nettomarge -17 %). Die Verschuldung im Verhältnis zum Eigenkapital ist mit 4,5 hoch."
  },
  "SOFI": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -1954,9 +1954,9 @@
   "risiken": "Der Umsatz stagniert mit minus 0,5 % zum Vorjahr, der Gewinn je Aktie ist um 65 % gefallen. Zudem steht der Preisdruck laut einer aktuellen Abstufung im Fokus."
  },
  "ULTA": {
-  "asOf": "2026-12-16T16:06+00:00",
+  "asOf": "2026-12-16T22:35+00:00",
   "basis": "2026-12-16",
-  "bilanz": "Solide Bilanz, moderate Verschuldung",
+  "bilanz": "Netto-Cash, solide Marge",
   "bilanzKlasse": "g",
   "chips": [
    {
@@ -1964,19 +1964,19 @@
     "typ": "ok"
    },
    {
-    "text": "Aktienanzahl im Jahresvergleich um 5,4 % gesunken",
+    "text": "Aktienanzahl 5,36 % niedriger zum Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "Put/Call-Verhältnis über 1, vorsichtig",
+    "text": "Insider-Verkäufe über 9 Mio. USD",
     "typ": "warn"
    }
   ],
-  "fazit": "Ulta Beauty steht im intakten Aufwärtstrend, der Kurs liegt 13,5 % unter dem 52-Wochen-Hoch, das Handelsvolumen ist gering. Die Bewertung gilt als fair (KGV 23, PEG 1,9), die letzten Zahlen lagen leicht über den Erwartungen. Analysten sehen im Schnitt 14 % Potenzial zum Kursziel von 696,8 USD. Das wichtigste Thema aus den News sind Pläne für Duft- und KI-Initiativen zur Beschleunigung des Gewinnwachstums. Die Insider verkauften zuletzt Aktien für rund 9 Mio. USD, was oft planbedingt ist.",
-  "lvl": "hold",
+  "fazit": "Ulta Beauty steht im Aufwärtstrend, der Kurs ist nach einem Rücksetzer an der 50-Tage-Linie derzeit im Beobachtungsmodus, rund 12,5 % unter dem 52-Wochen-Hoch. Mit einem KGV von 23 wird die Aktie als fair bewertet eingestuft, die letzten Zahlen lagen leicht über den Erwartungen. Die Analysten sehen im Schnitt ein Kursziel von 696,8 USD, rund 12,7 % über dem Kurs. Das wichtigste Thema aus den News sind Duft- und KI-Initiativen für schnelleres Gewinnwachstum.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Das Put/Call-Verhältnis von 1,33 zeigt eine eher vorsichtige Anlegerstimmung. Der Markt insgesamt ist schwach, der VIX liegt bei 24,9 und der Nasdaq 100 notiert 8,4 % unter seiner 200-Tage-Linie."
+  "risiken": "Insider haben in den letzten 90 Tagen Aktien im Wert von rund 9,08 Mio. USD verkauft, und das Put/Call-Verhältnis von 1,43 zeigt eine vorsichtige Stimmung unter Optionshändlern. Das Marktumfeld ist gemischt, der VIX liegt bei 23,8 und der S&P 500 liegt unter seiner 200-Tage-Linie."
  },
  "UNH": {
   "asOf": "2026-12-16T09:05+00:00",
