@@ -150,29 +150,29 @@
   "risiken": "Der Abwärtstrend und ein Beta von 3,95 bedeuten hohe Kursschwankungen. Die Bewertung setzt anhaltend starkes Wachstum voraus, und der Put/Call-Wert von 1,2 zeigt vorsichtige Optionsmarktstimmung."
  },
  "ALV": {
-  "asOf": "2026-12-14T12:05+00:00",
-  "basis": "2026-12-11",
-  "bilanz": "Solide Marge, moderate Verschuldung",
+  "asOf": "2026-12-16T16:06+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "Solide, aber Verschuldung spürbar",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Fair bewertet, KGV 14",
+    "text": "Schluss unter SMA 50, kurzfristiger Trend gebrochen",
+    "typ": "warn"
+   },
+   {
+    "text": "Letztes Quartal 6,2 % unter Gewinnerwartung",
+    "typ": "bad"
+   },
+   {
+    "text": "KGV 13, Dividendenrendite 2,65 %",
     "typ": "ok"
-   },
-   {
-    "text": "Letztes Quartal unter Erwartung",
-    "typ": "warn"
-   },
-   {
-    "text": "Kursziel praktisch am Kurs",
-    "typ": "warn"
    }
   ],
-  "fazit": "Die Allianz-Aktie notiert bei 451,90 EUR und damit 5,3 % unter dem 52-Wochen-Hoch. Das Signal lautet Beobachten: Die Aktie setzt im intakten Aufwärtstrend an der 50-Tage-Linie zurück. Bewertet wird sie als fair mit einem KGV von 14. Das Analystenkursziel liegt mit 458 EUR nahezu auf Kursniveau, der Konsens lautet Halten. Das zuletzt verfehlte Quartal (Gewinn je Aktie 6,2 % unter Erwartung) ist das wichtigste Thema.",
-  "lvl": "watch",
+  "fazit": "Die Allianz-Aktie notiert bei 448,50 EUR und liegt 6 % unter dem 52-Wochen-Hoch. Der kurzfristige Trend ist gebrochen, da der Schlusskurs unter dem 50-Tage-Schnitt liegt, während der übergeordnete Trend noch aufwärts zeigt. Mit einem KGV von 13 gilt die Aktie als fair bewertet. Das Analystenkursziel von 458 EUR liegt nur 2 % über dem Kurs, der Konsens lautet Halten. Das wichtigste Thema ist das zuletzt schwächere Quartal mit einem Gewinn je Aktie um 6 % unter Erwartung.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie ging im letzten Quartal um 6,8 % zurück, der Umsatz sank leicht. Die Nettomarge liegt bei 5,6 %, und die Verschuldung (Schulden/Eigenkapital 0,79) ist spürbar."
+  "risiken": "Das Quartalsergebnis verfehlte die Erwartungen und der Gewinn je Aktie sank gegenüber dem Vorjahr um knapp 7 %. Der Markt insgesamt ist unter Druck, der VIX liegt bei 24,9 und der Nasdaq 100 liegt 8,4 % unter seiner 200-Tage-Linie."
  },
  "AMAT": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -250,29 +250,29 @@
   "risiken": "Die hohe Bewertung birgt Rückschlagrisiko, das Analysten-Kursziel liegt unter dem aktuellen Kurs. Die Verschuldung ist mit einem Schulden/Eigenkapital-Verhältnis von 3,76 hoch."
  },
  "AMZN": {
-  "asOf": "2026-12-16T14:05+00:00",
-  "basis": "2026-12-15",
-  "bilanz": "Solide Marge, moderate Verschuldung",
+  "asOf": "2026-12-16T16:06+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "Netto-Cash, solide Marge",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Analysten mehrheitlich Kaufempfehlungen",
-    "typ": "ok"
+    "text": "Schluss unter SMA 200, Trend gebrochen",
+    "typ": "bad"
    },
    {
     "text": "Letztes Quartal unter Gewinnerwartung",
     "typ": "warn"
    },
    {
-    "text": "Regulatorischer Druck in New York",
-    "typ": "warn"
+    "text": "Analysten mehrheitlich Kauf, Ziel 327 USD",
+    "typ": "ok"
    }
   ],
-  "fazit": "Amazon notiert bei 250,87 USD und liegt 11,7 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist intakt, der RSI liegt bei 45,5. Die Bewertung gilt mit KGV 20 und PEG 0,77 als fair. Analysten sehen überwiegend Kaufempfehlungen, das Kursziel von im Schnitt 327 USD liegt rund 30 % über dem Kurs. Das wichtigste Thema der Schlagzeilen ist der Streit um ein mögliches New Yorker Liefergesetz, das Amazon Mehrkosten bringen könnte; das letzte Quartal verfehlte die Gewinnerwartungen leicht.",
-  "lvl": "hold",
+  "fazit": "Amazon notiert bei 247,65 USD und liegt 12,8 % unter dem 52-Wochen-Hoch. Der Kurs hat die 200-Tage-Linie nach unten verlassen, das Trend-Signal steht auf Verkauf/Stop prüfen, der RSI liegt bei 43. Die Bewertung gilt mit KGV 20 und PEG 0,77 als fair. Analysten sehen ein Kursziel von 327 USD, rund 32 % über dem Kurs, bei 66 von 70 Empfehlungen Kauf. Das wichtigste Thema ist das Quartal bis September, das beim Gewinn je Aktie 5,6 % unter den Erwartungen lag.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Das letzte Quartal blieb mit 5,6 % unter den Gewinnerwartungen, der Gewinn je Aktie sank zum Vorjahr. Regulatorischer Druck in New York und Chicago sowie eine Liquiditätsquote von 0,99 bieten zusätzliche Angriffsflächen."
+  "risiken": "Der Gewinn je Aktie ging im Quartal gegenüber dem Vorjahr um 3,1 % zurück und verfehlte die Erwartungen. Der Kurs liegt unter der langfristigen Trendlinie, der Markt ist laut VIX (24,9) nervös."
  },
  "APLD": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -325,29 +325,29 @@
   "risiken": "Culper Research wirft dem Unternehmen mutmaßliche Betrugs-Storefronts vor, was die Aktie volatil macht. Der Beta von 2,16 und das wegen hoher Zinsen angespannte Marktumfeld verstärken Kursschwankungen."
  },
  "ASML": {
-  "asOf": "2026-12-15T20:05+00:00",
-  "basis": "2026-12-15",
+  "asOf": "2026-12-16T16:06+00:00",
+  "basis": "2026-12-16",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Netto-Cash 8,9 Mrd. EUR, Marge 29,5 %",
+    "text": "Letztes Quartal Gewinn 17 % über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Kurs im Abwärtstrend, 35 % unter Hoch",
+    "text": "Unter 200-Tage-Linie im Abwärtstrend",
     "typ": "bad"
    },
    {
-    "text": "Bewertung ambitioniert, KGV ttm 44,5",
+    "text": "KGV 44,5 bei moderatem Wachstum",
     "typ": "warn"
    }
   ],
-  "fazit": "ASML notiert bei 1288,14 USD und liegt rund 35 % unter dem 52-Wochen-Hoch; das Trend-Signal steht auf Verkauf bzw. Stop prüfen im Abwärtstrend. Mit einem KGV von 44,5 (ttm) und einem KUV von 13,1 gilt die Aktie als ambitioniert bewertet, während das erwartete KGV bei 20 liegt. Die Analysten sehen im Schnitt ein Kursziel von 1985,88 USD, das etwa 54 % über dem Kurs liegt, und das letzte Quartal übertraf die Erwartungen deutlich. Aktuell dominiert das Thema US-Exportbeschränkungen für Chipanlagen nach China, das den Kurs belastet.",
-  "lvl": "danger",
+  "fazit": "ASML notiert bei 1333,20 USD und liegt 33 % unter dem 52-Wochen-Hoch. Der Kurs steht unter der 200-Tage-Linie in einem Abwärtstrend, der RSI liegt neutral bei 46,5. Bewertet ist die Aktie ambitioniert mit einem KGV von 44,5, die Analysten sehen im Durchschnitt 48 % Potenzial beim Kursziel von 1973,50 USD. Das wichtigste Thema sind die US-Pläne, Chipanlagen-Verkäufe nach China einzuschränken, die die Aktie zuletzt belastet haben.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Exportbeschränkungen für Chipanlagen nach China könnten das Geschäft belasten. Hinzu kommt der Abwärtstrend mit einem Beta von 1,98 in einem schwachen Marktumfeld, in dem der VIX bei 24,4 liegt."
+  "risiken": "Die US-Exportbeschränkungen für Chipanlagen nach China könnten das Geschäft belasten. Der Abwärtstrend unter der 200-Tage-Linie und eine hohe Schwankungsbreite (Beta 1,98) bei einem VIX von 24,9 erhöhen das Verlustrisiko."
  },
  "AXON": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -1354,9 +1354,9 @@
   "risiken": "Die Finanzierung des geplanten Ausbaus ist ungesichert und der Free-Cashflow liegt bei -694,8 % der Umsätze. Die Leerverkaufsquote von 21,6 % des Streubesitzes und ein Beta von 1,42 erhöhen die Schwankungsrisiken."
  },
  "NET": {
-  "asOf": "2026-12-15T20:05+00:00",
-  "basis": "2026-12-15",
-  "bilanz": "Netto-Cash, aber hohe Verschuldung",
+  "asOf": "2026-12-16T16:06+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "Netto-Cash, hohes Wachstum, Verluste",
   "bilanzKlasse": "a",
   "chips": [
    {
@@ -1364,19 +1364,19 @@
     "typ": "ok"
    },
    {
-    "text": "Bewertung sehr hoch, KUV 41,2",
+    "text": "Kurs-Umsatz-Verhältnis 45,3, sehr teuer",
     "typ": "warn"
    },
    {
-    "text": "144 Insider-Verkäufe in 90 Tagen",
+    "text": "Insider verkauften 121 Mio. USD, keine Käufe",
     "typ": "bad"
    }
   ],
-  "fazit": "Die Aktie steigt am 15.12. deutlich um 11,8 % auf 348,44 USD und liegt 9,3 % unter dem 52-Wochen-Hoch. Das Signal ist Beobachten: Der Trend ist aufwärts, der RSI liegt bei 55,6 und das Volumen ist doppelt so hoch wie der Schnitt. Die Bewertung gilt als sehr hoch, das Kurs-Umsatz-Verhältnis liegt bei 41,2. Analysten sehen im Schnitt ein Kursziel von 361,53 USD, also rund 3,8 % Potenzial. Das wichtigste Thema ist der KI-Deal im Volumen von 8,6 Mrd. USD, den mehrere Häuser als Wendepunkt einordnen.",
-  "lvl": "watch",
+  "fazit": "Cloudflare notiert bei 349,18 USD, 9,1 % unter dem 52-Wochen-Hoch, der Aufwärtstrend gilt laut Scanner als intakt (RSI 55,8). Die Bewertung wird als teuer eingestuft, das Kurs-Umsatz-Verhältnis liegt bei 45,3. Analysten sehen im Schnitt 368 USD Kursziel (5,4 % Potenzial). Das wichtigste Thema sind aktuelle Meldungen über eine große KI-Infrastruktur- und Entwicklerplattform-Vereinbarung.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist sehr hoch, bei einer Nettomarge von -8,75 % und einem Kurs-Umsatz-Verhältnis von 41,2. Die Verschuldung ist mit Schulden zu Eigenkapital von 3,03 deutlich erhöht."
+  "risiken": "Die Bewertung ist sehr hoch, der Gewinn ist negativ und die Nettomarge liegt bei -8,75 %. Die Verschuldung im Verhältnis zum Eigenkapital ist mit 3,03 hoch."
  },
  "NFLX": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -1504,29 +1504,29 @@
   "risiken": "Die Bewertung ist hoch, und das Wachstum ist bereits eingepreist. Insider haben in den letzten 90 Tagen 21,15 Mio. USD verkauft, ohne Käufe gegenüberzustellen. Die Nettomarge liegt bei 14,3 %, die Verschuldung bei 17,55 Schulden/Eigenkapital, und das Put/Call-Verhältnis von 6,77 deutet auf vorsichtige Anleger hin."
  },
  "PANW": {
-  "asOf": "2026-12-11T19:06+00:00",
-  "basis": "2026-12-11",
-  "bilanz": "Verschuldung moderat, Nettomarge gering",
+  "asOf": "2026-12-16T16:06+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "moderate Verschuldung, Liquidität knapp",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Letzte vier Quartale über Erwartung",
+    "text": "4 von 4 Quartalen Gewinn über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Bewertung sehr hoch, KGV 792",
+    "text": "Bewertung sehr hoch, KGV 776",
     "typ": "bad"
    },
    {
-    "text": "Insider verkauften für 79 Mio. USD",
+    "text": "Insider verkauften 77,6 Mio. USD, keine Käufe",
     "typ": "warn"
    }
   ],
-  "fazit": "Palo Alto Networks notiert bei 448,17 USD und liegt 4,9 % unter dem 52-Wochen-Hoch, der Trend zeigt nach oben, gilt aber als hoch bewertet mit einem KGV von 792 auf Basis der letzten zwölf Monate. Die letzten vier Quartale wurden übertroffen. Analysten sehen im Schnitt ein Kursziel von 418,88 USD, rund 6,5 % unter dem Kurs, bei breiter Spanne. Im Fokus stehen aktuell Kursanhebungen einiger Häuser und Aussagen zu KI-bedingten Sicherheitsbedrohungen.",
+  "fazit": "Die Aktie notiert nahe ihrem 52-Wochen-Hoch in einem Aufwärtstrend, das Signal lautet Einstieg prüfen, zugleich gilt sie als hoch bewertet. Mit einem KUV von 28,4 und einem KGV von 776 ist sie teuer, und der Gewinn schrumpft, obwohl die letzten vier Quartale die Erwartungen übertroffen haben. Die Analysten sehen im Schnitt ein Kursziel von 425,7 USD, das 6,2 % unter dem Kurs liegt, wobei die Empfehlungen überwiegend positiv ausfallen. Im Fokus stehen aktuell Kursziel-Anhebungen von JPMorgan und Stifel.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Bewertung ist sehr hoch, bei einem Kurs-Umsatz-Verhältnis von 29 und einem Gewinnrückgang von 61 % im Jahresvergleich. Der Markt insgesamt ist schwach, da der Nasdaq 100 6,4 % unter seiner 200-Tage-Linie liegt."
+  "risiken": "Die Bewertung ist sehr hoch, und bei einem schrumpfenden Gewinn von minus 61 % ist die Nettomarge mit 3,65 % dünn. Das allgemeine Marktumfeld ist mit einem VIX von 24,9 und einem Nasdaq-100-Abstand von minus 8,4 % zur 200-Tage-Linie angespannt."
  },
  "PTC": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -1954,29 +1954,29 @@
   "risiken": "Der Umsatz stagniert mit minus 0,5 % zum Vorjahr, der Gewinn je Aktie ist um 65 % gefallen. Zudem steht der Preisdruck laut einer aktuellen Abstufung im Fokus."
  },
  "ULTA": {
-  "asOf": "2026-12-16T14:05+00:00",
-  "basis": "2026-12-15",
-  "bilanz": "Netto-Cash, sehr profitabel",
+  "asOf": "2026-12-16T16:06+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "Solide Bilanz, moderate Verschuldung",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Letztes Quartal Gewinn über Erwartung",
+    "text": "Netto-Cash von 1,2 Mrd. USD",
     "typ": "ok"
    },
    {
-    "text": "Schluss unter 50-Tage-Linie, Volumen erhöht",
-    "typ": "warn"
+    "text": "Aktienanzahl im Jahresvergleich um 5,4 % gesunken",
+    "typ": "ok"
    },
    {
-    "text": "Keine Insider-Käufe, Verkäufe für 9 Mio. USD",
-    "typ": "bad"
+    "text": "Put/Call-Verhältnis über 1, vorsichtig",
+    "typ": "warn"
    }
   ],
-  "fazit": "Ulta Beauty schloss am 15.12. bei 599,20 USD und damit 5,1 % tiefer, unter der 50-Tage-Linie; der kurzfristige Trend ist gebrochen, der übergeordnete Trend bleibt aufwärts. Die Aktie ist mit einem KGV von 23 als fair bewertet eingestuft, die Analysten sehen im Schnitt 16 % Potenzial bis 696,80 USD. Das wichtigste Thema aus den News sind die Duft- und KI-Pläne für schnelleres Gewinnwachstum. Insider verkauften zuletzt für rund 9 Mio. USD, es gab keine Käufe.",
-  "lvl": "warn",
+  "fazit": "Ulta Beauty steht im intakten Aufwärtstrend, der Kurs liegt 13,5 % unter dem 52-Wochen-Hoch, das Handelsvolumen ist gering. Die Bewertung gilt als fair (KGV 23, PEG 1,9), die letzten Zahlen lagen leicht über den Erwartungen. Analysten sehen im Schnitt 14 % Potenzial zum Kursziel von 696,8 USD. Das wichtigste Thema aus den News sind Pläne für Duft- und KI-Initiativen zur Beschleunigung des Gewinnwachstums. Die Insider verkauften zuletzt Aktien für rund 9 Mio. USD, was oft planbedingt ist.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Aktie notiert 15 % unter dem 52-Wochen-Hoch und hat den kurzfristigen Trend gebrochen. Das Put/Call-Verhältnis von 1,48 zeigt vorsichtige Anleger, und die Insider-Verkäufe werfen Fragen auf."
+  "risiken": "Das Put/Call-Verhältnis von 1,33 zeigt eine eher vorsichtige Anlegerstimmung. Der Markt insgesamt ist schwach, der VIX liegt bei 24,9 und der Nasdaq 100 notiert 8,4 % unter seiner 200-Tage-Linie."
  },
  "UNH": {
   "asOf": "2026-12-16T09:05+00:00",
