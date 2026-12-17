@@ -100,29 +100,29 @@
   "risiken": "Die Verschuldung im Verhältnis zum Eigenkapital ist mit 1,78 hoch, und die Beta von 3,71 zeigt starke Kursschwankungen. Zudem belasten laut Schlagzeilen Zinserhöhungen und Krypto-Schwäche das Brokergeschäft."
  },
  "AKAM": {
-  "asOf": "2026-12-14T15:35+00:00",
-  "basis": "2026-12-11",
-  "bilanz": "Netto-Cash, solide Liquidität, Schulden hoch",
-  "bilanzKlasse": "a",
+  "asOf": "2026-12-17T15:35+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "Netto-Cash, solide Liquidität",
+  "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Kurs unter SMA 200, Abwärtstrend",
-    "typ": "bad"
+    "text": "Netto-Cash von 3,5 Mrd. USD",
+    "typ": "ok"
    },
    {
-    "text": "KGV 40 bei sinkendem Gewinn",
+    "text": "Kurs unter 200-Tage-Linie, Abwärtstrend",
     "typ": "warn"
    },
    {
-    "text": "Netto-Cash 3,5 Mrd. USD, FCF-Marge 12,4 %",
-    "typ": "ok"
+    "text": "Gewinn je Aktie im Quartal um 20 % gefallen",
+    "typ": "bad"
    }
   ],
-  "fazit": "Akamai notiert mit 109,33 USD klar unter der 200-Tage-Linie im Abwärtstrend, rund 32 % unter dem 52-Wochen-Hoch. Die Bewertung ist mit einem KGV von 40 bei schrumpfendem Gewinn teuer, das erwartete KGV liegt aber bei 16. Analysten sehen im Schnitt 20,6 % Potenzial bis zum Kursziel von 131,87 USD. Das wichtigste Thema sind Pläne für bis zu 1,3 Mrd. USD Cloud-Umsatz 2027 durch wachsende KI-Nachfrage.",
+  "fazit": "Akamai notiert mit 110,35 USD rund 31,5 % unter dem 52-Wochen-Hoch und unter der 200-Tage-Linie im Abwärtstrend, das Signal lautet absichern. Mit einem KGV von 41 auf Basis schrumpfender Gewinne gilt die Aktie als teuer, die letzten Zahlen lagen allerdings leicht über Erwartung. Analysten sehen im Schnitt ein Kursziel von 128,39 USD, rund 16 % über dem Kurs, bei gemischten Empfehlungen. Im Vordergrund stehen aktuell die KI-Cloud-Aufträge, zugleich senkte KeyBanc das Rating auf Sector Weight.",
   "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie ist im Quartal um knapp 20 % gesunken, und die Verschuldung ist mit Schulden/Eigenkapital von 1,47 hoch. Die Leerverkaufsquote liegt bei 21,23 % des Streubesitzes."
+  "risiken": "Der Gewinn je Aktie ist im Quartalsvergleich um rund 20 % gefallen, und die Verschuldung je Eigenkapital liegt bei 1,47. Die Konkurrenz Cloudflare wird bei den KI-Infrastrukturkosten als im Vorteil gesehen."
  },
  "ALAB": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -1154,29 +1154,29 @@
   "risiken": "Der Umsatz wächst stark, der Gewinn fiel laut SEC-Zahlen um 102,3 %, und die Free-Cashflow-Marge liegt bei -1,9 %. Zusätzlich hat die Aktienanzahl um 11,5 % zugenommen, was den Anteil je Aktie verwässert."
  },
  "LNVGY": {
-  "asOf": "2026-12-14T15:35+00:00",
-  "basis": "2026-12-11",
-  "bilanz": "hohe Verschuldung, knappe Liquidität",
-  "bilanzKlasse": "r",
+  "asOf": "2026-12-17T15:35+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "moderate Verschuldung, knappe Liquidität",
+  "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Letztes Quartal unter Gewinnerwartung",
-    "typ": "bad"
-   },
-   {
-    "text": "Kurs unter SMA 50 und 200",
+    "text": "Kurs unter 50- und 200-Tage-Linie",
     "typ": "warn"
    },
    {
-    "text": "Analystenkursziel 47 % über Kurs",
+    "text": "Letztes Quartal deutlich unter Erwartung",
+    "typ": "bad"
+   },
+   {
+    "text": "Umsatz im Quartal um 48 % gestiegen",
     "typ": "ok"
    }
   ],
-  "fazit": "Lenovo notiert bei 43,42 USD und liegt klar unter SMA 50 und 200, der Trend gilt als angeschlagen. Die Aktie ist 54,7 % unter ihrem 52-Wochen-Hoch. Das KGV liegt bei 15,7 (ttm) bzw. 6,1 (erwartet), der PEG von 2,1 gilt als ambitioniert. Das eine Analystenkursziel liegt bei 64,0 USD, die Empfehlungen sind mehrheitlich positiv. Im Fokus stehen aktuell positive ESG- und Branchenauszeichnungen, während die letzten Quartalszahlen die Erwartungen verfehlten.",
+  "fazit": "Lenovo notiert mit 46,40 USD nach einem Tagesplus von 6,64 %, liegt aber rund 52 % unter dem 52-Wochen-Hoch und unter der 50- und 200-Tage-Linie; der Trend gilt als angeschlagen, der RSI liegt bei 46. Das KGV von 15 gilt als fair, die Zahlen des Quartals per September verfehlten die Erwartungen deutlich. Ein einzelner Analyst sieht ein Kursziel von 64 USD, die Empfehlungen sind überwiegend positiv. Im Fokus stehen der verlängerte europäische PC-Reparaturvertrag und Gerüchte um Nvidia-Chips.",
   "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Das letzte Quartal verfehlte die Gewinnerwartung deutlich, der Gewinn je Aktie lag bei -0,052 statt 0,0038. Die Nettomarge ist negativ, und die Liquidität ist mit einem Liquiditätsgrad von 0,98 knapp."
+  "risiken": "Die Nettomarge ist leicht negativ, und das letzte Quartal verfehlte die Gewinnerwartung deutlich. Die Verschuldung (Schulden/Eigenkapital 0,96) und eine Liquidität unter 1 belasten zusätzlich."
  },
  "LRCX": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -1279,29 +1279,29 @@
   "risiken": "Die Analysten-Kursziele liegen im Schnitt 35 % unter dem Kurs, und die Nettomarge ist mit -110,5 % stark negativ. Zudem könnten regulatorische Vorgaben der FDA die Einreichung des Krebsimpfstoffs beeinflussen."
  },
  "MRVL": {
-  "asOf": "2026-12-14T15:35+00:00",
-  "basis": "2026-12-11",
-  "bilanz": "Netto-Cash negativ, solide Liquidität",
-  "bilanzKlasse": "g",
+  "asOf": "2026-12-17T15:35+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "Netto-Cash negativ, solide Marge",
+  "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Death Cross, Abwärtstrend aktiv",
+    "text": "Abwärtstrend, 50 % unter Hoch",
     "typ": "bad"
    },
    {
-    "text": "KGV 91 bei fallendem Gewinn",
-    "typ": "warn"
+    "text": "KGV 98 bei sinkendem Gewinn",
+    "typ": "bad"
    },
    {
-    "text": "Analysten mehrheitlich Kauf, Ziel +71 %",
+    "text": "Analysten mehrheitlich kaufend",
     "typ": "ok"
    }
   ],
-  "fazit": "Marvell notiert bei 148,86 USD und liegt 53 % unter dem 52-Wochen-Hoch. Der Trend ist mit Death Cross und Abwärtstrend klar negativ, das Signal lautet Verkauf/Stop prüfen. Bewertet ist die Aktie als teuer (KGV 91 bei schrumpfendem Gewinn), die Analysten sehen mit Ø-Kursziel 254 USD deutlich Luft nach oben. Im Mittelpunkt der Nachrichten steht hier die BofA-Hochstufung von Hold auf Buy, während Marvell vor einer Prognoseanhebung zeitweise 8 % verlor.",
+  "fazit": "Marvell notiert bei 159,15 USD und liegt rund 50 % unter dem 52-Wochen-Hoch; der Trend ist klar abwärts, der Scanner gibt ein Verkaufs- bzw. Stop-Signal. Mit einem KGV von 98 bei sinkendem Gewinn wirkt die Aktie teuer, während 38 Analysten im Schnitt ein Kursziel von etwa 255 USD sehen. Das wichtigste aktuelle Thema ist die Chip-Rally mit Lumentum- und Broadcom-Impulsen, die den Wert zuletzt auch zum Tagesgewinn von 6,7 % getragen hat.",
   "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Der Gewinn je Aktie liegt im letzten Quartal unter Erwartung und ist stark rückläufig, die Insider haben in 90 Tagen nur verkauft. Die Aktie schwankt überdurchschnittlich stark (Beta 2,28) und das Marktumfeld ist gemischt."
+  "risiken": "Der letzte Quartalsgewinn lag leicht unter den Erwartungen und der Gewinn je Aktie ist deutlich gefallen. Zudem hat das Unternehmen ein hohes Beta von 2,22 und die Marktlage insgesamt ist angespannt."
  },
  "MU": {
   "asOf": "2026-12-16T11:05+00:00",
