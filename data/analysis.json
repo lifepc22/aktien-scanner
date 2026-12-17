@@ -200,29 +200,29 @@
   "risiken": "Der Kurs ist stark gefallen und der Trend bleibt negativ, dazu kommt ein sehr hoher Put/Call-Wert von 2,54. Die Chipanlagen-Verkäufe nach China könnten durch den Kongress eingeschränkt werden."
  },
  "AMD": {
-  "asOf": "2026-12-14T16:35+00:00",
-  "basis": "2026-12-11",
+  "asOf": "2026-12-17T16:35+00:00",
+  "basis": "2026-12-16",
   "bilanz": "Netto-Cash, solide Liquidität",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatz im Quartal um 44,7 % gewachsen",
+    "text": "Umsatz plus 44,7 % zum Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "Bewertung ambitioniert, KGV ttm 90,3",
+    "text": "KGV ttm 97, ambitioniert bewertet",
     "typ": "warn"
    },
    {
-    "text": "Kurs 35 % unter 52-Wochen-Hoch",
+    "text": "Insider-Verkäufe von 58 Mio. USD",
     "typ": "bad"
    }
   ],
-  "fazit": "AMD notiert bei 420,28 USD und damit 35,3 % unter dem 52-Wochen-Hoch, der Kurs liegt unter SMA 50 und 200, der Trend gilt als angeschlagen. Mit einem KGV von 90,3 (erwartet 24,7) und PEG 2,0 wird die Aktie als ambitioniert bewertet. Analysten sehen im Schnitt 53,8 % Potenzial bei einem Kursziel von 646 USD, und das Quartal wurde über den Erwartungen abgeschlossen. Im Mittelpunkt der News steht die Sorge, dass Broadcom mit XPUs Marktanteile von GPUs gewinnt und AMD dabei am meisten verlieren könnte.",
+  "fazit": "AMD notiert bei 454,45 USD nach plus 9,3 % am Tag und liegt 30 % unter dem 52-Wochen-Hoch; der Aufwärtstrend ist laut Scanner intakt, ein Handlungssignal gibt es nicht. Die Bewertung gilt als ambitioniert (KGV erwartet 27,8, PEG 2,0), die Zahlen übertrafen die Erwartungen in vier von vier Quartalen. Analysten sehen im Schnitt ein Kursziel von 643 USD (plus 41,5 %), 51 von 66 Empfehlungen lauten kaufen oder stark kaufen. Im Fokus der News steht der KI-Ausbau, unter anderem die Aussage von Oracle zur Finanzierung.",
   "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Aktie reagiert stark auf Branchennachrichten, das Beta liegt bei 2,6. Der Wettbewerbsdruck durch kundenspezifische Beschleuniger und die hohe Bewertung könnten bei enttäuschenden Nachrichten zu deutlichen Kursrückgängen führen."
+  "risiken": "Die Aktie ist sehr schwankungsanfällig (Beta 2,56), und die Bewertung lässt wenig Spielraum, falls Wachstum enttäuscht. Insider verkauften in den letzten 90 Tagen Aktien für rund 58 Mio. USD, und das Marktumfeld ist mit VIX 21,1 und einem Nasdaq 100 unter seiner 200-Tage-Linie gemischt."
  },
  "AMGN": {
   "asOf": "2026-12-14T22:35+00:00",
@@ -1879,29 +1879,29 @@
   "risiken": "Der Abwärtstrend mit starkem Abstand zum Hoch, eine Leerverkaufsquote von 6,83 % und ein Put/Call-Verhältnis von 1,15 zeigen vorsichtige Stimmung. Zudem ist die Aktie mit Beta 2,06 deutlich schwankungsanfälliger als der Markt."
  },
  "TSLA": {
-  "asOf": "2026-12-14T16:35+00:00",
-  "basis": "2026-12-11",
+  "asOf": "2026-12-17T16:35+00:00",
+  "basis": "2026-12-16",
   "bilanz": "Netto-Cash, solide Liquidität",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Netto-Cash von 36,2 Mrd. USD",
-    "typ": "ok"
+    "text": "Kurs unter SMA 50 und 200",
+    "typ": "warn"
    },
    {
-    "text": "KGV 427 bei schrumpfendem Gewinn",
+    "text": "KGV rund 450, Gewinn fällt",
     "typ": "bad"
    },
    {
-    "text": "Kurs 28,7 % unter 52-Wochen-Hoch",
-    "typ": "warn"
+    "text": "Quartalszahlen über Erwartung",
+    "typ": "ok"
    }
   ],
-  "fazit": "Tesla notiert bei 349,17 USD und damit unter SMA 50 und 200, der Trend ist angeschlagen und das Signal lautet keine Aktion. Die Bewertung wird als teuer eingestuft: KGV 427 bei nur 8 % Umsatzwachstum und schrumpfendem Gewinn. Analysten sehen im Schnitt 406,72 USD Kursziel (ca. 16,5 % Aufwärtspotenzial), die Empfehlungen sind allerdings gemischt. Das wichtigste Thema aktuell sind die gescheiterten SpaceX-Fusionsgespräche und die anschließenden Kursverluste.",
+  "fazit": "Tesla notiert mit 363,56 USD unter SMA 50 und 200, der Trend ist angeschlagen, der RSI liegt bei 44,5. Die Aktie ist mit einem KGV von rund 450 klar teuer, bei nur 8 % Umsatzwachstum und schrumpfendem Gewinn. Analysten sehen im Schnitt ein Kursziel von 406,72 USD, das rund 12 % über dem Kurs liegt, bei 23 Halten. Das wichtigste Thema sind die Robotaxi-Probleme nach einem Unfall in Texas und Zweifel an der Nachfrage.",
   "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie ging im letzten Quartal um 42,9 % zurück, bei Umsatz praktisch stagnierend. Die Aktienanzahl stieg zudem um 18,85 %, was den Gewinn je Aktie zusätzlich belastet."
+  "risiken": "Der Gewinn je Aktie ging im Quartal um 42,9 % zurück, und die Aktienanzahl stieg um 18,85 %. Die Bewertung lässt wenig Spielraum, falls die Robotaxi-Pläne weiter enttäuschen."
  },
  "TSM": {
   "asOf": "2026-12-16T17:36+00:00",
