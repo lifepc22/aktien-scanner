@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T10:03:17+00:00",
+"updated": "2026-12-17T10:33:04+00:00",
 "av": {
 "date": "2026-12-17",
 "used": 2,
@@ -166,20 +166,20 @@
 ]
 },
 "batch": [
-"AMD",
-"CCEP",
-"CSCO",
-"EZJ",
-"HOOD",
-"HYNIX",
-"INTC",
-"KTOS",
-"LNVGY",
-"LRCX",
-"NBIS",
-"PTC",
-"TSM",
-"TTD"
+"AFRM",
+"AMZN",
+"AXON",
+"COIN",
+"FTNT",
+"GOOGL",
+"IDXX",
+"IREN",
+"MRVL",
+"RDDT",
+"S",
+"SOFI",
+"TSLA",
+"UNH"
 ],
 "stocks": {
 "MU": {
@@ -1528,6 +1528,36 @@
 "tk": "AMZN",
 "news": [
 {
+"id": "3e4a546e-e20d-3d72-89fc-4b8c828c361d",
+"t": "Amazon, Microsoft Join White House Superintelligence Accord",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-join-white-house-100851901.html",
+"ts": 1797502131,
+"de": "Amazon und Microsoft treten dem Superintelligenz-Abkommen des Weißen Hauses bei.",
+"s": "o",
+"r": 3
+},
+{
+"id": "20412e1c-0371-3c1c-9295-8964e91e895f",
+"t": "Amazon Is Battling New York Over a Delivery Law—and Other Cities Are Watching",
+"src": "Barrons.com",
+"url": "https://finance.yahoo.com/m/20412e1c-0371-3c1c-9295-8964e91e895f/amazon-is-battling-new-york.html",
+"ts": 1797498900,
+"de": "Amazon streitet mit New York über ein Liefergesetz, andere Städte beobachten den Fall.",
+"s": "n",
+"r": 3
+},
+{
+"id": "a3b48e40-c4a0-3110-ac4e-6a2c59e34ca0",
+"t": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/technology/ai/articles/amzn-googl-nvda-mu-focus-085729992.html",
+"ts": 1797497849,
+"de": "Morningstar: Das KI-Investitionswachstum dürfte im nächsten Jahr deutlich nachlassen, betroffen sind auch AMZN.",
+"s": "n",
+"r": 3
+},
+{
 "id": "7f5a2ff4-cae6-33ca-bcb6-d502145e8945",
 "t": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
 "src": "Motley Fool",
@@ -1596,39 +1626,9 @@
 "de": "NYC-Gesetzgeber von Amazon-Ultimatum zu umstrittenem Liefergesetz überrascht, berichtet eine Quelle.",
 "s": "n",
 "r": 4
-},
-{
-"id": "fh144647328",
-"t": "Amazon showdown in NYC: online retailer sticks to exit threat",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=6680bc8e4a8dce775a6c1a56acfa7d584917e87cc0b636f2382e36927865c64d",
-"ts": 1797456738,
-"de": "Amazon-Showdown in New York: Online-Händler hält an Exit-Drohung fest.",
-"s": "n",
-"r": 3
-},
-{
-"id": "fh144646192",
-"t": "STMicroelectronics Soars 10% on Second Multibillion-Dollar Amazon Laser Deal: “The Only Semiconductor Player Globally”",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=b36e10142bce1fa9812031db09b2a3fa1b0ee3cfe399996e08f9c2f186233adb",
-"ts": 1797454951,
-"de": "STMicroelectronics steigt um 10% nach einem zweiten Laserauftrag von Amazon im Milliardenwert.",
-"s": "p",
-"r": 4
-},
-{
-"id": "fh144654851",
-"t": "The Clock Is Ticking: Amazon Has 364 Days to Pay Up for Nvidia Chips",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=c4a2eb307095a78bac2b477207f455361c36c0f7743c3374a87b01f0fd4dd930",
-"ts": 1797450744,
-"de": "Amazon hat 364 Tage Zeit, um für Nvidia-Chips zu bezahlen.",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-17T08:33+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1719,17 +1719,17 @@
 },
 "pc": {
 "vol": 0.7,
-"oi": 0.7,
-"pv": 77709,
+"oi": 0.71,
+"pv": 77687,
 "cv": 111067,
-"po": 376223,
-"co": 535864,
+"po": 380377,
+"co": 534704,
 "exp": 4,
 "asOf": "2026-12-17"
 },
 "yfund": {
 "pf": 22.8965,
-"pe": 20.2336,
+"pe": 19.9117,
 "mc": 2706420269056.0,
 "nm": 16.901,
 "gm": 51.374,
@@ -1744,7 +1744,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-17T08:33+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1759,20 +1759,60 @@
 "tk": "GOOGL",
 "news": [
 {
-"id": "480c3f2b-ee16-393d-b2ba-d145f8f52079",
-"t": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
+"id": "3e4a546e-e20d-3d72-89fc-4b8c828c361d",
+"t": "Amazon, Microsoft Join White House Superintelligence Accord",
 "src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/ai/articles/alphabet-spacex-anthropic-among-ai-081936961.html",
-"ts": 1797495576,
-"de": "Alphabet, SpaceX und Anthropic gehören zu KI-Firmen, die von Staaten wegen Sicherheitsbedenken verklagt werden.",
+"url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-join-white-house-100851901.html",
+"ts": 1797502131,
+"de": "Amazon und Microsoft treten dem Superintelligenz-Abkommen des Weißen Hauses bei.",
+"s": "o",
+"r": 3
+},
+{
+"id": "e9126992-0857-3b57-8846-9a3fff31ce51",
+"t": "Market Chatter: Anthropic Halts Work With Mercor After November Cyberattack",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-anthropic-halts-mercor-100521617.html",
+"ts": 1797501921,
+"de": "Marktgerücht: Anthropic stoppt Zusammenarbeit mit Mercor nach Cyberangriff im November.",
+"s": "o",
+"r": 2
+},
+{
+"id": "653c810d-f54e-4f88-b717-dfcba8855a69",
+"t": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html",
+"ts": 1797499277,
+"de": "Broadcom kooperiert mit SpaceX, Chiphersteller meldet, die Hälfte des Umsatzes stamme von 5 Kunden.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144675339",
+"t": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=77b14cfadcc0ddaca97f00e2fdfd64f51d357c9eea31c5840e0b6e1d7dea7728",
+"ts": 1797497849,
+"de": "Morningstar: Das KI-Investitionswachstum dürfte nächstes Jahr deutlich nachlassen, betroffen ist auch GOOGL.",
 "s": "n",
 "r": 3
 },
 {
-"id": "7f5a2ff4-cae6-33ca-bcb6-d502145e8945",
+"id": "fh144673662",
+"t": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=94d359c4fb88fa21e3a246b5f12306101f3e7f02daafaafddf9b0a82462ddc91",
+"ts": 1797495576,
+"de": "Update: Alphabet, SpaceX und Anthropic werden von Staaten wegen Sicherheitsbedenken verklagt.",
+"s": "n",
+"r": 4
+},
+{
+"id": "fh144660343",
 "t": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/prediction-worst-performing-magnificent-seven-055002333.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=3b8bee79470e52ce84a7caeb98f4189b97ee8ea47108553a62e3619525094cd2",
 "ts": 1797486602,
 "de": "Prognose: Dies wird 2027 die schwächste Aktie der Magnificent Seven sein.",
 "s": "n",
@@ -1817,49 +1857,9 @@
 "de": "Wie Anleger auf Googles FTC-Datenschutzvergleich reagieren könnten.",
 "s": "o",
 "r": 4
-},
-{
-"id": "fh144654833",
-"t": "‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=09e551b45687db7e04bba9e6d002a01f454bc7356aa77dd6e720b745f7faeea2",
-"ts": 1797471332,
-"de": "Amazon und Microsoft erhalten Trumps Zustimmung zu einem „historischen“ Super-Intelligenz-Abkommen im Weißen Haus.",
-"s": "o",
-"r": 3
-},
-{
-"id": "fh144652480",
-"t": "Google Locks In 519K SF In San Francisco Financial District Office Complex",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=9622feb654213201c56a0ff758349214148677e0c5c0971aaa83f7027850530b",
-"ts": 1797470496,
-"de": "Google least 519.000 Quadratfuß Bürofläche im Finanzviertel von San Francisco.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144647331",
-"t": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=9d423ef3ce6873d295407d6094ca545589cd460546ba6344cca302c52b4e185d",
-"ts": 1797460556,
-"de": "Broadcom kooperiert mit SpaceX, während der Chiphersteller verrät, dass die Hälfte seines Umsatzes von fünf Kunden stammt.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144647340",
-"t": "Google’s latest service shutdown says a lot about where it’s headed",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=75ac595b8eae2ec77e4b31f439da756fc76e86eafd9312e7ac3f3edbcd03a8ef",
-"ts": 1797460200,
-"de": "Googles jüngste Dienst-Einstellung zeigt viel über seine Richtung.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-17T08:33+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1961,7 +1961,7 @@
 "mean": 1.4098,
 "n": 55
 },
-"at": "2026-12-17T08:33+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "TSLA": {
 "rd": {
@@ -1975,6 +1975,16 @@
 },
 "tk": "TSLA",
 "news": [
+{
+"id": "62c95d73-9eff-34e2-be34-2dc1d79c7cc4",
+"t": "Tesla Insider Sold Shares Worth $12,023,046, According to a Recent SEC Filing",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-insider-sold-shares-worth-090021004.html",
+"ts": 1797498021,
+"de": "Tesla-Insider hat Aktien im Wert von 12.023.046 Dollar verkauft, laut SEC-Meldung.",
+"s": "n",
+"r": 4
+},
 {
 "id": "7f5a2ff4-cae6-33ca-bcb6-d502145e8945",
 "t": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
@@ -2056,27 +2066,17 @@
 "r": 2
 },
 {
-"id": "75c1efd7-3151-35cd-a691-822d116c31e3",
+"id": "fh144647359",
 "t": "Tesla kicks off regulatory push to bring robotaxi service to California",
-"src": "TechCrunch",
-"url": "https://finance.yahoo.com/technology/ai/articles/tesla-kicks-off-regulatory-push-223049179.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=e7fbbdb0399d9c88e95449560cecf3e165573734d3771787743cb78bf7bf5dbf",
 "ts": 1797460249,
-"de": "Tesla startet regulatorischen Vorstoß, um Robotaxi-Dienst in Kalifornien einzuführen.",
-"s": "o",
+"de": "Tesla startet regulatorische Initiative für einen Robotaxi-Dienst in Kalifornien.",
+"s": "p",
 "r": 4
-},
-{
-"id": "2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3",
-"t": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-"src": "Investor's Business Daily",
-"url": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html",
-"ts": 1797459250,
-"de": "Dow-Jones-Futures: KI treibt Erholung, Micron-Zahlen und Tesla-Schritt in Kalifornien.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-17T08:33+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 21,
@@ -2126,7 +2126,7 @@
 "ratio": 1.74,
 "sh": 63279086,
 "prev": 65956693,
-"ins": 17.823,
+"ins": 17.824,
 "date": "2026-11-30",
 "asOf": "2026-12-17"
 },
@@ -2134,7 +2134,7 @@
 "vol": 0.79,
 "oi": 0.9,
 "pv": 147146,
-"cv": 186778,
+"cv": 186802,
 "po": 609114,
 "co": 674393,
 "exp": 4,
@@ -2157,7 +2157,7 @@
 "mean": 2.3192,
 "n": 43
 },
-"at": "2026-12-17T08:33+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "NFLX": {
 "rd": {
@@ -3140,7 +3140,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-17T08:33+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 20,
@@ -3197,7 +3197,7 @@
 "asOf": "2026-12-17"
 },
 "yfund": {
-"pf": 14.3881,
+"pf": 14.3712,
 "pe": 19.3425,
 "mc": 303644147712.0,
 "nm": 3.529,
@@ -3213,7 +3213,7 @@
 "mean": 1.5185,
 "n": 26
 },
-"at": "2026-12-17T08:33+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "ALV": {
 "tk": "ALV",
@@ -4136,7 +4136,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-17T08:03+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4252,7 +4252,7 @@
 "mean": 2.0909,
 "n": 29
 },
-"at": "2026-12-17T08:03+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "AFRM": {
 "rd": {
@@ -4364,7 +4364,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-17T08:03+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4452,7 +4452,7 @@
 "mean": 1.4286,
 "n": 33
 },
-"at": "2026-12-17T08:03+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "NET": {
 "rd": {
@@ -5511,6 +5511,26 @@
 "tk": "COIN",
 "news": [
 {
+"id": "ecdbc215-a558-3ce9-8017-0c40ec13eb84",
+"t": "Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
+"src": "Unchained",
+"url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-puts-p-500-gold-101113740.html",
+"ts": 1797502273,
+"de": "Coinbase bringt S&P-500-, Gold- und Bitcoin-ETF-Exposure auf Base mit Token für 11 iShares-ETFs.",
+"s": "p",
+"r": 3
+},
+{
+"id": "fh144680340",
+"t": "Coinbase: Increasing Platform Diversification High-Grades Earnings",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=acb4f3d48cbe9f049de0301181c2b0a04626e34f0f60bf5df5bcb5357d52492f",
+"ts": 1797483843,
+"de": "Coinbase: Breitere Plattformdiversifizierung verbessert die Ertragsqualität.",
+"s": "p",
+"r": 3
+},
+{
 "id": "fh144654933",
 "t": "Coinbase takes on Wall Street with stock perpetuals",
 "src": "Yahoo",
@@ -5589,29 +5609,9 @@
 "de": "Cathie Wood kauft erneut den Rücksetzer: ARK kauft Coinbase und Circle für 16 Mio. Dollar auf Jahrestiefs.",
 "s": "p",
 "r": 2
-},
-{
-"id": "10764be4-d222-3519-880c-8952d6d33447",
-"t": "What Does BlackRock (BLK) Gain From 11 Tokenized ETF Listings?",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/crypto/articles/does-blackrock-blk-gain-11-181534839.html",
-"ts": 1797444934,
-"de": "Was gewinnt BlackRock (BLK) aus 11 tokenisierten ETF-Notierungen?",
-"s": "o",
-"r": 2
-},
-{
-"id": "c2368659-275e-3f25-bf57-2ce8713b09e8",
-"t": "Ajna Protocol Co-Founder Quintilian Sees Stablecoin Boom as Wall St Embraces DeFi – FINTECH.TV",
-"src": "Exec Edge",
-"url": "https://finance.yahoo.com/markets/crypto/articles/ajna-protocol-co-founder-quintilian-175534576.html",
-"ts": 1797443734,
-"de": "Ajna-Mitgründer sieht Stablecoin-Boom, da Wall Street DeFi annimmt.",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-17T08:03+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -5727,7 +5727,7 @@
 "mean": 1.8205,
 "n": 35
 },
-"at": "2026-12-17T08:03+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "RDDT": {
 "rd": {
@@ -5842,7 +5842,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-17T08:03+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 12,
@@ -5958,7 +5958,7 @@
 "mean": 2.1818,
 "n": 30
 },
-"at": "2026-12-17T08:03+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "FTNT": {
 "rd": {
@@ -6073,7 +6073,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-17T08:03+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 3,
 "buy": 9,
@@ -6189,7 +6189,7 @@
 "mean": 2.8605,
 "n": 36
 },
-"at": "2026-12-17T08:03+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "SOFI": {
 "rd": {
@@ -6304,7 +6304,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-17T08:03+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 10,
@@ -6406,7 +6406,7 @@
 "mean": 2.5,
 "n": 22
 },
-"at": "2026-12-17T08:03+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "AXON": {
 "rd": {
@@ -6518,7 +6518,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-17T08:03+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 15,
@@ -6599,7 +6599,7 @@
 "mean": 1.7273,
 "n": 20
 },
-"at": "2026-12-17T08:03+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "IREN": {
 "rd": {
@@ -6714,7 +6714,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-17T08:03+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 15,
@@ -6787,7 +6787,7 @@
 "mean": 1.5454,
 "n": 21
 },
-"at": "2026-12-17T08:03+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "MRVL": {
 "rd": {
@@ -6872,12 +6872,12 @@
 "r": 2
 },
 {
-"id": "eb072e3d-981e-3d66-a695-ec10b8ca75e4",
+"id": "fh144640453",
 "t": "2 AI Infrastructure Stocks to Watch in 2027 as Demand for Faster Networks Grows",
-"src": "MarketBeat",
-"url": "https://finance.yahoo.com/technology/ai/articles/2-ai-infrastructure-stocks-watch-135500532.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=d1b3c6889da37acc64691950b6aabba287868b811b2562a1c7d30cfa6effde52",
 "ts": 1797429300,
-"de": "2 KI-Infrastrukturaktien für 2027 im Blick, da die Nachfrage nach schnelleren Netzwerken wächst",
+"de": "2 KI-Infrastruktur-Aktien für 2027 im Blick, da die Nachfrage nach schnelleren Netzwerken wächst",
 "s": "p",
 "r": 2
 },
@@ -6902,7 +6902,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-17T08:03+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 33,
@@ -7018,7 +7018,7 @@
 "mean": 1.4048,
 "n": 38
 },
-"at": "2026-12-17T08:03+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "DELL": {
 "rd": {
@@ -13268,27 +13268,6 @@
 "tk": "IDXX",
 "news": [
 {
-"id": "77e0eb08-eca7-30b7-b071-88cbd84aea16",
-"t": "Bovine Tuberculosis Diagnosis Market Forecast 2026-2035 Featuring Profiles of Thermo Fisher, IDEXX Labs, ID.vet, Enfer Group, Zoetis, Bio-X Diagnostics, BioSellal, Gold Standard Diagnostics, Affigen",
-"src": "GlobeNewswire",
-"url": "https://finance.yahoo.com/healthcare/articles/bovine-tuberculosis-diagnosis-market-forecast-153000974.html",
-"ts": 1797348600
-},
-{
-"id": "e164f89c-9648-32a9-b92a-6e687d0a6ab7",
-"t": "Medpace Gains 28.3% in Six Months: What's Driving the Stock's Rally?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/medpace-gains-28-3-six-133400095.html",
-"ts": 1797341640
-},
-{
-"id": "5a28d439-6709-3520-a319-3361f70eab15",
-"t": "Bausch + Lomb Stock Up 30.9% in Six Months: What's Behind the Rally?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/bausch-lomb-stock-30-9-162200085.html",
-"ts": 1797006120
-},
-{
 "id": "fh144538489",
 "t": "S&P 500 Premarket Movers: Gainers and Decliners Ahead of Dec. 11 Open",
 "src": "ChartMill",
@@ -13357,9 +13336,29 @@
 "de": "Barclays senkt IDEXX auf Equalweight von Overweight, Kursziel 800 Dollar.",
 "s": "n",
 "r": 5
+},
+{
+"id": "71cbfda2-3ba3-3162-b777-0cd495ad2a15",
+"t": "Is IDEXX Laboratories (IDXX) Fully Priced On Its New 5 Million Share Buyback?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/idexx-laboratories-idxx-fully-priced-201132621.html",
+"ts": 1796415092,
+"de": "Ist IDEXX Laboratories nach dem neuen Aktienrückkauf von 5 Millionen Aktien fair bewertet?",
+"s": "p",
+"r": 4
+},
+{
+"id": "3693bb53-102d-3a27-8682-351926ca8587",
+"t": "IDEXX Laboratories (IDXX) Stock Looks Rich After Its 36% Run",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/idexx-laboratories-idxx-stock-looks-161401199.html",
+"ts": 1796400841,
+"de": "IDEXX-Aktie wirkt nach 36% Anstieg teuer bewertet",
+"s": "n",
+"r": 3
 }
 ],
-"newsAsOf": "2026-12-17T08:03+00:00",
+"newsAsOf": "2026-12-17T10:33+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 8,
@@ -13475,7 +13474,7 @@
 "mean": 2.2143,
 "n": 12
 },
-"at": "2026-12-17T08:03+00:00"
+"at": "2026-12-17T10:33+00:00"
 },
 "CCEP": {
 "rd": {
