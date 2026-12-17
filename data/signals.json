@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-17T05:45:02+00:00",
- "count": 5,
+ "updated": "2026-12-17T08:57:47+00:00",
+ "count": 6,
  "signals": [
   {
    "tk": "MU",
    "name": "Micron Technology",
    "type": "earnings",
    "text": "Earnings am 17.12.2026 (in 0 Tagen)"
+  },
+  {
+   "tk": "ALV",
+   "name": "Allianz",
+   "type": "setup",
+   "text": "Setup: -4.6 % zum 52W-Hoch, über SMA 50/200"
   },
   {
    "tk": "PTC",
@@ -30,7 +36,7 @@
    "tk": "EZJ",
    "name": "easyJet plc",
    "type": "setup",
-   "text": "Setup: -0.3 % zum 52W-Hoch, über SMA 50/200"
+   "text": "Setup: -0.6 % zum 52W-Hoch, über SMA 50/200"
   }
  ],
  "actions": [
@@ -96,13 +102,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 57 % unter 52W-Hoch"
+    "Abwärtstrend, 59 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 1.2
+   "rvol": 0.08
   },
   {
    "tk": "SNDK",
@@ -487,7 +493,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.49
+   "rvol": 0.68
   },
   {
    "tk": "KTOS",
@@ -592,6 +598,21 @@
    "rvol": 0.91
   },
   {
+   "tk": "ALV",
+   "name": "Allianz",
+   "lvl": "buy",
+   "label": "🚀 Chance: Einstieg prüfen",
+   "why": [
+    "Aufwärtstrend, 4,6 % unter 52W-Hoch",
+    "Rücksetzer an SMA 50 im Aufwärtstrend"
+   ],
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 450,94 (-0,9 %)",
+   "stop": 450.942,
+   "new": true,
+   "val": "fair",
+   "rvol": 0.06
+  },
+  {
    "tk": "PTC",
    "name": "PTC Inc.",
    "lvl": "buy",
@@ -612,28 +633,14 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 0,3 % unter 52W-Hoch",
+    "Aufwärtstrend, 0,6 % unter 52W-Hoch",
     "Rücksetzer an SMA 50 im Aufwärtstrend"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,87 (-1,6 %)",
-   "stop": 6.8659,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,87 (-1,2 %)",
+   "stop": 6.872,
    "new": false,
    "val": null,
-   "rvol": 1.67
-  },
-  {
-   "tk": "ALV",
-   "name": "Allianz",
-   "lvl": "watch",
-   "label": "👀 Beobachten",
-   "why": [
-    "Rücksetzer an SMA 50 im Aufwärtstrend"
-   ],
-   "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
-   "stop": null,
-   "new": true,
-   "val": "fair",
-   "rvol": 1.1
+   "rvol": 0.01
   },
   {
    "tk": "ULTA",
