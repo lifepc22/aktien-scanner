@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T09:03:03+00:00",
+"updated": "2026-12-17T09:32:55+00:00",
 "av": {
 "date": "2026-12-17",
 "used": 2,
@@ -166,20 +166,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"ALV",
-"AMAT",
-"APLD",
-"ASML",
-"CRWV",
-"DOCN",
-"GLXY",
-"IONQ",
-"NET",
-"NFLX",
-"REGN",
-"RKLB",
-"SNDK"
+"BABA",
+"CLSK",
+"CORZ",
+"DDOG",
+"FROG",
+"HIVE",
+"MARA",
+"MU",
+"NVDA",
+"ORCL",
+"RHM",
+"RIOT",
+"SATS",
+"ULTA"
 ],
 "stocks": {
 "MU": {
@@ -194,6 +194,26 @@
 },
 "tk": "MU",
 "news": [
+{
+"id": "2fbc3758-8307-467b-aaf6-58afc04eb68d",
+"t": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+"ts": 1797498948,
+"de": "Börse heute: Dow, S&P 500 und Nasdaq steigen am zweiten Tag, Lutnick-Anhörung und Micron-Zahlen stehen an",
+"s": "o",
+"r": 2
+},
+{
+"id": "a3b48e40-c4a0-3110-ac4e-6a2c59e34ca0",
+"t": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/technology/ai/articles/amzn-googl-nvda-mu-focus-085729992.html",
+"ts": 1797497849,
+"de": "AMZN, GOOGL, NVDA, MU im Fokus: KI-Investitionswachstum soll laut Morningstar nächstes Jahr deutlich nachlassen",
+"s": "n",
+"r": 3
+},
 {
 "id": "8716f4b2-c998-3949-adeb-d7ee180db42b",
 "t": "Tech firms resume market gains on fresh AI-linked investor optimism",
@@ -225,32 +245,42 @@
 "r": 3
 },
 {
-"id": "597694cb-f906-378e-9b31-412d42f23d37",
+"id": "0afcf024-bc31-3c92-b60f-9f02151cae09",
+"t": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html",
+"ts": 1797479525,
+"de": "Asiatische Aktien steigen dank Chipwerten, Zentralbankentscheide stehen an",
+"s": "p",
+"r": 2
+},
+{
+"id": "fh144654824",
 "t": "Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/apple-just-picked-micron-memory-030302543.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=3d584507482f5b0b01d895cbbe9d41696d39e8f6cddd0d42155c403cef303ade",
 "ts": 1797476582,
-"de": "Apple wählt Micron für Speicherchip-Produktion in Virginia; was der Deal für Micron wert ist.",
+"de": "Apple wählt Micron für Speicherchip-Produktion in Virginia, was der Deal für die Aktie wert ist",
 "s": "p",
 "r": 4
 },
 {
-"id": "03a359e7-85a9-33a2-9442-4fa290e80764",
+"id": "fh144654825",
 "t": "Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/economy/policy/articles/tim-cook-promised-put-apple-023524324.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=425a7718808bbc188131255bd3f2f6dd6543b29a5192738079c7e6028a1f132f",
 "ts": 1797474924,
-"de": "Apple verpflichtet sich zu 8,5 Mrd. $ für in Virginia gefertigten Speicher von Micron.",
+"de": "Apple verpflichtet sich zu 8,5 Milliarden Dollar für in Virginia gefertigten Speicher von Micron",
 "s": "p",
 "r": 5
 },
 {
-"id": "4ca08fb2-3ad0-32f9-bb57-967c8b82cecc",
+"id": "fh144654839",
 "t": "Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-survive-ai-022152124.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=8a9909600a5cd0beec6f3ab7079d9b7af835ace45e185d488e55a88b82cfe1f7",
 "ts": 1797474112,
-"de": "Kann die Santa-Claus-Rally KI-Ausgabensorgen überstehen? Dan Niles nennt Micron als nächsten Test.",
+"de": "Kann die Weihnachtsrallye KI-Ausgabensorgen überstehen? Dan Niles nennt Micron als nächsten Test",
 "s": "o",
 "r": 2
 },
@@ -263,39 +293,9 @@
 "de": "Micron-Aktie springt nach Apple-Deal um 8%; Zahlen könnten die Rally verlängern oder beenden.",
 "s": "p",
 "r": 4
-},
-{
-"id": "77b5d0d3-bf7e-371d-b846-31ec594484a5",
-"t": "Jim Cramer Says ‘Get Out Of Nvidia, Get Out Of Micron’ — Picks Elon Musk’s SpaceX As Stock To Own For The Next 10 Years",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-nvidia-micron-015746813.html",
-"ts": 1797472666,
-"de": "Jim Cramer: „Raus aus Nvidia, raus aus Micron“; empfiehlt SpaceX für die nächsten zehn Jahre.",
-"s": "n",
-"r": 2
-},
-{
-"id": "2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3",
-"t": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-"src": "Investor's Business Daily",
-"url": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html",
-"ts": 1797469059,
-"de": "Dow-Jones-Futures: KI treibt Erholung vor Micron-Zahlen; Lutnick-Anhörung steht an; Teslas großer Schritt in Kalifornien",
-"s": "p",
-"r": 3
-},
-{
-"id": "fh144647377",
-"t": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=1a6936bb1d3ab5757ae20c8041d99d80da28d7b4df1462884806f19b7753f526",
-"ts": 1797465191,
-"de": "Micron berichtet Donnerstagnachmittag Zahlen; drei Faktoren könnten die Aktie stark steigen lassen.",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-17T07:33+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -389,7 +389,7 @@
 "oi": 0.99,
 "pv": 102178,
 "cv": 135884,
-"po": 451242,
+"po": 451211,
 "co": 455917,
 "exp": 4,
 "asOf": "2026-12-17"
@@ -411,7 +411,7 @@
 "mean": 1.375,
 "n": 45
 },
-"at": "2026-12-17T07:33+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "NVDA": {
 "rd": {
@@ -426,107 +426,107 @@
 "tk": "NVDA",
 "news": [
 {
-"id": "25f46c60-b30b-3d97-a233-9a407d716039",
+"id": "efdd6596-c938-4850-9c01-e91e47dc3364",
+"t": "New York attorney general investigating Nvidia over affairs, Megaspeed relationship",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/technology/ai/article/new-york-attorney-general-investigating-nvidia-over-affairs-megaspeed-relationship-173849172.html",
+"ts": 1797499834,
+"de": "New Yorker Generalstaatsanwalt untersucht Nvidia wegen Geschäften und der Beziehung zu Megaspeed",
+"s": "n",
+"r": 5
+},
+{
+"id": "47cf41aa-8b49-4591-a291-95f3724114c4",
+"t": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/cantor-fitzgerald-releases-fact-sheet-defending-its-deals-ahead-of-lutnicks-testimony-202808988.html",
+"ts": 1797499670,
+"de": "Cantor Fitzgerald veröffentlicht ein Faktenblatt zur Verteidigung seiner Deals vor Lutnicks Aussage",
+"s": "o",
+"r": 2
+},
+{
+"id": "f86dafeb-74e0-4767-bae3-5c3b8f51b755",
+"t": "Lutnick points fingers as he prepares for Senate grilling on Thursday",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/lutnick-points-fingers-as-he-prepares-for-senate-grilling-on-thursday-204153957.html",
+"ts": 1797499562,
+"de": "Lutnick weist vor seiner Senatsanhörung am Donnerstag anderen die Schuld zu",
+"s": "o",
+"r": 2
+},
+{
+"id": "24a62928-ef07-326d-ac72-8bd752ff51fe",
+"t": "Update: Market Chatter: SpaceX Developing AI Chip With Broadcom",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-spacex-developing-ai-092010990.html",
+"ts": 1797499210,
+"de": "Update: Marktgerüchte, SpaceX entwickelt KI-Chip zusammen mit Broadcom",
+"s": "o",
+"r": 3
+},
+{
+"id": "9ac0a2cf-4115-3b8a-a99b-bbd5c7e27de7",
+"t": "Market Chatter: Apollo, Goldman Sachs Explore New Structure to Finance Nvidia AI Chip Purchases",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apollo-goldman-sachs-091345063.html",
+"ts": 1797498825,
+"de": "Marktgerüchte: Apollo und Goldman Sachs prüfen neue Struktur zur Finanzierung von Nvidia-KI-Chipkäufen",
+"s": "p",
+"r": 3
+},
+{
+"id": "a3b48e40-c4a0-3110-ac4e-6a2c59e34ca0",
+"t": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/technology/ai/articles/amzn-googl-nvda-mu-focus-085729992.html",
+"ts": 1797497849,
+"de": "AMZN, GOOGL, NVDA, MU im Fokus: KI-Investitionswachstum soll laut Morningstar stark nachlassen",
+"s": "n",
+"r": 2
+},
+{
+"id": "4c8f3cac-8296-33e6-87ac-bc6cb8b7c5c7",
+"t": "NVDA, Memory Stocks Face Risk As Banks Grow Cautious of AI Financing — NAND Prices ‘Cracking Extremely Quickly,’ Says SemiAnalysis",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvda-memory-stocks-face-risk-082459623.html",
+"ts": 1797495899,
+"de": "NVDA und Speicheraktien unter Druck: Banken werden bei KI-Finanzierung vorsichtiger, NAND-Preise fallen schnell",
+"s": "n",
+"r": 4
+},
+{
+"id": "7fc9313a-68c3-3f6e-b3d9-275769994ed2",
+"t": "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-raises-26-081020250.html",
+"ts": 1797495020,
+"de": "Anthropic sammelt nach Börsengang 26 Milliarden Dollar in einer Privatplatzierung ein",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144667774",
 "t": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/technology/ai/articles/nscale-just-paused-45-billion-072002889.html",
-"ts": 1797492002,
-"de": "Nscale hat ein 45-Mrd.-Dollar-Rechenzentrum für Anthropic pausiert, während es nach Finanzierung sucht",
-"s": "n",
-"r": 3
-},
-{
-"id": "e18b05da-061d-32ba-8df0-a910f850ac82",
-"t": "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/technology/articles/nvidia-chip-deal-beneficiaries-tsmc-055158994.html",
-"ts": 1797486718,
-"de": "Profiteure des Nvidia-Chip-Deals: TSMC, SK Hynix und Speicherchip-Lieferanten",
-"s": "p",
-"r": 2
-},
-{
-"id": "335e37af-6849-3754-bf03-46ae990b9d39",
-"t": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks",
-"src": "Benzinga",
-"url": "https://finance.yahoo.com/technology/articles/200-million-nvidia-chip-heist-054800537.html",
-"ts": 1797486480,
-"de": "Diebstahl von Nvidia-Chips im Wert von 200 Mio. Dollar: Polizei findet zwei Anhänger, FBI prüft Sicherheitsrisiken",
-"s": "n",
-"r": 3
-},
-{
-"id": "bd63bc58-39a3-3033-a017-952d0ff1bae5",
-"t": "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/technology/ai/articles/anthropic-talks-buy-17-bln-054520701.html",
-"ts": 1797486320,
-"de": "Anthropic verhandelt laut Bloomberg über den Kauf von Nvidia-Chips im Wert von 17 Mrd. Dollar",
-"s": "p",
-"r": 4
-},
-{
-"id": "3bd282d7-86a1-3211-974f-f14227c1d7be",
-"t": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/big-shorts-michael-burry-just-052002390.html",
-"ts": 1797484802,
-"de": "Michael Burry, bekannt aus 'The Big Short', ist bei Nvidia long eingestiegen; lohnt sich der Kauf jetzt?",
-"s": "p",
-"r": 2
-},
-{
-"id": "a9510275-3edd-3a1b-a3e0-ec4eba9a44e0",
-"t": "Nvidia Stock Has Dropped 48%. Is it Time to Buy?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-dropped-48-time-045002920.html",
-"ts": 1797483002,
-"de": "Nvidia-Aktie ist um 48 % gefallen; ist jetzt Zeit zum Kauf?",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144660373",
-"t": "EXCLUSIVE: China's AI Chips Are 2 Years Behind Nvidia, but Its Models Trail the US by Just 2-4 Months: Counterpoint",
 "src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=1ac63a38fcecdad2a335e30068af0fec767ee5302c985570ae7e4b4f0645aab9",
-"ts": 1797481804,
-"de": "Exklusiv: Chinas KI-Chips liegen zwei Jahre hinter Nvidia, Modelle nur 2 bis 4 Monate hinter den USA",
+"url": "https://finnhub.io/api/news?id=b6c188c163d9114aa6dc4011279ff077a33374f58a4338703d08632897c416d6",
+"ts": 1797492002,
+"de": "Nscale pausiert ein 45-Milliarden-Dollar-Rechenzentrum für Anthropic while es nach Finanzierung sucht",
 "s": "n",
-"r": 2
-},
-{
-"id": "a4648a5a-f011-3891-a425-dcb484f65493",
-"t": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvda-stock-rises-overnight-scott-040831035.html",
-"ts": 1797480511,
-"de": "NVDA-Aktie steigt über Nacht: Scott Bessent signalisiert mögliche Flexibilität bei Chipexporten nach China.",
-"s": "p",
 "r": 4
 },
 {
-"id": "529fa989-76c5-3fce-b89d-a9c717dc22af",
-"t": "Nvidia's Best Quarter Ever Came With a List of Warnings. Here Are 3 Worth Reading.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-best-quarter-ever-came-035001287.html",
-"ts": 1797479401,
-"de": "Nvidias bestes Quartal aller Zeiten ging mit einer Liste von Warnungen einher; drei davon lesenswert.",
-"s": "o",
-"r": 2
-},
-{
-"id": "ffbbeecb-a61a-347e-a385-100482c2f02b",
-"t": "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-pltr-bubble-033353491.html",
-"ts": 1797478433,
-"de": "Michael Burry nennt PLTR eine 'Blase mit Kultfolgen' und beobachtet Cathie Woods Nvidia-Verkauf.",
-"s": "o",
+"id": "fh144667432",
+"t": "Tech firms resume market gains on fresh AI-linked investor optimism",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=bdc96d193e65714b1979065cdfceb8640515c04933c14d1d48a9f0793b3e1a8b",
+"ts": 1797489122,
+"de": "Techwerte setzen Gewinne fort, angetrieben von neuem KI-bezogenem Anlegeroptimismus",
+"s": "p",
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-17T07:33+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "rec": {
 "strongBuy": 21,
 "buy": 37,
@@ -621,7 +621,7 @@
 "pv": 617461,
 "cv": 919259,
 "po": 1681522,
-"co": 2677246,
+"co": 2677226,
 "exp": 4,
 "asOf": "2026-12-17"
 },
@@ -642,7 +642,7 @@
 "mean": 1.6615,
 "n": 58
 },
-"at": "2026-12-17T07:33+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "AMD": {
 "rd": {
@@ -2510,7 +2510,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-17T07:33+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 25,
@@ -2570,11 +2570,11 @@
 "asOf": "2026-12-17"
 },
 "short": {
-"pf": 2.62,
+"pf": 2.6,
 "ratio": 1.31,
 "sh": 51259257,
 "prev": 46405138,
-"ins": 37.439,
+"ins": 37.087,
 "date": "2026-11-30",
 "asOf": "2026-12-17"
 },
@@ -2605,7 +2605,7 @@
 "mean": 1.4884,
 "n": 40
 },
-"at": "2026-12-17T07:33+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "CSCO": {
 "rd": {
@@ -3279,6 +3279,16 @@
 "tk": "RHM",
 "news": [
 {
+"id": "c41e72e0-09e1-37c5-a7ea-650826d20112",
+"t": "Explosives & Propellants Market Forecast to Grow from $53.57 Billion (2026) to $76.85 Billion by 2032, Profiling Orica, Dyno Nobel, Rheinmetall & Other Key Players",
+"src": "GlobeNewswire",
+"url": "https://finance.yahoo.com/markets/commodities/articles/explosives-propellants-market-forecast-grow-141000202.html",
+"ts": 1797430200,
+"de": "Markt für Sprengstoffe und Treibmittel soll von 53,57 Mrd. auf 76,85 Mrd. Dollar bis 2032 wachsen",
+"s": "o",
+"r": 2
+},
+{
 "id": "49806c3c-40f8-3e5b-98e8-8ad580ad5b6f",
 "t": "Directed Energy Weapons Market Forecast to Grow from $8.2 Billion (2024) to $20.4 Billion by 2030, Profiling Lockheed Martin, RTX, Rheinmetall & 39 Other Key Players",
 "src": "GlobeNewswire",
@@ -3369,7 +3379,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-17T07:33+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3380,9 +3390,9 @@
 "asOf": "2026-12-17"
 },
 "yfund": {
-"pf": 17.1018,
-"pe": 26.3776,
-"mc": 36905103360.0,
+"pf": 17.0737,
+"pe": 26.3342,
+"mc": 36844437504.0,
 "nm": 7.018,
 "gm": 51.983,
 "rg": 36.4,
@@ -3396,7 +3406,7 @@
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-17T07:33+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "SNDK": {
 "rd": {
@@ -3702,7 +3712,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-17T07:03+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3818,7 +3828,7 @@
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-17T07:03+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "TTD": {
 "rd": {
@@ -4795,7 +4805,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-17T07:03+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "rec": {
 "strongBuy": 16,
 "buy": 36,
@@ -4880,7 +4890,7 @@
 "ratio": 2.26,
 "sh": 11695809,
 "prev": 10653863,
-"ins": 0.53,
+"ins": 0.535,
 "date": "2026-11-30",
 "asOf": "2026-12-17"
 },
@@ -4911,7 +4921,7 @@
 "mean": 1.4082,
 "n": 48
 },
-"at": "2026-12-17T07:03+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "HOOD": {
 "rd": {
@@ -10185,7 +10195,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-17T07:03+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 16,
@@ -10301,7 +10311,7 @@
 "mean": 1.75,
 "n": 25
 },
-"at": "2026-12-17T07:03+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "MARA": {
 "rd": {
@@ -10416,7 +10426,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-17T07:03+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 10,
@@ -10525,7 +10535,7 @@
 "mean": 2.3125,
 "n": 14
 },
-"at": "2026-12-17T07:03+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "CLSK": {
 "rd": {
@@ -10637,7 +10647,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-17T07:03+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 15,
@@ -10739,7 +10749,7 @@
 "mean": 1.4375,
 "n": 15
 },
-"at": "2026-12-17T07:03+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "RIOT": {
 "rd": {
@@ -10854,7 +10864,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-17T07:03+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -10935,7 +10945,7 @@
 "mean": 1.3478,
 "n": 23
 },
-"at": "2026-12-17T07:03+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "HIVE": {
 "rd": {
@@ -10997,7 +11007,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-17T07:03+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -11078,7 +11088,7 @@
 "mean": null,
 "n": 9
 },
-"at": "2026-12-17T07:03+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "CORZ": {
 "rd": {
@@ -11190,7 +11200,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-17T07:03+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -11306,7 +11316,7 @@
 "mean": 1.3043,
 "n": 22
 },
-"at": "2026-12-17T07:03+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "SATS": {
 "rd": {
@@ -11421,7 +11431,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-17T07:03+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 8,
@@ -11485,7 +11495,7 @@
 "mean": null,
 "n": null
 },
-"at": "2026-12-17T07:03+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "BABA": {
 "rd": {
@@ -11600,7 +11610,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-17T07:03+00:00",
+"newsAsOf": "2026-12-17T09:32+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11618,10 +11628,10 @@
 "asOf": "2026-12-17"
 },
 "tgt": {
-"a": 154.8033,
-"md": 158.0787,
-"h": 203.8122,
-"l": 77.4505,
+"a": 154.9117,
+"md": 158.1894,
+"h": 203.955,
+"l": 77.5047,
 "n": 40,
 "src": "Yahoo",
 "asOf": "2026-12-17"
@@ -11702,7 +11712,7 @@
 "mean": 1.375,
 "n": 40
 },
-"at": "2026-12-17T07:03+00:00"
+"at": "2026-12-17T09:32+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
