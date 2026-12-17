@@ -150,29 +150,29 @@
   "risiken": "Der Abwärtstrend und ein Beta von 3,95 bedeuten hohe Kursschwankungen. Die Bewertung setzt anhaltend starkes Wachstum voraus, und der Put/Call-Wert von 1,2 zeigt vorsichtige Optionsmarktstimmung."
  },
  "ALV": {
-  "asOf": "2026-12-16T16:06+00:00",
-  "basis": "2026-12-16",
-  "bilanz": "Solide, aber Verschuldung spürbar",
+  "asOf": "2026-12-17T03:05+00:00",
+  "basis": "2026-12-15",
+  "bilanz": "Moderate Verschuldung, solide Dividende",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Schluss unter SMA 50, kurzfristiger Trend gebrochen",
+    "text": "Letzte Zahlen unter Erwartung (-6,2 %)",
     "typ": "warn"
    },
    {
-    "text": "Letztes Quartal 6,2 % unter Gewinnerwartung",
-    "typ": "bad"
+    "text": "Dividendenrendite 2,65 %",
+    "typ": "ok"
    },
    {
-    "text": "KGV 13, Dividendenrendite 2,65 %",
-    "typ": "ok"
+    "text": "Nächste Zahlen am 29.01.2027",
+    "typ": "warn"
    }
   ],
-  "fazit": "Die Allianz-Aktie notiert bei 448,50 EUR und liegt 6 % unter dem 52-Wochen-Hoch. Der kurzfristige Trend ist gebrochen, da der Schlusskurs unter dem 50-Tage-Schnitt liegt, während der übergeordnete Trend noch aufwärts zeigt. Mit einem KGV von 13 gilt die Aktie als fair bewertet. Das Analystenkursziel von 458 EUR liegt nur 2 % über dem Kurs, der Konsens lautet Halten. Das wichtigste Thema ist das zuletzt schwächere Quartal mit einem Gewinn je Aktie um 6 % unter Erwartung.",
-  "lvl": "warn",
+  "fazit": "Die Allianz-Aktie notiert bei 450,20 EUR und damit 5,7 % unter ihrem 52-Wochen-Hoch. Das Trend-Signal lautet Beobachten, da der Kurs an der 50-Tage-Linie im Aufwärtstrend zurücksetzt. Mit einem KGV von 12,8 gilt die Aktie als fair bewertet. Das Analysten-Kursziel von etwa 458 EUR liegt nur 1,8 % über dem Kurs, der Konsens lautet Halten. Das wichtigste Thema ist das schwache Quartal, das mit 2,19 EUR Gewinn je Aktie die Erwartungen um 6,2 % verfehlte.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Das Quartalsergebnis verfehlte die Erwartungen und der Gewinn je Aktie sank gegenüber dem Vorjahr um knapp 7 %. Der Markt insgesamt ist unter Druck, der VIX liegt bei 24,9 und der Nasdaq 100 liegt 8,4 % unter seiner 200-Tage-Linie."
+  "risiken": "Der Gewinn je Aktie ist im letzten Quartal um 6,8 % gesunken, und die Nettomarge liegt bei 5,6 %. Dazu kommt ein Verschuldungsgrad von 0,79 sowie ein Beta von 1,35 bei einem Marktumfeld mit VIX 23,8."
  },
  "AMAT": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -1804,29 +1804,29 @@
   "risiken": "Die Aktie ist stark schwankungsanfällig mit einem Beta von 3,5 und befindet sich in einem Abwärtstrend. Hohe Insider-Verkäufe von 57,8 Mio. USD und ein Put/Call-Verhältnis von 0,86 deuten auf zurückhaltende Stimmung hin."
  },
  "SNOW": {
-  "asOf": "2026-12-16T22:35+00:00",
+  "asOf": "2026-12-17T03:05+00:00",
   "basis": "2026-12-16",
-  "bilanz": "Netto-Cash, starker Free-Cashflow, aber Verluste",
+  "bilanz": "Netto-Cash, hohe Verschuldung, Verluste",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Umsatz im Quartal +43 % zum Vorjahr",
+    "text": "Umsatz im Quartal um 43 % gewachsen",
     "typ": "ok"
    },
    {
-    "text": "Kurs-Umsatz-Verhältnis 16,9, als teuer eingestuft",
+    "text": "Bewertung hoch, Nettomarge negativ",
     "typ": "bad"
    },
    {
-    "text": "Insider verkauften für 460 Mio. USD, keine Käufe",
+    "text": "Insider verkauften 460 Mio. USD, keine Käufe",
     "typ": "warn"
    }
   ],
-  "fazit": "Snowflake notiert bei 280,84 USD und liegt rund 24 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist laut Signal intakt. Die Bewertung wird als teuer eingestuft (Kurs-Umsatz-Verhältnis 16,9, erwartetes KGV 89). Analysten sehen im Ø-Kursziel von 431 USD rund 54 % Potenzial, die Empfehlungen sind überwiegend positiv. Im Vordergrund stehen die KI-Cloud-Vereinbarung in den VAE und das starke Umsatzwachstum von 43 % im Quartal.",
+  "fazit": "Snowflake notiert bei 280,84 USD und liegt 23,9 % unter dem 52-Wochen-Hoch; der Aufwärtstrend ist intakt, ein Handlungssignal gibt es nicht. Die Bewertung ist mit einem Kurs-Umsatz-Verhältnis von 16,8 hoch, und die letzten Zahlen blieben beim Gewinn je Aktie 6,4 % unter den Erwartungen. Analysten sehen ein Kursziel von im Schnitt 431 USD, etwa 54 % über dem Kurs, bei überwiegend Kauf-Empfehlungen. Im Mittelpunkt der News stehen eine KI-Cloud-Vereinbarung in den VAE und das anhaltend starke Umsatzwachstum.",
   "lvl": "hold",
   "model": "claude-haiku-5-5",
-  "period": null,
-  "risiken": "Die Aktie ist mit einem Kurs-Umsatz-Verhältnis von 16,9 hoch bewertet und schreibt weiter Verluste (Nettomarge -17 %). Die Verschuldung im Verhältnis zum Eigenkapital ist mit 4,5 hoch."
+  "period": "2026-12-31",
+  "risiken": "Die Aktie ist hoch bewertet und der Gewinn ist negativ (Nettomarge -17,2 %). Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 4,5 hoch, und die letzten Quartalszahlen verfehlten die Erwartungen."
  },
  "SOFI": {
   "asOf": "2026-12-16T09:05+00:00",
