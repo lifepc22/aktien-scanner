@@ -75,54 +75,54 @@
   "risiken": "Die Bewertung ist ambitioniert, Wachstum ist bereits eingepreist, die Umsatzdynamik liegt bei rund 6 %. Insider haben in den letzten 90 Tagen 36 Verkäufe für rund 10,9 Mio. USD getätigt, aber keine Käufe."
  },
  "AFRM": {
-  "asOf": "2026-12-17T22:35+00:00",
-  "basis": "2026-12-17",
+  "asOf": "2026-12-18T02:05+00:00",
+  "basis": "2026-12-16",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Nettomarge 43,9 %, Bruttomarge 93 %",
+    "text": "Letzte Quartalszahlen über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Gewinn je Aktie 4 von 4 Quartalen übertroffen",
-    "typ": "ok"
-   },
-   {
-    "text": "Beta 3,64, hohe Kursschwankungen möglich",
-    "typ": "warn"
-   }
-  ],
-  "fazit": "Affirm notiert bei 68,50 USD und liegt 20,1 % unter dem 52-Wochen-Hoch. Das Signal lautet Beobachten: Die Aktie setzt im intakten Aufwärtstrend an der 50-Tage-Linie zurück. Bewertet ist sie mit einem KGV von 11 als günstig eingestuft, die letzten Zahlen übertrafen die Erwartungen um 21,9 %. Analysten sehen im Schnitt 96,08 USD Kursziel, rund 40 % über dem Kurs. Das wichtigste Thema sind die Spekulationen über eine mögliche Banklizenz.",
-  "lvl": "watch",
-  "model": "claude-haiku-5-5",
-  "period": "2026-09-30",
-  "risiken": "Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,78 hoch, und das Beta von 3,64 deutet auf starke Kursschwankungen hin. Zudem steht ein Risiko durch das angespannte Zinsumfeld mit einer 10-jährigen Rendite von 4,97 %."
- },
- "AKAM": {
-  "asOf": "2026-12-17T22:35+00:00",
-  "basis": "2026-12-17",
-  "bilanz": "Netto-Cash, solide Liquidität",
-  "bilanzKlasse": "g",
-  "chips": [
-   {
-    "text": "Free-Cashflow-Marge von 12,4 %",
-    "typ": "ok"
-   },
-   {
-    "text": "Leerverkaufsquote über 20 % des Streubesitzes",
+    "text": "Kurs unter SMA 50 und 200",
     "typ": "warn"
    },
    {
-    "text": "KGV 41 bei sinkendem Gewinn",
-    "typ": "bad"
+    "text": "Beta 3,68, hohe Schwankungsanfälligkeit",
+    "typ": "warn"
    }
   ],
-  "fazit": "Akamai notiert bei 112,42 USD, etwa 30 % unter dem 52-Wochen-Hoch, und zeigt laut Trend-Signal kein klares Signal bei seitwärts laufendem Trend. Die Bewertung gilt als teuer: Das KGV liegt bei 41 trotz schrumpfendem Gewinn. Das Analysten-Kursziel von 128,39 USD liegt rund 14 % über dem Kurs, die Empfehlungen sind überwiegend positiv. Das wichtigste aktuelle Thema ist die Herabstufung durch KeyBanc auf Sector Weight.",
+  "fazit": "Affirm notiert bei 66,15 USD, rund 23 % unter dem 52-Wochen-Hoch, und liegt unter SMA 50 und 200; der Trend gilt als angeschlagen und seitwärts. Die Bewertung wird als günstig eingestuft (KGV ttm 11,5), und das letzte Quartal übertraf die Erwartungen um 21,9 %. Analysten sehen im Durchschnitt ein Kursziel von 96,08 USD, rund 45 % über dem Kurs. Das wichtigste Thema in den News ist die mögliche Banklizenz und deren Einfluss auf die Investmentthese.",
   "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie ging im letzten Quartal um knapp 20 % zurück, und die Verschuldung im Verhältnis zum Eigenkapital ist mit 1,47 erhöht. Zudem ist fast ein Fünftel des Streubesitzes leerverkauft (21,23 %)."
+  "risiken": "Die Aktie ist sehr schwankungsanfällig (Beta 3,68) und der Verschuldungsgrad liegt bei 1,78. Der Kurs liegt unter den wichtigen Durchschnittslinien, und der Markt insgesamt ist gemischt."
+ },
+ "AKAM": {
+  "asOf": "2026-12-18T02:05+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "Netto-Cash, solide Liquidität",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Netto-Cash von 3,5 Mrd. USD",
+    "typ": "ok"
+   },
+   {
+    "text": "Leerverkaufsquote über 20 %",
+    "typ": "warn"
+   },
+   {
+    "text": "Gewinn je Aktie im Quartal -20 %",
+    "typ": "bad"
+   }
+  ],
+  "fazit": "Akamai notiert bei 110,35 USD und liegt damit 31,5 % unter dem 52-Wochen-Hoch; die Aktie befindet sich unter der 200-Tage-Linie im Abwärtstrend. Mit einem KGV von 41 bei schrumpfendem Gewinn wirkt sie teuer, während das Analysten-Kursziel von 128,39 USD rund 16 % Potenzial suggeriert. Im Vordergrund steht die Abstufung durch KeyBanc auf Sector Weight, parallel gibt es positive Meldungen zu KI-Cloud-Einsätzen.",
+  "lvl": "warn",
+  "model": "claude-haiku-5-5",
+  "period": "2026-09-30",
+  "risiken": "Der Gewinn je Aktie ist im Quartalsvergleich um knapp 20 % gesunken und die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,47 erhöht. Zudem fiel die Kursreaktion auf die Abstufung negativ aus, und die Leerverkaufsquote liegt bei 21,2 % des Streubesitzes."
  },
  "ALAB": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -150,29 +150,29 @@
   "risiken": "Der Abwärtstrend und ein Beta von 3,95 bedeuten hohe Kursschwankungen. Die Bewertung setzt anhaltend starkes Wachstum voraus, und der Put/Call-Wert von 1,2 zeigt vorsichtige Optionsmarktstimmung."
  },
  "ALV": {
-  "asOf": "2026-12-17T09:05+00:00",
-  "basis": "2026-12-17",
-  "bilanz": "Moderate Verschuldung, geringe Marge",
-  "bilanzKlasse": "a",
+  "asOf": "2026-12-18T02:05+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "solide, aber moderate Marge",
+  "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Dividendenrendite von 2,65 %",
+    "text": "Kurs unter 50-Tage-Linie",
+    "typ": "warn"
+   },
+   {
+    "text": "Dividendenrendite 2,65 %",
     "typ": "ok"
    },
    {
-    "text": "Quartalsgewinn 6,2 % unter Erwartung",
-    "typ": "warn"
-   },
-   {
-    "text": "Analystenkursziel praktisch auf Kursniveau",
-    "typ": "warn"
+    "text": "Quartalsgewinn unter Erwartung",
+    "typ": "bad"
    }
   ],
-  "fazit": "Die Allianz-Aktie notiert bei 455,20 EUR, rund 4,6 % unter dem 52-Wochen-Hoch, in einem intakten Aufwärtstrend mit einem Rücksetzer an der 50-Tage-Linie. Die Bewertung wirkt fair (KGV 13, PEG 1,6). Das Analystenkursziel liegt mit 458 EUR praktisch auf dem Kursniveau, der Konsens lautet Halten. Das wichtigste Thema ist der Quartalszahlen-Rückstand: Der Gewinn je Aktie lag 6,2 % unter den Erwartungen. Zudem warnt El-Erian in den Schlagzeilen vor undurchsichtigen Risiken rund um KI-Finanzierung und Hebel.",
-  "lvl": "buy",
+  "fazit": "Die Allianz-Aktie notiert bei 450,10 EUR, nur 5,7 % unter dem 52-Wochen-Hoch, hat aber den kurzfristigen Trend gebrochen, da der Schlusskurs unter dem 50-Tage-Schnitt liegt. Mit einem KGV von 13 gilt sie als fair bewertet. Das Analystenkursziel von ca. 461 EUR liegt nur 2,4 % über dem Kurs, der Konsens lautet Halten. Das wichtigste Thema der Schlagzeilen ist die Warnung des Ökonomen El-Erian vor den Risiken eines möglichen Platzens des KI-Booms.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Gewinnentwicklung im letzten Quartal blieb unter den Erwartungen, der Gewinn je Aktie sank gegenüber dem Vorjahr um 6,8 %. Das Beta von 1,35 deutet auf überdurchschnittliche Kursschwankungen hin, das Marktumfeld ist gemischt."
+  "risiken": "Die letzten Quartalszahlen blieben unter den Erwartungen, der Gewinn je Aktie lag 6,2 % unter Schätzung und sank im Jahresvergleich um 6,8 %. Die Schulden-Eigenkapital-Quote von 0,79 und die hohe Beta von 1,39 machen die Aktie anfällig für Marktschwankungen."
  },
  "AMAT": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -200,17 +200,17 @@
   "risiken": "Der Kurs ist stark gefallen und der Trend bleibt negativ, dazu kommt ein sehr hoher Put/Call-Wert von 2,54. Die Chipanlagen-Verkäufe nach China könnten durch den Kongress eingeschränkt werden."
  },
  "AMD": {
-  "asOf": "2026-12-17T22:35+00:00",
-  "basis": "2026-12-17",
-  "bilanz": "Netto-Cash, solide Liquidität",
+  "asOf": "2026-12-18T02:05+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "Netto-Cash, solide Margen",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatz im Quartal plus 44,7 % zum Vorjahr",
+    "text": "Umsatz und Gewinn im Quartal stark gewachsen",
     "typ": "ok"
    },
    {
-    "text": "KGV ttm 97, ambitioniert bewertet",
+    "text": "KGV ttm bei 108, sehr hoch bewertet",
     "typ": "warn"
    },
    {
@@ -218,11 +218,11 @@
     "typ": "bad"
    }
   ],
-  "fazit": "AMD steht im Aufwärtstrend nach einem Rücksetzer an der 50-Tage-Linie, das Signal lautet Beobachten. Mit KGV ttm 97 und PEG 2,0 gilt die Aktie als ambitioniert bewertet, die Analysten sehen im Schnitt 643 USD Kursziel (+26,8 %) bei 49 Analysten, überwiegend mit Kauf-Empfehlungen. Das wichtigste Thema sind KI-Chip-Nachfrage und Nvidia-Nachrichten vor den Micron-Zahlen, die auch AMD bewegen. Die letzten Quartalszahlen lagen über Erwartung.",
-  "lvl": "watch",
+  "fazit": "AMD notiert bei 454,45 USD und liegt 30 % unter dem 52-Wochen-Hoch, der Aufwärtstrend gilt laut Scanner als intakt (RSI 49,6). Die Bewertung ist mit einem PEG von 2,0 als ambitioniert eingestuft, das KGV liegt ttm bei 108, erwartet bei rund 28,8. Analysten sehen im Schnitt ein Kursziel von 643 USD, rund 41,5 % über dem Kurs, bei 51 von 59 Empfehlungen Kauf oder stark Kauf. Das wichtigste Thema in den News ist die KI-Chip-Nachfrage und der Tech-Rebound nach Lutnicks Äußerungen.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist hoch, und die Aktie ist mit Beta 2,56 stark schwankungsanfällig. Insider haben in den letzten 90 Tagen für 58,16 Mio. USD verkauft, ohne Käufe."
+  "risiken": "Die Bewertung ist hoch, so dass schwächere Zahlen oder Enttäuschungen bei der KI-Nachfrage den Kurs stark belasten könnten. Der Beta von 2,53 deutet auf deutlich stärkere Schwankungen als der Markt hin."
  },
  "AMGN": {
   "asOf": "2026-12-17T22:35+00:00",
@@ -250,8 +250,8 @@
   "risiken": "Die Bewertung ist hoch, das Kurs-Gewinn-Verhältnis liegt deutlich über dem erwarteten Gewinnwachstum. Die Verschuldung ist mit einem Schulden/Eigenkapital-Verhältnis von 3,76 hoch."
  },
  "AMZN": {
-  "asOf": "2026-12-17T22:35+00:00",
-  "basis": "2026-12-17",
+  "asOf": "2026-12-18T02:05+00:00",
+  "basis": "2026-12-16",
   "bilanz": "Netto-Cash, solide Marge",
   "bilanzKlasse": "g",
   "chips": [
@@ -260,19 +260,19 @@
     "typ": "ok"
    },
    {
-    "text": "Letzte Zahlen unter Erwartung (-5,6 %)",
+    "text": "Letztes Quartal unter Gewinnerwartung",
     "typ": "warn"
    },
    {
-    "text": "Gewinn je Aktie zum Vorjahr rückläufig",
-    "typ": "bad"
+    "text": "Neue Lieferregeln in New York",
+    "typ": "warn"
    }
   ],
-  "fazit": "Amazon notiert bei 259,43 USD und liegt im Aufwärtstrend mit einem Rücksetzer an der 50-Tage-Linie, etwa 8,7 % unter dem 52-Wochen-Hoch. Die Bewertung gilt als fair (KGV 20, PEG 0,77). Analysten sehen im Schnitt 26 % Kurspotenzial, die Empfehlungen sind mehrheitlich Kaufen. Das wichtigste Thema sind die Quartalszahlen, die den Gewinnerwartungen um 5,6 % hinterherhinkten, während der Umsatz weiter um 12 % wuchs.",
-  "lvl": "watch",
+  "fazit": "Amazon notiert bei 250,29 USD, rund 12 % unter dem 52-Wochen-Hoch, im intakten Aufwärtstrend ohne Handelssignal. Die Bewertung gilt als fair (KGV 20, PEG 0,77). Analysten sehen mit einem Ø-Kursziel von 327 USD rund 31 % Potenzial, bei 66 Empfehlungen überwiegend Kauf. Das wichtigste Thema sind neue Lieferregeln in New York, nachdem der Stadtrat ein verschärftes Gesetz gebilligt hat. Die letzten Zahlen verfehlten die Erwartungen leicht.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie sank zum Vorjahr um rund 3 %, und der Nettogewinn ging laut SEC-Zahlen um 2,4 % zurück. Die Insider verkauften im letzten Quartal für rund 18,5 Mio. USD, ohne Käufe gegenüberzustehen."
+  "risiken": "Die Gewinne je Aktie sanken im letzten Quartal um 3,1 % und verfehlten die Schätzung um 5,6 %. Neue Lieferbeschränkungen in New York könnten das Geschäft zusätzlich belasten."
  },
  "APLD": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -579,29 +579,29 @@
   "risiken": "Die Schulden sind hoch (Schulden/Eigenkapital 11,8) bei einer Nettomarge von -25,6 % und einem Free-Cashflow-Verlust. Die Leerverkaufsquote liegt bei 30,6 % des Streubesitzes und das Beta bei 3,4, was starke Kursschwankungen erwarten lässt."
  },
  "CSCO": {
-  "asOf": "2026-12-17T22:35+00:00",
-  "basis": "2026-12-17",
-  "bilanz": "Netto-Cash, sehr profitabel",
+  "asOf": "2026-12-18T02:05+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "Netto-Cash, profitabel, Liquidität knapp",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatz und Gewinn im Quartal stark gewachsen",
+    "text": "Umsatz und Gewinn im Quartal deutlich gestiegen",
     "typ": "ok"
    },
    {
-    "text": "Bewertung ambitioniert, PEG 2,8",
+    "text": "Bewertung ambitioniert, PEG bei 2,8",
     "typ": "warn"
    },
    {
-    "text": "RSI 72 zeigt überkaufte Lage",
-    "typ": "warn"
+    "text": "41 Insider-Verkäufe für 49,8 Mio. USD",
+    "typ": "bad"
    }
   ],
-  "fazit": "Cisco steht mit 125,22 USD nahe dem 52-Wochen-Hoch (3,7 % darunter) in einem Aufwärtstrend, das Signal lautet Einstieg prüfen, der RSI liegt bei 72,1 und damit im überkauften Bereich. Die Bewertung gilt als ambitioniert (KGV erwartet 20,8, PEG 2,8). Analysten sehen im Schnitt ein Kursziel von 129,04 USD, rund 3 % über dem Kurs, bei 25 Empfehlungen zum Kauf. Das wichtigste Thema ist das starke Quartal mit Umsatzplus von 24,4 % und Gewinnplus von 59,2 %, zugleich warnen Schlagzeilen vor überzogenen Erwartungen.",
-  "lvl": "buy",
+  "fazit": "Cisco notiert bei 120,15 USD und damit rund 7,6 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist intakt, der RSI liegt bei 67,8. Die Aktie gilt als ambitioniert bewertet (PEG 2,8, KGV ttm 33). Das Analystenkursziel von 129,04 USD liegt 7,4 % über dem Kurs, die Mehrheit der Analysten empfiehlt Kauf. Das wichtigste Thema sind die jüngsten Zahlen: Der Gewinn je Aktie lag mit 1,40 USD über den Erwartungen, und der Umsatz stieg im Quartal um 24,4 %.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Bewertung ist anspruchsvoll, das Wachstum ist laut Regel bereits eingepreist. Die Liquidität ist mit einem Liquiditätsgrad von 0,96 knapp, und die Schulden liegen bei 0,58 des Eigenkapitals."
+  "risiken": "Die Bewertung ist anspruchsvoll, und Warnungen vor einem möglichen Konjunkturabschwung sowie einbrechenden KI-Aktien könnten den Kurs belasten. Die Liquiditätsquote von 0,96 ist angespannt."
  },
  "CSX": {
   "asOf": "2026-12-08T22:35+00:00",
@@ -779,29 +779,29 @@
   "risiken": "Der letzte Quartalsgewinn je Aktie lag 17,6 % unter Erwartung und der Gewinn schrumpfte deutlich. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,86 hoch."
  },
  "FROG": {
-  "asOf": "2026-12-17T22:35+00:00",
-  "basis": "2026-12-17",
-  "bilanz": "Netto-Cash, Schulden praktisch null, aber Nettoverlust",
+  "asOf": "2026-12-18T02:05+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "Netto-Cash, hohe Bruttomarge",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatzwachstum 27,8 % in 12 Monaten",
+    "text": "Umsatz im Quartal um 30,9 % gewachsen",
     "typ": "ok"
    },
    {
-    "text": "Kurs-Umsatz-Verhältnis 21,6, hoch bewertet",
+    "text": "Kurs-Umsatz-Verhältnis von 23,0 sehr hoch",
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 64,9 Mio. USD",
+    "text": "Insider verkauften 64,9 Mio. USD, keine Käufe",
     "typ": "bad"
    }
   ],
-  "fazit": "JFrog liegt mit 118,43 USD knapp 1,4 % unter dem 52-Wochen-Hoch in einem Aufwärtstrend, das Signal lautet Einstieg prüfen, zugleich gilt die Aktie als hoch bewertet mit einem Kurs-Umsatz-Verhältnis von 21,6. Das Analysten-Kursziel von im Schnitt 118,33 USD liegt praktisch auf dem Kurs, die Empfehlungen sind aber überwiegend positiv. Im Mittelpunkt der aktuellen Meldungen steht die Kurszielanhebung von RBC auf 130 USD. Die letzten vier Quartale wurden übertroffen, der Gewinn je Aktie lag 35,1 % über den Erwartungen.",
-  "lvl": "buy",
+  "fazit": "JFrog notiert bei 111,47 USD, etwa 7,2 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist intakt (RSI 53). Die Bewertung gilt als teuer: Das Kurs-Umsatz-Verhältnis liegt bei 23,0. Analysten sehen im Schnitt ein Kursziel von 118,33 USD, rund 6 % über dem Kurs, bei überwiegend Kauf-Einstufungen. Im Fokus stehen die über den Erwartungen liegenden Quartalszahlen und das Kursziel-Plus von RBC auf 130 USD.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist sehr hoch, wodurch ein Rückschlag bei enttäuschenden Zahlen deutlich ausfallen kann. Zudem verkauften neun Insider in den letzten 90 Tagen Aktien für rund 64,9 Mio. USD, und das Put/Call-Verhältnis von 1,44 zeigt vorsichtige Optionsanleger."
+  "risiken": "Die Bewertung ist mit einem Kurs-Umsatz-Verhältnis von 23,0 sehr hoch, und das Unternehmen schreibt noch eine Nettomarge von -3,3 %. Zudem liegt das Put/Call-Verhältnis mit 1,44 über 1 und deutet auf vorsichtige Anleger hin."
  },
  "FTNT": {
   "asOf": "2026-12-15T16:05+00:00",
@@ -1304,29 +1304,29 @@
   "risiken": "Der letzte Quartalsgewinn lag leicht unter den Erwartungen und der Gewinn je Aktie ist deutlich gefallen. Zudem hat das Unternehmen ein hohes Beta von 2,22 und die Marktlage insgesamt ist angespannt."
  },
  "MU": {
-  "asOf": "2026-12-17T22:35+00:00",
-  "basis": "2026-12-17",
+  "asOf": "2026-12-18T02:05+00:00",
+  "basis": "2026-12-16",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Nettomarge 63,8 %, Netto-Cash 40,2 Mrd. USD",
+    "text": "Gewinn je Aktie 4 von 4 Quartalen übertroffen",
     "typ": "ok"
    },
    {
-    "text": "Death Cross: SMA 50 unter SMA 200",
+    "text": "Beta 2,35, starke Kursschwankungen möglich",
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 31,57 Mio. USD",
+    "text": "Insider verkauften 31,57 Mio. USD in 90 Tagen",
     "typ": "bad"
    }
   ],
-  "fazit": "Micron notiert bei 859,81 USD nach einem Tagesplus von 7,24 %, liegt aber 29,1 % unter dem 52-Wochen-Hoch. Das Trend-Signal ist negativ: Die SMA 50 fällt unter die SMA 200 (Death Cross), der Trend ist seitwärts. Die Bewertung wird als günstig eingestuft (KGV 12, PEG 0,09), die letzten vier Quartale wurden übertroffen. Analysten sehen ein Kursziel von 1394,58 USD (62,2 % Potenzial), 52 von 57 Empfehlungen lauten auf Kauf. Das wichtigste Thema sind die heutigen Quartalszahlen, die trotz Übertreffen der Erwartungen zu einem späten Kursrückgang führten.",
-  "lvl": "danger",
+  "fazit": "Die Aktie ist im Aufwärtstrend, aktuell mit einem Rücksetzer an der 50-Tage-Linie, und liegt 33,9 % unter dem 52-Wochen-Hoch. Das KGV von 12 wirkt günstig, die Analysten sehen ein Kursziel von im Schnitt 1394,58 USD, und die Quartalszahlen wurden erneut übertroffen. Das wichtigste Thema sind die Zahlen vom 18.12., nach denen die Aktie trotz guter Ergebnisse spät im Handel fiel.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
-  "period": "2026-09-30",
-  "risiken": "Der Death Cross und der hohe Beta von 2,36 machen starke Kursschwankungen wahrscheinlich. Insider verkauften für 31,57 Mio. USD, und der Kurs reagierte trotz starker Zahlen negativ auf hohe Erwartungen."
+  "period": "2026-12-31",
+  "risiken": "Die Aktie hat ein hohes Beta von 2,35 und schwankt daher deutlich stärker als der Markt. Der Gewinn kann bei veränderten Zyklen stark schwanken, und der Markt zeigt sich gemischt mit einem Nasdaq 100 unter seiner 200-Tage-Linie."
  },
  "NBIS": {
   "asOf": "2026-12-16T09:34+00:00",
@@ -1354,29 +1354,29 @@
   "risiken": "Die Finanzierung des geplanten Ausbaus ist ungesichert und der Free-Cashflow liegt bei -694,8 % der Umsätze. Die Leerverkaufsquote von 21,6 % des Streubesitzes und ein Beta von 1,42 erhöhen die Schwankungsrisiken."
  },
  "NET": {
-  "asOf": "2026-12-17T22:35+00:00",
-  "basis": "2026-12-17",
-  "bilanz": "Netto-Cash 5,1 Mrd. USD, Nettoverlust",
+  "asOf": "2026-12-18T02:05+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "Netto-Cash, starkes Umsatzwachstum",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Umsatz im Quartal um 39,2 % gewachsen",
+    "text": "Umsatz wuchs 39 % zum Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "Kurs-Umsatz-Verhältnis 45,1, sehr hoch",
+    "text": "Kurs-Umsatz-Verhältnis von 47,6 sehr hoch",
     "typ": "warn"
    },
    {
-    "text": "132 Insider-Verkäufe, keine Käufe in 90 Tagen",
+    "text": "Insider verkauften 118 Mio. USD, keine Käufe",
     "typ": "bad"
    }
   ],
-  "fazit": "Die Aktie notiert 4,7 % unter dem 52-Wochen-Hoch in einem Aufwärtstrend mit RSI 59,2, das Signal lautet Einstieg prüfen, zugleich aber hoch bewertet. Das Kurs-Umsatz-Verhältnis liegt bei 45,1 und gilt als teuer. Analysten sind überwiegend positiv, der Ø-Kursziel von 375,1 USD liegt nur 2,5 % über dem Kurs. Im Vordergrund stehen die Umsatzdynamik von 39,2 % im letzten Quartal und die Hebung der Kursziele durch Citi und RBC.",
-  "lvl": "buy",
+  "fazit": "Cloudflare notiert bei 348,51 USD, 9,2 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist intakt (RSI 55,6). Die Bewertung ist mit einem Kurs-Umsatz-Verhältnis von 47,6 sehr hoch, die Analystenspanne reicht von 203 bis 500 USD bei einem Durchschnittskursziel von 375 USD (7,6 % Potenzial). Das letzte Quartal übertraf die Gewinnerwartung um 10 %, der Umsatz wuchs 39 % zum Vorjahr. Aktuelles Thema sind Kursziel-Anhebungen von Citi und RBC.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist sehr hoch, bei einem Kurs-Umsatz-Verhältnis von 45,1 und einem Nettoverlust von 8,75 % der Umsätze. Das Verhältnis von Schulden zu Eigenkapital liegt bei 3,03, und die Insider haben in den letzten 90 Tagen Aktien im Wert von 117,94 Mio. USD verkauft."
+  "risiken": "Die Bewertung ist sehr hoch, zudem steht bei Nettomarge und Gewinn ein Verlust von 8,75 % in den Zahlen, und die Verschuldung (Schulden/Eigenkapital 3,03) ist erhöht. Insider verkauften in den letzten 90 Tagen für 118 Mio. USD, ohne einen einzigen Kauf."
  },
  "NFLX": {
   "asOf": "2026-12-16T09:05+00:00",
@@ -1704,29 +1704,29 @@
   "risiken": "Die Schulden zum Eigenkapital liegen bei 0,51 und der Liquiditätsgrad bei 0,43. Zudem wurden in den letzten 90 Tagen Insider-Verkäufe für rund 34 Mio. USD gemeldet."
  },
  "S": {
-  "asOf": "2026-12-17T22:35+00:00",
-  "basis": "2026-12-17",
-  "bilanz": "Netto-Cash 1,6 Mrd. USD, Verluste",
+  "asOf": "2026-12-18T02:05+00:00",
+  "basis": "2026-12-16",
+  "bilanz": "Netto-Cash, Verluste, gute Liquidität",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Letztes Quartal 16,9 % über Erwartung",
+    "text": "Letzte Quartalszahlen 16,9 % über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Kursziel praktisch erreicht, 1,0 % Abstand",
+    "text": "Kursziel praktisch auf aktuellem Kurs",
     "typ": "warn"
    },
    {
-    "text": "18 Insider-Verkäufe, keine Käufe",
+    "text": "Nettomarge minus 27,8 %, Insider-Verkäufe",
     "typ": "bad"
    }
   ],
-  "fazit": "SentinelOne notiert bei 32,06 USD, 4,8 % unter dem 52-Wochen-Hoch, im Aufwärtstrend mit Chance-Signal. Die Bewertung ist nicht klar einstufbar, da die Aktie Verluste schreibt und das Kurs-Umsatz-Verhältnis bei 9,6 liegt. Das letzte Quartal übertraf die Erwartungen deutlich, und das Analysten-Kursziel von 32,38 USD liegt praktisch auf dem Kurs. Das wichtigste Thema in den News sind Cybersecurity-Titel im Vergleich zu Datadog und CrowdStrike. Auffällig sind die Insider-Verkäufe über 23,13 Mio. USD ohne Käufe.",
-  "lvl": "buy",
+  "fazit": "SentinelOne notiert bei 31,85 USD, knapp 5,4 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist intakt und das Signal lautet keine Aktion. Das Unternehmen schreibt noch Verluste, das KGV ist daher nicht aussagekräftig, das Kurs-Umsatz-Verhältnis liegt bei 9,6. Die letzten Zahlen übertrafen die Erwartungen deutlich, die Analysten sind mehrheitlich zurückhaltend mit einem Kursziel von rund 32,4 USD, praktisch auf dem aktuellen Kurs. Im Fokus der Schlagzeilen stehen Vergleiche mit CrowdStrike und Datadog sowie allgemeine Cybersecurity-Themen.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Aktie ist weiterhin unprofitabel mit einer Nettomarge von -27,77 %. Der Leerverkaufsanteil liegt bei 8,31 % des Streubesitzes und die Verschuldung je Eigenkapital bei 1,19."
+  "risiken": "Die Nettomarge liegt bei minus 27,8 %, und die Verschuldung im Verhältnis zum Eigenkapital ist mit 1,19 relativ hoch. Zudem gab es 18 Insider-Verkäufe über 23,1 Mio. USD in den letzten 90 Tagen, ohne Käufe."
  },
  "SATS": {
   "asOf": "2026-12-16T09:34+00:00",
