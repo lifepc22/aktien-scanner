@@ -3,6 +3,8 @@
 
 Kostenlose Quellen: Yahoo Finance (VIX, S&P 500, Nasdaq 100, US-Zinsen) und FRED der US-Notenbank
 St. Louis (Zinskurve, Risikoaufschläge, Arbeitslosigkeit, Inflation, Leitzins, Erstanträge) – ohne Schlüssel.
+Antwortet FRED nicht, kommen Zinskurve, Leitzins, Arbeitslosenquote und Inflation direkt von
+US-Finanzministerium, New York Fed und BLS.
 Jeder Indikator bekommt grün/gelb/rot und ein eigenes Datum. Ergebnis: data/market.json.
 Läuft im Eilmeldungs-Ablauf, schreibt aber höchstens alle 55 Minuten (MARKET_FORCE=1 sofort).
 """
@@ -13,7 +15,7 @@ import os
 import sys
 import time
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "market.json")
@@ -25,17 +27,23 @@ def de(x, nd=2):
 
 
 FRED_DOWN = []
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/131.0 Safari/537.36")
+SRC = {}   # Reihe -> tatsächlich genutzte Quelle (FRED oder Ersatz)
 
 
-def fred(sid):
+def get(url, timeout=25):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def fred_csv(sid):
     if FRED_DOWN:
-        raise RuntimeError("FRED antwortet gerade nicht – letzter Stand bleibt")
-    req = urllib.request.Request(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}",
-                                 headers={"User-Agent": "aktien-scanner/1.0"})
+        raise RuntimeError("FRED antwortet gerade nicht")
     for i in range(2):
         try:
-            with urllib.request.urlopen(req, timeout=12) as r:
-                rows = list(csv.reader(io.StringIO(r.read().decode("utf-8"))))[1:]
+            rows = list(csv.reader(io.StringIO(get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}"))))[1:]
             break
         except Exception:  # noqa: BLE001
             if i == 1:
@@ -43,12 +51,80 @@ def fred(sid):
                 raise
             time.sleep(3)
     out = []
-    for d, v in rows:
+    for row in rows:
         try:
-            out.append((d, float(v)))
-        except ValueError:
+            out.append((row[0], float(row[1])))
+        except (ValueError, IndexError):
             pass
+    if not out:
+        raise RuntimeError("FRED lieferte keine Werte")
     return out
+
+
+# --- Ersatzquellen (kostenlos, ohne Schlüssel), falls FRED nicht antwortet ---
+def treasury_curve():
+    """10 J. minus 2 J. aus den täglichen Zinsdaten des US-Finanzministeriums."""
+    out = {}
+    y = datetime.now(timezone.utc).year
+    for yr in (y - 1, y):
+        txt = get("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
+                  f"daily-treasury-rates.csv/{yr}/all?type=daily_treasury_yield_curve"
+                  f"&field_tdr_date_value={yr}&page&_format=csv")
+        for r in csv.DictReader(io.StringIO(txt)):
+            try:
+                m, d, yy = r["Date"].split("/")
+                out[f"{yy}-{m}-{d}"] = round(float(r["10 Yr"]) - float(r["2 Yr"]), 2)
+            except (KeyError, ValueError):
+                pass
+    return sorted(out.items())
+
+
+def nyfed_effr():
+    """Effektiver Leitzins (EFFR) direkt von der New York Fed."""
+    end = datetime.now(timezone.utc).date()
+    start = end.replace(year=end.year - 1)
+    j = json.loads(get("https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json"
+                       f"?startDate={start}&endDate={end}"))
+    return sorted((r["effectiveDate"], float(r["percentRate"])) for r in j.get("refRates", []))
+
+
+def bls(series):
+    """Monatsreihe vom US-Arbeitsministerium (BLS), öffentliche API ohne Schlüssel."""
+    j = json.loads(get(f"https://api.bls.gov/publicAPI/v1/timeseries/data/{series}"))
+    if j.get("status") != "REQUEST_SUCCEEDED":
+        raise RuntimeError(f"BLS: {j.get('message') or j.get('status')}")
+    out = []
+    for r in j["Results"]["series"][0]["data"]:
+        if r["period"].startswith("M") and r["period"] != "M13":
+            try:
+                out.append((f"{r['year']}-{r['period'][1:]}-01", float(r["value"])))
+            except ValueError:
+                pass
+    return sorted(out)
+
+
+FALLBACK = {"T10Y2Y": ("US-Finanzministerium", treasury_curve),
+            "DFF": ("New York Fed", nyfed_effr),
+            "UNRATE": ("BLS", lambda: bls("LNS14000000")),
+            "CPIAUCSL": ("BLS", lambda: bls("CUSR0000SA0"))}
+
+
+def fred(sid):
+    """FRED-Reihe als [(Datum, Wert)]; fällt FRED aus, wird – wo möglich – die Originalquelle gefragt."""
+    try:
+        out = fred_csv(sid)
+        SRC[sid] = "FRED"
+        return out
+    except Exception as e:  # noqa: BLE001
+        if sid not in FALLBACK:
+            raise RuntimeError(f"FRED antwortet nicht ({e}) – letzter Stand bleibt") from None
+        name, fn = FALLBACK[sid]
+        out = fn()
+        if not out:
+            raise RuntimeError(f"weder FRED noch {name} lieferten Werte") from None
+        print(f"  ~ {sid}: FRED nicht erreichbar, Ersatz {name} genutzt")
+        SRC[sid] = name
+        return out
 
 
 def yhist(sym, period="1y"):
@@ -119,7 +195,7 @@ def main():
         d, v = fred("T10Y2Y")[-1]
         st = "r" if v < 0 else "a" if v < 0.3 else "g"
         add("curve", "Zinskurve (10 J. − 2 J.)", st, f"{'+' if v >= 0 else ''}{de(v, 2)} Pp.",
-            {"g": "normal", "a": "flach", "r": "invertiert – historisch ein Rezessions-Vorbote"}[st], d, "FRED")
+            {"g": "normal", "a": "flach", "r": "invertiert – historisch ein Rezessions-Vorbote"}[st], d, SRC.get("T10Y2Y", "FRED"))
 
     def hy():
         d, v = fred("BAMLH0A0HYM2")[-1]
@@ -135,7 +211,7 @@ def main():
         st = "r" if sahm >= 0.5 else "a" if sahm >= 0.3 else "g"
         add("unrate", "Arbeitslosenquote USA", st, f"{de(v[-1], 1)} % (Sahm-Wert {de(sahm, 2)})",
             {"g": "Arbeitsmarkt stabil", "a": "Arbeitsmarkt kühlt ab", "r": "Sahm-Regel ausgelöst – Rezessionsgefahr"}[st],
-            s[-1][0], "FRED")
+            s[-1][0], SRC.get("UNRATE", "FRED"))
 
     def claims():
         s = fred("ICSA")
@@ -152,15 +228,17 @@ def main():
         yoy = (s[-1][1] / s[-13][1] - 1) * 100
         st = "g" if yoy <= 3 else "a" if yoy <= 4 else "r"
         add("cpi", "Inflation USA", st, f"{de(yoy, 1)} % zum Vorjahr",
-            {"g": "im Rahmen", "a": "erhöht", "r": "hoch – Zinssenkungen unwahrscheinlich"}[st], s[-1][0], "FRED")
+            {"g": "im Rahmen", "a": "erhöht", "r": "hoch – Zinssenkungen unwahrscheinlich"}[st], s[-1][0], SRC.get("CPIAUCSL", "FRED"))
 
     def fed():
         s = fred("DFF")
-        last, ago = s[-1][1], s[max(0, len(s) - 92)][1]
+        # Wert von vor ~3 Monaten über das Datum suchen (FRED: jeder Kalendertag, NY Fed: nur Handelstage)
+        cut = (datetime.fromisoformat(s[-1][0]) - timedelta(days=91)).date().isoformat()
+        last, ago = s[-1][1], ([v for d, v in s if d <= cut] or [s[0][1]])[-1]
         ch = last - ago
         st = "g" if ch < -0.2 else "r" if ch > 0.2 else "a"
         add("fed", "Leitzins Fed", st, f"{de(last, 2)} % ({'+' if ch >= 0 else ''}{de(ch, 2)} in 3 Monaten)",
-            {"g": "Fed senkt", "a": "Fed wartet ab", "r": "Fed erhöht"}[st], s[-1][0], "FRED")
+            {"g": "Fed senkt", "a": "Fed wartet ab", "r": "Fed erhöht"}[st], s[-1][0], SRC.get("DFF", "FRED"))
 
     for fn in (vix, spx, ndx, rates, curve, hy, jobs, claims, cpi, fed):
         safe(fn)
