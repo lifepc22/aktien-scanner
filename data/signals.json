@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-18T01:45:59+00:00",
- "count": 6,
+ "updated": "2026-12-18T05:12:28+00:00",
+ "count": 8,
  "signals": [
+  {
+   "tk": "CSCO",
+   "name": "Cisco",
+   "type": "setup",
+   "text": "Setup: -3.7 % zum 52W-Hoch, über SMA 50/200"
+  },
+  {
+   "tk": "CSCO",
+   "name": "Cisco",
+   "type": "volumen",
+   "text": "Handelsvolumen 2,1× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
+  },
   {
    "tk": "ALV",
    "name": "Allianz",
@@ -12,7 +24,7 @@
    "tk": "PTC",
    "name": "PTC Inc.",
    "type": "setup",
-   "text": "Setup: -0.2 % zum 52W-Hoch, über SMA 50/200"
+   "text": "Setup: -0.1 % zum 52W-Hoch, über SMA 50/200"
   },
   {
    "tk": "RKLB",
@@ -41,18 +53,32 @@
  ],
  "actions": [
   {
+   "tk": "MU",
+   "name": "Micron Technology",
+   "lvl": "danger",
+   "label": "🚨 Dringend: Verkauf / Stop prüfen",
+   "why": [
+    "Death Cross: SMA 50 fällt unter SMA 200"
+   ],
+   "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+   "stop": null,
+   "new": true,
+   "val": "guenstig",
+   "rvol": 1.48
+  },
+  {
    "tk": "NVDA",
    "name": "Nvidia",
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 48 % unter 52W-Hoch"
+    "Abwärtstrend, 42 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "guenstig",
-   "rvol": 1.29
+   "rvol": 1.57
   },
   {
    "tk": "NFLX",
@@ -60,13 +86,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 45 % unter 52W-Hoch"
+    "Abwärtstrend, 44 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 1.27
+   "rvol": 1.03
   },
   {
    "tk": "ORCL",
@@ -74,13 +100,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 55 % unter 52W-Hoch"
+    "Abwärtstrend, 52 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 1.54
+   "rvol": 1.23
   },
   {
    "tk": "INTC",
@@ -88,13 +114,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 62 % unter 52W-Hoch"
+    "Abwärtstrend, 58 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.86
+   "rvol": 0.97
   },
   {
    "tk": "RHM",
@@ -158,13 +184,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 57 % unter 52W-Hoch"
+    "Abwärtstrend, 54 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 1.14
+   "rvol": 1.09
   },
   {
    "tk": "COIN",
@@ -214,14 +240,14 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 39 % unter 52W-Hoch",
+    "Abwärtstrend, 36 % unter 52W-Hoch",
     "Dazu: hoch bewertet"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.79
+   "rvol": 1.2
   },
   {
    "tk": "IREN",
@@ -243,14 +269,14 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 50 % unter 52W-Hoch",
+    "Abwärtstrend, 44 % unter 52W-Hoch",
     "Dazu: hoch bewertet"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.84
+   "rvol": 1.17
   },
   {
    "tk": "ALAB",
@@ -272,13 +298,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 70 % unter 52W-Hoch"
+    "Abwärtstrend, 68 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.72
+   "rvol": 1.01
   },
   {
    "tk": "BE",
@@ -389,13 +415,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 58 % unter 52W-Hoch"
+    "Abwärtstrend, 55 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 1.03
+   "rvol": 1.05
   },
   {
    "tk": "MARA",
@@ -445,13 +471,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 71 % unter 52W-Hoch"
+    "Abwärtstrend, 70 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 1.25
+   "rvol": 0.77
   },
   {
    "tk": "CORZ",
@@ -493,7 +519,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.32
+   "rvol": 0.49
   },
   {
    "tk": "LNVGY",
@@ -508,7 +534,7 @@
    "stop": null,
    "new": true,
    "val": "ambitioniert",
-   "rvol": 0.13
+   "rvol": 0.83
   },
   {
    "tk": "KTOS",
@@ -516,14 +542,14 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 76 % unter 52W-Hoch",
+    "Abwärtstrend, 75 % unter 52W-Hoch",
     "Dazu: hoch bewertet"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.79
+   "rvol": 0.68
   },
   {
    "tk": "NBIS",
@@ -552,7 +578,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.89
+   "rvol": 1.03
   },
   {
    "tk": "ASML",
@@ -566,7 +592,7 @@
    "stop": null,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.88
+   "rvol": 1.06
   },
   {
    "tk": "GOOGL",
@@ -580,7 +606,7 @@
    "stop": null,
    "new": false,
    "val": "guenstig",
-   "rvol": 0.96
+   "rvol": 1.0
   },
   {
    "tk": "ALV",
@@ -597,19 +623,19 @@
    "rvol": 1.18
   },
   {
-   "tk": "AKAM",
-   "name": "Akamai Technologies",
-   "lvl": "warn",
-   "label": "⚠️ Warnung: absichern",
+   "tk": "CSCO",
+   "name": "Cisco",
+   "lvl": "buy",
+   "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Unter SMA 200 im Abwärtstrend",
-    "Dazu: hoch bewertet"
+    "Aufwärtstrend, 3,7 % unter 52W-Hoch",
+    "Handelsvolumen 2,1× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
    ],
-   "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
-   "stop": null,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 115,20 (-8,0 %)",
+   "stop": 115.2024,
    "new": true,
-   "val": "teuer",
-   "rvol": 0.91
+   "val": "ambitioniert",
+   "rvol": 2.08
   },
   {
    "tk": "PTC",
@@ -617,14 +643,14 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 0,2 % unter 52W-Hoch",
+    "Aufwärtstrend, 0,1 % unter 52W-Hoch",
     "Rücksetzer an SMA 50 im Aufwärtstrend"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 195,29 (-0,6 %)",
-   "stop": 195.2898,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 195,35 (-0,7 %)",
+   "stop": 195.3516,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.51
+   "rvol": 0.52
   },
   {
    "tk": "EZJ",
@@ -643,8 +669,8 @@
    "rvol": 3.63
   },
   {
-   "tk": "MU",
-   "name": "Micron Technology",
+   "tk": "AMD",
+   "name": "AMD",
    "lvl": "watch",
    "label": "👀 Beobachten",
    "why": [
@@ -653,8 +679,22 @@
    "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
    "stop": null,
    "new": true,
-   "val": "guenstig",
-   "rvol": 1.29
+   "val": "ambitioniert",
+   "rvol": 0.96
+  },
+  {
+   "tk": "AMZN",
+   "name": "Amazon",
+   "lvl": "watch",
+   "label": "👀 Beobachten",
+   "why": [
+    "Rücksetzer an SMA 50 im Aufwärtstrend"
+   ],
+   "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
+   "stop": null,
+   "new": true,
+   "val": "fair",
+   "rvol": 1.07
   },
   {
    "tk": "ULTA",
@@ -668,7 +708,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 1.48
+   "rvol": 1.08
   }
  ],
  "note": "Regelbasierte Signale aus Kursdaten, keine Anlageberatung.",
