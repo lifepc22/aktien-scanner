@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T17:03:51+00:00",
+"updated": "2026-12-18T17:33:02+00:00",
 "av": {
 "date": "2026-12-18",
 "used": 2,
@@ -229,20 +229,20 @@
 ]
 },
 "batch": [
-"AFRM",
-"ALV",
-"AMZN",
-"AXON",
-"COIN",
-"FTNT",
-"IDXX",
-"IREN",
-"MRVL",
-"NFLX",
-"RDDT",
-"S",
-"SOFI",
-"TSM"
+"ABNB",
+"AKAM",
+"ALAB",
+"AMGN",
+"ASML",
+"BE",
+"DELL",
+"GOOGL",
+"IBM",
+"ORCL",
+"PANW",
+"RHM",
+"SNOW",
+"STRL"
 ],
 "stocks": {
 "MU": {
@@ -1282,7 +1282,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-18T15:33+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 28,
@@ -1300,10 +1300,10 @@
 "asOf": "2026-12-18"
 },
 "tgt": {
-"a": 1968.9121,
-"md": 2029.8057,
-"h": 2807.0964,
-"l": 826.1854,
+"a": 1969.5431,
+"md": 2030.4562,
+"h": 2807.996,
+"l": 826.4502,
 "n": 16,
 "src": "Yahoo",
 "asOf": "2026-12-18"
@@ -1329,19 +1329,19 @@
 "asOf": "2026-12-18"
 },
 "pc": {
-"vol": 1.54,
-"oi": 0.83,
-"pv": 8222,
-"cv": 5331,
-"po": 32966,
-"co": 39484,
+"vol": 1.11,
+"oi": 0.93,
+"pv": 7904,
+"cv": 7131,
+"po": 34783,
+"co": 37230,
 "exp": 4,
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 21.7139,
-"pe": 34.304,
-"mc": 535730651136.0,
+"pf": 22.2186,
+"pe": 35.1014,
+"mc": 548183506944.0,
 "nm": 34.135,
 "gm": 54.337,
 "rg": 55.2,
@@ -1355,7 +1355,7 @@
 "mean": 1.3659,
 "n": 16
 },
-"at": "2026-12-18T15:33+00:00"
+"at": "2026-12-18T17:33+00:00"
 },
 "AAPL": {
 "rd": {
@@ -1832,24 +1832,54 @@
 "tk": "GOOGL",
 "news": [
 {
-"id": "a1b1871f-f0f3-3d54-ae3b-fb6e5884338c",
-"t": "Reddit Says Google Data Deal Has Entered Final Stretch",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/media-advertising/articles/reddit-says-google-data-deal-150226572.html",
-"ts": 1797606146,
-"de": "Reddit sagt, das Datenabkommen mit Google sei in der Endphase",
+"id": "60defcdb-b372-3057-9a55-7e1381161a6a",
+"t": "Google Launches Gemini Helium As A Lower-Cost AI Model Amid Pricing War With OpenAI, Anthropic",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/technology/ai/articles/google-launches-gemini-helium-lower-171253034.html",
+"ts": 1797613973,
+"de": "Google bringt Gemini Helium als günstigeres KI-Modell im Preiskampf mit OpenAI und Anthropic",
+"s": "o",
+"r": 3
+},
+{
+"id": "c34e44c2-b839-3389-a9f4-5e9eb9a5959e",
+"t": "Alphabet Stock: What Is Behind Thursday's Move?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-behind-thursdays-move-170332966.html",
+"ts": 1797613412,
+"de": "Alphabet-Aktie: Was steckt hinter der Bewegung am Donnerstag?",
+"s": "o",
+"r": 2
+},
+{
+"id": "3cff86a4-d5b4-39f9-8bac-a301d3fd5350",
+"t": "Reddit Soars 6% as Analysts Cheer Google Talks Update: “Our Conversations Are Ongoing”",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/reddit-soars-6-analysts-cheer-163930184.html",
+"ts": 1797611970,
+"de": "Reddit steigt um 6%, Analysten loben Google-Gespräche: Gespräche laufen weiter",
 "s": "p",
 "r": 3
 },
 {
-"id": "3bd3d740-0a78-3a75-a9d3-6086360033f2",
+"id": "fh144730398",
+"t": "Reddit Says Google Data Deal Has Entered Final Stretch",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=3dc01434c77b032b6220c095f515b4b49a31fd6f4a7bfca3ebfb2da26ee44c60",
+"ts": 1797606146,
+"de": "Reddit sagt, die Google-Datenvereinbarung sei in der finalen Phase",
+"s": "p",
+"r": 4
+},
+{
+"id": "fh144730357",
 "t": "Can Alphabet's Business Pay For Its Spending?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/technology/articles/alphabets-business-pay-spending-145903026.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=0100f5f34a3d542412df7b2e14b44eaac57a2f409804a8e31ee0b97e14f6ef37",
 "ts": 1797605943,
-"de": "Kann Alphabets Geschäft seine Ausgaben finanzieren?",
+"de": "Kann das Geschäft von Alphabet seine Ausgaben finanzieren?",
 "s": "o",
-"r": 3
+"r": 2
 },
 {
 "id": "fh144726392",
@@ -1900,39 +1930,9 @@
 "de": "Reddit-Aktien geben nach, da der Google-Deal in die finale 120-Tage-Phase geht; Verlängerung unklar.",
 "s": "o",
 "r": 3
-},
-{
-"id": "fh144699477",
-"t": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=85e3553a05b88b9c32d41c2cef25cfdc1de55e817b2191ae1a433da355ce8116",
-"ts": 1797553762,
-"de": "Nasdaq-Futures geben nach, da Micron-Zahlen nach starker KI-Erholung enttäuschen",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144705521",
-"t": "Alphabet After The Selloff: Better AI, Still A Demanding Price",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=c664a0cb1dd54900a8214e96e5417dffd043153a492f9999977421ad3a3ff749",
-"ts": 1797550436,
-"de": "Alphabet nach dem Ausverkauf: besser bei KI, aber weiterhin hoch bewertet.",
-"s": "o",
-"r": 3
-},
-{
-"id": "fh144697275",
-"t": "Amazon’s Mix of Enterprise, Frontier Models and Custom Chips Is “Underappreciated by the Market,” per Eric Sheridan. Time to Buy?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=0259131881b8bd64d48ecd54c5ac514ae5aee327b9919c9a6c656f74ce501d4d",
-"ts": 1797549239,
-"de": "Amazons Mix aus Enterprise, Frontier-Modellen und eigenen Chips wird laut Eric Sheridan vom Markt unterschätzt.",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-18T15:33+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -2008,19 +2008,19 @@
 "asOf": "2026-12-18"
 },
 "pc": {
-"vol": 1.35,
+"vol": 0.6,
 "oi": 0.51,
-"pv": 55477,
-"cv": 41036,
+"pv": 68285,
+"cv": 114564,
 "po": 244346,
 "co": 476337,
 "exp": 4,
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 18.063,
-"pe": 14.5327,
-"mc": 3421428514816.0,
+"pf": 18.3305,
+"pe": 14.7479,
+"mc": 3472097804288.0,
 "nm": 50.031,
 "gm": 60.857,
 "rg": 24.7,
@@ -2034,7 +2034,7 @@
 "mean": 1.4098,
 "n": 55
 },
-"at": "2026-12-18T15:33+00:00"
+"at": "2026-12-18T17:33+00:00"
 },
 "TSLA": {
 "rd": {
@@ -2490,13 +2490,73 @@
 "tk": "ORCL",
 "news": [
 {
-"id": "125d6b89-0c19-3890-beed-f9b3c435f068",
-"t": "U.S. Oracle Customers Target Measurable AI Business Gains",
-"src": "Business Wire",
-"url": "https://finance.yahoo.com/technology/ai/articles/u-oracle-customers-target-measurable-140000600.html",
-"ts": 1797602400,
-"de": "US-Oracle-Kunden zielen auf messbare geschäftliche KI-Gewinne.",
+"id": "9cf28ed8-bbc5-39e3-a859-3cd5ab353b84",
+"t": "“The Fastest Ramp in the History of Capitalism”: AI Revenue Could Reach $400 Billion. Nvidia’s Customers Can Pay",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/fastest-ramp-history-capitalism-ai-170800404.html",
+"ts": 1797613680,
+"de": "KI-Umsatz könnte 400 Milliarden Dollar erreichen; Nvidias Kunden können zahlen",
+"s": "p",
+"r": 3
+},
+{
+"id": "9da1dc38-e39b-3e77-a94b-cf54de10a5fa",
+"t": "Most Of Ciena's Order Book Isn't Locked In",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/most-cienas-order-book-isnt-162855570.html",
+"ts": 1797611335,
+"de": "Der größte Teil von Ciena's Auftragsbestand ist nicht fest gebunden",
+"s": "n",
+"r": 2
+},
+{
+"id": "593cdf69-6e43-37b2-b354-3597b6d694ae",
+"t": "Why Did Oracle Stock Jump?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-did-oracle-stock-jump-155442302.html",
+"ts": 1797609282,
+"de": "Warum ist die Oracle-Aktie gesprungen?",
 "s": "o",
+"r": 2
+},
+{
+"id": "a4b45272-0db3-3381-b0f9-70f443f639d5",
+"t": "Why Oracle Stock Surged Over 20% This Week",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-oracle-stock-surged-over-155024901.html",
+"ts": 1797609024,
+"de": "Warum die Oracle-Aktie diese Woche um über 20% gestiegen ist",
+"s": "p",
+"r": 2
+},
+{
+"id": "e59a8876-2c8b-3a89-9a89-6b9aafa56101",
+"t": "Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review",
+"src": "Investor's Business Daily",
+"url": "https://finance.yahoo.com/m/e59a8876-2c8b-3a89-9a89-6b9aafa56101/stock-market-stages-powerful.html",
+"ts": 1797608983,
+"de": "Aktienmarkt erholt sich kräftig; Oracle, Micron und Tesla im Fokus: Wochenrückblick",
+"s": "p",
+"r": 2
+},
+{
+"id": "d929e411-1169-3019-82f8-97d6f0d0c021",
+"t": "Oracle Will Refund $13.3 Billion in Customer Prepayments After Canceling Contracts Over New U.S. AI Chip Export Rules",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/oracle-refund-13-3-billion-145727929.html",
+"ts": 1797605847,
+"de": "Oracle erstattet 13,3 Milliarden Dollar Kundenvorauszahlungen nach Vertragsstornierungen wegen neuer US-Exportregeln für KI-Chips",
+"s": "n",
+"r": 5
+},
+{
+"id": "fh144730590",
+"t": "U.S. Oracle Customers Target Measurable AI Business Gains",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=f8ae8842707db235119e2fef8e3e0d149f2aaaae453259b50f8231fc89e99d12",
+"ts": 1797602400,
+"de": "US-Oracle-Kunden streben messbare Geschäftsgewinne durch KI an",
+"s": "p",
 "r": 2
 },
 {
@@ -2528,69 +2588,9 @@
 "de": "SocGen warnt: Die Fed könnte die KI-Aktienrally 2027 entgleisen lassen",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144725559",
-"t": "Oracle Has Disappointed for a Year: Why DBS Still Sees 50% Upside After a Target Cut",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=7735271d8bddc792a5a8f7c6261017f1e479fa743c16755bd8ff730e0a71d959",
-"ts": 1797592691,
-"de": "Oracle enttäuscht seit einem Jahr: Warum DBS nach Kurszielsenkung weiter 50 % Potenzial sieht.",
-"s": "p",
-"r": 4
-},
-{
-"id": "1b119026-57dd-3193-afb9-5d9855fffa38",
-"t": "Jim Cramer Says Wall Street Got Too Negative on Oracle as the Stock Surged 10%",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-wall-street-111716096.html",
-"ts": 1797592636,
-"de": "Jim Cramer: Wall Street war bei Oracle zu negativ, als die Aktie 10% stieg",
-"s": "p",
-"r": 3
-},
-{
-"id": "fd8f060a-f29a-3883-9df7-8885fa64f50e",
-"t": "FERC Clears the Gas Pipeline for Oracle’s Project Jupiter. That’s One Fewer Delay for Oracle’s AI Build",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/ferc-clears-gas-pipeline-oracle-104235462.html",
-"ts": 1797590555,
-"de": "FERC genehmigt Gaspipeline für Oracles Project Jupiter, eine Verzögerung weniger für den KI-Ausbau",
-"s": "p",
-"r": 3
-},
-{
-"id": "f8db3cce-e3b9-357c-a880-8d87f9696c87",
-"t": "Oracle Stock Is Down by 38% in 2026. Is It a Buy for 2027?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-down-38-2026-100601031.html",
-"ts": 1797588361,
-"de": "Oracle-Aktie ist 2026 um 38% gefallen. Ist sie ein Kauf für 2027?",
-"s": "o",
-"r": 2
-},
-{
-"id": "77b1e1d1-bd03-3ff7-89d3-53ad861b4a05",
-"t": "Oracle, Micron Results Boost AI Sentiment — Nvidia Still Under Scanner As More CEO Affairs Come To Light",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/technology/articles/oracle-micron-results-boost-ai-090653101.html",
-"ts": 1797584813,
-"de": "Oracle- und Micron-Ergebnisse stärken KI-Stimmung; Nvidia wegen CEO-Affären weiter unter Beobachtung",
-"s": "p",
-"r": 2
-},
-{
-"id": "09153e8e-cd32-31d4-bf73-7c9e0d6fc9df",
-"t": "Oracle’s AI Expansion Could Be a Big Win for Credo",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/oracle-ai-expansion-could-big-012146071.html",
-"ts": 1797556906,
-"de": "Oracles KI-Ausbau könnte ein großer Gewinn für Credo sein",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-18T15:03+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 25,
@@ -2659,19 +2659,19 @@
 "asOf": "2026-12-18"
 },
 "pc": {
-"vol": 2.73,
+"vol": 0.58,
 "oi": 0.69,
-"pv": 67305,
-"cv": 24651,
+"pv": 54541,
+"cv": 93282,
 "po": 435870,
 "co": 634922,
 "exp": 4,
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 11.0001,
-"pe": 20.3737,
-"mc": 374818570240.0,
+"pf": 11.06,
+"pe": 20.4846,
+"mc": 376859230208.0,
 "nm": 22.804,
 "gm": 61.937,
 "rg": 37.6,
@@ -2685,7 +2685,7 @@
 "mean": 1.4884,
 "n": 40
 },
-"at": "2026-12-18T15:03+00:00"
+"at": "2026-12-18T17:33+00:00"
 },
 "CSCO": {
 "rd": {
@@ -3415,19 +3415,9 @@
 "de": "J.P. Morgan wird vorsichtig bei Renk, da sich die Schlachtfeldtechnologie verschiebt; Aktie fällt 5%.",
 "s": "n",
 "r": 2
-},
-{
-"id": "b4bd582e-b4a0-3de3-bc17-138f20abf489",
-"t": "Gunshot Detection System - Global Strategic Business Report 2026: Capitalize on 13.7% CAGR to $3.1B by 2032 as SoundThinking, RTX, Thales, Rheinmetall and Rafael reshape public safety",
-"src": "GlobeNewswire",
-"url": "https://finance.yahoo.com/technology/ai/articles/gunshot-detection-system-global-strategic-151100513.html",
-"ts": 1796397060,
-"de": "Schussdetektionssysteme sollen bis 2032 auf 3,1 Mrd. $ wachsen; Rheinmetall gehört zu den Akteuren",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-18T15:03+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3438,9 +3428,9 @@
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 16.9007,
-"pe": 27.4982,
-"mc": 36471091200.0,
+"pf": 16.7904,
+"pe": 27.3188,
+"mc": 36233084928.0,
 "nm": 7.018,
 "gm": 51.983,
 "rg": 36.4,
@@ -3454,7 +3444,7 @@
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-18T15:03+00:00"
+"at": "2026-12-18T17:33+00:00"
 },
 "SNDK": {
 "rd": {
@@ -7085,6 +7075,16 @@
 "tk": "DELL",
 "news": [
 {
+"id": "7c891767-9b58-38e6-82bd-4fc80e5b949c",
+"t": "Can Super Micro Computer Stock Hit $38?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-stock-hit-152827388.html",
+"ts": 1797607707,
+"de": "Kann die Super Micro Computer-Aktie 38 Dollar erreichen?",
+"s": "o",
+"r": 2
+},
+{
 "id": "d1b5e9b6-9b7f-3587-8087-d19979d023b4",
 "t": "Micron Warning Sends Dell and Super Micro Stocks Tumbling",
 "src": "GuruFocus.com",
@@ -7173,19 +7173,9 @@
 "de": "Super Micro steigt 7 %, Dell 7 %, da Anthropic 17 Mrd. USD für Nvidia-Chips erwägt.",
 "s": "p",
 "r": 3
-},
-{
-"id": "1066650a-ce09-3949-b22f-2e88d47f334c",
-"t": "Bullish on DELL Stock’s Recovery? There May Be More Than 1 Answer.",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/markets/stocks/articles/bullish-dell-stock-recovery-may-151804132.html",
-"ts": 1797520684,
-"de": "Optimistisch zur DELL-Erholung? Es gibt mehr als eine Antwort.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-18T15:03+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 17,
@@ -7275,19 +7265,19 @@
 "asOf": "2026-12-18"
 },
 "pc": {
-"vol": 1.48,
+"vol": 0.65,
 "oi": 1.09,
-"pv": 13100,
-"cv": 8830,
+"pv": 18115,
+"cv": 27782,
 "po": 122516,
 "co": 112798,
 "exp": 4,
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 9.9633,
-"pe": 14.6096,
-"mc": 216078843904.0,
+"pf": 10.1836,
+"pe": 14.9325,
+"mc": 220855091200.0,
 "nm": 8.655,
 "gm": 20.131,
 "rg": 103.4,
@@ -7301,7 +7291,7 @@
 "mean": 1.8,
 "n": 26
 },
-"at": "2026-12-18T15:03+00:00"
+"at": "2026-12-18T17:33+00:00"
 },
 "AKAM": {
 "rd": {
@@ -7416,7 +7406,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-18T15:03+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 12,
@@ -7492,19 +7482,19 @@
 "asOf": "2026-12-18"
 },
 "pc": {
-"vol": 0.8,
+"vol": 0.57,
 "oi": 0.55,
-"pv": 1098,
-"cv": 1366,
+"pv": 1387,
+"cv": 2447,
 "po": 18833,
 "co": 34308,
 "exp": 4,
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 16.8359,
-"pe": 45.1583,
-"mc": 16738761728.0,
+"pf": 17.2948,
+"pe": 46.3891,
+"mc": 17195001856.0,
 "nm": 8.836,
 "gm": 56.393,
 "rg": 6.4,
@@ -7518,7 +7508,7 @@
 "mean": 2.1667,
 "n": 21
 },
-"at": "2026-12-18T15:03+00:00"
+"at": "2026-12-18T17:33+00:00"
 },
 "SNOW": {
 "rd": {
@@ -7630,7 +7620,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-18T15:03+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 35,
@@ -7720,19 +7710,19 @@
 "asOf": "2026-12-18"
 },
 "pc": {
-"vol": 0.92,
+"vol": 0.52,
 "oi": 0.91,
-"pv": 4104,
-"cv": 4463,
+"pv": 7671,
+"cv": 14802,
 "po": 67272,
 "co": 73672,
 "exp": 4,
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 92.0704,
+"pf": 93.9706,
 "pe": null,
-"mc": 103383482368.0,
+"mc": 105517129728.0,
 "nm": -17.217,
 "gm": 66.551,
 "rg": 43.1,
@@ -7746,7 +7736,7 @@
 "mean": 1.3878,
 "n": 46
 },
-"at": "2026-12-18T15:03+00:00"
+"at": "2026-12-18T17:33+00:00"
 },
 "ALAB": {
 "rd": {
@@ -7760,6 +7750,16 @@
 },
 "tk": "ALAB",
 "news": [
+{
+"id": "5e36e42e-3286-3346-b54d-0ec9ec7a9ce2",
+"t": "Why Is Astera Labs Stock Going Up?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-astera-labs-stock-going-155235250.html",
+"ts": 1797609155,
+"de": "Warum steigt die Astera-Labs-Aktie?",
+"s": "o",
+"r": 2
+},
 {
 "id": "b3ea2b92-0bf3-332e-8fe9-67cac0885564",
 "t": "Why Astera Labs Stock Soared This Week",
@@ -7831,16 +7831,6 @@
 "r": 3
 },
 {
-"id": "d7ad1b78-0c8f-398e-9c9e-7748cbbe2a70",
-"t": "What Makes Astera Labs, Inc. (ALAB) a New Buy Stock",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/makes-astera-labs-inc-alab-160004056.html",
-"ts": 1797523204,
-"de": "Was Astera Labs (ALAB) zu einer neuen Kaufaktie macht",
-"s": "p",
-"r": 2
-},
-{
 "id": "c8a5dcfc-0b65-3e08-b22f-5728d6b8085b",
 "t": "Astera Labs Soars 9% as Chip Rally Extends on Anthropic’s $17 Billion Nvidia Chip Debt Talks",
 "src": "TIKR",
@@ -7861,7 +7851,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-18T15:03+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 15,
@@ -7951,19 +7941,19 @@
 "asOf": "2026-12-18"
 },
 "pc": {
-"vol": 0.69,
+"vol": 0.44,
 "oi": 0.66,
-"pv": 3784,
-"cv": 5516,
+"pv": 4792,
+"cv": 10796,
 "po": 25048,
 "co": 38130,
 "exp": 4,
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 31.9687,
-"pe": 91.6324,
-"mc": 40519729152.0,
+"pf": 33.3187,
+"pe": 95.502,
+"mc": 42230845440.0,
 "nm": 29.643,
 "gm": 73.892,
 "rg": 153.7,
@@ -7977,7 +7967,7 @@
 "mean": 1.7778,
 "n": 23
 },
-"at": "2026-12-18T15:03+00:00"
+"at": "2026-12-18T17:33+00:00"
 },
 "STRL": {
 "rd": {
@@ -8089,7 +8079,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-18T15:03+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 9,
@@ -8136,19 +8126,19 @@
 "asOf": "2026-12-18"
 },
 "pc": {
-"vol": 0.92,
+"vol": 0.57,
 "oi": 0.83,
-"pv": 957,
-"cv": 1043,
+"pv": 571,
+"cv": 999,
 "po": 5739,
 "co": 6953,
 "exp": 2,
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 11.2352,
-"pe": 17.5822,
-"mc": 9562240000.0,
+"pf": 11.2696,
+"pe": 17.636,
+"mc": 9591523328.0,
 "nm": 12.851,
 "gm": 23.778,
 "rg": 127.0,
@@ -8162,7 +8152,7 @@
 "mean": 1.1111,
 "n": 8
 },
-"at": "2026-12-18T15:03+00:00"
+"at": "2026-12-18T17:33+00:00"
 },
 "IBM": {
 "rd": {
@@ -8176,6 +8166,36 @@
 },
 "tk": "IBM",
 "news": [
+{
+"id": "954a0e7b-d36b-32dd-84aa-7e21446c4264",
+"t": "IBM (IBM) Stock May Trade At A Discount After Quantum Revenue Forecast",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ibm-ibm-stock-may-trade-170909252.html",
+"ts": 1797613749,
+"de": "IBM-Aktie könnte nach Prognose zu Quantenumsatz mit Abschlag handeln",
+"s": "n",
+"r": 3
+},
+{
+"id": "acf2efb4-8ba2-3f9e-9ab0-fc3070256a92",
+"t": "Stock Market Today: Dow Jumps 800 Points As IBM Nears Entry; Palantir Follows Through (Live Coverage)",
+"src": "Investor's Business Daily",
+"url": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html",
+"ts": 1797612339,
+"de": "Börse heute: Dow springt 800 Punkte, IBM nähert sich Einstieg, Palantir folgt (Live)",
+"s": "o",
+"r": 2
+},
+{
+"id": "0866eaf4-deca-36df-b581-0cb72bd16215",
+"t": "“We Faltered”: IBM Is Down 6% in a Year. Is It Time to Sell, or Load Up?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/faltered-ibm-down-6-time-154542005.html",
+"ts": 1797608742,
+"de": "IBM ist im Jahresvergleich 6% gefallen: Verkaufen oder aufstocken?",
+"s": "n",
+"r": 2
+},
 {
 "id": "de390400-72f8-36d0-ab04-32370dd956bd",
 "t": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)",
@@ -8227,12 +8247,12 @@
 "r": 2
 },
 {
-"id": "958a4e9f-dfdf-3f0c-a801-42213c8f3bd5",
+"id": "fh144695103",
 "t": "Hyde Park Capital Advises ClearObject on the Sale of Its Engineering Services Business Unit to SodiusWillert",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/technology/articles/hyde-park-capital-advises-clearobject-190700533.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=ad6ead469af2dc9e69d417b89e533b5ba29a34fa52fc8fdf24d83c9b2b0d5b0b",
 "ts": 1797534420,
-"de": "Hyde Park Capital berät ClearObject beim Verkauf seines Engineering-Services-Geschäftsbereichs an SodiusWillert.",
+"de": "Hyde Park Capital berät ClearObject beim Verkauf seiner Engineering-Sparte an SodiusWillert",
 "s": "o",
 "r": 2
 },
@@ -8245,39 +8265,9 @@
 "de": "S&P 500 mit ungewöhnlich hohem Handelsvolumen in dieser Sitzung: IBM, LEN, CARR, TRMB, MRNA",
 "s": "o",
 "r": 2
-},
-{
-"id": "f061f3f5-9534-31de-86f5-13c5ad83be6b",
-"t": "Quantum's Revenues Jump 43% in Q2: Can the Momentum Continue?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/quantums-revenues-jump-43-q2-122600643.html",
-"ts": 1797510360,
-"de": "Quantum-Umsatz steigt im zweiten Quartal um 43 %: Kann die Dynamik anhalten?",
-"s": "p",
-"r": 4
-},
-{
-"id": "bc8bb1c7-6899-3f67-8e89-ed0652e5c551",
-"t": "How Investors Are Reacting To IBM (IBM) AWS Cloud And AI Expansion",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-ibm-ibm-aws-021102817.html",
-"ts": 1797473462,
-"de": "Wie Anleger auf IBMs AWS-Cloud- und KI-Ausbau reagieren.",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144645079",
-"t": "AI accountability: Who is liable when rogue AI agents attack?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=8e67ce26c923b539bcf44aa0539d6c7945179b0668c0edf291e743695ebdc4d1",
-"ts": 1797446059,
-"de": "KI-Verantwortung: Wer haftet, wenn außer Kontrolle geratene KI-Agenten angreifen?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-18T15:03+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 8,
@@ -8324,19 +8314,19 @@
 "asOf": "2026-12-18"
 },
 "pc": {
-"vol": 0.47,
+"vol": 0.14,
 "oi": 0.73,
-"pv": 2203,
-"cv": 4665,
+"pv": 4359,
+"cv": 31362,
 "po": 53423,
 "co": 73333,
 "exp": 4,
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 20.931,
-"pe": 23.6792,
-"mc": 262289915904.0,
+"pf": 21.0947,
+"pe": 23.8643,
+"mc": 264340848640.0,
 "nm": 15.989,
 "gm": 57.965,
 "rg": 4.7,
@@ -8350,7 +8340,7 @@
 "mean": 2.2308,
 "n": 24
 },
-"at": "2026-12-18T15:03+00:00"
+"at": "2026-12-18T17:33+00:00"
 },
 "BE": {
 "rd": {
@@ -8364,6 +8354,16 @@
 },
 "tk": "BE",
 "news": [
+{
+"id": "f2f69fa1-6c48-355e-9499-182a639051e1",
+"t": "Why Did Bloom Energy Stock Jump Again?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-did-bloom-energy-stock-155235641.html",
+"ts": 1797609155,
+"de": "Warum ist die Bloom-Energy-Aktie erneut gestiegen?",
+"s": "p",
+"r": 2
+},
 {
 "id": "8de15747-49b8-39ba-90ed-e31519f04d46",
 "t": "Bloom Energy (BE) Shares Just Moved, So What Is Going On?",
@@ -8453,19 +8453,9 @@
 "de": "Bloom-Energy-Aktien steigen um 10,67 % nach neuen Hochstufungen und beleben den KI-Stromhandel",
 "s": "p",
 "r": 4
-},
-{
-"id": "fh144696906",
-"t": "S&P 500 Top Gainers and Losers in Today's US Session",
-"src": "ChartMill",
-"url": "https://finnhub.io/api/news?id=850083dd47476b6d419e9259583df29d6cf0b062173664f26fff2fa53589bde7",
-"ts": 1797528949,
-"de": "Bloom Energy: S&P-500-Gewinner und -Verlierer an der heutigen US-Börse",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-18T15:03+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -8555,19 +8545,19 @@
 "asOf": "2026-12-18"
 },
 "pc": {
-"vol": 0.37,
+"vol": 0.43,
 "oi": 0.88,
-"pv": 4953,
-"cv": 13374,
+"pv": 15284,
+"cv": 35225,
 "po": 109300,
 "co": 124278,
 "exp": 4,
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 39.344,
-"pe": 127.6667,
-"mc": 62280081408.0,
+"pf": 39.5644,
+"pe": 128.3818,
+"mc": 62628958208.0,
 "nm": 13.533,
 "gm": 31.768,
 "rg": 138.1,
@@ -8581,7 +8571,7 @@
 "mean": 2.1035,
 "n": 26
 },
-"at": "2026-12-18T15:03+00:00"
+"at": "2026-12-18T17:33+00:00"
 },
 "IONQ": {
 "rd": {
@@ -12775,6 +12765,26 @@
 "tk": "PANW",
 "news": [
 {
+"id": "81e786c8-a75b-3cd9-b954-749c60e9e3ce",
+"t": "AI Spending to Accelerate Cybersecurity Market Growth in 2027, BofA Securities Says",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/ai-spending-accelerate-cybersecurity-market-170918022.html",
+"ts": 1797613758,
+"de": "BofA Securities: KI-Ausgaben beschleunigen Wachstum des Cybersecurity-Markts 2027",
+"s": "p",
+"r": 2
+},
+{
+"id": "caaafd59-19c6-3205-b872-0936a772e292",
+"t": "Michael Burry Is Shorting 2 Cybersecurity Giants, and 1 of Them Just Jumped 45% in a Month",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorting-2-cybersecurity-144936906.html",
+"ts": 1797605376,
+"de": "Michael Burry shortet zwei Cybersecurity-Giganten, einer davon stieg im Monat 45%",
+"s": "n",
+"r": 2
+},
+{
 "id": "f5e36f50-19cd-3b75-9d9d-baa6757b40bb",
 "t": "Sundar Pichai Unveils Gemini Titanium, a “Frontier Cybersecurity Model.” Palo Alto Has a New Kind of Rival",
 "src": "TIKR",
@@ -12853,29 +12863,9 @@
 "de": "Palo Alto Networks übernimmt Clutch Security, um alle KI-Agenten-Identitäten im Unternehmen zu sichern",
 "s": "p",
 "r": 5
-},
-{
-"id": "99e1897e-5b1e-315e-997a-7bd29ba263e9",
-"t": "Former Fortune 100 CISO Tony Spinelli Joins Jazz Strategic Advisory Board As The Company Grows Revenue 10x YoY",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/technology/ai/articles/former-fortune-100-ciso-tony-140000377.html",
-"ts": 1797516000,
-"de": "Ex-CISO von Fortune 100 Tony Spinelli tritt Beirat von Jazz bei; Umsatz wächst 10-fach im Jahresvergleich",
-"s": "p",
-"r": 2
-},
-{
-"id": "2ab6bb8a-d65b-362d-a729-4cefc198fd81",
-"t": "Capital One Securities Adjusts Palo Alto Networks Price Target to $514 From $430",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/capital-one-securities-adjusts-palo-134236313.html",
-"ts": 1797514956,
-"de": "Capital One Securities erhöht das Kursziel für Palo Alto Networks auf 514 Dollar von 430 Dollar",
-"s": "p",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-18T15:03+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 34,
@@ -12965,19 +12955,19 @@
 "asOf": "2026-12-18"
 },
 "pc": {
-"vol": 0.63,
+"vol": 0.64,
 "oi": 1.0,
-"pv": 8776,
-"cv": 13879,
+"pv": 20290,
+"cv": 31765,
 "po": 97476,
 "co": 97858,
 "exp": 4,
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 99.7411,
-"pe": 861.2205,
-"mc": 403025362944.0,
+"pf": 99.3259,
+"pe": 858.7719,
+"mc": 401879498752.0,
 "nm": 3.654,
 "gm": 68.958,
 "rg": 39.2,
@@ -12991,7 +12981,7 @@
 "mean": 1.6482,
 "n": 53
 },
-"at": "2026-12-18T15:03+00:00"
+"at": "2026-12-18T17:33+00:00"
 },
 "ADP": {
 "rd": {
@@ -13284,7 +13274,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-18T15:03+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 20,
@@ -13374,19 +13364,19 @@
 "asOf": "2026-12-18"
 },
 "pc": {
-"vol": 0.19,
+"vol": 0.52,
 "oi": 1.17,
-"pv": 805,
-"cv": 4195,
+"pv": 1488,
+"cv": 2887,
 "po": 27877,
 "co": 23746,
 "exp": 4,
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 29.0984,
-"pe": 34.6492,
-"mc": 110206345216.0,
+"pf": 29.1693,
+"pe": 34.7336,
+"mc": 110474887168.0,
 "nm": 23.017,
 "gm": 83.119,
 "rg": 18.9,
@@ -13400,7 +13390,7 @@
 "mean": 1.8182,
 "n": 40
 },
-"at": "2026-12-18T15:03+00:00"
+"at": "2026-12-18T17:33+00:00"
 },
 "IDXX": {
 "rd": {
@@ -13996,6 +13986,16 @@
 "tk": "AMGN",
 "news": [
 {
+"id": "6fb53be8-4b3e-36fa-9bef-8e2991ed4ea2",
+"t": "Amgen's Broad Pipeline, MariTide Potential Support Growth Outlook, Oppenheimer Says",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/healthcare/articles/amgen-apos-broad-pipeline-maritide-170420578.html",
+"ts": 1797613460,
+"de": "Oppenheimer: Breite Pipeline und MariTide stützen Wachstumsaussichten von Amgen",
+"s": "p",
+"r": 4
+},
+{
 "id": "2b0312bd-789b-35d4-bdd6-62d1733a5a9a",
 "t": "UBS Adjusts Amgen Price Target to $550 From $530, Maintains Buy Rating",
 "src": "MT Newswires",
@@ -14084,19 +14084,9 @@
 "de": "Drei Gesundheitsriesen haben ihre Dividenden erhöht – welcher bietet am meisten?",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144627575",
-"t": "Dow Jones Largest Losers: Top Decliners in Today’s Session",
-"src": "ChartMill",
-"url": "https://finnhub.io/api/news?id=5dbe89dbbf79b10d4717a355489901f137231ba7d141cdf4f85d1473bb16f5b0",
-"ts": 1797356436,
-"de": "Dow Jones größte Verlierer: Top-Verlierer der heutigen Sitzung",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-18T15:03+00:00",
+"newsAsOf": "2026-12-18T17:33+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 12,
@@ -14143,19 +14133,19 @@
 "asOf": "2026-12-18"
 },
 "pc": {
-"vol": 0.47,
+"vol": 0.43,
 "oi": 0.92,
-"pv": 1345,
-"cv": 2864,
+"pv": 1356,
+"cv": 3183,
 "po": 16600,
 "co": 17977,
 "exp": 4,
 "asOf": "2026-12-18"
 },
 "yfund": {
-"pf": 18.6768,
-"pe": 27.2649,
-"mc": 254401495040.0,
+"pf": 18.8947,
+"pe": 27.5829,
+"mc": 257368391680.0,
 "nm": 24.14,
 "gm": 72.465,
 "rg": 8.5,
@@ -14169,7 +14159,7 @@
 "mean": 2.6,
 "n": 30
 },
-"at": "2026-12-18T15:03+00:00"
+"at": "2026-12-18T17:33+00:00"
 }
 }
 }
