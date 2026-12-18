@@ -240,8 +240,21 @@ def main():
         add("fed", "Leitzins Fed", st, f"{de(last, 2)} % ({'+' if ch >= 0 else ''}{de(ch, 2)} in 3 Monaten)",
             {"g": "Fed senkt", "a": "Fed wartet ab", "r": "Fed erhöht"}[st], s[-1][0], SRC.get("DFF", "FRED"))
 
+    # Langsame Reihen (täglich/wöchentlich/monatlich) nicht bei jedem Lauf neu laden: schont
+    # FRED/BLS (BLS erlaubt ohne Schlüssel nur 25 Abrufe am Tag) und spart Wartezeit, wenn FRED hängt.
+    slow = {"curve": ("curve", 3), "hy": ("hy", 3), "fed": ("fed", 6), "claims": ("claims", 12),
+            "jobs": ("unrate", 12), "cpi": ("cpi", 12)}
+    prev = {i["k"]: i for i in old.get("items", []) if not i.get("stale")}
     for fn in (vix, spx, ndx, rates, curve, hy, jobs, claims, cpi, fed):
+        k, max_h = slow.get(fn.__name__, (None, 0))
+        o = prev.get(k)
+        if o and o.get("got") and (now - datetime.fromisoformat(o["got"])).total_seconds() / 3600 < max_h:
+            items.append(o)
+            continue
+        n = len(items)
         safe(fn)
+        for i in items[n:]:
+            i["got"] = now.isoformat(timespec="minutes")
     # Ausgefallene Indikatoren: letzten Stand (mit altem Datum) behalten
     have = {i["k"] for i in items}
     items += [dict(i, stale=True) for i in old.get("items", []) if i["k"] not in have]
