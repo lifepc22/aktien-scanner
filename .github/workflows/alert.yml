@@ -34,6 +34,8 @@ jobs:
           python-version: "3.12"
 
       - name: Märkte prüfen und ggf. melden
+        # ein Telegram-Aussetzer darf nicht alle folgenden Datenabrufe abbrechen
+        continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -61,6 +63,21 @@ jobs:
           if [ "$STALE" = "1" ]; then
             RUNNING=$(gh run list --workflow update.yml --limit 5 --json status --jq '[.[]|select(.status!="completed")]|length')
             if [ "$RUNNING" = "0" ]; then gh workflow run update.yml && echo "Tagesupdate gestartet"; fi
+          fi
+
+      - name: Morgen-Bericht per Telegram (Di–Sa ab 8 Uhr, einmal täglich)
+        # GitHub startet die geplanten Läufe von telegram.yml oft Stunden zu spät (zuletzt erst
+        # 13:50 Uhr = außerhalb 8–12 Uhr, also gar keine Nachricht). Dieser Ablauf wird vom externen
+        # Wecker zuverlässig alle 30 Min. gestartet und holt den Bericht darum hier nach.
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "$(TZ=Europe/Berlin date +%u)" -ge 2 ] && [ "$(TZ=Europe/Berlin date +%u)" -le 6 ]; then
+            ONLY_AT_HOUR=8 python scripts/notify.py
+          else
+            echo "Heute kein Morgen-Bericht (nur Di–Sa)."
           fi
 
       - name: Deutsche Börsenkurse in Euro und US-Vor-/Nachbörse (Yahoo)
@@ -142,7 +159,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/profile.json data/score.json data/health.json data/de_quotes.json data/de_symbols.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/profile.json data/score.json data/health.json data/de_quotes.json data/de_symbols.json data/telegram_state.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else

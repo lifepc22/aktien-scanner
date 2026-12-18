@@ -11,6 +11,7 @@ Optional: ONLY_AT_HOUR=8  -> einmal pro Tag senden, beim ersten Lauf zwischen 8 
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -255,16 +256,27 @@ def send(token, chat, text):
     body = urllib.parse.urlencode({"chat_id": chat, "text": text, "parse_mode": "HTML",
                                    "disable_web_page_preview": "true"}).encode()
     req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=body)
-    try:
-        with urllib.request.urlopen(req, timeout=20) as r:
-            res = json.load(r)
-    except urllib.error.HTTPError as e:
-        detail = e.read().decode("utf-8", "replace")
-        hint = ""
-        if "chat not found" in detail:
-            hint = ("\nTipp: TELEGRAM_CHAT_ID prüfen (nur die Zahl, bei Gruppen mit Minus) "
-                    "und dem Bot vorher einmal selbst eine Nachricht schreiben.")
-        sys.exit(f"Telegram-Fehler {e.code}: {detail}{hint}")
+    for i in range(4):   # kurze Netzaussetzer (z. B. "Connection reset") nicht gleich als Fehler werten
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                res = json.load(r)
+            break
+        except urllib.error.HTTPError as e:
+            detail = e.read().decode("utf-8", "replace")
+            if e.code in (429, 500, 502, 503, 504) and i < 3:
+                print(f"Telegram {e.code} – neuer Versuch in {5 * (i + 1)} s")
+                time.sleep(5 * (i + 1))
+                continue
+            hint = ""
+            if "chat not found" in detail:
+                hint = ("\nTipp: TELEGRAM_CHAT_ID prüfen (nur die Zahl, bei Gruppen mit Minus) "
+                        "und dem Bot vorher einmal selbst eine Nachricht schreiben.")
+            sys.exit(f"Telegram-Fehler {e.code}: {detail}{hint}")
+        except (urllib.error.URLError, OSError) as e:
+            if i == 3:
+                sys.exit(f"Telegram nicht erreichbar (4 Versuche): {e}")
+            print(f"Telegram-Versuch {i + 1} fehlgeschlagen ({e}) – neuer Versuch in {5 * (i + 1)} s")
+            time.sleep(5 * (i + 1))
     if not res.get("ok"):
         sys.exit(f"Telegram-Fehler: {res}")
 
@@ -291,8 +303,12 @@ def main():
                     return
         except Exception:  # noqa: BLE001
             pass
-        with open(state_file, "w", encoding="utf-8") as f:
-            json.dump({"last": now.strftime("%Y-%m-%d"), "at": now.strftime("%H:%M")}, f)
+
+    def mark_done():
+        # erst nach erfolgreichem Senden merken – sonst holt der nächste Lauf es nach
+        if only:
+            with open(state_file, "w", encoding="utf-8") as f:
+                json.dump({"last": now.strftime("%Y-%m-%d"), "at": now.strftime("%H:%M")}, f)
 
     with open(os.path.join(ROOT, "data", "signals.json"), encoding="utf-8") as f:
         data = json.load(f)
@@ -317,6 +333,7 @@ def main():
         relevant.append("volumen")
     if not relevant and only:
         print("Nichts Neues (keine neuen Warnungen/Chancen, keine Earnings) – keine Nachricht.")
+        mark_done()
         return
 
     msgs = build_messages(data, prices, market, now)
@@ -330,6 +347,7 @@ def main():
         return
     for m in msgs:
         send(token, chat, m)
+    mark_done()
     print(f"\nGesendet ({len(msgs)} Nachricht(en)).")
 
 

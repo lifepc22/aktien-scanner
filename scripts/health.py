@@ -240,14 +240,21 @@ def main():
         elif stale:
             add("Marktumfeld", "warn", "Veraltete Indikatoren: " + ", ".join(stale), M.get("updated"))
         else:
-            add("Marktumfeld", "ok", f"{M.get('label')} · {len(M.get('items', []))} Indikatoren aktuell (Yahoo, FRED)", M.get("updated"))
+            add("Marktumfeld", "ok", f"{M.get('label')} · {len(M.get('items', []))} Indikatoren aktuell (Yahoo, FRED u. a.)", M.get("updated"))
 
     # --- Abläufe (GitHub Actions) ---
     checks = [("alert.yml", "Eilmeldungen (alle 30 Min.)", 1.5)]
     if now.weekday() < 5 or now.weekday() == 5 and now.hour < 12:
         checks.append(("update.yml", "Kursdaten (werktags 23:40)", 28 if now.weekday() not in (0, 5) else 76))
+    # Morgen-Bericht: zählt nur, ob er heute wirklich verschickt (oder mangels Neuigkeiten
+    # bewusst ausgelassen) wurde – ein Lauf, der nur "außerhalb 8–12 Uhr" meldet, reicht nicht.
     if 1 <= now.weekday() <= 5 and now.hour >= 9:
-        checks.append(("telegram.yml", "Telegram-Bericht (Di–Sa 8:05)", (now.hour - 7) + 0.5))
+        ts = load("telegram_state.json") or {}
+        if ts.get("last") == now.date().isoformat():
+            add("Ablauf: Telegram-Bericht (Di–Sa ab 8 Uhr)", "ok", f"Heute {ts.get('at', '')} Uhr erledigt", ts.get("last"))
+        else:
+            add("Ablauf: Telegram-Bericht (Di–Sa ab 8 Uhr)", "bad",
+                f"Heute noch nicht verschickt (zuletzt {ts.get('last') or 'nie'})", ts.get("last"))
     for wf, label, max_h in checks:
         try:
             last = gh_last_success(wf)
