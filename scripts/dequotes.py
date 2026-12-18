@@ -147,10 +147,16 @@ def main():
         if not ent or not ent.get("b"):
             continue
         best = None
+        miss = ent.setdefault("miss", {})
         for suf in (".DE", ".F"):
+            if miss.get(suf, "") >= week_ago:   # Börsenplatz gibt es für diesen Wert nicht (1x pro Woche neu prüfen)
+                continue
             m, _ = chart(ent["b"] + suf, tries=2)
             if not m or not m.get("regularMarketPrice") or m.get("currency") != "EUR":
+                if m is None:
+                    miss[suf] = today
                 continue
+            miss.pop(suf, None)
             t = m.get("regularMarketTime") or 0
             if not best or t > best[0] + 120:
                 best = (t, suf, m)

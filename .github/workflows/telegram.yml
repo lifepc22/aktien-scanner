@@ -6,15 +6,8 @@ on:
       auto:
         description: "1 = wie geplanter Lauf (externer Wecker): nur einmal am Tag ab 8 Uhr"
         default: "0"
-  schedule:
-    # GitHub lässt geplante Läufe manchmal ausfallen. Darum mehrere Startzeiten (6–9 UTC);
-    # das Skript sendet nur einmal pro Tag, beim ersten Lauf ab 8 Uhr Berliner Zeit.
-    - cron: "3 6 * * 2-6"
-    - cron: "4 7 * * 2-6"
-    - cron: "31 7 * * 2-6"
-    - cron: "13 8 * * 2-6"
-    - cron: "47 8 * * 2-6"
-    - cron: "19 9 * * 2-6"
+  # Kein eigener Zeitplan mehr: GitHub startete ihn oft Stunden zu spät. Der Morgen-Bericht
+  # läuft jetzt im Ablauf "Eilmeldung Markt" (externer Wecker, alle 30 Min.).
 
 permissions:
   contents: write
