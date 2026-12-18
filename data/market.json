@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:04+00:00",
+ "updated": "2026-12-18T07:04+00:00",
  "score": 1.0,
  "st": "a",
  "label": "gemischt",
@@ -11,7 +11,8 @@
    "val": "20,4",
    "note": "nervös",
    "asOf": "2026-12-17",
-   "src": "Yahoo"
+   "src": "Yahoo",
+   "got": "2026-12-18T07:04+00:00"
   },
   {
    "k": "spx",
@@ -20,7 +21,8 @@
    "val": "-2,4 % zur 200-Tage-Linie",
    "note": "Abwärtstrend (unter der 200-Tage-Linie)",
    "asOf": "2026-12-17",
-   "src": "Yahoo"
+   "src": "Yahoo",
+   "got": "2026-12-18T07:04+00:00"
   },
   {
    "k": "ndx",
@@ -29,7 +31,8 @@
    "val": "-2,9 % zur 200-Tage-Linie",
    "note": "Abwärtstrend (unter der 200-Tage-Linie)",
    "asOf": "2026-12-17",
-   "src": "Yahoo"
+   "src": "Yahoo",
+   "got": "2026-12-18T07:04+00:00"
   },
   {
    "k": "y10",
@@ -38,17 +41,48 @@
    "val": "4,97 % (-0,13 in 1 Monat)",
    "note": "Zinsen stabil oder fallend",
    "asOf": "2026-12-17",
-   "src": "Yahoo"
+   "src": "Yahoo",
+   "got": "2026-12-18T07:04+00:00"
   },
   {
    "k": "curve",
    "label": "Zinskurve (10 J. − 2 J.)",
    "st": "a",
-   "val": "+0,15 Pp.",
+   "val": "+0,18 Pp.",
    "note": "flach",
-   "asOf": "2026-12-10",
-   "src": "FRED",
-   "stale": true
+   "asOf": "2026-12-17",
+   "src": "US-Finanzministerium",
+   "got": "2026-12-18T07:04+00:00"
+  },
+  {
+   "k": "unrate",
+   "label": "Arbeitslosenquote USA",
+   "st": "g",
+   "val": "4,0 % (Sahm-Wert -0,03)",
+   "note": "Arbeitsmarkt stabil",
+   "asOf": "2026-11-01",
+   "src": "BLS",
+   "got": "2026-12-18T07:04+00:00"
+  },
+  {
+   "k": "cpi",
+   "label": "Inflation USA",
+   "st": "a",
+   "val": "3,7 % zum Vorjahr",
+   "note": "erhöht",
+   "asOf": "2026-11-01",
+   "src": "BLS",
+   "got": "2026-12-18T07:04+00:00"
+  },
+  {
+   "k": "fed",
+   "label": "Leitzins Fed",
+   "st": "r",
+   "val": "4,14 % (+0,51 in 3 Monaten)",
+   "note": "Fed erhöht",
+   "asOf": "2026-12-16",
+   "src": "New York Fed",
+   "got": "2026-12-18T07:04+00:00"
   },
   {
    "k": "hy",
@@ -61,16 +95,6 @@
    "stale": true
   },
   {
-   "k": "unrate",
-   "label": "Arbeitslosenquote USA",
-   "st": "g",
-   "val": "4,0 % (Sahm-Wert -0,03)",
-   "note": "Arbeitsmarkt stabil",
-   "asOf": "2026-11-01",
-   "src": "FRED",
-   "stale": true
-  },
-  {
    "k": "claims",
    "label": "Erstanträge Arbeitslosenhilfe",
    "st": "g",
@@ -79,34 +103,10 @@
    "asOf": "2026-12-05",
    "src": "FRED",
    "stale": true
-  },
-  {
-   "k": "cpi",
-   "label": "Inflation USA",
-   "st": "a",
-   "val": "3,7 % zum Vorjahr",
-   "note": "erhöht",
-   "asOf": "2026-11-01",
-   "src": "FRED",
-   "stale": true
-  },
-  {
-   "k": "fed",
-   "label": "Leitzins Fed",
-   "st": "r",
-   "val": "3,89 % (+0,26 in 3 Monaten)",
-   "note": "Fed erhöht",
-   "asOf": "2026-12-09",
-   "src": "FRED",
-   "stale": true
   }
  ],
  "errors": [
-  "curve: The read operation timed out",
-  "hy: FRED antwortet gerade nicht – letzter Stand bleibt",
-  "jobs: FRED antwortet gerade nicht – letzter Stand bleibt",
-  "claims: FRED antwortet gerade nicht – letzter Stand bleibt",
-  "cpi: FRED antwortet gerade nicht – letzter Stand bleibt",
-  "fed: FRED antwortet gerade nicht – letzter Stand bleibt"
+  "hy: FRED antwortet nicht (FRED antwortet gerade nicht) – letzter Stand bleibt",
+  "claims: FRED antwortet nicht (FRED antwortet gerade nicht) – letzter Stand bleibt"
  ]
 }
