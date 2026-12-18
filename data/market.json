@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-18T18:05+00:00",
- "score": 1.2,
+ "updated": "2026-12-18T19:05+00:00",
+ "score": 1.3,
  "st": "a",
  "label": "gemischt",
  "items": [
   {
    "k": "vix",
    "label": "Angstindex VIX",
-   "st": "a",
-   "val": "18,2",
-   "note": "nervös",
+   "st": "g",
+   "val": "17,9",
+   "note": "ruhig",
    "asOf": "2026-12-18",
    "src": "Yahoo",
-   "got": "2026-12-18T18:05+00:00"
+   "got": "2026-12-18T19:05+00:00"
   },
   {
    "k": "spx",
    "label": "S&P 500 Trend",
    "st": "a",
-   "val": "-1,2 % zur 200-Tage-Linie",
+   "val": "-1,1 % zur 200-Tage-Linie",
    "note": "knapp unter der 200-Tage-Linie",
    "asOf": "2026-12-18",
    "src": "Yahoo",
-   "got": "2026-12-18T18:05+00:00"
+   "got": "2026-12-18T19:05+00:00"
   },
   {
    "k": "ndx",
    "label": "Nasdaq 100 Trend",
    "st": "a",
-   "val": "-1,9 % zur 200-Tage-Linie",
+   "val": "-1,6 % zur 200-Tage-Linie",
    "note": "knapp unter der 200-Tage-Linie",
    "asOf": "2026-12-18",
    "src": "Yahoo",
-   "got": "2026-12-18T18:05+00:00"
+   "got": "2026-12-18T19:05+00:00"
   },
   {
    "k": "y10",
@@ -42,7 +42,7 @@
    "note": "Zinsen stabil oder fallend",
    "asOf": "2026-12-18",
    "src": "Yahoo",
-   "got": "2026-12-18T18:05+00:00"
+   "got": "2026-12-18T19:05+00:00"
   },
   {
    "k": "curve",
@@ -52,7 +52,7 @@
    "note": "flach",
    "asOf": "2026-12-17",
    "src": "US-Finanzministerium",
-   "got": "2026-12-18T16:05+00:00"
+   "got": "2026-12-18T19:05+00:00"
   },
   {
    "k": "unrate",
@@ -62,7 +62,7 @@
    "note": "Arbeitsmarkt stabil",
    "asOf": "2026-11-01",
    "src": "BLS",
-   "got": "2026-12-18T07:04+00:00"
+   "got": "2026-12-18T19:05+00:00"
   },
   {
    "k": "cpi",
@@ -72,17 +72,17 @@
    "note": "erhöht",
    "asOf": "2026-11-01",
    "src": "BLS",
-   "got": "2026-12-18T07:04+00:00"
+   "got": "2026-12-18T19:05+00:00"
   },
   {
    "k": "fed",
    "label": "Leitzins Fed",
    "st": "r",
-   "val": "4,14 % (+0,51 in 3 Monaten)",
+   "val": "4,14 % (+0,26 in 3 Monaten)",
    "note": "Fed erhöht",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "src": "New York Fed",
-   "got": "2026-12-18T13:05+00:00"
+   "got": "2026-12-18T19:05+00:00"
   },
   {
    "k": "hy",
@@ -106,7 +106,7 @@
   }
  ],
  "errors": [
-  "hy: FRED antwortet nicht (The read operation timed out) – letzter Stand bleibt",
+  "hy: FRED antwortet nicht (FRED antwortet gerade nicht) – letzter Stand bleibt",
   "claims: FRED antwortet nicht (FRED antwortet gerade nicht) – letzter Stand bleibt"
  ]
 }
