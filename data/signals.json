@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T05:02:50+00:00",
- "count": 19,
+ "updated": "2026-12-19T08:40:54+00:00",
+ "count": 20,
  "signals": [
   {
    "tk": "MU",
@@ -42,7 +42,13 @@
    "tk": "ALV",
    "name": "Allianz",
    "type": "setup",
-   "text": "Setup: -4.9 % zum 52W-Hoch, über SMA 50/200"
+   "text": "Setup: -3.0 % zum 52W-Hoch, über SMA 50/200"
+  },
+  {
+   "tk": "ALV",
+   "name": "Allianz",
+   "type": "volumen",
+   "text": "Handelsvolumen 3,1× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
   },
   {
    "tk": "FROG",
@@ -114,7 +120,7 @@
    "tk": "EZJ",
    "name": "easyJet plc",
    "type": "setup",
-   "text": "Setup: -0.6 % zum 52W-Hoch, über SMA 50/200"
+   "text": "Setup: -1.0 % zum 52W-Hoch, über SMA 50/200"
   }
  ],
  "actions": [
@@ -181,13 +187,13 @@
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Abwärtstrend, 59 % unter 52W-Hoch"
+    "Abwärtstrend, 60 % unter 52W-Hoch"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.8
+   "rvol": 1.58
   },
   {
    "tk": "SNDK",
@@ -696,14 +702,15 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 4,9 % unter 52W-Hoch",
-    "Rücksetzer an SMA 50 im Aufwärtstrend"
+    "Aufwärtstrend, 3,0 % unter 52W-Hoch",
+    "Rücksetzer an SMA 50 im Aufwärtstrend",
+    "Handelsvolumen 3,1× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 450,92 (-0,7 %)",
-   "stop": 450.918,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 451,84 (-2,4 %)",
+   "stop": 451.84,
    "new": false,
    "val": "fair",
-   "rvol": 0.77
+   "rvol": 3.11
   },
   {
    "tk": "FROG",
@@ -787,14 +794,14 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 0,6 % unter 52W-Hoch",
+    "Aufwärtstrend, 1,0 % unter 52W-Hoch",
     "Rücksetzer an SMA 50 im Aufwärtstrend"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,87 (-1,2 %)",
-   "stop": 6.872,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,87 (-0,8 %)",
+   "stop": 6.8747,
    "new": false,
    "val": null,
-   "rvol": 0.91
+   "rvol": 1.57
   },
   {
    "tk": "MU",
