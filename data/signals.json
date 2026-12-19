@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T10:58:29+00:00",
- "count": 20,
+ "updated": "2026-12-19T22:12:17+00:00",
+ "count": 21,
  "signals": [
   {
    "tk": "MU",
@@ -115,6 +115,12 @@
    "name": "IBM",
    "type": "volumen",
    "text": "Handelsvolumen 3,2× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
+  },
+  {
+   "tk": "ECHO",
+   "name": "EchoStar Corporation",
+   "type": "volumen",
+   "text": "Handelsvolumen 2,0× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
   },
   {
    "tk": "EZJ",
@@ -680,6 +686,21 @@
    "new": true,
    "val": "teuer",
    "rvol": 2.25
+  },
+  {
+   "tk": "ECHO",
+   "name": "EchoStar Corporation",
+   "lvl": "warn",
+   "label": "⚠️ Warnung: absichern",
+   "why": [
+    "Unter SMA 200 im Abwärtstrend",
+    "Handelsvolumen 2,0× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
+   ],
+   "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
+   "stop": null,
+   "new": true,
+   "val": "fair",
+   "rvol": 2.05
   },
   {
    "tk": "CSCO",
