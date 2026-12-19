@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T04:32:15+00:00",
+"updated": "2026-12-19T05:02:32+00:00",
 "av": {
 "date": "2026-12-19",
 "used": 2,
@@ -211,20 +211,20 @@
 ]
 },
 "batch": [
-"AMAT",
-"AMGN",
-"AMZN",
-"APLD",
-"CCEP",
-"CRWV",
-"DOCN",
-"GLXY",
-"IONQ",
-"MRNA",
-"NET",
-"PANW",
-"RKLB",
-"TSM"
+"ADP",
+"ASML",
+"CLSK",
+"CORZ",
+"CSCO",
+"DDOG",
+"FROG",
+"HIVE",
+"INTC",
+"MARA",
+"MU",
+"REGN",
+"RIOT",
+"ULTA"
 ],
 "stocks": {
 "MU": {
@@ -239,6 +239,16 @@
 },
 "tk": "MU",
 "news": [
+{
+"id": "d76430a3-6dad-3673-a751-575949f7bc80",
+"t": "Wells Fargo rethinks AMD, Micron stocks ahead of 2027",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-rethinks-amd-micron-043300672.html",
+"ts": 1797654780,
+"de": "Wells Fargo überdenkt AMD- und Micron-Aktien vor 2027",
+"s": "o",
+"r": 4
+},
 {
 "id": "38448e5d-8bba-3bcd-b331-b0e866736754",
 "t": "Not Good: China’s Cloud Giants Reportedly Want to Cut Memory Orders. SK Hynix’s Long-Term Deals Face Their First Test",
@@ -300,12 +310,12 @@
 "r": 5
 },
 {
-"id": "aa9783d1-a73b-3307-ab3b-c49b7414abf0",
+"id": "fh144734900",
 "t": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-222329808.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=26b6354e4b9e5c9d5ebd8121b40df27abae062e77c48cfe44e940fa7735a1387",
 "ts": 1797632609,
-"de": "Broadcom trotzt SpaceX-Dementi und Micron-Ausverkauf nach Zahlen.",
+"de": "Broadcom trotzt SpaceX-Dementi von Musk und dem Ausverkauf nach Micron-Zahlen",
 "s": "n",
 "r": 2
 },
@@ -320,7 +330,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-19T03:02+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -338,8 +348,8 @@
 "asOf": "2026-12-19"
 },
 "tgt": {
-"a": 1352.8,
-"md": 1480.0,
+"a": 1312.9111,
+"md": 1200.0,
 "h": 3000.0,
 "l": 361.0,
 "n": 45,
@@ -421,7 +431,7 @@
 },
 "yfund": {
 "pf": 3.9136,
-"pe": 7.2738,
+"pe": 7.7558,
 "mc": 915176947712.0,
 "nm": 63.796,
 "gm": 80.716,
@@ -433,10 +443,10 @@
 },
 "yrec": {
 "key": "strong_buy",
-"mean": 1.375,
+"mean": 1.4375,
 "n": 45
 },
-"at": "2026-12-19T03:02+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "NVDA": {
 "rd": {
@@ -1164,6 +1174,16 @@
 "r": 2
 },
 {
+"id": "9aebc07b-ff18-35af-becb-5602e6e35ecd",
+"t": "Lam Research Is Down 54% From Its June High. Wells Fargo Still Sees $215",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-down-54-june-182029813.html",
+"ts": 1797618029,
+"de": "Lam Research 54 % unter Juni-Hoch; Wells Fargo sieht weiterhin Kursziel 215 $",
+"s": "o",
+"r": 3
+},
+{
 "id": "dd52f19b-2ebb-394a-b977-8f7412b5bc0a",
 "t": "Wells Fargo’s $2,200 Target Says ASML’s Selloff Went Too Far",
 "src": "TIKR",
@@ -1232,19 +1252,9 @@
 "de": "Ist die ASML Holding unterbewertet, oder ist ihre Prämie bereits eingepreist?",
 "s": "o",
 "r": 2
-},
-{
-"id": "c9afe50c-3253-3402-8094-24b8c67883d1",
-"t": "ASML Holding N. V’s (ASML) Edge Lithography Monopoly Continues to Drive Growth",
-"src": "Insider Monkey",
-"url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-n-v-asml-165601233.html",
-"ts": 1797526561,
-"de": "Das Lithografie-Monopol von ASML treibt weiter das Wachstum an.",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-19T03:02+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 28,
@@ -1292,11 +1302,11 @@
 },
 "pc": {
 "vol": 0.94,
-"oi": 0.93,
-"pv": 8296,
-"cv": 8791,
-"po": 29386,
-"co": 31661,
+"oi": 0.92,
+"pv": 8265,
+"cv": 8759,
+"po": 28056,
+"co": 30613,
 "exp": 4,
 "asOf": "2026-12-19"
 },
@@ -1317,7 +1327,7 @@
 "mean": 1.3659,
 "n": 16
 },
-"at": "2026-12-19T03:02+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "AAPL": {
 "rd": {
@@ -2682,7 +2692,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-19T02:32+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -2777,7 +2787,7 @@
 "pv": 8551,
 "cv": 26320,
 "po": 126057,
-"co": 182819,
+"co": 182824,
 "exp": 4,
 "asOf": "2026-12-19"
 },
@@ -2798,7 +2808,7 @@
 "mean": 1.8214,
 "n": 24
 },
-"at": "2026-12-19T02:32+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "INTC": {
 "rd": {
@@ -2910,7 +2920,7 @@
 "ts": 1797597494
 }
 ],
-"newsAsOf": "2026-12-19T02:32+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 13,
@@ -2928,10 +2938,10 @@
 "asOf": "2026-12-19"
 },
 "tgt": {
-"a": 87.5238,
+"a": 86.8095,
 "md": 84.0,
 "h": 160.0,
-"l": 60.0,
+"l": 50.0,
 "n": 42,
 "src": "Yahoo",
 "asOf": "2026-12-19"
@@ -2991,7 +3001,7 @@
 "mean": 2.5,
 "n": 42
 },
-"at": "2026-12-19T02:32+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "UNH": {
 "rd": {
@@ -3651,7 +3661,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-19T02:32+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3746,7 +3756,7 @@
 "pv": 497,
 "cv": 529,
 "po": 1598,
-"co": 5587,
+"co": 5510,
 "exp": 1,
 "asOf": "2026-12-19"
 },
@@ -3767,7 +3777,7 @@
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-19T02:32+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "TTD": {
 "rd": {
@@ -4755,7 +4765,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-19T02:32+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 16,
 "buy": 36,
@@ -4855,7 +4865,7 @@
 "asOf": "2026-12-19"
 },
 "yfund": {
-"pf": 63.5853,
+"pf": 63.816,
 "pe": 282.1111,
 "mc": 73334964224.0,
 "nm": 6.124,
@@ -4871,7 +4881,7 @@
 "mean": 1.4082,
 "n": 48
 },
-"at": "2026-12-19T02:32+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "HOOD": {
 "rd": {
@@ -10002,13 +10012,13 @@
 "r": 2
 },
 {
-"id": "1d903d5e-5eaa-31f0-9e99-071774ee1bd9",
+"id": "fh144696311",
 "t": "P&G Adds Drmtlgy, Expanding Skincare Portfolio",
-"src": "MediaPost",
-"url": "https://finance.yahoo.com/media-advertising/articles/p-g-adds-drmtlgy-expanding-203639465.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=48d16e604385d9d0528afb94d3523f262961ceb3a313d9e6a6c8103f81dbcb7e",
 "ts": 1797539799,
 "de": "P&G ergänzt Drmtlgy und erweitert sein Hautpflege-Portfolio",
-"s": "o",
+"s": "p",
 "r": 2
 },
 {
@@ -10022,43 +10032,23 @@
 "r": 3
 },
 {
-"id": "886a1c9d-5171-33e3-bd81-3881abc16ac4",
-"t": "Former Ulta CEO David Kimbell Joins American Eagle Outfitter’s Board",
-"src": "WWD",
-"url": "https://finance.yahoo.com/markets/stocks/articles/former-ulta-ceo-david-kimbell-183150348.html",
-"ts": 1797532310,
-"de": "Ex-Ulta-CEO David Kimbell wird Mitglied im Aufsichtsrat von American Eagle Outfitters",
-"s": "o",
+"id": "fh144695297",
+"t": "Prequel Brings Its Modern Approach to Dermatological Skincare to Ulta Beauty Nationwide",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=597c3c4181ff8da40d5c2ec4dc92fe879cb05615b11d9ea7c5f825b6b12f61d6",
+"ts": 1797530400,
+"de": "Prequel bringt seinen modernen dermatologischen Hautpflege-Ansatz landesweit zu Ulta Beauty",
+"s": "p",
 "r": 2
 },
 {
-"id": "a1aaceda-0455-3e7d-b5e3-3adbe8549c84",
-"t": "Prequel Brings Its Modern Approach to Dermatological Skincare to Ulta Beauty Nationwide",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/healthcare/articles/prequel-brings-modern-approach-dermatological-180000300.html",
-"ts": 1797530400,
-"de": "Prequel bringt seinen modernen dermatologischen Hautpflege-Ansatz landesweit zu Ulta Beauty.",
-"s": "p",
-"r": 4
-},
-{
-"id": "d4e318a4-0d60-34ba-a49c-b045d0af1abc",
+"id": "fh144694074",
 "t": "EXCLUSIVE: Prequel to Launch at Ulta Beauty Nationwide",
-"src": "WWD",
-"url": "https://finance.yahoo.com/media-advertising/articles/exclusive-prequel-launch-ulta-beauty-170000196.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=2220a0efebca27200ed0388785cb6e056d8362c40de5e45de45382f0e14df439",
 "ts": 1797526800,
-"de": "Exklusiv: Prequel startet landesweit bei Ulta Beauty.",
+"de": "EXKLUSIV: Prequel startet landesweit bei Ulta Beauty",
 "s": "p",
-"r": 4
-},
-{
-"id": "3bf728fc-bb71-3912-b98b-7d01ea63cf74",
-"t": "AEO Inc. Appoints David C. Kimbell to Its Board of Directors",
-"src": "Business Wire",
-"url": "https://finance.yahoo.com/markets/stocks/articles/aeo-inc-appoints-david-c-150000484.html",
-"ts": 1797519600,
-"de": "AEO Inc. ernennt David C. Kimbell in den Verwaltungsrat",
-"s": "o",
 "r": 2
 },
 {
@@ -10070,9 +10060,19 @@
 "de": "Ulta Beauty: Fundamentaldaten gefallen, aber der Preis nicht",
 "s": "o",
 "r": 2
+},
+{
+"id": "fh144645266",
+"t": "EXCLUSIVE: P&G Beauty to Acquire Drmtlgy",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=fc66f23b5c082d53a9459c941a740839068d3a315e4b909407328e84954923a8",
+"ts": 1797444000,
+"de": "EXKLUSIV: P&G Beauty will Drmtlgy übernehmen",
+"s": "o",
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-19T02:32+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 16,
@@ -10163,17 +10163,17 @@
 },
 "pc": {
 "vol": 2.06,
-"oi": 1.02,
+"oi": 1.0,
 "pv": 2143,
 "cv": 1042,
-"po": 8854,
-"co": 8721,
+"po": 8761,
+"co": 8719,
 "exp": 4,
 "asOf": "2026-12-19"
 },
 "yfund": {
-"pf": 19.5993,
-"pe": 22.5149,
+"pf": 19.7691,
+"pe": 23.1549,
 "mc": 26676746240.0,
 "nm": 9.339,
 "gm": 43.059,
@@ -10188,7 +10188,7 @@
 "mean": 1.75,
 "n": 25
 },
-"at": "2026-12-19T02:32+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "MARA": {
 "rd": {
@@ -10199,6 +10199,16 @@
 },
 "tk": "MARA",
 "news": [
+{
+"id": "ea8dec29-87fc-3c92-a429-d1c785461ad9",
+"t": "MARA Holdings (MARA) Stock Looks Fully Priced On Its 87% Five Year Fall",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/mara-holdings-mara-stock-looks-041507089.html",
+"ts": 1797653707,
+"de": "MARA Holdings wirkt nach 87 % Fünfjahresverlust voll bewertet",
+"s": "o",
+"r": 2
+},
 {
 "id": "05c4c348-aa79-315c-8b40-f15b10d8239b",
 "t": "Kevin O’Leary Says Bitcoin Could ‘Easily’ Fall to $25,000. Today Michael Saylor’s Strategy Is Down 4% as Citi Slashes Its Target to $105",
@@ -10290,7 +10300,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-19T02:32+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 10,
@@ -10392,7 +10402,7 @@
 "mean": 2.3125,
 "n": 14
 },
-"at": "2026-12-19T02:32+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "CLSK": {
 "rd": {
@@ -10507,7 +10517,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-19T02:32+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 15,
@@ -10584,11 +10594,11 @@
 },
 "pc": {
 "vol": 0.19,
-"oi": 0.26,
+"oi": 0.25,
 "pv": 5401,
 "cv": 28198,
-"po": 82931,
-"co": 324256,
+"po": 82535,
+"co": 323748,
 "exp": 4,
 "asOf": "2026-12-19"
 },
@@ -10609,7 +10619,7 @@
 "mean": 1.4375,
 "n": 15
 },
-"at": "2026-12-19T02:32+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "RIOT": {
 "rd": {
@@ -10721,7 +10731,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-19T02:32+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -10780,7 +10790,7 @@
 "oi": 0.94,
 "pv": 10961,
 "cv": 224862,
-"po": 215329,
+"po": 215283,
 "co": 229419,
 "exp": 4,
 "asOf": "2026-12-19"
@@ -10802,7 +10812,7 @@
 "mean": 1.3478,
 "n": 23
 },
-"at": "2026-12-19T02:32+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "HIVE": {
 "rd": {
@@ -10864,7 +10874,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-19T02:32+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -10945,7 +10955,7 @@
 "mean": null,
 "n": 9
 },
-"at": "2026-12-19T02:32+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "CORZ": {
 "rd": {
@@ -11057,7 +11067,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-19T02:32+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -11148,16 +11158,16 @@
 },
 "pc": {
 "vol": 0.95,
-"oi": 0.42,
+"oi": 0.36,
 "pv": 14680,
 "cv": 15390,
-"po": 198544,
-"co": 470545,
+"po": 203877,
+"co": 567898,
 "exp": 4,
 "asOf": "2026-12-19"
 },
 "yfund": {
-"pf": 66.253,
+"pf": 61.7513,
 "pe": null,
 "mc": 3853944832.0,
 "nm": -18.31,
@@ -11173,7 +11183,7 @@
 "mean": 1.3043,
 "n": 22
 },
-"at": "2026-12-19T02:32+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "SATS": {
 "rd": {
@@ -12462,6 +12472,16 @@
 "tk": "REGN",
 "news": [
 {
+"id": "2e210ea8-d2e0-34ea-bb8d-617b070b8af5",
+"t": "Eisai opts for father-son succession route in new CEO appointment",
+"src": "Pharmaceutical Technology",
+"url": "https://finance.yahoo.com/healthcare/articles/eisai-opts-father-son-succession-163303045.html",
+"ts": 1797611583,
+"de": "Eisai setzt bei der Neubesetzung des CEO-Postens auf eine Vater-Sohn-Nachfolge",
+"s": "o",
+"r": 2
+},
+{
 "id": "ed588da0-de03-3a19-80fe-f02dcff237ff",
 "t": "What Could Lift Regeneron Stock?",
 "src": "Trefis",
@@ -12550,19 +12570,9 @@
 "de": "Regeneron Pharmaceuticals (REGN): Regeneron und Vertex unter BofAs Large-Cap-Favoriten für 2027",
 "s": "p",
 "r": 3
-},
-{
-"id": "2e0ca6eb-4567-3df8-8abf-712fd8fe5a90",
-"t": "BofA Adjusts Price Target on Regeneron Pharmaceuticals to $1,242 From $1,104",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/bofa-adjusts-price-target-regeneron-151341528.html",
-"ts": 1797520421,
-"de": "BofA hebt das Kursziel für Regeneron von 1.104 $ auf 1.242 $ an.",
-"s": "p",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-19T02:32+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 18,
@@ -12656,13 +12666,13 @@
 "oi": 0.92,
 "pv": 547,
 "cv": 379,
-"po": 4558,
+"po": 4551,
 "co": 4955,
 "exp": 4,
 "asOf": "2026-12-19"
 },
 "yfund": {
-"pf": 14.1684,
+"pf": 14.1282,
 "pe": 22.7653,
 "mc": 106540949504.0,
 "nm": 28.512,
@@ -12678,7 +12688,7 @@
 "mean": 1.7931,
 "n": 28
 },
-"at": "2026-12-19T02:32+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "PANW": {
 "rd": {
@@ -12884,6 +12894,26 @@
 "tk": "ADP",
 "news": [
 {
+"id": "d3429bfb-6d8b-34bc-b71a-a73b15792c7d",
+"t": "Will Christmas Week Deliver Cheery Earnings From HR Outsourcer Paychex, KB Home?",
+"src": "Investor's Business Daily",
+"url": "https://finance.yahoo.com/m/d3429bfb-6d8b-34bc-b71a-a73b15792c7d/will-christmas-week-deliver.html",
+"ts": 1797613714,
+"de": "Bringt die Weihnachtswoche erfreuliche Zahlen von HR-Dienstleister Paychex und KB Home?",
+"s": "o",
+"r": 2
+},
+{
+"id": "0cb6cb0a-ec4b-3053-96f1-bfa9b1a72065",
+"t": "Has Buying ADP Stock At A High Paid Off?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/buying-adp-stock-high-paid-154558717.html",
+"ts": 1797608758,
+"de": "Hat sich der Kauf der ADP-Aktie auf dem Hoch ausgezahlt?",
+"s": "o",
+"r": 2
+},
+{
 "id": "fb518e7a-c10f-3680-8135-92c640f6d5fa",
 "t": "ADP National Employment Report Preliminary Estimate for November 28, 2026",
 "src": "PR Newswire",
@@ -12934,7 +12964,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-19T02:32+00:00",
+"newsAsOf": "2026-12-19T05:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 4,
@@ -13025,17 +13055,17 @@
 },
 "pc": {
 "vol": 0.13,
-"oi": 1.41,
-"pv": 558,
+"oi": 1.4,
+"pv": 560,
 "cv": 4378,
-"po": 8616,
-"co": 6119,
+"po": 8553,
+"co": 6111,
 "exp": 4,
 "asOf": "2026-12-19"
 },
 "yfund": {
 "pf": 23.0001,
-"pe": 27.5727,
+"pe": 27.1633,
 "mc": 122778075136.0,
 "nm": 20.328,
 "gm": 48.826,
@@ -13050,7 +13080,7 @@
 "mean": 2.55,
 "n": 17
 },
-"at": "2026-12-19T02:32+00:00"
+"at": "2026-12-19T05:02+00:00"
 },
 "ABNB": {
 "rd": {
