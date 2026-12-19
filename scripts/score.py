@@ -201,6 +201,72 @@ def sentiment(x, now, why):
     return clamp(sum(parts) / len(parts)) if parts else None
 
 
+def vola(hist):
+    """Annualisierte Volatilität in % aus Tagesschlusskursen (wie im Technik-/Risiko-Reiter der Webseite)."""
+    import math
+    c = [h[1] for h in hist or [] if h and h[1]]
+    if len(c) < 30:
+        return None
+    r = [math.log(c[i] / c[i - 1]) for i in range(1, len(c))]
+    m = sum(r) / len(r)
+    sd = math.sqrt(sum((x - m) ** 2 for x in r) / (len(r) - 1))
+    return sd * math.sqrt(252) * 100
+
+
+RISK_W = {"vola": 35, "beta": 15, "dd": 15, "bil": 20, "val": 10, "earn": 5}
+
+
+def risk(p, x, sec, now):
+    """Risiko-Score 0 (sehr ruhig) … 100 (hochspekulativ), täglich aus aktuellen Daten.
+    Schwankung (Volatilität, Beta), Abstand zum 52W-Hoch, Bilanz, Bewertung und nahe Quartalszahlen."""
+    parts, info = {}, {}
+    v = vola(p.get("hist"))
+    if v is not None:
+        parts["vola"] = clamp((v - 15) / 85 * 100)          # 15 % p.a. → 0, 100 % p.a. → 100
+        info["vola"] = round(v)
+    f = (p.get("val") or {}).get("fund") or {}
+    yf = (x or {}).get("yfund") or {}
+    beta = f.get("beta") if f.get("beta") is not None else yf.get("beta")
+    if beta is not None:
+        parts["beta"] = clamp((beta - 0.5) / 2.5 * 100)     # Beta 0,5 → 0, Beta 3 → 100
+        info["beta"] = round(beta, 2)
+    if p.get("hi52") and p.get("price"):
+        dd = (p["price"] / p["hi52"] - 1) * 100
+        parts["dd"] = clamp(-dd / 60 * 100)                 # am Hoch → 0, 60 % darunter → 100
+        info["dd"] = round(dd, 1)
+    nm = f.get("nm") if f.get("nm") is not None else yf.get("nm")
+    de_ = f.get("debtEq") if f.get("debtEq") is not None else (yf["de"] / 100 if yf.get("de") is not None else None)
+    nc = (sec or {}).get("netCash")
+    if nm is not None or de_ is not None or nc is not None:
+        b = 45
+        if nm is not None:
+            b += 35 if nm < 0 else 10 if nm < 5 else -15 if nm >= 15 else 0
+        if nc is not None:
+            b += -15 if nc > 0 else 10
+        elif de_ is not None:
+            b += 20 if de_ > 2 else 8 if de_ > 1 else -10 if de_ < 0.3 else 0
+        parts["bil"] = clamp(b)
+        info["bil"] = "Verlust" if nm is not None and nm < 0 else "Netto-Cash" if nc and nc > 0 else \
+            "hoch verschuldet" if de_ is not None and de_ > 2 else "solide" if parts["bil"] < 40 else "gemischt"
+    lv = (p.get("val") or {}).get("lvl")
+    if lv:
+        parts["val"] = {"guenstig": 20, "fair": 35, "ambitioniert": 60, "teuer": 85}[lv]
+    earn = p.get("earn")
+    if earn:
+        try:
+            days = (datetime.fromisoformat(earn).date() - now.date()).days
+            parts["earn"] = 100 if 0 <= days <= 7 else 60 if 0 <= days <= 21 else 0
+            info["earnD"] = days
+        except ValueError:
+            pass
+    if "vola" not in parts:
+        return None
+    w = sum(RISK_W[k] for k in parts)
+    s = clamp(sum(RISK_W[k] * v for k, v in parts.items()) / w)
+    lbl = "niedrig" if s < 25 else "moderat" if s < 40 else "erhöht" if s < 60 else "hoch" if s < 75 else "sehr hoch"
+    return {"s": s, "lbl": lbl, "parts": parts, "info": info}
+
+
 def main():
     try:
         sys.stdout.reconfigure(encoding="utf-8")
@@ -216,6 +282,7 @@ def main():
     old = load("score.json", {})
     hist = old.get("hist", {})
     disc = {d["tk"]: {"price": d["price"], "chg": d["chg"], "sma50": d.get("sma50"), "sma200": d.get("sma200"),
+                      "hist": d.get("hist"), "hi52": d.get("hi52"),
                       "vol": d.get("vol"), "val": d.get("val"), "mm": d.get("mm"), "wyk": d.get("wyk"),
                       "action": {"lvl": d.get("lvl"), "label": d.get("label"), "rsi": d.get("rsi"), "p20": d.get("p20"),
                                  "ev": d.get("ev")}}
@@ -241,6 +308,9 @@ def main():
         prev = [v for d, v in sorted(h.items()) if d < today]
         out[tk] = {"t": t, "lbl": label(t), "parts": parts, "cov": round(wsum / sum(W.values()) * 100),
                    "chg": t - prev[-1] if prev else None, "why": why[:6]}
+        rk = risk(p, x, S.get(tk), now)
+        if rk:
+            out[tk]["risk"] = rk
     hist = {k: v for k, v in hist.items() if k in out}
     res = {"updated": now.isoformat(timespec="minutes"), "weights": W, "names": NAMES, "market": M.get("label"),
            "stocks": out, "hist": hist}

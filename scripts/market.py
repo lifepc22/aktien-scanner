@@ -261,7 +261,9 @@ def main():
     if not items:
         print("Keine Marktdaten erhalten – market.json bleibt unverändert.")
         sys.exit(0)
-    score = sum(PT[i["st"]] for i in items) / len(items)
+    # Veraltete Werte (Quelle ausgefallen) werden weiter angezeigt, zählen aber nicht in die Ampel
+    live = [i for i in items if not i.get("stale")] or items
+    score = sum(PT[i["st"]] for i in live) / len(live)
     st = "g" if score >= 1.4 else "a" if score >= 0.8 else "r"
     out = {"updated": now.isoformat(timespec="minutes"), "score": round(score, 2), "st": st,
            "label": {"g": "Rückenwind", "a": "gemischt", "r": "Gegenwind"}[st],
