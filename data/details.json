@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T12:02:28+00:00",
+"updated": "2026-12-20T12:32:16+00:00",
 "av": {
 "date": "2026-12-20",
 "used": 1,
@@ -165,20 +165,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"AFRM",
-"ASML",
-"AXON",
-"COIN",
-"DDOG",
-"FTNT",
-"HOOD",
-"IREN",
-"LRCX",
-"NET",
-"PTC",
-"RDDT",
-"SOFI"
+"AKAM",
+"ALAB",
+"AMZN",
+"BE",
+"DELL",
+"DOCN",
+"GLXY",
+"GOOGL",
+"IBM",
+"IONQ",
+"MRVL",
+"RKLB",
+"SNOW",
+"STRL"
 ],
 "stocks": {
 "MU": {
@@ -1537,6 +1537,16 @@
 "tk": "AMZN",
 "news": [
 {
+"id": "ceb5c042-c99e-3b66-82e0-7696a72054c4",
+"t": "Anthropic’s AI Will Do a Month’s Work in “Under Four Minutes,” per Chamath Palihapitiya. Its $2 Trillion Valuation Needs That",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ai-month-under-four-105622756.html",
+"ts": 1797764182,
+"de": "Anthropic-KI soll laut Chamath Palihapitiya einen Monat Arbeit in unter vier Minuten erledigen; die Bewertung von 2 Billionen Dollar muss das rechtfertigen.",
+"s": "p",
+"r": 2
+},
+{
 "id": "219c6c77-713a-3372-b450-93e6d4616c02",
 "t": "Vistra (VST) Tied To Plan For 12 Reactors And 20 Year Power Deal",
 "src": "Simply Wall St.",
@@ -1617,27 +1627,17 @@
 "r": 2
 },
 {
-"id": "fceaf3a1-81ef-398e-8177-96fb9977609e",
+"id": "fh144746876",
 "t": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
-"src": "POWER Magazine",
-"url": "https://finance.yahoo.com/energy/articles/x-energy-smrs-touted-amazon-174355102.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=8c889f2be3d48ac5d12d4afa53a76289e856822d70cbd0558658f129a802c9e3",
 "ts": 1797702235,
-"de": "X-Energy-SMRs für das Amazon-Vistra-Kernkraftprojekt in Pennsylvania ins Gespräch gebracht",
-"s": "p",
-"r": 3
-},
-{
-"id": "1a69e336-7eb5-3e0b-bc75-ccf4ff7f56f5",
-"t": "Is Amazon’s Anthropic Stake Now Worth About $505 Billion? Amazon’s Near-Decade-Low P/E Doesn’t Show It",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-anthropic-stake-now-worth-172141333.html",
-"ts": 1797700901,
-"de": "Ist Amazons Anthropic-Beteiligung rund 505 Milliarden Dollar wert? KGV nahe Zehnjahrestief",
+"de": "X-Energy-SMRs werden für das Amazon-Vistra-Kernkraftprojekt in Pennsylvania als geeignet gepriesen.",
 "s": "p",
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-20T10:32+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1753,7 +1753,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-20T10:32+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1768,6 +1768,26 @@
 "tk": "GOOGL",
 "news": [
 {
+"id": "ceb5c042-c99e-3b66-82e0-7696a72054c4",
+"t": "Anthropic’s AI Will Do a Month’s Work in “Under Four Minutes,” per Chamath Palihapitiya. Its $2 Trillion Valuation Needs That",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ai-month-under-four-105622756.html",
+"ts": 1797764182,
+"de": "Anthropic-KI soll laut Chamath Palihapitiya einen Monat Arbeit in unter vier Minuten erledigen; die Bewertung von 2 Billionen Dollar muss das rechtfertigen.",
+"s": "p",
+"r": 2
+},
+{
+"id": "5ec50d40-ae5c-3ef2-a0e0-0aa4ccc9f39e",
+"t": "Berkshire Hathaway Owns Alphabet. Here's Why Warren Buffett's Successor Might Buy More.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-owns-alphabet-heres-104801102.html",
+"ts": 1797763681,
+"de": "Berkshire Hathaway hält Alphabet-Aktien; Warren Buffetts Nachfolger könnte laut Artikel mehr kaufen.",
+"s": "p",
+"r": 2
+},
+{
 "id": "d16da014-7c4f-3797-b187-22fcd5c93aed",
 "t": "YouTube Is Alphabet's Most Overlooked Business",
 "src": "Motley Fool",
@@ -1778,24 +1798,54 @@
 "r": 2
 },
 {
-"id": "a280e04c-8d5e-3e7f-91cf-2652330d9389",
-"t": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
-"src": "Benzinga",
-"url": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-043005569.html",
-"ts": 1797741005,
-"de": "Gene Munster ist nach Beschränkung von Muse und Grok für Google 'vorsichtig optimistisch'.",
+"id": "fh144767380",
+"t": "Anthropic Spends 76% of Its Compute on Training, Google Just 40%, per Morgan Stanley. That’s Great News for Alphabet",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=b7c93503de82cdc4b4437e7e3c1797b04ada5f9101e3a39c11460c56f8fbbf43",
+"ts": 1797753797,
+"de": "Anthropic nutzt 76 % seiner Rechenleistung fürs Training, Google nur 40 %, laut Morgan Stanley.",
 "s": "p",
 "r": 3
 },
 {
-"id": "acda9fb8-1fd0-30bd-a8aa-76c8fb81bb59",
-"t": "Reddit Soars 14% in a Week as Its Update “Puts to Rest” Google Deal Speculation, per B. Riley",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/reddit-soars-14-week-puts-031956401.html",
-"ts": 1797736796,
-"de": "Reddit steigt in einer Woche um 14%, Update räumt Google-Deal-Spekulationen aus, laut B. Riley",
+"id": "fh144768235",
+"t": "Anthropic Joins the Nasdaq-100 Monday After “So Much Front-Running.” Tesla’s 2020 Index Debut Is the Warning",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=d8baa226bc786a61f5722e712764a679564996f59617eb302b5bef329675983c",
+"ts": 1797753666,
+"de": "Anthropic tritt am Montag dem Nasdaq-100 bei; Teslas Indexaufnahme 2020 gilt als Warnung.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144753672",
+"t": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=7548db0850611980bec79817bbc199f8bc7918d208a4f912178a57e49cfbb291",
+"ts": 1797741005,
+"de": "Gene Munster ist nach dem Schritt zur Beschränkung von Muse und Grok bei Google nun 'vorsichtig optimistisch'.",
 "s": "p",
-"r": 3
+"r": 4
+},
+{
+"id": "fh144763317",
+"t": "Reddit Soars 14% in a Week as Its Update “Puts to Rest” Google Deal Speculation, per B. Riley",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=14db7c57fba7032fc3978fcc7b40049b97ffd7adcaab5802b573f57e580f6d82",
+"ts": 1797736796,
+"de": "Reddit steigt in einer Woche um 14 %, weil ein Update Google-Deal-Spekulationen laut B. Riley beendet.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144748094",
+"t": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=0a5f63edf1eefaf58993107b3234b638c3c46cdeca3263df437d9719e3bec8e3",
+"ts": 1797710845,
+"de": "Bill Ackman besitzt 30 Millionen Uber-Aktien; Cramer rät ab, da Waymo und Tesla-Robotaxis aufholen.",
+"s": "o",
+"r": 2
 },
 {
 "id": "fh144748779",
@@ -1816,59 +1866,9 @@
 "de": "KI-Investitionen machen laut Goldman etwa die Hälfte des S&P-Gewinnwachstums 2026 aus",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144746314",
-"t": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=14d9f2ba971b2090658e88ec74f8a5af85c3583a424f29d0afda115bbf53717f",
-"ts": 1797692788,
-"de": "Das Pentagon will laut Berichten 50 Mrd. Dollar Rechenkapazität; Amazon, Microsoft und Oracle stehen an erster Stelle",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144746322",
-"t": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=07e3318b80d1925b7b696c3c4d785e79159aacdf00313fbf8ce991da92340102",
-"ts": 1797688251,
-"de": "Tesla verdient laut Wells Fargo pro Fahrt das Neunfache von Waymo; Alphabet hat ein Robotaxi-Problem",
-"s": "n",
-"r": 3
-},
-{
-"id": "fh144745041",
-"t": "Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=0a6fa8dff79ef4e16f2ad964a5d9a83f46ae110f5b91ee176db73343ba879d56",
-"ts": 1797685599,
-"de": "Alphabet und Anthropic könnten laut Senatsgesetz für KI-Cyberangriffe einer strikten Haftung unterliegen.",
-"s": "n",
-"r": 4
-},
-{
-"id": "fh144745052",
-"t": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=1b922560703a946b371165b2a4b5ba42d19b2116cbc9ec25d356f176c7004c6b",
-"ts": 1797685597,
-"de": "Metas Plan für 2027: Ein Modell auf Augenhöhe mit den heutigen Spitzenmodellen. Metas Investitionen sind nicht beendet.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144744823",
-"t": "Alphabet Stock Is 30% Off Its High Near Its Cheapest P/E in a Decade. Buy the Dip?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=9181b08c5d12f2345b9c7baca1dfa33952ebaec07e384d396901cc2a316cdd49",
-"ts": 1797684457,
-"de": "Alphabet-Aktie 30 % unter Hoch nahe dem günstigsten KGV seit einem Jahrzehnt. Kaufen Sie den Rücksetzer?",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-20T10:32+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1970,7 +1970,7 @@
 "mean": 1.4098,
 "n": 55
 },
-"at": "2026-12-20T10:32+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "TSLA": {
 "rd": {
@@ -6853,6 +6853,26 @@
 "tk": "MRVL",
 "news": [
 {
+"id": "40c3c706-ae6a-3e98-8627-aa73676e0fe4",
+"t": "Street Calls of the Week",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/street-calls-week-103010212.html",
+"ts": 1797762610,
+"de": "Analystenempfehlungen der Woche.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144764820",
+"t": "Marvell And Lumentum: Why The Plunge Opened Up 40%+ Upside Potential",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=be5ed53099c643ade752dded8aa18cae118ac47e1a9d0127ba06332f3868fbe9",
+"ts": 1797743092,
+"de": "Marvell und Lumentum: Warum der Kurssturz über 40 % Aufwärtspotenzial eröffnet.",
+"s": "p",
+"r": 3
+},
+{
 "id": "c4e2c657-02cb-37ec-8617-34d74c1a7beb",
 "t": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is “Willing to Export More Chips”",
 "src": "TIKR",
@@ -6931,29 +6951,9 @@
 "de": "Ist die Marvell-Aktie stärker, als sie aussieht?",
 "s": "o",
 "r": 2
-},
-{
-"id": "6c613371-52e0-34d6-8ef8-0218ce7fc7dd",
-"t": "Marvell Falls 4% as Micron’s $68 Billion Forecast Underwhelms",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/marvell-falls-4-micron-68-151847325.html",
-"ts": 1797607127,
-"de": "Marvell fällt 4 %, da Microns Prognose von 68 Mrd. $ enttäuscht",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144730647",
-"t": "Fabrinet Just Gained 21% in a Month as AI Optics Stocks Rebound: Take Profits, or Buy More?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=8605de948ea232371e528e301ffb1ea72dd0ecffdba0e7169e48be1a4e93c268",
-"ts": 1797606328,
-"de": "Fabrinet legte binnen eines Monats 21 % zu, da KI-Optikaktien sich erholen: Gewinne mitnehmen oder nachkaufen?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-20T10:02+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 33,
@@ -7053,8 +7053,8 @@
 "asOf": "2026-12-20"
 },
 "yfund": {
-"pf": 20.0164,
-"pe": 54.4099,
+"pf": 20.2465,
+"pe": 109.5,
 "mc": 157555392512.0,
 "nm": 13.595,
 "gm": 52.532,
@@ -7069,7 +7069,7 @@
 "mean": 1.4048,
 "n": 38
 },
-"at": "2026-12-20T10:02+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "DELL": {
 "rd": {
@@ -7083,6 +7083,26 @@
 },
 "tk": "DELL",
 "news": [
+{
+"id": "fh144768471",
+"t": "Dell: What A $132B AI Server Backlog Can't Tell You",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=06cbd8250e4f0fb6eaf6e93e76a6b0759d9359f155410a05bc14162d8c508b6d",
+"ts": 1797750813,
+"de": "Dell: Was ein KI-Serverauftragsbestand von 132 Milliarden Dollar nicht verrät.",
+"s": "o",
+"r": 4
+},
+{
+"id": "ecacbfb5-e1a9-3b40-90d9-8bac956e39e8",
+"t": "Super Micro Soars 21% in a Week Even as Lutnick Says Smuggled Chips Likely Went Through Packagers “Like Dell or Super Micro”",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-soars-21-week-052005032.html",
+"ts": 1797744005,
+"de": "Super Micro steigt in einer Woche um 21 %, obwohl Lutnick sagt, geschmuggelte Chips liefen über Packager wie Dell.",
+"s": "n",
+"r": 2
+},
 {
 "id": "4c4487eb-44ef-3914-b19b-3e4be52edee8",
 "t": "Dell Is Down 50% Since Its October High. Here's the Price I'd Pay.",
@@ -7162,29 +7182,9 @@
 "de": "S&P-500-Verlierer im vorbörslichen Handel, angeführt von Micron, Sandisk und Coinbase.",
 "s": "n",
 "r": 2
-},
-{
-"id": "d1b5e9b6-9b7f-3587-8087-d19979d023b4",
-"t": "Micron Warning Sends Dell and Super Micro Stocks Tumbling",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/micron-warning-sends-dell-super-130824324.html",
-"ts": 1797599304,
-"de": "Micron-Warnung lässt Dell- und Super-Micro-Aktien abstürzen.",
-"s": "n",
-"r": 3
-},
-{
-"id": "c584428b-198d-3d5c-bf8a-3491f59ce9a4",
-"t": "Micron vs. Dell: Big Tech’s $700B Capex Bill Just Picked a Clear 181% Winner",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-dell-big-tech-123600172.html",
-"ts": 1797597360,
-"de": "Micron vs. Dell: Big Techs 700-Mrd.-Dollar-Investitionen haben einen klaren 181%-Gewinner gefunden.",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-20T10:02+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 17,
@@ -7300,7 +7300,7 @@
 "mean": 1.8,
 "n": 26
 },
-"at": "2026-12-20T10:02+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "AKAM": {
 "rd": {
@@ -7415,7 +7415,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-20T10:02+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 12,
@@ -7499,10 +7499,10 @@
 },
 "pc": {
 "vol": 0.41,
-"oi": 0.78,
+"oi": 0.77,
 "pv": 2071,
 "cv": 5069,
-"po": 31634,
+"po": 31078,
 "co": 40462,
 "exp": 4,
 "asOf": "2026-12-20"
@@ -7524,7 +7524,7 @@
 "mean": 2.12,
 "n": 22
 },
-"at": "2026-12-20T10:02+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "SNOW": {
 "rd": {
@@ -7535,6 +7535,16 @@
 },
 "tk": "SNOW",
 "news": [
+{
+"id": "12895698-a3bc-3e3c-955f-482f43f1bd1b",
+"t": "What Does Snowflake (SNOW) Gain From New Private Markets Data Workflows?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/does-snowflake-snow-gain-private-110835923.html",
+"ts": 1797764915,
+"de": "Was gewinnt Snowflake durch neue Datenworkflows für Privatmärkte?",
+"s": "p",
+"r": 2
+},
 {
 "id": "9b079261-4b22-3447-ad92-3e4ab45f8c12",
 "t": "Snowflake Stock Could Be 1 of the Biggest AI Winners of 2027",
@@ -7624,19 +7634,9 @@
 "de": "Cramer warnt, KI sei für die meisten Firmen totes Gewicht, außer für Cloudflare, Snowflake und Block",
 "s": "p",
 "r": 2
-},
-{
-"id": "28537a30-3e80-3d0c-a23f-56103ddb8fd3",
-"t": "Extole Launches Bidirectional Data Integration on Snowflake AI Data Cloud",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/technology/ai/articles/extole-launches-bidirectional-data-integration-140000747.html",
-"ts": 1797516000,
-"de": "Extole startet bidirektionale Datenintegration auf der Snowflake AI Data Cloud",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-20T10:02+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 35,
@@ -7752,7 +7752,7 @@
 "mean": 1.3878,
 "n": 46
 },
-"at": "2026-12-20T10:02+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "ALAB": {
 "rd": {
@@ -7864,7 +7864,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-20T10:02+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 15,
@@ -7959,12 +7959,12 @@
 "pv": 6330,
 "cv": 7719,
 "po": 40452,
-"co": 47649,
+"co": 47490,
 "exp": 4,
 "asOf": "2026-12-20"
 },
 "yfund": {
-"pf": 33.263,
+"pf": 33.1808,
 "pe": 95.1067,
 "mc": 42056065024.0,
 "nm": 29.643,
@@ -7980,7 +7980,7 @@
 "mean": 1.75,
 "n": 24
 },
-"at": "2026-12-20T10:02+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "STRL": {
 "rd": {
@@ -8013,6 +8013,16 @@
 "de": "Sterling Infrastructure: Langsameres Wachstum im Jahr 2027 zu erwarten",
 "s": "n",
 "r": 4
+},
+{
+"id": "12efde37-a70f-3552-935f-74ab19c241e3",
+"t": "KB Home to Post Q4 Earnings: What's in the Cards for the Stock?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/kb-home-post-q4-earnings-163800531.html",
+"ts": 1797611880,
+"de": "KB Home legt Q4-Zahlen vor: Was erwartet die Aktie?",
+"s": "o",
+"r": 2
 },
 {
 "id": "f57d2565-237a-32cd-9d16-26cd0b69cc0f",
@@ -8083,19 +8093,9 @@
 "de": "Warum die Sterling-Infrastructure-Aktie um 7,9 % steigt und was als Nächstes kommt",
 "s": "p",
 "r": 3
-},
-{
-"id": "1592157a-3d4b-368c-a5d1-be080ff1199b",
-"t": "Will Dycom's Improving FY28 Earnings Outlook Fuel Stock Upside?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dycoms-improving-fy28-earnings-outlook-154600203.html",
-"ts": 1797522360,
-"de": "Wird Dycoms verbesserter Ausblick für das GJ 2028 die Aktie nach oben treiben?",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-20T10:02+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 9,
@@ -8168,7 +8168,7 @@
 "mean": 1.1111,
 "n": 8
 },
-"at": "2026-12-20T10:02+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "IBM": {
 "rd": {
@@ -8283,7 +8283,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-20T10:02+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 8,
@@ -8332,9 +8332,9 @@
 "pc": {
 "vol": 0.26,
 "oi": 0.62,
-"pv": 7041,
+"pv": 7036,
 "cv": 27185,
-"po": 70243,
+"po": 70215,
 "co": 113184,
 "exp": 4,
 "asOf": "2026-12-20"
@@ -8356,7 +8356,7 @@
 "mean": 2.2308,
 "n": 24
 },
-"at": "2026-12-20T10:02+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "BE": {
 "rd": {
@@ -8471,7 +8471,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-20T10:02+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -8563,7 +8563,7 @@
 "pc": {
 "vol": 0.62,
 "oi": 1.02,
-"pv": 17267,
+"pv": 17266,
 "cv": 28022,
 "po": 210194,
 "co": 206387,
@@ -8571,7 +8571,7 @@
 "asOf": "2026-12-20"
 },
 "yfund": {
-"pf": 39.5314,
+"pf": 39.7586,
 "pe": 129.0121,
 "mc": 62936440832.0,
 "nm": 13.533,
@@ -8587,7 +8587,7 @@
 "mean": 2.1379,
 "n": 26
 },
-"at": "2026-12-20T10:02+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "IONQ": {
 "rd": {
@@ -8702,7 +8702,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-20T10:02+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 12,
@@ -8760,8 +8760,8 @@
 "vol": 0.6,
 "oi": 0.6,
 "pv": 28371,
-"cv": 47660,
-"po": 87869,
+"cv": 47675,
+"po": 87758,
 "co": 146217,
 "exp": 4,
 "asOf": "2026-12-20"
@@ -8783,7 +8783,7 @@
 "mean": 1.3333,
 "n": 15
 },
-"at": "2026-12-20T10:02+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "GLXY": {
 "rd": {
@@ -8794,6 +8794,16 @@
 },
 "tk": "GLXY",
 "news": [
+{
+"id": "694766cf-62be-3e17-aff9-d1ed1f2f673e",
+"t": "Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-miners-turned-ai-builders-120756526.html",
+"ts": 1797768476,
+"de": "Bitcoin-Miner werden zu KI-Betreibern: IREN, CLSK und GLXY sichern sich Strom in Texas, CLSK verkauft BTC, WULF leiht Milliarden.",
+"s": "o",
+"r": 2
+},
 {
 "id": "c29dfb14-1d23-300b-84bf-ec0f0cc4f544",
 "t": "Galaxy Digital Is Down 52% in a Year, and Mike Novogratz Is “Leaning In.” Time to Load Up?",
@@ -8883,19 +8893,9 @@
 "de": "Strategy steigt um 9%, da Bitcoin sich erholt; CEO sagt, Quantencomputer-Ängste seien \"ohne Beweise\".",
 "s": "p",
 "r": 2
-},
-{
-"id": "844ea526-a9dd-352d-98a4-96251bcbe5a0",
-"t": "CleanSpark Soars 13% on Texas Power Milestone, $372 Million Bitcoin Sale: CEO Cites “The Capital Intensity”",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-soars-13-texas-power-143215528.html",
-"ts": 1797517935,
-"de": "CleanSpark steigt 13 Prozent auf Texas-Strommeilenstein und 372-Mio.-Dollar-Bitcoin-Verkauf.",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-20T10:02+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 13,
@@ -8987,9 +8987,9 @@
 "pc": {
 "vol": 0.61,
 "oi": 0.33,
-"pv": 4735,
+"pv": 4705,
 "cv": 7737,
-"po": 27860,
+"po": 27809,
 "co": 83561,
 "exp": 4,
 "asOf": "2026-12-20"
@@ -9011,7 +9011,7 @@
 "mean": null,
 "n": 16
 },
-"at": "2026-12-20T10:02+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "DOCN": {
 "rd": {
@@ -9126,7 +9126,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-20T10:02+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -9227,7 +9227,7 @@
 },
 "yfund": {
 "pf": 44.1215,
-"pe": 289.6667,
+"pe": 299.6552,
 "mc": 10253923328.0,
 "nm": 3.107,
 "gm": 54.659,
@@ -9242,7 +9242,7 @@
 "mean": 1.4706,
 "n": 15
 },
-"at": "2026-12-20T10:02+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "RKLB": {
 "rd": {
@@ -9256,6 +9256,16 @@
 },
 "tk": "RKLB",
 "news": [
+{
+"id": "f3ff034d-7bac-355e-a52f-f03c52dc91cf",
+"t": "Rocket Lab Has Fallen 14% in 2026. What Will It Take to Get Back to $65?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-fallen-14-2026-041624551.html",
+"ts": 1797740184,
+"de": "Rocket Lab ist 2026 um 14 % gefallen: Was braucht es, um wieder 65 Dollar zu erreichen?",
+"s": "n",
+"r": 2
+},
 {
 "id": "3a739136-65f0-3528-adda-2bc1a8f3de24",
 "t": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?",
@@ -9345,19 +9355,9 @@
 "de": "Rocket Lab startet erste Mission unter Rekordvertrag über 266 Mio. Dollar mit der US Space Force",
 "s": "p",
 "r": 4
-},
-{
-"id": "9fce990d-3daa-4a80-a350-d77d9e513001",
-"t": "SpaceX goes for first-ever Starship double rocket catch this weekend",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
-"ts": 1797613542,
-"de": "SpaceX versucht am Wochenende den ersten doppelten Starship-Raketenfang.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-20T10:02+00:00",
+"newsAsOf": "2026-12-20T12:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -9451,7 +9451,7 @@
 "oi": 0.75,
 "pv": 26803,
 "cv": 45263,
-"po": 181042,
+"po": 181019,
 "co": 240315,
 "exp": 4,
 "asOf": "2026-12-20"
@@ -9473,7 +9473,7 @@
 "mean": 1.7727,
 "n": 22
 },
-"at": "2026-12-20T10:02+00:00"
+"at": "2026-12-20T12:32+00:00"
 },
 "CRWV": {
 "rd": {
