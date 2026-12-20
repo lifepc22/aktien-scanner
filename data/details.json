@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T06:02:31+00:00",
+"updated": "2026-12-20T06:32:17+00:00",
 "av": {
 "date": "2026-12-20",
 "used": 1,
@@ -165,20 +165,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"ABNB",
-"ADP",
-"ASML",
-"AVGO",
-"EZJ",
-"IDXX",
-"KTOS",
-"LNVGY",
-"NBIS",
-"NXPI",
-"PANW",
-"PLTR",
-"REGN"
+"ALV",
+"AMZN",
+"CSCO",
+"FROG",
+"GOOGL",
+"INTC",
+"NFLX",
+"ORCL",
+"RHM",
+"S",
+"SNDK",
+"TSLA",
+"TTD",
+"UNH"
 ],
 "stocks": {
 "MU": {
@@ -1537,6 +1537,16 @@
 "tk": "AMZN",
 "news": [
 {
+"id": "219c6c77-713a-3372-b450-93e6d4616c02",
+"t": "Vistra (VST) Tied To Plan For 12 Reactors And 20 Year Power Deal",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/energy/articles/vistra-vst-tied-plan-12-051437498.html",
+"ts": 1797743677,
+"de": "Vistra soll laut Bericht an einem Plan für 12 Reaktoren und einen 20-Jahres-Stromvertrag gebunden sein.",
+"s": "p",
+"r": 2
+},
+{
 "id": "9a4b3d3e-af75-3b26-b7dc-3567d94aa03e",
 "t": "Amazon Could Be the Catalyst Vistra Stock Needs",
 "src": "24/7 Wall St.",
@@ -1617,27 +1627,17 @@
 "r": 2
 },
 {
-"id": "f1d799f6-373b-3cc8-9115-5b76513d2d73",
+"id": "fh144746873",
 "t": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/ai-capex-half-p-earnings-155208851.html",
-"ts": 1797695528,
-"de": "KI-Capex macht laut Goldman „etwa die Hälfte des S&P-Gewinnwachstums 2026“ aus; Kürzungen treffen den Index",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144746303",
-"t": "AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone",
 "src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=261a4e15da2c472bc35e0d56edebd70d7c58ec42162129122ca637d8ae58be15",
-"ts": 1797692850,
-"de": "KI treibt laut Rick Rieder ein Drittel des Wirtschaftswachstums; eine Investitionspause trifft alle",
-"s": "n",
-"r": 2
+"url": "https://finnhub.io/api/news?id=a42ca4f7160c051def0964a4d61ba0492becb8f2488e73e46561f54eb2844f18",
+"ts": 1797695528,
+"de": "KI-Investitionen sind laut Goldman etwa die Hälfte des S&P-Gewinnwachstums 2026; Kürzungen treffen den Index.",
+"s": "o",
+"r": 3
 }
 ],
-"newsAsOf": "2026-12-20T04:02+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1753,7 +1753,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-20T04:02+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1768,6 +1768,16 @@
 "tk": "GOOGL",
 "news": [
 {
+"id": "a280e04c-8d5e-3e7f-91cf-2652330d9389",
+"t": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
+"src": "Benzinga",
+"url": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-043005569.html",
+"ts": 1797741005,
+"de": "Gene Munster ist nach Beschränkung von Muse und Grok für Google 'vorsichtig optimistisch'.",
+"s": "p",
+"r": 3
+},
+{
 "id": "eaf1a957-7812-3635-880f-3fa33e359d4b",
 "t": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
 "src": "24/7 Wall St.",
@@ -1778,12 +1788,12 @@
 "r": 2
 },
 {
-"id": "23262122-e584-3301-8111-a53be9aaec4e",
+"id": "fh144748779",
 "t": "Google Stock Has a $515 Target in Sight as Investors Begin to Recognize Alphabet’s AI Potential",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/technology/ai/articles/google-stock-515-target-sight-160003270.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=eb6407dcdbecdb62c0d22c5d121f91551c2ae3def63f6238eb99fb1c1f6d5c9a",
 "ts": 1797696003,
-"de": "Google-Aktie hat das Kursziel von 515 Dollar im Blick, da Investoren Alphabets KI-Potenzial erkennen",
+"de": "Google-Aktie mit 515-Dollar-Kursziel in Sicht, da Investoren Alphabets KI-Potenzial erkennen.",
 "s": "p",
 "r": 2
 },
@@ -1856,19 +1866,9 @@
 "de": "Alphabet: Verkannt, ungeliebt und zu Weihnachten günstig zu haben.",
 "s": "p",
 "r": 3
-},
-{
-"id": "fh144739499",
-"t": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=5950bf9c8cb8ca7d0297fe70c8599a761c5efa0a393e275b0fce7c3b1b9705a4",
-"ts": 1797642955,
-"de": "Alphabet wird von vier Bundesstaaten wegen fortgeschrittener KI-Entwicklung verklagt.",
-"s": "n",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-20T04:02+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1970,7 +1970,7 @@
 "mean": 1.4098,
 "n": 55
 },
-"at": "2026-12-20T04:02+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "TSLA": {
 "rd": {
@@ -1984,6 +1984,16 @@
 },
 "tk": "TSLA",
 "news": [
+{
+"id": "996cb0fc-8ba4-3c0b-a30f-8c82ea280920",
+"t": "Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/prediction-where-spacex-stock-goes-055002016.html",
+"ts": 1797745802,
+"de": "Prognose: Wohin sich die SpaceX-Aktie nach der Tesla-Fusionsentscheidung entwickelt.",
+"s": "o",
+"r": 3
+},
 {
 "id": "1cc399a3-30ea-3766-916a-d5019facce0d",
 "t": "Micron Says One Humanoid Could Need Over 100GB of DRAM. Robot Fleets Would Compete With AI Servers for Its Wafers",
@@ -2073,19 +2083,9 @@
 "de": "Musk: Munger lehnte Tesla bei 200 Mio. $ Bewertung ab, heute über 1 Bio. $",
 "s": "o",
 "r": 2
-},
-{
-"id": "9ce1b871-e9ab-38f4-a83e-934956140271",
-"t": "Tesla Can Cut $5 Off a Ride and “Still Come Out a Dollar Ahead” of Uber, Says Jim Cramer",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-cut-5-off-ride-173727313.html",
-"ts": 1797701847,
-"de": "Tesla könne 5 Dollar pro Fahrt sparen und laut Cramer trotzdem vor Uber liegen.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-20T04:02+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 21,
@@ -2180,7 +2180,7 @@
 "mean": 2.3192,
 "n": 43
 },
-"at": "2026-12-20T04:02+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "NFLX": {
 "rd": {
@@ -2295,7 +2295,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-20T04:02+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "rec": {
 "strongBuy": 13,
 "buy": 26,
@@ -2411,7 +2411,7 @@
 "mean": 1.9615,
 "n": 44
 },
-"at": "2026-12-20T04:02+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "ORCL": {
 "rd": {
@@ -2526,7 +2526,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-20T04:02+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 25,
@@ -2621,7 +2621,7 @@
 "mean": 1.4884,
 "n": 40
 },
-"at": "2026-12-20T04:02+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "CSCO": {
 "rd": {
@@ -2736,7 +2736,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-20T04:02+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -2852,7 +2852,7 @@
 "mean": 1.8214,
 "n": 24
 },
-"at": "2026-12-20T04:02+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "INTC": {
 "rd": {
@@ -2967,7 +2967,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-20T04:02+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 13,
@@ -3048,7 +3048,7 @@
 "mean": 2.5,
 "n": 42
 },
-"at": "2026-12-20T04:02+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "UNH": {
 "rd": {
@@ -3163,7 +3163,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-20T04:02+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 20,
@@ -3236,7 +3236,7 @@
 "mean": 1.5185,
 "n": 26
 },
-"at": "2026-12-20T04:02+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "ALV": {
 "tk": "ALV",
@@ -3302,7 +3302,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-20T04:02+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "tgt": {
 "a": 462.1731,
 "md": 467.0,
@@ -3329,7 +3329,7 @@
 "mean": 2.9412,
 "n": 17
 },
-"at": "2026-12-20T04:02+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "RHM": {
 "tk": "RHM",
@@ -3415,7 +3415,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-20T04:02+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3442,7 +3442,7 @@
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-20T04:02+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "SNDK": {
 "rd": {
@@ -3557,7 +3557,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-20T04:02+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3673,7 +3673,7 @@
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-20T04:02+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "FROG": {
 "rd": {
@@ -3745,7 +3745,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-20T04:02+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3861,7 +3861,7 @@
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-20T04:02+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "TTD": {
 "rd": {
@@ -3973,7 +3973,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-20T04:32+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -4061,7 +4061,7 @@
 "mean": 3.1111,
 "n": 31
 },
-"at": "2026-12-20T04:32+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "S": {
 "rd": {
@@ -4176,7 +4176,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-20T04:32+00:00",
+"newsAsOf": "2026-12-20T06:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4276,7 +4276,7 @@
 "asOf": "2026-12-20"
 },
 "yfund": {
-"pf": 70.4082,
+"pf": 73.7888,
 "pe": null,
 "mc": 11798633472.0,
 "nm": -27.766,
@@ -4292,7 +4292,7 @@
 "mean": 2.0588,
 "n": 30
 },
-"at": "2026-12-20T04:32+00:00"
+"at": "2026-12-20T06:32+00:00"
 },
 "AFRM": {
 "rd": {
