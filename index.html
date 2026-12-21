@@ -35,10 +35,26 @@
   .fsum.warn{border-color:rgba(245,166,35,.55);color:var(--amb)}
   /* Jetzt interessant */
   .hot{margin:10px 0 12px}
+  .topinfo{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:8px 0 4px}
+  .topinfo .fresh{margin:0}
+  .topinfo .market{margin:0}
+  @media(min-width:900px){.topinfo .market{flex-wrap:wrap;overflow:visible}}
+  @media(max-width:899px){.topinfo .market{width:100%}}
+  .scorecard{align-items:flex-start}
+  .mk{padding:5px 10px}
+  .mk b{font-size:12px}
+  section.hot{margin-top:14px}
   .hothead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px}
   .hothead h2{font-size:19px;font-weight:700}
   .hothead .m{font-size:12px}
   .hothead a{color:var(--blu);font-size:12px;text-decoration:none;cursor:pointer}
+  .htabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+  .htab{padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:13px;cursor:pointer;user-select:none;white-space:nowrap}
+  .htab b{margin-left:6px;font-size:11.5px;color:var(--mut);font-weight:700}
+  .htab.on{background:var(--blu);border-color:var(--blu);color:#fff}.htab.on b{color:#e6eeff}
+  .hpane{display:none}.hpane.on{display:block}
+  .hpane.panel{margin:0}
+  @media(max-width:600px){.htabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}.htab{padding:6px 11px;font-size:12.5px}}
   .hotgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px}
   .hcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column;gap:7px;transition:transform .12s,border-color .12s;position:relative}
   .hcard:hover{transform:translateY(-1px);border-color:var(--blu)}
@@ -268,7 +284,7 @@
   .srow .rwhy{color:var(--grn);font-weight:600}
   .minebtn{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;border:1px solid var(--line);cursor:pointer;vertical-align:middle;color:var(--mut);white-space:nowrap}
   .minebtn.on{color:#f5c542;border-color:#f5c542;background:rgba(245,197,66,.10)}
-  .radarp{margin:10px 0 0}
+  .radarp{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
   .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-top:6px}
   .rcard{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer}
   .rcard:hover{border-color:var(--blu)}
@@ -382,12 +398,13 @@
   <div class="topbar">
     <div class="logo">📊 Aktien-<span>Scanner</span></div>
     <div class="search">🔍<input id="q" placeholder="Watchlist filtern…" oninput="filterWL(this.value)"></div>
-    <div class="iconbtn star" title="Watchlist">★</div>
+    <div class="iconbtn star" title="Meine Aktien" onclick="setWlTab('mine');document.getElementById('side').classList.add('open');document.getElementById('side').scrollIntoView({behavior:'smooth',block:'start'})">★</div>
     <div class="iconbtn" id="curBtn" onclick="toggleCur()" title="Kurse in Euro oder Originalwährung anzeigen" style="font-weight:700">$</div>
     <div class="iconbtn" id="infoBtn" onclick="infoOpen()" title="Info: So liest du Score, Ampel &amp; Signale" style="font-weight:700">ⓘ</div>
     <div class="iconbtn" id="themeBtn" onclick="toggleTheme()" title="Hell/Dunkel">🌙</div>
   </div>
 
+  <div class="topinfo">
   <div class="fresh" id="freshbox"><div class="fr"><span class="dot ye"></span>Lade tägliche Kursdaten…</div></div>
 
   <div class="market">
@@ -396,6 +413,7 @@
     <div class="mk" id="mkEur"><span class="m">EUR/USD<span class="livedot" title="Live-Kurs (Frankfurter/EZB)"></span></span><b><span class="mkv">1,1568</span> <span class="mkc g">+0,3 %</span></b></div>
     <div id="mkIdx" style="display:contents"></div>
     <div class="mkrefresh" id="mkRefresh" title="Live-Kurse jetzt neu abrufen">🔄</div>
+  </div>
   </div>
   <div class="mklive" id="mklive">Live-Kurse werden geladen…</div>
   <div class="mklive" id="livenote"></div>
@@ -2280,6 +2298,9 @@ async function loadDailyData(){
   buildWL();renderAll(currentTk);
 }
 
+let HOTTAB=localStorage.getItem('hotTab')||'top';
+function setHotTab(k){HOTTAB=k;localStorage.setItem('hotTab',k);document.querySelectorAll('#hotbox .htab').forEach(e=>e.classList.toggle('on',e.dataset.k===k));
+  document.querySelectorAll('#hotbox .hpane').forEach(e=>e.classList.toggle('on',e.dataset.p===k));}
 function hAge(iso){return iso?(Date.now()-new Date(iso))/36e5:1e9;}
 function healthBox(){
   const H=DATA.H;if(!H)return '<div class="health bad">🩺 Systemcheck noch nicht gelaufen.</div>';
@@ -2417,7 +2438,12 @@ function renderHot(){
   const head=`<div class="hothead"><h2>🔥 Jetzt interessant</h2><span class="m">${M?({g:'🟢',a:'🟡',r:'🔴'}[M.st]||'')+' Marktumfeld '+esc(M.label)+' · ':''}Stand ${t} · <a onclick="infoOpen();setTimeout(()=>infoJump('inf-hot'),50)">so wird gerechnet</a></span></div>`;
   const cards=top.length?`<div class="hotgrid">${top.map(card).join('')}</div>`:
     `<div class="hnone">Heute erfüllt keine Aktie alle Regeln (Aufwärtstrend, hoher Score, sauberes Setup).${M&&M.st==='r'?' Der Gesamtmarkt bremst gerade, Abwarten ist auch eine Entscheidung.':''} Unten siehst du, wo Geld hinfließt und wer kurz vor einem Ausbruch steht.</div>`;
-  box.innerHTML=head+cards+radarPanel()+`<div class="hot2"><div class="panel" id="flowbox"></div><div class="panel" id="nearbox"></div></div>`;
+  const nR=Object.values(STOCKS).filter(x=>x.disc).length;
+  const T=[['top','🔥 Top-Chancen',top.length],['radar','📡 Radar',nR],['flow','💸 Geldfluss',''],['near','⏳ Kurz vor Ausbruch','']];
+  if(!T.some(t=>t[0]===HOTTAB))HOTTAB='top';
+  box.innerHTML=head+`<div class="htabs">${T.map(([k,l,n])=>`<span class="htab${HOTTAB===k?' on':''}" data-k="${k}" onclick="setHotTab('${k}')">${l}<b id="htc-${k}">${n}</b></span>`).join('')}</div>`+
+    `<div class="hpane${HOTTAB==='top'?' on':''}" data-p="top">${cards}</div><div class="hpane${HOTTAB==='radar'?' on':''}" data-p="radar">${radarPanel()||'<div class="hnone">Das Radar hat heute nichts Neues gefunden.</div>'}</div>`+
+    `<div class="hpane panel${HOTTAB==='flow'?' on':''}" data-p="flow" id="flowbox"></div><div class="hpane panel${HOTTAB==='near'?' on':''}" data-p="near" id="nearbox"></div>`;
   renderFlow();renderNear();
 }
 function renderFlow(){
@@ -2451,7 +2477,7 @@ function renderNear(){
       const z=STOCKS[tk].score;if(!z)return false;const mm=STOCKS[tk].mm||{};const ok=(mm.of&&mm.n/mm.of>=.75)||(z.hot&&z.hot.h>0);
       return ok&&((!b.above&&b.dist<=8)||(b.above&&-b.dist<=7&&b.days));})
     .sort((a,b)=>{const A=boLive(STOCKS[a]),B=boLive(STOCKS[b]);return (A.above?-1:0)-(B.above?-1:0)||(A.above?A.dist-B.dist:A.dist-B.dist);});
-  const NN=innerWidth<600?4:7,show=nearAll?list:list.slice(0,NN);
+  const NN=innerWidth<600?4:7,show=nearAll?list:list.slice(0,NN);{const c=document.getElementById('htc-near');if(c)c.textContent=list.length;}
   box.innerHTML=`<div class="ptitle"><span>⏳ Kurz vor Ausbruch</span><span class="m" style="text-transform:none;letter-spacing:0">${list.length} Werte · Aufwärtstrend</span></div>
     ${show.length?show.map(tk=>{const s=STOCKS[tk],b=boLive(s);
       return `<div class="nrow" onclick="goTk('${tk}')" title="Ausbruchsmarke ${money(b.piv,s.cur,2)} (höchster Schluss der letzten ~3 Monate vor dieser Woche)${b.tight?' · enge Kursspanne':''}${b.dry?' · ruhiges Volumen':''}">
@@ -2520,8 +2546,8 @@ function radarWhy(s){if(s.disc)return (s.rtags||[]).filter(t=>!/^Minervini/.test
   if(newLf(s))o.push('🟢 neues Einstieg-Signal');if(h&&h.h)o.push(STARS(h.h)+' '+HOT_TXT[h.h]);const bt=boTxt(s);if(bt&&s.score&&s.score.bo&&s.score.bo.st&&s.score.bo.st!=='weit')o.push(bt);return o.slice(0,2).join(' · ');}
 function radarPanel(){const d=Object.keys(STOCKS).filter(tk=>STOCKS[tk].disc).sort((a,b)=>(STOCKS[b].rpts||0)-(STOCKS[a].rpts||0));
   if(!d.length)return '';const D=DATA.D||{};const nN=d.filter(tk=>STOCKS[tk].action&&STOCKS[tk].action.new).length;
-  return `<div class="panel radarp"><div class="ptitle">📡 Radar: neu interessant außerhalb deiner Watchlist <span class="m" style="font-weight:400;text-transform:none">${D.universe?esc(D.field||'')+' · '+D.universe+' Werte geprüft':''}${nN?' · '+nN+' neu':''} · <a onclick="infoOpen();setTimeout(()=>infoJump('inf-radar'),50)">so wird gerechnet</a></span></div>
-    <div class="rgrid">${d.slice(0,8).map(tk=>{const s=STOCKS[tk];return `<div class="rcard" onclick="goTk('${tk}')"><div class="r1"><b>${esc(tk)}</b>${s.action&&s.action.new?'<span class="newtag">NEU</span>':''}<span class="m">${esc(s.n)}</span><span class="rp" title="Radar-Punkte">${de(s.rpts||0,0)}</span></div>
+  return `<div class="radarp"><div class="ptitle">Neu interessant außerhalb deiner Watchlist <span class="m" style="font-weight:400;text-transform:none">${D.universe?esc(D.field||'')+' · '+D.universe+' Werte geprüft':''}${nN?' · '+nN+' neu':''} · <a onclick="infoOpen();setTimeout(()=>infoJump('inf-radar'),50)">so wird gerechnet</a></span></div>
+    <div class="rgrid">${d.slice(0,12).map(tk=>{const s=STOCKS[tk];return `<div class="rcard" onclick="goTk('${tk}')"><div class="r1"><b>${esc(tk)}</b>${s.action&&s.action.new?'<span class="newtag">NEU</span>':''}<span class="m">${esc(s.n)}</span><span class="rp" title="Radar-Punkte">${de(s.rpts||0,0)}</span></div>
       <div class="r2">${money(s.price,s.cur,2)} <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span> · <span class="m">${esc(s.idxTxt||'')}</span></div>
       <div class="htags">${(s.rtags||[]).slice(0,3).map(([c,x])=>`<span class="htag ${c}">${esc(x)}</span>`).join('')}</div></div>`;}).join('')}</div></div>`;}
 function rowHtml(tk){const s=STOCKS[tk],a=s.action||{lvl:'hold'},why=WLTAB==='radar'&&!sigFilter?radarWhy(s):'';
