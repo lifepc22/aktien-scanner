@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T02:02:31+00:00",
+"updated": "2026-12-21T02:32:25+00:00",
 "av": {
 "date": "2026-12-21",
 "used": 1,
@@ -165,20 +165,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"ALV",
-"ASML",
-"CSCO",
-"FROG",
-"INTC",
-"NFLX",
-"ORCL",
-"RHM",
-"S",
-"SNDK",
-"TSLA",
-"TTD",
-"UNH"
+"AFRM",
+"AMZN",
+"AXON",
+"COIN",
+"DDOG",
+"FTNT",
+"GOOGL",
+"HOOD",
+"IREN",
+"LRCX",
+"NET",
+"PTC",
+"RDDT",
+"SOFI"
 ],
 "stocks": {
 "MU": {
@@ -1637,7 +1637,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T00:32+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1753,7 +1753,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-21T00:32+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1767,6 +1767,16 @@
 },
 "tk": "GOOGL",
 "news": [
+{
+"id": "fh144773729",
+"t": "Alphabet: Neon, Nano Banana, A Test Of Conviction, And A Price Too Attractive (Rating Upgrade)",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=c8a55463d425909b403ea88877d0caa6bdcce219921af2ac634f5a13b0c701ac",
+"ts": 1797798075,
+"de": "Alphabet: Neon, Nano Banana, ein Test der Überzeugung und ein attraktiver Preis (Hochstufung).",
+"s": "p",
+"r": 5
+},
 {
 "id": "0801210d-76a7-3a8a-94a9-92b965cb48d0",
 "t": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
@@ -1798,26 +1808,6 @@
 "r": 4
 },
 {
-"id": "7214da93-467f-3991-9ec0-7f862f475838",
-"t": "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-sees-19-billion-index-152303576.html",
-"ts": 1797780183,
-"de": "JPMorgan erwartet 19 Mrd. Dollar Indexkäufe, wenn Anthropic-Aktie am Montag in den Nasdaq-100 aufgenommen wird.",
-"s": "p",
-"r": 3
-},
-{
-"id": "b70d58f1-521f-3e08-bd1f-8eb8e9ed542a",
-"t": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/63-businesses-expect-anthropic-biggest-150626970.html",
-"ts": 1797779186,
-"de": "63 % der Unternehmen erwarten, dass Anthropic den größten Anteil neuer KI-Ausgaben erhält. Gute Nachricht für Amazon.",
-"s": "o",
-"r": 2
-},
-{
 "id": "fh144769599",
 "t": "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap",
 "src": "Yahoo",
@@ -1834,6 +1824,16 @@
 "url": "https://finnhub.io/api/news?id=8333b083e64f1ffae2e486e6b7aab581357ab6cae220af146a91274ed0251ddf",
 "ts": 1797776402,
 "de": "Prognose: Alphabet wird bis Ende 2027 das größte Cloud-Computing-Unternehmen der Welt sein.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144768887",
+"t": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=b5dc3b32cf1c9088414b38bf2c78328538abdf203a06790f017554d944981789",
+"ts": 1797775200,
+"de": "Ein 160 Jahre altes Paradoxon hinter dem KI-Boom könnte zerbrechen: Diagramm des Tages.",
 "s": "o",
 "r": 2
 },
@@ -1868,7 +1868,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T00:32+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1970,7 +1970,7 @@
 "mean": 1.4098,
 "n": 55
 },
-"at": "2026-12-21T00:32+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "TSLA": {
 "rd": {
@@ -4414,7 +4414,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T00:02+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4492,7 +4492,7 @@
 "pc": {
 "vol": 0.48,
 "oi": 1.02,
-"pv": 5502,
+"pv": 5507,
 "cv": 11550,
 "po": 41979,
 "co": 41212,
@@ -4501,7 +4501,7 @@
 },
 "yfund": {
 "pf": 13.9895,
-"pe": 11.9007,
+"pe": 11.88,
 "mc": 23158042624.0,
 "nm": 43.862,
 "gm": 48.952,
@@ -4516,7 +4516,7 @@
 "mean": 1.4286,
 "n": 33
 },
-"at": "2026-12-21T00:02+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "NET": {
 "rd": {
@@ -4571,13 +4571,13 @@
 "r": 2
 },
 {
-"id": "ece4f902-f9a9-315e-b642-a90fbb09d073",
+"id": "fh144735668",
 "t": "Early Entry On Cloudflare Stock Kept It Profitable When It Came Back To Earth",
-"src": "Investor's Business Daily",
-"url": "https://finance.yahoo.com/m/ece4f902-f9a9-315e-b642-a90fbb09d073/early-entry-on-cloudflare.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=c916549088750eaa149d623a2cfd980c49ec0b9ef73065a8f1f186bf21734f81",
 "ts": 1797631129,
-"de": "Frühes Einsteigen in die Cloudflare-Aktie hielt sie profitabel, als der Kurs zurückkam.",
-"s": "o",
+"de": "Frühzeitiger Einstieg in Cloudflare-Aktie hielt sie profitabel, als sie wieder fiel.",
+"s": "p",
 "r": 2
 },
 {
@@ -4631,7 +4631,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T00:02+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 20,
@@ -4731,7 +4731,7 @@
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 200.5446,
+"pf": 193.0879,
 "pe": null,
 "mc": 134336167936.0,
 "nm": -8.747,
@@ -4747,7 +4747,7 @@
 "mean": 1.7778,
 "n": 34
 },
-"at": "2026-12-21T00:02+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "DDOG": {
 "rd": {
@@ -4859,7 +4859,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-21T00:02+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 16,
 "buy": 36,
@@ -4959,8 +4959,8 @@
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 63.816,
-"pe": 282.1111,
+"pf": 63.5145,
+"pe": 278.2466,
 "mc": 73334964224.0,
 "nm": 6.124,
 "gm": 79.609,
@@ -4975,7 +4975,7 @@
 "mean": 1.4082,
 "n": 48
 },
-"at": "2026-12-21T00:02+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "HOOD": {
 "rd": {
@@ -5050,12 +5050,12 @@
 "r": 2
 },
 {
-"id": "ce16cd93-b9d0-3994-aabd-de0206fd7063",
+"id": "fh144731767",
 "t": "Robinhood Wants AI Chatbots to Pick Up the Slack From Crypto",
-"src": "Barrons.com",
-"url": "https://finance.yahoo.com/m/ce16cd93-b9d0-3994-aabd-de0206fd7063/robinhood-wants-ai-chatbots.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=d88849b5f5f263a0f121edd5ae39ac80b27ed2b9bdd1f0e6b7a60491ae4e7bba",
 "ts": 1797615300,
-"de": "Robinhood will KI-Chatbots einspringen lassen, um den Rückgang im Kryptogeschäft auszugleichen.",
+"de": "Robinhood will KI-Chatbots als Ersatz für das Krypto-Geschäft einsetzen.",
 "s": "o",
 "r": 3
 },
@@ -5090,7 +5090,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T00:02+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 23,
@@ -5206,7 +5206,7 @@
 "mean": 1.6471,
 "n": 32
 },
-"at": "2026-12-21T00:02+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "PTC": {
 "rd": {
@@ -5258,7 +5258,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T00:02+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 3,
@@ -5360,7 +5360,7 @@
 "mean": 3.0,
 "n": 14
 },
-"at": "2026-12-21T00:02+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "LRCX": {
 "rd": {
@@ -5455,14 +5455,14 @@
 "r": 2
 },
 {
-"id": "1597d950-5096-36a1-96fb-98f763fa5bf4",
+"id": "fh144730824",
 "t": "Most of the Market Is Climbing. Chip Stocks Aren't.",
-"src": "Barrons.com",
-"url": "https://finance.yahoo.com/m/1597d950-5096-36a1-96fb-98f763fa5bf4/most-of-the-market-is.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=13446f7c4a2faf99bc8b99f4279d906eab792c40cbcc0765e40ff4efa5f096ef",
 "ts": 1797608272,
-"de": "Der Markt steigt größtenteils, Chipaktien aber nicht",
+"de": "Der Großteil des Marktes steigt, Chipwerte nicht.",
 "s": "n",
-"r": 3
+"r": 2
 },
 {
 "id": "fh144743126",
@@ -5475,7 +5475,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T00:02+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 25,
@@ -5554,7 +5554,7 @@
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 16.0949,
+"pf": 16.0669,
 "pe": 29.386,
 "mc": 246311518208.0,
 "nm": 32.34,
@@ -5570,7 +5570,7 @@
 "mean": 1.3823,
 "n": 30
 },
-"at": "2026-12-21T00:02+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "COIN": {
 "rd": {
@@ -5599,6 +5599,16 @@
 "ts": 1797700929,
 "de": "Circle ist in einem Monat um 15% gefallen. Was braucht es für CRCL-Aktie zurück auf 50 Dollar?",
 "s": "n",
+"r": 2
+},
+{
+"id": "b9ff8303-5ed5-384f-a4a8-5e2d1e5d30f8",
+"t": "An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/crypto/articles/etf-executive-predicted-blackrock-xrp-171359376.html",
+"ts": 1797700439,
+"de": "Ein ETF-Manager prognostizierte einen BlackRock-XRP-ETF bis Anfang 2027: Was sagt BlackRock heute?",
+"s": "o",
 "r": 2
 },
 {
@@ -5632,6 +5642,16 @@
 "r": 2
 },
 {
+"id": "fh144742909",
+"t": "Bitcoin trades above $47k as custody risks reshape crypto market",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=2d12710fc2dd65ce9f5a3798fbf73f2ec6749805eb258a3f49bf56adc2dfe39f",
+"ts": 1797661566,
+"de": "Bitcoin über 47.000 $, während Verwahrrisiken den Kryptomarkt umgestalten.",
+"s": "o",
+"r": 2
+},
+{
 "id": "baffee22-b589-3e98-8018-9f11a45f8682",
 "t": "Sector Update: Financial Stocks Advance Late Afternoon",
 "src": "MT Newswires",
@@ -5660,29 +5680,9 @@
 "de": "Meinung: KI macht das Internet wieder vertrauenslos, und genau dort gedeiht Coinbase",
 "s": "p",
 "r": 2
-},
-{
-"id": "2a24ca1d-0a80-323e-b052-974311e4b630",
-"t": "Sector Update: Financial Stocks Advance Friday Afternoon",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-friday-185708760.html",
-"ts": 1797620228,
-"de": "Sektor-Update: Finanzwerte legen am Freitagnachmittag zu.",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144733263",
-"t": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=26930cbc94d10adb17f179e107fed03d93d4128dce175c79465739d8f1fd35bd",
-"ts": 1797616323,
-"de": "Coinbase trennt sich nach Kundendaten-Leck von Anbieter für Identitätsprüfung.",
-"s": "n",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-21T00:02+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -5777,7 +5777,7 @@
 "mean": 1.8205,
 "n": 35
 },
-"at": "2026-12-21T00:02+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "RDDT": {
 "rd": {
@@ -5842,6 +5842,16 @@
 "r": 5
 },
 {
+"id": "fh144730909",
+"t": "Reddit’s Expiring Google Deal Could Pave the Way for a Bigger AI Business",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=3d908bb324981378b1f136efd2bad0ad4741c4fba9c206aa7e0b7aa8cf933176",
+"ts": 1797605940,
+"de": "Reddits auslaufender Google-Deal könnte den Weg für ein größeres KI-Geschäft ebnen.",
+"s": "p",
+"r": 4
+},
+{
 "id": "3f246888-fbb9-33e2-a84b-34965404d1a9",
 "t": "85% Upside for Reddit? Citi Thinks So, and Here’s How",
 "src": "TIKR",
@@ -5850,16 +5860,6 @@
 "de": "85% Kurspotenzial für Reddit? Citi sieht das so, und hier ist warum",
 "s": "p",
 "r": 5
-},
-{
-"id": "9c247097-bc73-3386-a0f9-51b61a1fca78",
-"t": "Reddit’s Expiring Google Deal Could Pave the Way for a Bigger AI Business",
-"src": "Barrons.com",
-"url": "https://finance.yahoo.com/m/9c247097-bc73-3386-a0f9-51b61a1fca78/reddit%E2%80%99s-expiring-google-deal.html",
-"ts": 1797599220,
-"de": "Auslaufender Google-Deal von Reddit könnte den Weg für ein größeres KI-Geschäft ebnen",
-"s": "p",
-"r": 3
 },
 {
 "id": "fh144744955",
@@ -5892,7 +5892,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-21T00:02+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 12,
@@ -5986,7 +5986,7 @@
 "oi": 0.62,
 "pv": 24559,
 "cv": 23725,
-"po": 75449,
+"po": 75454,
 "co": 121983,
 "exp": 4,
 "asOf": "2026-12-21"
@@ -6008,7 +6008,7 @@
 "mean": 2.1818,
 "n": 30
 },
-"at": "2026-12-21T00:02+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "FTNT": {
 "rd": {
@@ -6020,10 +6020,10 @@
 "tk": "FTNT",
 "news": [
 {
-"id": "f537c132-8aec-36e7-98fb-4e9bdd0c66e6",
+"id": "fh144744612",
 "t": "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
-"src": "Investor's Business Daily",
-"url": "https://finance.yahoo.com/m/f537c132-8aec-36e7-98fb-4e9bdd0c66e6/palantir%2C-fortinet-lead-five.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=758a0a3b9c32e43ce7c718dd2258055ccb1054dc069b1fe6082ab7e9b0ecb718",
 "ts": 1797685209,
 "de": "Palantir und Fortinet führen fünf Aktien mit Kaufsignalen und bullischen Merkmalen an.",
 "s": "p",
@@ -6120,7 +6120,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T00:02+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 3,
 "buy": 9,
@@ -6220,7 +6220,7 @@
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 48.6541,
+"pf": 48.6299,
 "pe": 62.0327,
 "mc": 139462606848.0,
 "nm": 28.96,
@@ -6236,7 +6236,7 @@
 "mean": 2.8636,
 "n": 37
 },
-"at": "2026-12-21T00:02+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "SOFI": {
 "rd": {
@@ -6351,7 +6351,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T00:02+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 10,
@@ -6439,7 +6439,7 @@
 "mean": 2.5,
 "n": 22
 },
-"at": "2026-12-21T00:02+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "AXON": {
 "rd": {
@@ -6554,7 +6554,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T00:02+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 15,
@@ -6609,9 +6609,9 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 1.18,
+"vol": 1.23,
 "oi": 0.49,
-"pv": 1726,
+"pv": 1797,
 "cv": 1457,
 "po": 10809,
 "co": 22216,
@@ -6635,7 +6635,7 @@
 "mean": 1.7273,
 "n": 20
 },
-"at": "2026-12-21T00:02+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "IREN": {
 "rd": {
@@ -6750,7 +6750,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T00:02+00:00",
+"newsAsOf": "2026-12-21T02:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 15,
@@ -6823,7 +6823,7 @@
 "mean": 1.5454,
 "n": 21
 },
-"at": "2026-12-21T00:02+00:00"
+"at": "2026-12-21T02:32+00:00"
 },
 "MRVL": {
 "rd": {
