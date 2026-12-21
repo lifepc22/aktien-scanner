@@ -258,6 +258,26 @@
     .colL,.colR{min-width:0}
   }
 
+  .wltabs{display:flex;gap:4px;width:100%;margin-bottom:6px}
+  .wlt{flex:1;text-align:center;padding:6px 4px;border-radius:8px;font-size:12.5px;cursor:pointer;background:var(--card2);border:1px solid var(--line);user-select:none}
+  .wlt.on{border-color:var(--blu);color:var(--txt);font-weight:700;background:rgba(80,140,255,.14)}
+  .wlt b{font-weight:700;color:var(--mut);margin-left:3px}
+  .sidetools{flex-wrap:wrap}
+  .wlmore{margin:8px 4px;padding:7px;border:1px dashed var(--line);border-radius:8px;text-align:center;font-size:12px;color:var(--mut);cursor:pointer}
+  .srow .mstar{font-size:10.5px;margin-left:3px}
+  .srow .rwhy{color:var(--grn);font-weight:600}
+  .minebtn{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;border:1px solid var(--line);cursor:pointer;vertical-align:middle;color:var(--mut);white-space:nowrap}
+  .minebtn.on{color:#f5c542;border-color:#f5c542;background:rgba(245,197,66,.10)}
+  .radarp{margin:10px 0 0}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-top:6px}
+  .rcard{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer}
+  .rcard:hover{border-color:var(--blu)}
+  .rcard .r1{display:flex;gap:6px;align-items:baseline;white-space:nowrap;overflow:hidden}
+  .rcard .r1 .m{overflow:hidden;text-overflow:ellipsis;font-size:12px;flex:1}
+  .rcard .rp{font-weight:700;font-size:12px;color:var(--blu)}
+  .rcard .r2{font-size:12px;margin:2px 0 4px}
+  .rcard .htags{display:flex;flex-wrap:wrap;gap:4px}
+  .rcard .htag{font-size:11px;padding:1px 7px}
   /* ===== v5: Seitenleiste, Signal-Leiste, Handlungen ===== */
   .layout{display:block}
   .side{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
@@ -392,6 +412,7 @@
   <aside class="side" id="side">
     <div class="sidehead" onclick="toggleSide()"><b>📋 Watchlist <span class="m" id="scount"></span></b><span class="cur" id="scur"></span><span class="tgl">▾</span></div>
     <div class="sidetools">
+      <div class="wltabs" id="wltabs"></div>
       <select id="ssort" onchange="buildWL()" title="Sortierung">
         <option value="hot">Sortiert nach Chancen (🔥 zuerst)</option>
         <option value="act">nach Handlung (🚨 zuerst)</option>
@@ -1517,7 +1538,7 @@ function renderAll(tk){
   currentTk=tk;const s=STOCKS[tk];const t=tech(s);
   // Kopf
   document.getElementById('shead').innerHTML=
-   `<div><div class="sname">${s.n} <span class="star2">★</span></div><div class="sticker">${s.sub}</div></div>
+   `<div><div class="sname">${s.n} <span class="minebtn${MINE.has(tk)?' on':''}" onclick="toggleMine('${tk}')" title="${MINE.has(tk)?'Aus „Meine Aktien“ entfernen':'Als „Meine Aktie“ markieren (nur in diesem Browser gespeichert)'}">${MINE.has(tk)?'⭐ Meine Aktie':'☆ Meine Aktie?'}</span></div><div class="sticker">${s.sub}</div></div>
     <div class="sprice"><div class="p">${money(s.price,s.cur,s.cur==='¥'?0:2)}</div>${chgHtml(s)}${s.ah?`<div class="ah">${s.ah}</div>`:""}</div>`;
   // Score
   const Z=s.score;
@@ -2241,8 +2262,8 @@ async function loadDailyData(){
     // Neu entdeckt im Nasdaq 100 (nicht in der Watchlist)
     ((D&&D.items)||[]).forEach(x=>{if(STOCKS[x.tk])return;
       const s=makeStub(x.tk,{name:x.name},{currency:x.cur,price:x.price,chg:x.chg,hist:x.hist,hi52:x.hi52,lo52:x.lo52});
-      s.disc=true;s.sub=`${x.tk} · Nasdaq 100 · nicht in deiner Watchlist · auffällig seit ${isoDE(x.since)}`;
-      s.flags=[["info","🔎 Vom Nasdaq-Entdecker gefunden – nur Kursdaten, keine Tiefenanalyse"]];
+      s.disc=true;s.idxTxt=(x.idx||['NDX']).map(i=>IDX_TXT[i]||i).join(' · ');s.sub=`${x.tk} · ${s.idxTxt} · nicht in deiner Watchlist · auf dem Radar seit ${isoDE(x.since)}`;
+      s.flags=[["info","📡 Vom Radar gefunden – nur Kursdaten, keine Tiefenanalyse"]];s.rpts=x.pts!=null?x.pts:x.score;s.rtags=x.tags||[];s.rbo=x.bo||null;s.lf=x.lf||null;s.etf=x.etf||null;
       s.action={lvl:x.lvl,label:x.label,why:x.why,idea:x.idea,stop:x.stop,new:x.new};
       s.val=x.val||null;s.vol=x.vol||null;s.sma50=x.sma50;s.sma200=x.sma200;s.mm=x.mm||null;s.wyk=x.wyk||null;s.liveData=true;
       const mo=liveMomentum(s);if(mo!=null){s.sc.mo=mo;s.liveMo=true;s.sc.t=Math.round((150+mo)/4);}
@@ -2367,13 +2388,13 @@ const STARS=h=>h>=3?'★★★':h===2?'★★':h===1?'★':'';
 const HOT_TXT={3:'sehr interessant',2:'interessant',1:'beobachten'};
 function etfOf(tk){const S=DATA.SEC;if(!S)return null;const it={};S.items.forEach(x=>it[x.k]=x);
   const s=STOCKS[tk],z=s&&s.score&&s.score.sec;if(z&&it[z.k])return it[z.k];
-  const i=(S.ind||{})[tk];if(i&&it[i])return it[i];return null;}
+  const i=(S.ind||{})[tk];if(i&&it[i])return it[i];if(s&&s.etf&&it[s.etf])return it[s.etf];return null;}
 function tksOfEtf(k){const S=DATA.SEC;if(!S)return [];
   const sec=Object.entries(S.sec||{}).find(([y,e])=>e===k);
   return Object.keys(STOCKS).filter(tk=>{const z=STOCKS[tk].score&&STOCKS[tk].score.sec;
-    return (z&&(z.k===k||z.sk===k))||(S.ind||{})[tk]===k||(S.secTk||{})[tk]===k||(sec&&STOCKS[tk].prof&&STOCKS[tk].prof.sec===sec[0]);});}
+    return (z&&(z.k===k||z.sk===k))||STOCKS[tk].etf===k||(S.ind||{})[tk]===k||(S.secTk||{})[tk]===k||(sec&&STOCKS[tk].prof&&STOCKS[tk].prof.sec===sec[0]);});}
 // Abstand zur Ausbruchsmarke mit dem aktuellen (ggf. Live-)Kurs
-function boLive(s){const b=s.score&&s.score.bo;if(!b||!b.piv||!(s.price>0))return null;
+function boLive(s){const b=(s.score&&s.score.bo)||s.rbo;if(!b||!b.piv||!(s.price>0))return null;
   const dist=(b.piv/s.price-1)*100;return {...b,dist,above:s.price>b.piv};}
 function boTxt(s){const b=boLive(s);if(!b)return '';
   if(b.above)return b.st==='weit'||-b.dist>7?`↗ ${de(-b.dist,1)} % über der Marke`:`🚀 ${de(-b.dist,1)} % über der Ausbruchsmarke`;
@@ -2390,13 +2411,13 @@ function renderHot(){
     const tags=(h.tags||[]).map(([c,x])=>{if(/Ausbruchsmarke|Ausbruch über/.test(x)){const bt=boTxt(s);if(bt)x=bt;}return `<span class="htag ${c}">${esc(x)}</span>`;}).join('');
     return `<div class="hcard h${h.h}" onclick="goTk('${tk}')" title="Chancen-Punkte ${de(h.pts,0)} · antippen für Details">
       <div class="hc1"><div class="nm"><div class="hstars ${h.h===1?'s1':''}">${STARS(h.h)} ${HOT_TXT[h.h]}</div><b>${tk}</b> <span class="m" style="font-size:12.5px">${esc(s.n)}</span>
-        <div class="hpx">${money(s.price,s.cur,s.price>=10000?0:2)} <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span></div>${s.disc?'<div class="m" style="font-size:11.5px">🔎 aus dem Nasdaq 100</div>':''}</div>
+        <div class="hpx">${money(s.price,s.cur,s.price>=10000?0:2)} <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span></div>${MINE.has(tk)?'<div class="m" style="font-size:11.5px">⭐ Meine Aktie</div>':''}${s.disc?'<div class="m" style="font-size:11.5px">📡 Radar · '+esc(s.idxTxt||'')+'</div>':''}</div>
         <div class="wsc ${clsOf(s.sc.t)}" title="Gesamtscore">${s.sc.t}</div></div>
       <div class="htags">${tags}</div></div>`;};
   const head=`<div class="hothead"><h2>🔥 Jetzt interessant</h2><span class="m">${M?({g:'🟢',a:'🟡',r:'🔴'}[M.st]||'')+' Marktumfeld '+esc(M.label)+' · ':''}Stand ${t} · <a onclick="infoOpen();setTimeout(()=>infoJump('inf-hot'),50)">so wird gerechnet</a></span></div>`;
   const cards=top.length?`<div class="hotgrid">${top.map(card).join('')}</div>`:
     `<div class="hnone">Heute erfüllt keine Aktie alle Regeln (Aufwärtstrend, hoher Score, sauberes Setup).${M&&M.st==='r'?' Der Gesamtmarkt bremst gerade, Abwarten ist auch eine Entscheidung.':''} Unten siehst du, wo Geld hinfließt und wer kurz vor einem Ausbruch steht.</div>`;
-  box.innerHTML=head+cards+`<div class="hot2"><div class="panel" id="flowbox"></div><div class="panel" id="nearbox"></div></div>`;
+  box.innerHTML=head+cards+radarPanel()+`<div class="hot2"><div class="panel" id="flowbox"></div><div class="panel" id="nearbox"></div></div>`;
   renderFlow();renderNear();
 }
 function renderFlow(){
@@ -2434,7 +2455,7 @@ function renderNear(){
   box.innerHTML=`<div class="ptitle"><span>⏳ Kurz vor Ausbruch</span><span class="m" style="text-transform:none;letter-spacing:0">${list.length} Werte · Aufwärtstrend</span></div>
     ${show.length?show.map(tk=>{const s=STOCKS[tk],b=boLive(s);
       return `<div class="nrow" onclick="goTk('${tk}')" title="Ausbruchsmarke ${money(b.piv,s.cur,2)} (höchster Schluss der letzten ~3 Monate vor dieser Woche)${b.tight?' · enge Kursspanne':''}${b.dry?' · ruhiges Volumen':''}">
-        <div class="nn2"><b>${tk}</b> <span class="m">${esc(s.n)}</span>${s.score.hot&&s.score.hot.h?` <span class="stars">${STARS(s.score.hot.h)}</span>`:''}<div class="m" style="font-size:11.5px">${b.tight?'🎯 enge Spanne · ':''}${b.dry?'🤫 ruhiges Volumen · ':''}Marke ${money(b.piv,s.cur,b.piv>=1000?0:2)}${s.disc?' · 🔎 Nasdaq 100':''}</div></div>
+        <div class="nn2"><b>${tk}</b> <span class="m">${esc(s.n)}</span>${s.score.hot&&s.score.hot.h?` <span class="stars">${STARS(s.score.hot.h)}</span>`:''}<div class="m" style="font-size:11.5px">${b.tight?'🎯 enge Spanne · ':''}${b.dry?'🤫 ruhiges Volumen · ':''}Marke ${money(b.piv,s.cur,b.piv>=1000?0:2)}${s.disc?' · 📡 '+esc(s.idxTxt||'Radar'):''}</div></div>
         <div class="nd ${b.above?'g':b.dist<=3?'b':''}">${b.above?'🚀 +'+de(-b.dist,1)+' %':'−'+de(b.dist,1)+' %'}</div>
         <div class="wsc ${clsOf(s.sc.t)}">${s.sc.t}</div></div>`;}).join(''):'<div class="m" style="font-size:13px">Gerade steht keine Aktie im Aufwärtstrend knapp unter ihrer Ausbruchsmarke.</div>'}
     ${list.length>NN?`<div class="moreb" onclick="nearAll=!nearAll;renderNear()">${nearAll?'weniger ▴':'alle '+list.length+' ▾'}</div>`:''}
@@ -2459,7 +2480,7 @@ function renderSigbar(){
     chip('top','⭐ Gesamtscore ≥ 65',Object.values(STOCKS).filter(s=>s.score&&s.score.t>=65).length,'')+
     chip('cong','🏛️ Abgeordnete kaufen',Object.values(STOCKS).filter(s=>s.congSum&&s.congSum.bN).length,'')+
     chip('ins','👤 Insider kaufen',Object.values(STOCKS).filter(s=>s.ins&&s.ins.bN).length,'')+
-    chip('disc','🔎 Neu entdeckt',Object.values(STOCKS).filter(s=>s.disc).length,(()=>{const n=Object.values(STOCKS).filter(s=>s.disc&&s.action&&s.action.new).length;return n?` <span class="nn">(${n} neu)</span>`:'';})()))+
+    chip('disc','📡 Radar',Object.values(STOCKS).filter(s=>s.disc).length,(()=>{const n=Object.values(STOCKS).filter(s=>s.disc&&s.action&&s.action.new).length;return n?` <span class="nn">(${n} neu)</span>`:'';})()))+
     (sigFilter&&sigFilter.startsWith('etf:')?`<div class="sig act">💸 ${esc(((DATA.SEC.items||[]).find(x=>'etf:'+x.k===sigFilter)||{}).n||sigFilter.slice(4))}</div>`:'')+
     (sigFilter?`<div class="sig" onclick="setFilter(null)">✕ Filter aufheben</div>`:'');
 }
@@ -2484,12 +2505,37 @@ function matchFilter(s){
   if(sigFilter==='earn')return (a.why||[]).some(w=>w.includes('Quartalszahlen'));
   return a.lvl===sigFilter;
 }
+const IDX_TXT={SPX:'S&P 500',NDX:'Nasdaq 100',DAX:'DAX'};
+// „Meine Aktien“: nur in diesem Browser gespeichert (localStorage), nie im öffentlichen Repo
+const MINE=new Set((()=>{try{return JSON.parse(localStorage.getItem('myStocks')||'[]');}catch(e){return [];}})());
+let WLTAB=localStorage.getItem('wlTab')||(MINE.size?'mine':'radar'),RADAR_ALL=false;
+function toggleMine(tk){if(MINE.has(tk))MINE.delete(tk);else MINE.add(tk);localStorage.setItem('myStocks',JSON.stringify([...MINE]));
+  if(MINE.size===1&&MINE.has(tk))WLTAB='mine';buildWL();renderAll(currentTk);renderHot();}
+function setWlTab(t){WLTAB=t;localStorage.setItem('wlTab',t);RADAR_ALL=false;buildWL();}
+// Wird interessant: Chancen-Rang, frisches Einstieg-Signal oder knapp vor/über der Ausbruchsmarke im Aufwärtstrend
+function newLf(s){return !!(s.lf&&s.lf.st==='long'&&s.lf.since&&(Date.now()-new Date(s.lf.since))/864e5<=7);}
+function radarHot(s){if(s.disc)return true;const h=s.score&&s.score.hot;if(h&&h.h>0)return true;if(newLf(s))return true;
+  const b=s.score&&s.score.bo;return !!(b&&(b.st==='aus'||(b.st==='nah'&&b.dist<=3))&&s.mm&&s.mm.n>=6);}
+function radarWhy(s){if(s.disc)return (s.rtags||[]).filter(t=>!/^Minervini/.test(t[1])).slice(0,2).map(t=>t[1]).join(' · ');const h=s.score&&s.score.hot,o=[];
+  if(newLf(s))o.push('🟢 neues Einstieg-Signal');if(h&&h.h)o.push(STARS(h.h)+' '+HOT_TXT[h.h]);const bt=boTxt(s);if(bt&&s.score&&s.score.bo&&s.score.bo.st&&s.score.bo.st!=='weit')o.push(bt);return o.slice(0,2).join(' · ');}
+function radarPanel(){const d=Object.keys(STOCKS).filter(tk=>STOCKS[tk].disc).sort((a,b)=>(STOCKS[b].rpts||0)-(STOCKS[a].rpts||0));
+  if(!d.length)return '';const D=DATA.D||{};const nN=d.filter(tk=>STOCKS[tk].action&&STOCKS[tk].action.new).length;
+  return `<div class="panel radarp"><div class="ptitle">📡 Radar: neu interessant außerhalb deiner Watchlist <span class="m" style="font-weight:400;text-transform:none">${D.universe?esc(D.field||'')+' · '+D.universe+' Werte geprüft':''}${nN?' · '+nN+' neu':''} · <a onclick="infoOpen();setTimeout(()=>infoJump('inf-radar'),50)">so wird gerechnet</a></span></div>
+    <div class="rgrid">${d.slice(0,8).map(tk=>{const s=STOCKS[tk];return `<div class="rcard" onclick="goTk('${tk}')"><div class="r1"><b>${esc(tk)}</b>${s.action&&s.action.new?'<span class="newtag">NEU</span>':''}<span class="m">${esc(s.n)}</span><span class="rp" title="Radar-Punkte">${de(s.rpts||0,0)}</span></div>
+      <div class="r2">${money(s.price,s.cur,2)} <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span> · <span class="m">${esc(s.idxTxt||'')}</span></div>
+      <div class="htags">${(s.rtags||[]).slice(0,3).map(([c,x])=>`<span class="htag ${c}">${esc(x)}</span>`).join('')}</div></div>`;}).join('')}</div></div>`;}
+function rowHtml(tk){const s=STOCKS[tk],a=s.action||{lvl:'hold'},why=WLTAB==='radar'&&!sigFilter?radarWhy(s):'';
+  return `<div class="srow l-${a.lvl}${s.disc?' dsc':''}${tk===currentTk?' sel':''}" data-tk="${tk}" title="${esc(a.label||'')}${a.why?' – '+esc(a.why.join(' · ')):''}">
+      <div class="si">${s.disc?'📡':LV_ICON[a.lvl]||''}</div>
+      <div class="sn"><div class="l1"><b>${tk}</b>${MINE.has(tk)?'<span class="mstar" title="Meine Aktie">⭐</span>':''}${s.score&&s.score.hot&&s.score.hot.h?`<span class="stars" title="${HOT_TXT[s.score.hot.h]}">${STARS(s.score.hot.h)}</span>`:''}${a.new&&a.lvl!=='hold'||s.disc&&a.new?'<span class="newtag">NEU</span>':''}<span>${esc(s.n)}</span></div>
+        <div class="l2">${money(s.price,s.cur,s.price>=10000?0:2)} · <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span>${why?` · <span class="rwhy">${esc(why)}</span>`:`${s.val&&s.val.lvl==='teuer'?' · <span class="r">💰 teuer</span>':''}${s.vol&&s.vol.rvol>=2?` · <span class="vtag" title="Handelsvolumen ${de(s.vol.rvol,1)}× über dem 50-Tage-Schnitt">📊 ${de(s.vol.rvol,1)}×</span>`:''}`}</div></div>
+      <div>${spark(s)}</div>
+      <div class="wsc ${s.disc?'':clsOf(s.sc.t)}" title="${s.disc?'Radar-Punkte':'Gesamtscore'}">${s.disc?de(s.rpts||0,0):s.sc.t}</div></div>`;}
 function buildWL(){
   const list=document.getElementById('slist');if(!list)return;
   const mode=(document.getElementById('ssort')||{}).value||'hot';
   const q=((document.getElementById('q')||{}).value||'').toLowerCase().trim();
   const hiD=s=>s.hi52?s.price/s.hi52-1:-1;
-  let tks=Object.keys(STOCKS).filter(tk=>matchFilter(STOCKS[tk])&&(!q||(STOCKS[tk].n+' '+tk).toLowerCase().includes(q)));
   const lv=s=>LV_ORDER[(s.action||{}).lvl||'hold'];
   const hp=s=>s.score&&s.score.hot?s.score.hot.h*1000+s.score.hot.pts:s.sc.t;
   const sorters={
@@ -2497,32 +2543,35 @@ function buildWL(){
     act:(a,b)=>lv(STOCKS[a])-lv(STOCKS[b])||((STOCKS[b].action||{}).new?1:0)-((STOCKS[a].action||{}).new?1:0)||STOCKS[b].sc.t-STOCKS[a].sc.t,
     score:(a,b)=>STOCKS[b].sc.t-STOCKS[a].sc.t, chg:(a,b)=>STOCKS[b].chg-STOCKS[a].chg,
     hi:(a,b)=>hiD(STOCKS[b])-hiD(STOCKS[a]), az:(a,b)=>a.localeCompare(b)};
-  tks.sort(sorters[mode]||sorters.hot);
-  // Entdeckte Nasdaq-Werte immer unten in eigenem Abschnitt
-  const dTks=tks.filter(tk=>STOCKS[tk].disc);tks=tks.filter(tk=>!STOCKS[tk].disc);
-  const nW=Object.values(STOCKS).filter(x=>!x.disc).length;
-  document.getElementById('scount').textContent=`(${tks.length}${tks.length!==nW?' von '+nW:''})`;
-
-  list.innerHTML=tks.length?tks.map(tk=>{const s=STOCKS[tk],a=s.action||{lvl:'hold'};
-    return `<div class="srow l-${a.lvl}${tk===currentTk?' sel':''}" data-tk="${tk}" title="${esc(a.label||'')}${a.why?' – '+esc(a.why.join(' · ')):''}">
-      <div class="si">${LV_ICON[a.lvl]||''}</div>
-      <div class="sn"><div class="l1"><b>${tk}</b>${s.score&&s.score.hot&&s.score.hot.h?`<span class="stars" title="${HOT_TXT[s.score.hot.h]}">${STARS(s.score.hot.h)}</span>`:''}${a.new&&a.lvl!=='hold'?'<span class="newtag">NEU</span>':''}<span>${esc(s.n)}</span></div>
-        <div class="l2">${money(s.price,s.cur,s.price>=10000?0:2)} · <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span>${s.val&&s.val.lvl==='teuer'?' · <span class="r">💰 teuer</span>':''}${s.vol&&s.vol.rvol>=2?` · <span class="vtag" title="Handelsvolumen ${de(s.vol.rvol,1)}× über dem 50-Tage-Schnitt">📊 ${de(s.vol.rvol,1)}×</span>`:''}</div></div>
-      <div>${spark(s)}</div>
-      <div class="wsc ${clsOf(s.sc.t)}">${s.sc.t}</div></div>`;}).join('')
-    :(dTks.length?'':'<div class="empty">Keine Treffer. Für neue Werte im Chat „analysiere …“ schreiben oder in data/watchlist.json eintragen.</div>');
-  if(dTks.length){const row=list.innerHTML;tks=dTks;list.innerHTML=row+`<div class="dhead">🔎 Neu entdeckt · Nasdaq 100 <span>nicht in deiner Watchlist</span></div>`+dTks.map(tk=>{const s=STOCKS[tk],a=s.action||{lvl:'hold'};
-    return `<div class="srow l-${a.lvl} dsc${tk===currentTk?' sel':''}" data-tk="${tk}" title="${esc(a.label||'')}${a.why?' – '+esc(a.why.join(' · ')):''}">
-      <div class="si">🔎</div>
-      <div class="sn"><div class="l1"><b>${tk}</b>${a.new?'<span class="newtag">NEU</span>':''}<span>${esc(s.n)}</span></div>
-        <div class="l2">${money(s.price,s.cur,2)} · <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span>${s.vol&&s.vol.rvol>=2?` · <span class="vtag">📊 ${de(s.vol.rvol,1)}×</span>`:''}${s.val&&s.val.lvl==='teuer'?' · <span class="r">💰 teuer</span>':''}</div></div>
-      <div>${spark(s)}</div>
-      <div class="wsc ${clsOf(s.sc.t)}">${s.sc.t}</div></div>`;}).join('');}
-  list.querySelectorAll('.srow').forEach(r=>r.addEventListener('click',()=>{
+  const all=Object.keys(STOCKS),W=all.filter(tk=>!STOCKS[tk].disc),Dk=all.filter(tk=>STOCKS[tk].disc).sort((a,b)=>(STOCKS[b].rpts||0)-(STOCKS[a].rpts||0));
+  const nMine=W.filter(tk=>MINE.has(tk)).length+Dk.filter(tk=>MINE.has(tk)).length;
+  const nR=W.filter(tk=>!MINE.has(tk)).length+Dk.length;
+  const tabs=document.getElementById('wltabs');
+  if(tabs)tabs.innerHTML=`<span class="wlt${WLTAB==='mine'?' on':''}" onclick="setWlTab('mine')">⭐ Meine Aktien <b>${nMine}</b></span><span class="wlt${WLTAB==='radar'?' on':''}" onclick="setWlTab('radar')">📡 Radar <b>${nR}</b></span>`;
+  const bind=()=>list.querySelectorAll('.srow').forEach(r=>r.addEventListener('click',()=>{
     selectTk(r.dataset.tk);
     if(innerWidth<1000){document.getElementById('side').classList.remove('open');document.getElementById('shead').scrollIntoView({behavior:'smooth',block:'start'});}
     else window.scrollTo({top:0,behavior:'smooth'});
   }));
+  // Filter oder Suche aktiv: alles durchsuchen, egal welcher Reiter
+  if(sigFilter||q){
+    let tks=W.filter(tk=>matchFilter(STOCKS[tk])&&(!q||(STOCKS[tk].n+' '+tk).toLowerCase().includes(q))).sort(sorters[mode]||sorters.hot);
+    const dT=Dk.filter(tk=>matchFilter(STOCKS[tk])&&(!q||(STOCKS[tk].n+' '+tk).toLowerCase().includes(q)));
+    document.getElementById('scount').textContent=`(${tks.length+dT.length} Treffer)`;
+    list.innerHTML=(tks.map(rowHtml).join('')+(dT.length?`<div class="dhead">📡 Radar <span>nicht in deiner Watchlist</span></div>`+dT.map(rowHtml).join(''):''))||'<div class="empty">Keine Treffer. Für neue Werte im Chat „analysiere …“ schreiben oder in data/watchlist.json eintragen.</div>';
+    bind();return;}
+  if(WLTAB==='mine'){
+    const tks=all.filter(tk=>MINE.has(tk)).sort(sorters[mode]||sorters.hot);
+    document.getElementById('scount').textContent=`(${tks.length})`;
+    list.innerHTML=tks.length?tks.map(rowHtml).join(''):`<div class="empty">Noch keine Aktie markiert. Öffne eine Aktie und tippe oben neben dem Namen auf <b>☆ Meine Aktie?</b>. Die Markierung bleibt nur in diesem Browser gespeichert, niemand sonst sieht sie.</div>`;
+    bind();return;}
+  const rest=W.filter(tk=>!MINE.has(tk)),hotW=rest.filter(tk=>radarHot(STOCKS[tk])).sort(sorters[mode]||sorters.hot),cold=rest.filter(tk=>!radarHot(STOCKS[tk])).sort(sorters[mode]||sorters.hot);
+  document.getElementById('scount').textContent=`(${hotW.length+Dk.length} interessant)`;
+  list.innerHTML=`<div class="dhead" style="border:0;margin-top:2px;padding-top:0">🔥 Wird interessant <span>aus deiner Watchlist</span></div>`+(hotW.length?hotW.map(rowHtml).join(''):'<div class="empty">Gerade keine.</div>')+
+    (Dk.length?`<div class="dhead">📡 Neu auf dem Radar <span>${esc((DATA.D&&DATA.D.field)||'Nasdaq 100')}, nicht in deiner Watchlist</span></div>`+Dk.map(rowHtml).join(''):'')+
+    (cold.length?(RADAR_ALL?`<div class="dhead">Weitere beobachtete Werte <span>ohne aktuelles Setup</span></div>`+cold.map(rowHtml).join('')+`<div class="wlmore" onclick="RADAR_ALL=false;buildWL()">weniger anzeigen ▴</div>`
+      :`<div class="wlmore" onclick="RADAR_ALL=true;buildWL()">${cold.length} weitere beobachtete Werte ohne aktuelles Setup ▾</div>`):'');
+  bind();
 }
 function filterWL(){buildWL();const side=document.getElementById('side');if(side&&innerWidth<1000)side.classList.add('open');}
 function selectTk(tk){if(!STOCKS[tk])return;history.replaceState(null,'','#'+encodeURIComponent(tk));renderAll(tk);}
@@ -2537,7 +2586,7 @@ function renderActbox(s){
     ${a.idea?`<div class="idea">👉 ${esc(a.idea)}</div>`:''}
     ${volLine(s)}
     ${secLine(s)}
-    ${s.disc?`<div class="dhint">🔎 <b>Vom Nasdaq-Entdecker gefunden</b> – steht nicht in deiner Watchlist. Gefällt sie dir, im Chat „nimm ${esc(s.n)} (${esc(currentTk)}) in die Watchlist auf“ schreiben oder in <code>data/watchlist.json</code> eintragen.</div>`:''}
+    ${s.disc?`<div class="dhint">📡 <b>Vom Radar gefunden</b> (${esc(s.idxTxt||'')}) – steht nicht in deiner Watchlist, deshalb nur Technik aus Kursdaten. ${(s.rtags||[]).map(([c,x])=>esc(x)).join(' · ')}<br>Für die volle Analyse (Analysten, Insider, News, Gesamtscore) im Chat „nimm ${esc(s.n)} (${esc(currentTk)}) in die Watchlist auf“ schreiben oder in <code>data/watchlist.json</code> eintragen.</div>`:''}
     <div class="disc">Regelbasierte Handlungsidee aus Kursdaten (Trend, SMA 50/200, RSI, Abstand zum Hoch, Earnings). Keine Anlageberatung – eigene Prüfung und Risikomanagement nötig.</div></div>`+valBox(s);
 }
 function secLine(s){
@@ -2776,6 +2825,7 @@ curBtnUpd();loadFx();setInterval(loadFx,3600000);
    <a href="#" onclick="return infoJump('inf-flow')">Branchen-Geldfluss</a>
    <a href="#" onclick="return infoJump('inf-bo')">Kurz vor Ausbruch</a>
    <a href="#" onclick="return infoJump('inf-lf')">Trendfolge-Signal</a>
+   <a href="#" onclick="return infoJump('inf-radar')">Meine Aktien &amp; Radar</a>
    <a href="#" onclick="return infoJump('inf-teile')">8 Bausteine</a>
    <a href="#" onclick="return infoJump('inf-signal')">Signale</a>
    <a href="#" onclick="return infoJump('inf-ampel')">Marktampel</a>
@@ -2829,6 +2879,10 @@ curBtnUpd();loadFx();setInterval(loadFx,3600000);
   <p><b>Test</b> an 137 Aktien (Watchlist und Nasdaq 100) von Dez. 2022 bis Dez. 2026, Kauf jeweils zur Eröffnung am Folgetag: 610 Signale, <b>36 % Gewinner</b>, Gewinner im Schnitt <span class="g">+80 %</span>, Verlierer <span class="r">−9 %</span>, im Schnitt +23 % je Signal bei rund 100 Tagen Haltedauer, größter Einzelverlust −28 %. Investiert war man etwa die Hälfte der Zeit. Zum Vergleich: Einfach Halten derselben Aktien brachte im selben Zeitraum mehr Rendite, aber mit Rückschlägen von typischerweise −48 % (bei jeder vierten Aktie über −63 %).</p>
   <div class="warnbox">Ehrlich eingeordnet: Die Regel schlägt das Halten derselben Aktien bei der Rendite nicht. Ihr Vorteil ist, dass sie große Verluste begrenzt und dich aus kaputten Trends herausholt. Die meisten Signale enden mit kleinem Verlust, wenige große Gewinner tragen alles. Der Test schmeichelt außerdem, weil er nur Aktien enthält, die heute noch gut dastehen. Keine Anlageberatung.</div>
 
+  <h3 id="inf-radar">⭐ Meine Aktien &amp; 📡 Radar</h3>
+  <p><b>Meine Aktien</b>: Tippe in der Detailansicht neben dem Namen auf „☆ Meine Aktie?“. Die Markierung wird <b>nur in deinem Browser</b> gespeichert und nirgends hochgeladen, die Seite und das Repo sind öffentlich. Auf einem anderen Gerät oder Browser markierst du sie neu.</p>
+  <p><b>Radar</b> zeigt alles andere, aber nur das, was gerade interessant wird: Werte aus der Watchlist mit Chancen-Stern, frischem Einstieg-Signal (letzte 7 Tage) oder höchstens 3 % unter der Ausbruchsmarke bei mindestens 6/8 Minervini. Dazu die besten 20 Werte aus dem breiten Feld <b>S&amp;P 500, Nasdaq 100 und DAX</b> (gut 500 Werte außerhalb der Watchlist), täglich nach US-Schluss geprüft. Der Rest der Watchlist ist eingeklappt.</p>
+  <p><b>Radar-Punkte</b> (nur Technik aus Yahoo-Kursen): Minervini-Kriterien × 4 (max. 32), neues Einstieg-Signal ≤ 10 Tage +14 (läuft schon länger +5), frischer Ausbruch +8, höchstens 3 % unter der Marke +6 (bis 8 % +3), enge Spanne +2, hohes Volumen bei Kursplus +4, Branchen-Geldfluss ±10, überkauft (RSI ≥ 78) −3, teuer bewertet −4. Abwärtstrends und frische Warnsignale fliegen vorher raus. Analysten, Insider und News gibt es nur für die Watchlist, weil die kostenlosen Abfragen begrenzt sind.</p>
   <h3 id="inf-teile">🧩 Die 8 Bausteine (Gewichtung)</h3>
   <p>Jeder Baustein hat selbst einen Wert von 0–100. Ein Tipp auf den Balken zeigt, woraus er besteht. Fehlen Daten für einen Baustein, wird er einfach weggelassen.</p>
   <table>
