@@ -100,8 +100,8 @@
   "risiken": "Das Death Cross und der hohe Beta von 3,76 deuten auf starke Kursschwankungen hin. Die Verschuldung (Schulden/Eigenkapital 1,78) ist hoch."
  },
  "AKAM": {
-  "asOf": "2026-12-18T05:34+00:00",
-  "basis": "2026-12-17",
+  "asOf": "2026-12-21T06:04+00:00",
+  "basis": "2026-12-18",
   "bilanz": "Netto-Cash, solide Liquidität",
   "bilanzKlasse": "g",
   "chips": [
@@ -110,19 +110,19 @@
     "typ": "ok"
    },
    {
-    "text": "Gewinn je Aktie im Quartal deutlich rückläufig",
-    "typ": "warn"
+    "text": "KGV 42 bei sinkendem Gewinn",
+    "typ": "bad"
    },
    {
-    "text": "Leerverkaufsquote über 21 % des Streubesitzes",
-    "typ": "bad"
+    "text": "Leerverkaufsquote bei 21 % des Streubesitzes",
+    "typ": "warn"
    }
   ],
-  "fazit": "Akamai notiert bei 112,42 USD und liegt etwa 30 % unter dem 52-Wochen-Hoch; das Trend-Signal ist seitwärts ohne klare Richtung. Die Aktie gilt mit einem KGV von 41 bei schrumpfendem Gewinn als teuer, während das erwartete KGV bei 16,3 liegt. Analysten sehen im Schnitt ein Kursziel von 128,39 USD, rund 14 % über dem Kurs, bei gemischten Empfehlungen. Aktuell dominieren Abstufungen durch KeyBanc auf Sector Weight die Nachrichtenlage.",
+  "fazit": "Akamai notiert mit 119,17 USD nach einem Tagesplus von 6 % und liegt 26 % unter dem 52-Wochen-Hoch; das Signal ist seitwärts ohne klare Richtung, der RSI bei 71,6 zeigt aber erhöhte Kursdynamik. Mit einem KGV von 42 bei schrumpfendem Gewinn gilt die Aktie laut Regel als teuer. Die 22 Analysten sehen im Ø-Kursziel von 129,15 USD rund 8 % Potenzial, bei 10 Halten und 1 Verkauf. Im Vordergrund der News steht ein Auftrag des US-Verteidigungsministeriums über 406,8 Mio. USD.",
   "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie ist im Quartal um knapp 20 % gesunken und die Verschuldung ist mit einem Schulden/Eigenkapital-Verhältnis von 1,47 vergleichsweise hoch. Zudem ist fast ein Fünftel des Streubesitzes leerverkauft."
+  "risiken": "Der Gewinn je Aktie ging im Quartal um knapp 20 % zurück und der Gewinn der SEC-Zahlen sank um 16,5 %. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,47 spürbar, und die Bewertung lässt wenig Spielraum bei Enttäuschungen."
  },
  "ALAB": {
   "asOf": "2026-12-19T09:33+00:00",
@@ -250,8 +250,8 @@
   "risiken": "Die Bewertung ist hoch, das Kurs-Gewinn-Verhältnis liegt deutlich über dem erwarteten Gewinnwachstum. Die Verschuldung ist mit einem Schulden/Eigenkapital-Verhältnis von 3,76 hoch."
  },
  "AMZN": {
-  "asOf": "2026-12-18T05:34+00:00",
-  "basis": "2026-12-17",
+  "asOf": "2026-12-21T06:04+00:00",
+  "basis": "2026-12-18",
   "bilanz": "Netto-Cash, solide Marge",
   "bilanzKlasse": "g",
   "chips": [
@@ -260,19 +260,19 @@
     "typ": "ok"
    },
    {
-    "text": "Gewinn je Aktie zuletzt unter Erwartung",
+    "text": "Letzter Gewinn je Aktie unter Erwartung",
     "typ": "warn"
    },
    {
-    "text": "Beta 1,47, überdurchschnittlich schwankungsanfällig",
-    "typ": "warn"
+    "text": "Analysten mehrheitlich auf Kaufen",
+    "typ": "ok"
    }
   ],
-  "fazit": "Amazon notiert bei 259,43 USD, 8,7 % unter dem 52-Wochen-Hoch, im Aufwärtstrend mit Rücksetzer an der SMA 50 und Signal Beobachten. Die Bewertung gilt als fair (KGV 20, PEG 0,77). Die 61 Analysten sehen ein Kursziel von Ø 327 USD, rund 26 % über dem Kurs, bei sehr überwiegend Kaufempfehlungen. Das wichtigste Thema sind neue New Yorker Lieferregeln für Amazon; die letzten Quartalszahlen blieben beim Gewinn je Aktie unter Erwartung.",
+  "fazit": "Amazon notiert bei 264,38 USD, rund 6,9 % unter dem 52-Wochen-Hoch, mit auftrigem Trend und erhöhtem Handelsvolumen bei Kursplus. Die Bewertung gilt laut Regel als fair (KGV 21, PEG 0,77). Analysten sehen im Schnitt 23,8 % Kurspotenzial bis 327 USD, 66 von 70 Bewertungen sind Kauf. Das wichtigste Thema sind die Anthropic-Beteiligungen, die Amazon zugutekommen könnten, während die letzten Quartalszahlen beim Gewinn je Aktie unter den Erwartungen lagen.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie lag im letzten Quartal 5,6 % unter Erwartung und sank zum Vorjahr um 2,4 %. Die Verschärfung der Lieferregeln in New York könnte den Logistikbetrieb belasten."
+  "risiken": "Der Gewinn je Aktie lag im letzten Quartal 5,6 % unter Erwartung und ging zum Vorjahr zurück. Die Umsatzdynamik hat sich von 19,6 % auf 12,1 % abgeschwächt."
  },
  "APLD": {
   "asOf": "2026-12-19T09:33+00:00",
@@ -600,29 +600,29 @@
   "risiken": "Die Leerverkaufsquote liegt bei 30,63 % des Streubesitzes, die Verschuldung ist hoch (Schulden/Eigenkapital 11,81) und die Free-Cashflow-Marge bei -206,6 %. Zudem ist die Aktie sehr schwankungsanfällig (Beta 3,37)."
  },
  "CSCO": {
-  "asOf": "2026-12-18T05:34+00:00",
-  "basis": "2026-12-17",
-  "bilanz": "Netto-Cash, profitabel, Liquidität knapp",
+  "asOf": "2026-12-21T06:04+00:00",
+  "basis": "2026-12-18",
+  "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatz im Quartal plus 24,4 % zum Vorjahr",
+    "text": "Umsatz im Quartal plus 24 % zum Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "Ambitionierte Bewertung, PEG 2,8",
+    "text": "Bewertung ambitioniert, PEG bei 2,8",
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 49,8 Mio. USD, keine Käufe",
+    "text": "Firewall-Lücke mit CVSS 10 gemeldet",
     "typ": "bad"
    }
   ],
-  "fazit": "Cisco notiert bei 125,22 USD und liegt 3,7 % unter dem 52-Wochen-Hoch in einem Aufwärtstrend, das Signal lautet Einstieg prüfen. Die Bewertung gilt als ambitioniert (PEG 2,8, KGV ttm 33), die letzten Quartalszahlen übertrafen die Erwartungen. Das Kursziel von 129,04 USD liegt nur 3,1 % über dem Kurs, die Analysten sind überwiegend positiv. Im Fokus der Nachrichten stehen KI-Themen sowie Warnungen vor möglichen Rückschlägen am Markt.",
+  "fazit": "Cisco notiert mit 130,97 USD auf einem neuen 52-Wochen-Hoch, getragen von einem Ausbruch bei deutlich überdurchschnittlichem Volumen und einem RSI von 76, was auf überhitzte Tagesstärke hindeutet. Das KGV von 34,5 liegt über dem erwarteten Wert von 21,7, der PEG von 2,8 gilt als ambitioniert. Analysten sehen im Schnitt ein Kursziel von 129 USD, rund 1,5 % unter dem Kurs, bei überwiegend positiven Empfehlungen. Im Mittelpunkt der News steht das Thema KI-Aufträge mit 9,3 Mrd. USD.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Bewertung ist anspruchsvoll, Wachstum ist laut Regel bereits eingepreist. Insider haben in den letzten 90 Tagen für 49,8 Mio. USD verkauft, ohne Käufe gegenüberzustellen."
+  "risiken": "Die Bewertung ist anspruchsvoll, der Kurs liegt bereits über dem Analystenmittel und der RSI signalisiert kurzfristige Überhitzung. Zudem warnt Cisco vor aktiver Ausnutzung einer Firewall-Lücke mit CVSS-Wert 10."
  },
  "CSX": {
   "asOf": "2026-12-08T22:35+00:00",
