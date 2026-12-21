@@ -2227,7 +2227,7 @@ async function loadDailyData(){
       s.price=d.price;s.chg=d.chg;s.chgN='';s.ah=null;s.liveData=true;
       if(d.hist&&d.hist.length>20)s.hist=d.hist;
       if(d.hi52)s.hi52=d.hi52;if(d.lo52)s.lo52=d.lo52;
-      s.sma50=d.sma50;s.sma200=d.sma200;s.mm=d.mm||null;s.wyk=d.wyk||null;s.action=d.action||null;s.val=d.val||null;s.vol=d.vol||null;s.aiText=(T&&T[tk])||null;
+      s.sma50=d.sma50;s.sma200=d.sma200;s.mm=d.mm||null;s.lf=d.lf||null;s.wyk=d.wyk||null;s.action=d.action||null;s.val=d.val||null;s.vol=d.vol||null;s.aiText=(T&&T[tk])||null;
       if(d.earn){const [y,m,dd]=d.earn.split('-');s.earn=dd+'.'+m+'.'+y;}
       else{const ed=parseDE(s.earn);if(ed&&d.asOf&&ed<new Date(d.asOf))s.earn='noch offen';}
       // Hinweise mit inzwischen veralteten Countdowns ausblenden
@@ -2449,6 +2449,7 @@ function renderSigbar(){
     chip('warn','⚠️ Warnungen',c.warn,nn.warn?` <span class="nn">(${nn.warn} neu)</span>`:'')+
     chip('buy','🚀 Chancen',c.buy,nn.buy?` <span class="nn">(${nn.buy} neu)</span>`:'')+
     chip('watch','👀 Beobachten',c.watch,'')+
+    chip('lf','🟢 Trendfolge läuft',Object.values(STOCKS).filter(s=>!s.disc&&s.lf&&s.lf.st==='long').length,(()=>{const n=Object.values(STOCKS).filter(s=>!s.disc&&s.lf&&s.lf.st==='long'&&s.lf.since&&(Date.now()-new Date(s.lf.since))/864e5<=7).length;return n?` <span class="nn">(${n} neu)</span>`:'';})())+
     chip('hot','🔥 Jetzt interessant',Object.values(STOCKS).filter(s=>s.score&&s.score.hot&&s.score.hot.h>0).length,'')+
     chip('earn','📅 Earnings ≤ 7 Tage',c.earn,'')+
     (sigMore||/^(teuer|vol|top|cong|ins|disc)$/.test(sigFilter||'')?'':`<div class="sigmore" onclick="sigMore=true;renderSigbar()">mehr Filter ▾</div>`)+
@@ -2475,6 +2476,7 @@ function spark(s){
 }
 function matchFilter(s){
   if(sigFilter&&sigFilter.startsWith('etf:'))return tksOfEtf(sigFilter.slice(4)).includes(Object.keys(STOCKS).find(k=>STOCKS[k]===s));
+  if(sigFilter==='lf')return !!(s.lf&&s.lf.st==='long');
   if(sigFilter==='hot')return !!(s.score&&s.score.hot&&s.score.hot.h>0);
   if(sigFilter==='disc')return !!s.disc;if(sigFilter==='vol')return !!(s.vol&&s.vol.rvol>=2);
   if(sigFilter==='top')return !!(s.score&&s.score.t>=65);if(sigFilter==='cong')return !!(s.congSum&&s.congSum.bN);if(sigFilter==='ins')return !!(s.ins&&s.ins.bN);
@@ -2542,6 +2544,10 @@ function secLine(s){
   const z=s.score||{},e=etfOf(currentTk),out=[];
   if(z.hot&&z.hot.h)out.push(`<b style="color:var(--grn)">${STARS(z.hot.h)} ${HOT_TXT[z.hot.h]}</b> (Chancen-Rang)`);
   if(e)out.push(`💸 Branche <b>${esc(e.n)}</b> (${e.k}): <span style="color:${flowCol(e.score)}">${esc(e.lbl)} ${e.score>0?'+':''}${e.score}</span> · ${esc(e.q)}${e.trend?' · '+esc(e.trend):''}${z.sec&&z.sec.sn?` · Sektor ${esc(z.sec.sn)} <span style="color:${flowCol(z.sec.ss)}">${z.sec.ss>0?'+':''}${z.sec.ss}</span>`:''}`);
+  const lf=s.lf;
+  if(lf&&lf.st==='long'){const pc=lf.ep?(s.price/lf.ep-1)*100:lf.pct;
+    out.push(`🟢 <b>Trendfolge-Signal läuft</b> seit ${isoDE(lf.since)} (Einstieg ${money(lf.ep,s.cur,2)}) · <span class="${pc>=0?'g':'r'}">${pctS(pc)}</span> · Ausstieg bei Minervini &lt; 5/8 oder unter ${money(lf.stop,s.cur,2)}`);}
+  else if(lf&&lf.st==='flat')out.push(`⚪ Kein Trendfolge-Signal${lf.exit?` · letzter Ausstieg ${isoDE(lf.exit.d)} (${esc(lf.exit.why)}, Ergebnis ${pctS(lf.exit.pct)})`:''}`);
   const bl=boLive(s),bt=bl&&(bl.above||bl.dist<=15)?boTxt(s):'';if(bt)out.push(`${bt}${z.bo&&z.bo.tight?' · 🎯 enge Spanne':''}`);
   return out.length?`<div class="infoline">${out.join('<br>')}</div>`:'';
 }
@@ -2769,6 +2775,7 @@ curBtnUpd();loadFx();setInterval(loadFx,3600000);
    <a href="#" onclick="return infoJump('inf-hot')">Jetzt interessant</a>
    <a href="#" onclick="return infoJump('inf-flow')">Branchen-Geldfluss</a>
    <a href="#" onclick="return infoJump('inf-bo')">Kurz vor Ausbruch</a>
+   <a href="#" onclick="return infoJump('inf-lf')">Trendfolge-Signal</a>
    <a href="#" onclick="return infoJump('inf-teile')">8 Bausteine</a>
    <a href="#" onclick="return infoJump('inf-signal')">Signale</a>
    <a href="#" onclick="return infoJump('inf-ampel')">Marktampel</a>
@@ -2812,6 +2819,15 @@ curBtnUpd();loadFx();setInterval(loadFx,3600000);
   <h3 id="inf-bo">⏳ Kurz vor Ausbruch</h3>
   <p>Die <b>Ausbruchsmarke</b> ist der höchste Schlusskurs der rund 3 Monate vor der letzten Woche, also der Deckel der letzten Basis. Liegt der Kurs höchstens 8 % darunter, steht die Aktie auf der Liste. Zusätzlich markiert: <b>enge Spanne</b> (die letzten 2 Wochen schwanken deutlich weniger als die letzten 10, der Verkaufsdruck lässt nach) und <b>ruhiges Volumen</b>. Ein Ausbruch gilt als bestätigt, wenn der Kurs mit mind. 1,4-fachem Volumen darüber schließt. Ist er schon mehr als 7 % darüber, gilt er als „weit gelaufen“: Nachkaufen ist dann riskanter.</p>
   <div class="tipbox">Klassische Idee nach O'Neil/Minervini: Kauf erst beim Ausbruch über die Marke, Stop knapp unter der Basis. Viele Ausbrüche scheitern, besonders bei Gegenwind am Gesamtmarkt.</div>
+
+  <h3 id="inf-lf">🟢 Trendfolge-Signal (Einstieg / Ausstieg)</h3>
+  <p>Ein klares Signal je Aktie: <b>läuft</b> (seit wann, Ergebnis seit Einstieg) oder <b>kein Signal</b>. Neue Ein- und Ausstiege kommen gekennzeichnet als „🔔 Scanner-Trendfolge“ per Telegram. Gerechnet wird nur mit abgeschlossenen Handelstagen.</p>
+  <table>
+   <tr><td>🟢 Einstieg</td><td>Minervini-Trendvorlage mind. 7 von 8 <b>und</b> Schlusskurs über dem höchsten Schluss der 20 Tage davor (Ausbruch)</td></tr>
+   <tr><td>🔴 Ausstieg</td><td>Trendvorlage fällt unter 5 von 8 <b>oder</b> Schluss mehr als 10 % unter dem Einstiegskurs</td></tr>
+  </table>
+  <p><b>Test</b> an 137 Aktien (Watchlist und Nasdaq 100) von Dez. 2022 bis Dez. 2026, Kauf jeweils zur Eröffnung am Folgetag: 610 Signale, <b>36 % Gewinner</b>, Gewinner im Schnitt <span class="g">+80 %</span>, Verlierer <span class="r">−9 %</span>, im Schnitt +23 % je Signal bei rund 100 Tagen Haltedauer, größter Einzelverlust −28 %. Investiert war man etwa die Hälfte der Zeit. Zum Vergleich: Einfach Halten derselben Aktien brachte im selben Zeitraum mehr Rendite, aber mit Rückschlägen von typischerweise −48 % (bei jeder vierten Aktie über −63 %).</p>
+  <div class="warnbox">Ehrlich eingeordnet: Die Regel schlägt das Halten derselben Aktien bei der Rendite nicht. Ihr Vorteil ist, dass sie große Verluste begrenzt und dich aus kaputten Trends herausholt. Die meisten Signale enden mit kleinem Verlust, wenige große Gewinner tragen alles. Der Test schmeichelt außerdem, weil er nur Aktien enthält, die heute noch gut dastehen. Keine Anlageberatung.</div>
 
   <h3 id="inf-teile">🧩 Die 8 Bausteine (Gewichtung)</h3>
   <p>Jeder Baustein hat selbst einen Wert von 0–100. Ein Tipp auf den Balken zeigt, woraus er besteht. Fehlen Daten für einen Baustein, wird er einfach weggelassen.</p>

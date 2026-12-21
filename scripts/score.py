@@ -277,6 +277,14 @@ def hot(tk, z, p, bo, sinfo):
             tags.append(("b", "🎯 enge Spanne"))
     elif bo and bo["st"] == "weit":
         tags.append(("a", "↗ schon weit gelaufen"))
+    lf = p.get("lf") or {}
+    if lf.get("st") == "long" and lf.get("since"):
+        try:
+            age = (datetime.now(timezone.utc).date() - datetime.fromisoformat(lf["since"]).date()).days
+            if age <= 7:
+                tags.append(("g", "🟢 neues Einstieg-Signal"))
+        except ValueError:
+            pass
     if ratio == 1:
         pts += 2
         tags.append(("g", "✅ Minervini 8/8"))

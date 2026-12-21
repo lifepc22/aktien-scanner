@@ -84,6 +84,13 @@ jobs:
           echo "Zwischenstand fällig: $DUE"
           if [ "$DUE" = "1" ]; then INTRADAY=1 python scripts/update.py; fi
 
+      - name: Trendfolge-Signale (Einstieg/Ausstieg) per Telegram melden
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/lfalert.py
+
       - name: Morgen-Bericht per Telegram (Di–Sa ab 8 Uhr, einmal täglich)
         # GitHub startet die geplanten Läufe von telegram.yml oft Stunden zu spät (zuletzt erst
         # 13:50 Uhr = außerhalb 8–12 Uhr, also gar keine Nachricht). Dieser Ablauf wird vom externen
@@ -184,7 +191,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/profile.json data/score.json data/health.json data/de_quotes.json data/de_symbols.json data/telegram_state.json data/sectors.json data/prices.json data/signals.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/profile.json data/score.json data/health.json data/de_quotes.json data/de_symbols.json data/telegram_state.json data/sectors.json data/prices.json data/signals.json data/lf_state.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else

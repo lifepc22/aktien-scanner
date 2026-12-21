@@ -96,6 +96,67 @@ def minervini(c, spx_rs=None):
             "hi": round(hi, 4), "lo": round(lo, 4), "rs": rs, "spxRs": spx_rs}
 
 
+LF_IN_MM, LF_OUT_MM, LF_BREAK, LF_STOP = 7, 5, 20, 0.10
+
+
+def trend_signal(dates, c, spx):
+    """Trendfolge-Signal „long“/„flat“ nach der Scanner-Regel (Minervini + Ausbruch), über die ganze Historie gerechnet.
+    Einstieg: Trendvorlage mind. 7/8 und Schluss über dem höchsten Schluss der 20 Tage davor.
+    Ausstieg: Trendvorlage unter 5/8 oder Schluss mehr als 10 % unter dem Einstiegskurs.
+    Getestet 21.12.2026 an 137 Aktien über 4 Jahre (siehe Infoseite). spx = {datum: S&P-500-Schluss}."""
+    n = len(c)
+    if n < 300:
+        return None
+    cs = [0.0]
+    for x in c:
+        cs.append(cs[-1] + x)
+    sm = lambda i, k: (cs[i + 1] - cs[i + 1 - k]) / k if i + 1 >= k else None  # noqa: E731
+    sp = [spx.get(d) for d in dates]
+
+    def rs_at(a, i):
+        if i < 252 or any(a[j] is None for j in (i, i - 63, i - 126, i - 189, i - 252)):
+            return None
+        return 0.4 * (a[i] / a[i - 63] - 1) + 0.2 * (a[i] / a[i - 126] - 1) + 0.2 * (a[i] / a[i - 189] - 1) + 0.2 * (a[i] / a[i - 252] - 1)
+
+    def mm_at(i):
+        s50, s150, s200, s200m = sm(i, 50), sm(i, 150), sm(i, 200), sm(i - 21, 200)
+        r, rp = rs_at(c, i), rs_at(sp, i)
+        if s200m is None or r is None or rp is None:
+            return None
+        y = c[max(0, i - 251):i + 1]
+        x = c[i]
+        return sum([x > s150 and x > s200, s150 > s200, s200 > s200m, s50 > s150 and s50 > s200, x > s50,
+                    x >= min(y) * 1.3, x >= max(y) * 0.75, r > rp])
+
+    st, ep, ed, last_exit, why = "flat", None, None, None, ""
+    start = None
+    for i in range(253, n):
+        m = mm_at(i)
+        if m is None:
+            continue
+        start = start or dates[i]
+        if st == "flat":
+            if m >= LF_IN_MM and c[i] > max(c[i - LF_BREAK:i]):
+                st, ep, ed, why = "long", c[i], dates[i], f"Minervini {m}/8 und Schluss über dem 20-Tage-Hoch"
+        else:
+            out = f"Minervini nur noch {m}/8" if m < LF_OUT_MM else \
+                "Schluss mehr als 10 % unter dem Einstieg" if c[i] < ep * (1 - LF_STOP) else None
+            if out:
+                last_exit = {"d": dates[i], "px": round(c[i], 4), "pct": round((c[i] / ep - 1) * 100, 1), "why": out,
+                             "in": ed}
+                st, ep, ed, why = "flat", None, None, out
+    if start is None:
+        return None
+    m = mm_at(n - 1)
+    res = {"st": st, "mm": m, "start": start}
+    if st == "long":
+        res.update(since=ed, ep=round(ep, 4), pct=round((c[-1] / ep - 1) * 100, 1), why=why,
+                   stop=round(ep * (1 - LF_STOP), 4))
+    if last_exit:
+        res["exit"] = last_exit
+    return res
+
+
 WY_RANGE = 40   # Handelstage für die Handelsspanne (ca. 2 Monate)
 
 
@@ -476,13 +537,14 @@ def main():
         pass
 
     os.makedirs(CHARTS, exist_ok=True)
-    market, spx_rs = {}, None
+    market, spx_rs, spx_map = {}, None, {}
     for sym, label in MARKET:
         try:
             rows, meta = yahoo_history(sym, with_volume=True)
             c = [r[1] for r in rows]
             if sym == "^GSPC":  # Vergleichsmaßstab für die relative Stärke (Minervini)
                 spx_rs = rs_raw(c)
+                spx_map = {r[0].isoformat(): r[1] for r in rows}
             if sym == "^NDX" and not INTRADAY:   # Vergleichslinie im Chart
                 write_chart("INDEX_NDX", sym, rows, meta.get("currency"))
             market[label] = {"price": round(c[-1], 2), "chg": round((c[-1] / c[-2] - 1) * 100, 2),
@@ -522,6 +584,15 @@ def main():
         act = assess(closes, earn_days)
         full_c, full_v = [r[1] for r in vrows], [r[2] for r in vrows]
         mm = minervini(full_c, spx_rs)
+        # Trendfolge-Signal nur aus abgeschlossenen Handelstagen (im laufenden Handel ohne den heutigen Teil-Tag)
+        lf_rows = vrows[:-1] if INTRADAY and vrows[-1][0] >= datetime.now(timezone.utc).date() else vrows
+        try:
+            lf = trend_signal([r[0].isoformat() for r in lf_rows], [r[1] for r in lf_rows], spx_map) if spx_map else None
+        except Exception as e:  # noqa: BLE001
+            print(f"    ! Trendfolge-Signal {tk}: {e}")
+            lf = None
+        if lf is None and (old_stocks.get(tk) or {}).get("lf"):
+            lf = old_stocks[tk]["lf"]
         wyk = wyckoff(full_c, full_v)
         vi = volume_info(vrows)
         vnote = volume_note(vi, chg)
@@ -567,6 +638,7 @@ def main():
             "vol": vi,
             "mm": mm,
             "wyk": wyk,
+            "lf": lf,
             "hist": [[d.strftime("%d.%m"), round(c, 4)] for d, c in rows[-HIST_DAYS:]],
         }
         print(f"  ✓ {tk:6} {ysym:10} Yahoo {rows[-1][0]}  {last:.2f} ({chg:+.2f} %)")
