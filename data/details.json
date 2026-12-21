@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T06:02:27+00:00",
+"updated": "2026-12-21T06:32:21+00:00",
 "av": {
 "date": "2026-12-21",
 "used": 1,
@@ -201,20 +201,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"AMAT",
-"APLD",
-"ASML",
-"BABA",
-"CLSK",
-"CORZ",
-"CRWV",
-"ECHO",
-"HIVE",
-"HYNIX",
-"MARA",
-"RIOT",
-"ULTA"
+"ABNB",
+"ADP",
+"AMZN",
+"AVGO",
+"EZJ",
+"GOOGL",
+"IDXX",
+"KTOS",
+"LNVGY",
+"NBIS",
+"NXPI",
+"PANW",
+"PLTR",
+"REGN"
 ],
 "stocks": {
 "MU": {
@@ -1573,12 +1573,32 @@
 "tk": "AMZN",
 "news": [
 {
+"id": "bfbcf74b-d687-3f7c-939a-611ebbd7860d",
+"t": "Amazon’s drone delivery bet raises a new dilemma for NYC",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/technology/articles/amazon-drone-delivery-bet-raises-043300909.html",
+"ts": 1797827580,
+"de": "Amazons Drohnenlieferungen werfen ein neues Dilemma für New York auf",
+"s": "o",
+"r": 3
+},
+{
 "id": "e5dd89a1-8a41-35d3-947d-7b90abaf4eb7",
 "t": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
 "src": "Stocktwits",
 "url": "https://finance.yahoo.com/markets/stocks/articles/dow-futures-slip-p-500-040133927.html",
 "ts": 1797825693,
 "de": "Dow-Futures geben leicht nach, S&P 500- und Nasdaq-Futures steigen über Nacht nach starker Wall-Street-Woche; ANT, META, GOOGL, AMZN im Fokus.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144774858",
+"t": "Tracking Philippe Laffont's Coatue Management Portfolio - Q3 2026 Update",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=477da7537a171f3e0e3efe0362bd4646fe2e7ab21dc3cf4e92aa4cb6f4de7cd9",
+"ts": 1797805352,
+"de": "Coatue-Management-Portfolio von Philippe Laffont: Update zum dritten Quartal 2026",
 "s": "o",
 "r": 2
 },
@@ -1651,29 +1671,9 @@
 "de": "Amazon: Ein 160 Jahre altes Paradoxon hinter dem KI-Boom könnte bröckeln: Chart des Tages",
 "s": "o",
 "r": 2
-},
-{
-"id": "7da6c6c9-9409-30e9-af76-7683ae52f811",
-"t": "The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/street-lowballed-ai-capex-50-133723041.html",
-"ts": 1797773843,
-"de": "Goldman-Analyst Tony Pasquarello sieht KI-Investitionsausgaben um „50% pro Jahr“ unterschätzt – gut für Nvidia",
-"s": "p",
-"r": 3
-},
-{
-"id": "629fba29-4dd5-3c0e-ac8f-5edbf5b40a50",
-"t": "Amazon Plans to Back 12 Small Nuclear Reactors at a Vistra Plant",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/energy/articles/amazon-plans-back-12-small-124732256.html",
-"ts": 1797770852,
-"de": "Amazon will 12 kleine Kernreaktoren an einem Vistra-Kraftwerk unterstützen",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-21T04:32+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1789,7 +1789,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-21T04:32+00:00"
+"at": "2026-12-21T06:32+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1864,6 +1864,16 @@
 "r": 2
 },
 {
+"id": "fh144769591",
+"t": "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=ea6d136787c375c55bc0ad1488a1caefe28c127d1170963a2940776ab1eb2b07",
+"ts": 1797780183,
+"de": "JPMorgan erwartet 19 Mrd. $ Indexkäufe, wenn Anthropic-Aktie am Montag in den Nasdaq-100 aufgenommen wird",
+"s": "o",
+"r": 2
+},
+{
 "id": "fh144769599",
 "t": "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap",
 "src": "Yahoo",
@@ -1892,19 +1902,9 @@
 "de": "Ein 160 Jahre altes Paradoxon hinter dem KI-Boom könnte zerbrechen: Diagramm des Tages.",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144768869",
-"t": "Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=65d903aa68d31c00cc380f513d8242eaf76fcf056c64e78492c23f12ad361252",
-"ts": 1797774600,
-"de": "Alphabet-Aktie hinkt hinterher, doch seine KI-Maschinerie könnte auf Erfolg ausgelegt sein.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-21T04:32+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -2006,7 +2006,7 @@
 "mean": 1.4098,
 "n": 55
 },
-"at": "2026-12-21T04:32+00:00"
+"at": "2026-12-21T06:32+00:00"
 },
 "TSLA": {
 "rd": {
@@ -11969,7 +11969,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T04:02+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -12023,7 +12023,7 @@
 "mean": null,
 "n": 1
 },
-"at": "2026-12-21T04:02+00:00"
+"at": "2026-12-21T06:32+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -12129,7 +12129,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T04:02+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "tgt": {
 "a": 6.7179,
 "md": 7.15,
@@ -12156,7 +12156,7 @@
 "mean": 2.9286,
 "n": 14
 },
-"at": "2026-12-21T04:02+00:00"
+"at": "2026-12-21T06:32+00:00"
 },
 "KTOS": {
 "rd": {
@@ -12268,7 +12268,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T04:02+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12358,11 +12358,11 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 0.69,
+"vol": 0.7,
 "oi": 0.25,
-"pv": 990,
+"pv": 997,
 "cv": 1426,
-"po": 9768,
+"po": 9787,
 "co": 39451,
 "exp": 4,
 "asOf": "2026-12-21"
@@ -12384,7 +12384,7 @@
 "mean": 1.32,
 "n": 25
 },
-"at": "2026-12-21T04:02+00:00"
+"at": "2026-12-21T06:32+00:00"
 },
 "NBIS": {
 "rd": {
@@ -12398,6 +12398,16 @@
 },
 "tk": "NBIS",
 "news": [
+{
+"id": "487a09f4-1b54-387c-811a-537d69ecab1a",
+"t": "3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-watch-010830154.html",
+"ts": 1797815310,
+"de": "3 KI-Infrastrukturaktien im Blick, nachdem Anthropic die Claude-Trainingsregeln verschärft",
+"s": "o",
+"r": 2
+},
 {
 "id": "75908753-c752-3c35-914a-2283300cf87d",
 "t": "Billionaire Rajiv Jain’s Firm Added Three New Technology Stocks Worth Nearly $7 Billion",
@@ -12487,19 +12497,9 @@
 "de": "Was ist am Freitag mit der NVIDIA-Aktie los?",
 "s": "o",
 "r": 2
-},
-{
-"id": "c5acabf2-65c7-34f2-b0de-f4a67f927a70",
-"t": "Nebius Group (NBIS) Jumped, But What Is Drawing Fresh Attention?",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-jumped-drawing-140707856.html",
-"ts": 1797602827,
-"de": "Nebius Group (NBIS) legte zu – doch was zieht neue Aufmerksamkeit auf sich?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-21T04:02+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12599,7 +12599,7 @@
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": -36.5305,
+"pf": -36.3826,
 "pe": null,
 "mc": 31097446400.0,
 "nm": 5.685,
@@ -12615,7 +12615,7 @@
 "mean": 1.8333,
 "n": 22
 },
-"at": "2026-12-21T04:02+00:00"
+"at": "2026-12-21T06:32+00:00"
 },
 "NXPI": {
 "rd": {
@@ -12727,7 +12727,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T04:02+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -12804,17 +12804,17 @@
 },
 "pc": {
 "vol": 0.14,
-"oi": 0.22,
+"oi": 0.23,
 "pv": 583,
-"cv": 4251,
-"po": 9931,
+"cv": 4250,
+"po": 10105,
 "co": 44354,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 14.9109,
-"pe": 21.4244,
+"pf": 14.9047,
+"pe": 21.5256,
 "mc": 68959174656.0,
 "nm": 23.395,
 "gm": 56.457,
@@ -12829,7 +12829,7 @@
 "mean": 1.9,
 "n": 29
 },
-"at": "2026-12-21T04:02+00:00"
+"at": "2026-12-21T06:32+00:00"
 },
 "REGN": {
 "rd": {
@@ -12944,7 +12944,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-21T04:02+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 18,
@@ -13038,13 +13038,13 @@
 "oi": 1.05,
 "pv": 557,
 "cv": 389,
-"po": 5253,
+"po": 5260,
 "co": 5015,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 14.1282,
+"pf": 14.1684,
 "pe": 22.7653,
 "mc": 106540949504.0,
 "nm": 28.512,
@@ -13060,7 +13060,7 @@
 "mean": 1.7931,
 "n": 28
 },
-"at": "2026-12-21T04:02+00:00"
+"at": "2026-12-21T06:32+00:00"
 },
 "PLTR": {
 "rd": {
@@ -13175,7 +13175,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T04:02+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 20,
@@ -13275,8 +13275,8 @@
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 80.2625,
-"pe": 137.0873,
+"pf": 79.5978,
+"pe": 134.3816,
 "mc": 492163956736.0,
 "nm": 50.343,
 "gm": 84.744,
@@ -13291,7 +13291,7 @@
 "mean": 1.7297,
 "n": 32
 },
-"at": "2026-12-21T04:02+00:00"
+"at": "2026-12-21T06:32+00:00"
 },
 "AVGO": {
 "rd": {
@@ -13305,6 +13305,26 @@
 },
 "tk": "AVGO",
 "news": [
+{
+"id": "c60bf58b-e8f3-3429-a7d3-094412cc5e2d",
+"t": "Beth Kindig Flags NVDA, AVGO In 2027 AI Race — Here’s Why She Sees AI Networking As A Trickier Bet Than Memory",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/technology/ai/articles/beth-kindig-flags-nvda-avgo-062203117.html",
+"ts": 1797834123,
+"de": "Beth Kindig sieht NVDA und AVGO im KI-Rennen 2027; KI-Networking riskanter als Speicher",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144774858",
+"t": "Tracking Philippe Laffont's Coatue Management Portfolio - Q3 2026 Update",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=477da7537a171f3e0e3efe0362bd4646fe2e7ab21dc3cf4e92aa4cb6f4de7cd9",
+"ts": 1797805352,
+"de": "Coatue-Management-Portfolio von Philippe Laffont: Update zum dritten Quartal 2026",
+"s": "o",
+"r": 2
+},
 {
 "id": "a133d944-0e12-3af8-806c-196961ea2174",
 "t": "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
@@ -13346,6 +13366,16 @@
 "r": 2
 },
 {
+"id": "fh144769258",
+"t": "Anthropic Stock Surges Ahead of Nasdaq 100 Inclusion, but History Urges Caution",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=14361bcfb2c77b580a0c1352eb1bd1bb505cf30ff5681ff26828ca033f4965f3",
+"ts": 1797694209,
+"de": "Anthropic-Aktie steigt vor Nasdaq-100-Aufnahme, doch die Historie mahnt zur Vorsicht",
+"s": "o",
+"r": 2
+},
+{
 "id": "fa01fdc7-9469-37a7-b310-135254eeb844",
 "t": "A $2.8 Billion Fund Bought These 3 Stocks Last Quarter",
 "src": "TIKR",
@@ -13374,39 +13404,9 @@
 "de": "3 KI-Infrastrukturaktien im Blick, nachdem die Nvidia-Aktie um 40 % fiel",
 "s": "o",
 "r": 2
-},
-{
-"id": "de296193-4c06-35ef-9c39-5b519778907a",
-"t": "Nvidia Could Cover Up to 25% of Losses on Anthropic’s $17 Billion Chip Loan. Its Financing Role Isn’t Over",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-could-cover-25-losses-105046098.html",
-"ts": 1797677446,
-"de": "Nvidia könnte bis zu 25 % der Verluste aus Anthropics 17-Mrd.-$-Chipkredit decken",
-"s": "o",
-"r": 2
-},
-{
-"id": "6aa8bd16-0f2a-3254-b2ce-0ff85212ee0c",
-"t": "My 3 Favorite AI Semiconductor Stocks for 2027",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/technology/ai/articles/3-favorite-ai-semiconductor-stocks-092602468.html",
-"ts": 1797672362,
-"de": "Meine 3 Lieblings-KI-Halbleiteraktien für 2027",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144744698",
-"t": "Analysts Jump On The Anthropic Love Train",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=e90cc6284bc17a8d2b2b351c4ff896ad4b5b503e565872fe0b30630d3c68d8a5",
-"ts": 1797669000,
-"de": "Analysten begeistern sich für den Anthropic-Hype",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-21T04:02+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 36,
@@ -13498,8 +13498,8 @@
 "pc": {
 "vol": 0.34,
 "oi": 0.61,
-"pv": 21367,
-"cv": 62403,
+"pv": 21370,
+"cv": 62406,
 "po": 33626,
 "co": 55213,
 "exp": 4,
@@ -13522,7 +13522,7 @@
 "mean": 1.2745,
 "n": 47
 },
-"at": "2026-12-21T04:02+00:00"
+"at": "2026-12-21T06:32+00:00"
 },
 "IDXX": {
 "rd": {
@@ -13634,7 +13634,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T04:02+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 8,
@@ -13729,12 +13729,12 @@
 "pv": 140,
 "cv": 64,
 "po": 366,
-"co": 1261,
+"co": 1262,
 "exp": 1,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 42.1013,
+"pf": 42.0727,
 "pe": 47.8929,
 "mc": 55995760640.0,
 "nm": 25.357,
@@ -13750,7 +13750,7 @@
 "mean": 2.2143,
 "n": 12
 },
-"at": "2026-12-21T04:02+00:00"
+"at": "2026-12-21T06:32+00:00"
 },
 "ABNB": {
 "rd": {
@@ -13862,7 +13862,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-21T04:02+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 20,
@@ -13978,7 +13978,7 @@
 "mean": 1.8182,
 "n": 40
 },
-"at": "2026-12-21T04:02+00:00"
+"at": "2026-12-21T06:32+00:00"
 },
 "ADP": {
 "rd": {
@@ -13989,6 +13989,16 @@
 },
 "tk": "ADP",
 "news": [
+{
+"id": "fh144731814",
+"t": "Will Christmas Week Deliver Cheery Earnings From HR Outsourcer Paychex, KB Home?",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=11769eb417f1230f96264ace176e6e015cffd285f20907e672665f38a6bb51d0",
+"ts": 1797613714,
+"de": "Bringt die Weihnachtswoche erfreuliche Zahlen von Paychex und KB Home?",
+"s": "o",
+"r": 2
+},
 {
 "id": "0cb6cb0a-ec4b-3053-96f1-bfa9b1a72065",
 "t": "Has Buying ADP Stock At A High Paid Off?",
@@ -14078,19 +14088,9 @@
 "de": "ADP hat seine Dividende 52 Jahre in Folge erhöht; was 1.000 $ vor zehn Jahren wert wären.",
 "s": "o",
 "r": 2
-},
-{
-"id": "0f635f22-1b73-334f-8d30-ee7959e6240b",
-"t": "Automatic Data Processing (ADP) Stock May Be Reasonable Following Raised Outlook",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/automatic-data-processing-adp-stock-181245699.html",
-"ts": 1796839965,
-"de": "Automatic Data Processing (ADP)-Aktie könnte nach angehobenem Ausblick angemessen bewertet sein",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-21T04:02+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 4,
@@ -14181,11 +14181,11 @@
 },
 "pc": {
 "vol": 0.13,
-"oi": 1.46,
-"pv": 570,
+"oi": 1.47,
+"pv": 568,
 "cv": 4388,
-"po": 9134,
-"co": 6258,
+"po": 9197,
+"co": 6259,
 "exp": 4,
 "asOf": "2026-12-21"
 },
@@ -14206,7 +14206,7 @@
 "mean": 2.55,
 "n": 17
 },
-"at": "2026-12-21T04:02+00:00"
+"at": "2026-12-21T06:32+00:00"
 },
 "PANW": {
 "rd": {
@@ -14311,7 +14311,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T04:02+00:00",
+"newsAsOf": "2026-12-21T06:32+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 34,
@@ -14406,7 +14406,7 @@
 "pv": 22368,
 "cv": 27901,
 "po": 124964,
-"co": 121482,
+"co": 121530,
 "exp": 4,
 "asOf": "2026-12-21"
 },
@@ -14427,7 +14427,7 @@
 "mean": 1.6491,
 "n": 54
 },
-"at": "2026-12-21T04:02+00:00"
+"at": "2026-12-21T06:32+00:00"
 }
 }
 }
