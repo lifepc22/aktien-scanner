@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
 """Aktien-Scanner: Gesamtscore 0–100 je Aktie aus allen Datenquellen.
 
-Sieben Bausteine (je 0–100, 50 = neutral), fehlende Bausteine werden weggelassen und die Gewichte neu verteilt:
+Acht Bausteine (je 0–100, 50 = neutral), fehlende Bausteine werden weggelassen und die Gewichte neu verteilt:
   Technik 25 %        Minervini-Trendvorlage, relative Stärke, Wyckoff, Tagesereignisse, 20-Tage-Momentum, Volumen
   Fundamental 20 %    Bewertung (KGV/PEG-Regel), SEC-Zahlen: Wachstum, Free-Cashflow-Marge, Netto-Cash, Rückkäufe
   Analysten 15 %      Empfehlungen und Hoch-/Herabstufungen (gegen den üblichen Optimismus normiert), Kursziel-Abstand
+  Branche 10 %        Geldfluss in Branche und Sektor der Aktie (data/sectors.json, Sektor-/Branchen-ETFs vs. S&P 500)
   Insider/Politik 10 % Insider-Käufe/-Verkäufe (90 T.), Käufe/Verkäufe von US-Abgeordneten (90 T.)
-  Positionierung 10 % Leerverkaufsquote, Put/Call-Verhältnis
   Stimmung 10 %       Einordnung der News (7 T.), Alpha-Vantage-Stimmung, Reddit-Aufmerksamkeit
-  Marktumfeld 10 %    Marktampel (gleich für alle Aktien)
-Ergebnis: data/score.json {updated, weights, stocks: {tk: {t, lbl, parts, why, cov}}, hist: {tk: {datum: t}}}
+  Positionierung 5 %  Leerverkaufsquote, Put/Call-Verhältnis
+  Marktumfeld 5 %     Marktampel (gleich für alle Aktien, unterscheidet also nicht zwischen ihnen)
+Dazu je Aktie:
+  bo   Ausbruchs-Check: Ausbruchsmarke (höchster Schluss der ~3 Monate vor der letzten Woche), Abstand,
+       enge Kursspanne und ruhiges Volumen vor dem Ausbruch (Minervini-/O'Neil-Idee)
+  hot  Chancen-Rang aus Gesamtscore, Ausbruchs-Check, Branchen-Geldfluss und Warnsignalen
+       → 3 = sehr interessant, 2 = interessant, 1 = beobachten, 0 = nichts Besonderes
+Ergebnis: data/score.json {updated, weights, stocks: {tk: {t, lbl, parts, why, cov, bo, hot}}, top: [...], hist: {tk: {datum: t}}}
 Regelbasiert und erklärbar – keine Anlageberatung.
 """
 import json
@@ -21,9 +27,9 @@ from datetime import datetime, timedelta, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(DATA, "score.json")
-W = {"tech": 25, "fund": 20, "ana": 15, "ins": 10, "pos": 10, "sent": 10, "mkt": 10}
-NAMES = {"tech": "Technik", "fund": "Fundamental", "ana": "Analysten", "ins": "Insider & Politik",
-         "pos": "Positionierung", "sent": "Stimmung", "mkt": "Marktumfeld"}
+W = {"tech": 25, "fund": 20, "ana": 15, "sect": 10, "ins": 10, "sent": 10, "pos": 5, "mkt": 5}
+NAMES = {"tech": "Technik", "fund": "Fundamental", "ana": "Analysten", "sect": "Branchen-Geldfluss",
+         "ins": "Insider & Politik", "sent": "Stimmung", "pos": "Positionierung", "mkt": "Marktumfeld"}
 
 
 def load(n, d):
@@ -201,6 +207,119 @@ def sentiment(x, now, why):
     return clamp(sum(parts) / len(parts)) if parts else None
 
 
+def sector(tk, prof, SEC, why):
+    """Geldfluss in Branche (60 %) und Sektor (40 %) der Aktie: Flusswert −100 … +100 → 10 … 90 Punkte."""
+    items = {x["k"]: x for x in SEC.get("items", [])}
+    e_ind = items.get((SEC.get("ind") or {}).get(tk))
+    e_sec = items.get((SEC.get("sec") or {}).get((prof.get(tk) or {}).get("sec")) or (SEC.get("secTk") or {}).get(tk))
+    if not e_ind and not e_sec:
+        return None, None
+    f = 0.6 * e_ind["score"] + 0.4 * e_sec["score"] if e_ind and e_sec else (e_ind or e_sec)["score"]
+    main = e_ind or e_sec
+    if abs(main["score"]) >= 12 or main.get("trend"):
+        why.append(f"Branche {main['n']}: {main['lbl']}" + (f", {main['trend']}" if main.get("trend") else ""))
+    info = {"k": main["k"], "n": main["n"], "s": main["score"], "lbl": main["lbl"], "tr": main.get("trend"), "q": main.get("q")}
+    if e_ind and e_sec:
+        info.update(sk=e_sec["k"], sn=e_sec["n"], ss=e_sec["score"])
+    return clamp(50 + f * 0.4), info
+
+
+def breakout(p):
+    """Ausbruchs-Check aus den Tagesschlusskursen (prices.json → hist, ~6 Monate).
+    Ausbruchsmarke = höchster Schluss der ~3 Monate vor den letzten 5 Tagen.
+    st: "aus" = in den letzten 5 Tagen darüber geschlossen (frischer Ausbruch), "weit" = schon > 7 % darüber,
+        "nah" = höchstens 8 % darunter, sonst None."""
+    import math
+    c = [h[1] for h in p.get("hist") or [] if h and h[1]]
+    if len(c) < 75:
+        return None
+    last = c[-1]
+    piv = max(c[-70:-5])
+    lo = min(c[-70:])
+    dist = (piv / last - 1) * 100                      # > 0: so viel % fehlen noch bis zur Marke
+    r = [math.log(c[i] / c[i - 1]) for i in range(len(c) - 50, len(c))]
+    sd = lambda a: (sum((x - sum(a) / len(a)) ** 2 for x in a) / (len(a) - 1)) ** 0.5  # noqa: E731
+    tight = sd(r[-10:]) < 0.8 * sd(r)                  # Schwankung der letzten 2 Wochen deutlich kleiner
+    rng10 = (max(c[-10:]) / min(c[-10:]) - 1) * 100
+    vol = p.get("vol") or {}
+    dry = vol.get("rvol5") is not None and vol["rvol5"] < 0.9
+    st = None
+    if last > piv:
+        days = next((k for k in range(1, 6) if c[-k - 1] <= piv), None)
+        st = "weit" if -dist > 7 else "aus" if days else "weit"
+    elif dist <= 8:
+        st = "nah"
+    return {"st": st, "piv": round(piv, 4), "dist": round(dist, 2), "tight": tight, "rng10": round(rng10, 1),
+            "dry": dry, "depth": round((piv / lo - 1) * 100, 1), "rv": vol.get("rvol"),
+            "days": days if last > piv else None}
+
+
+def de(x, nd=1):
+    return f"{x:,.{nd}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def hot(tk, z, p, bo, sinfo):
+    """Chancen-Rang: Gesamtscore plus Zuschläge für ein sauberes Setup. Nur Aufwärtstrends kommen in Frage."""
+    a = p.get("action") or {}
+    mm = p.get("mm") or {}
+    ratio = mm["n"] / mm["of"] if mm.get("of") else None
+    s50, s200, px = p.get("sma50"), p.get("sma200"), p.get("price")
+    trend_ok = (ratio is not None and ratio >= 0.75) or bool(px and s50 and s200 and px > s50 > s200)
+    pts, tags = z["t"], []
+    if bo and bo["st"] == "aus":
+        pts += 6
+        tags.append(("g", f"🚀 Ausbruch über {de(bo['piv'], 2)}" + (" mit Volumen" if (bo.get("rv") or 0) >= 1.4 else "")))
+    elif bo and bo["st"] == "nah":
+        pts += 5 if bo["dist"] <= 3 else 3 if bo["dist"] <= 5 else 1
+        tags.append(("b", f"⏳ {de(bo['dist'])} % bis zur Ausbruchsmarke"))
+        if bo["tight"]:
+            pts += 2
+            tags.append(("b", "🎯 enge Spanne"))
+    elif bo and bo["st"] == "weit":
+        tags.append(("a", "↗ schon weit gelaufen"))
+    if ratio == 1:
+        pts += 2
+        tags.append(("g", "✅ Minervini 8/8"))
+    elif ratio is not None and ratio >= 0.75:
+        tags.append(("g", f"✅ Minervini {mm['n']}/{mm['of']}"))
+    if sinfo:
+        pts += max(-5, min(5, sinfo["s"] / 10))
+        if sinfo["s"] >= 12:
+            tags.append(("g", f"💸 {sinfo['n']} {sinfo['s']:+d} Zufluss"))
+        elif sinfo["s"] <= -12:
+            tags.append(("r", f"💸 {sinfo['n']} {sinfo['s']:+d} Abfluss"))
+    lvl = a.get("lvl")
+    ev = a.get("ev") or []
+    if any(e in ev for e in ("br200", "death", "crash")):
+        pts -= 10
+    elif "br50" in ev:
+        pts -= 4
+    if "ob" in ev:
+        pts -= 3
+        tags.append(("a", "🔥 überkauft (RSI)"))
+    earn = p.get("earn")
+    if earn:
+        try:
+            d = (datetime.fromisoformat(earn).date() - datetime.now(timezone.utc).date()).days
+            if 0 <= d <= 7:
+                tags.append(("a", f"📅 Zahlen in {d} T." if d > 1 else "📅 Zahlen " + ("heute" if d == 0 else "morgen")))
+        except ValueError:
+            pass
+    pts = round(pts, 1)
+    good_setup = bool(bo and (bo["st"] == "aus" or (bo["st"] == "nah" and bo["dist"] <= 5)))
+    if not trend_ok or lvl == "danger":
+        h = 0
+    elif pts >= 76 and z["t"] >= 63 and good_setup and (not sinfo or sinfo["s"] > -12):
+        h = 3
+    elif pts >= 71 and z["t"] >= 60:
+        h = 2
+    elif pts >= 66:
+        h = 1
+    else:
+        h = 0
+    return {"h": h, "pts": pts, "tags": tags[:5]}
+
+
 def vola(hist):
     """Annualisierte Volatilität in % aus Tagesschlusskursen (wie im Technik-/Risiko-Reiter der Webseite)."""
     import math
@@ -278,6 +397,8 @@ def main():
     S = load("sec.json", {}).get("stocks", {})
     C = load("congress.json", {}).get("byTk", {})
     M = load("market.json", {})
+    SEC = load("sectors.json", {})
+    PR = load("profile.json", {})
     wl = {w["tk"]: w for w in load("watchlist.json", {}).get("tickers", [])}
     old = load("score.json", {})
     hist = old.get("hist", {})
@@ -294,7 +415,8 @@ def main():
         x = X.get(tk) or {}
         sym = (wl.get(tk) or {}).get("finnhub", tk)
         why = []
-        parts = {"tech": tech(p, why), "fund": fund(p, S.get(tk), why), "ana": ana(p, x, why),
+        sp, sinfo = sector(tk, PR, SEC, why)
+        parts = {"tech": tech(p, why), "fund": fund(p, S.get(tk), why), "ana": ana(p, x, why), "sect": sp,
                  "ins": insider(x, C.get(sym), why), "pos": position(x, why), "sent": sentiment(x, now, why), "mkt": mkt}
         have = {k: v for k, v in parts.items() if v is not None}
         if not have or parts["tech"] is None:
@@ -311,11 +433,25 @@ def main():
         rk = risk(p, x, S.get(tk), now)
         if rk:
             out[tk]["risk"] = rk
+        bo = breakout(p)
+        out[tk]["bo"] = bo
+        out[tk]["sec"] = sinfo
+        out[tk]["hot"] = hot(tk, out[tk], p, bo, sinfo)
     hist = {k: v for k, v in hist.items() if k in out}
+    top = sorted((k for k, v in out.items() if v["hot"]["h"] > 0), key=lambda k: (-out[k]["hot"]["h"], -out[k]["hot"]["pts"]))
+    for i, k in enumerate(k for k in top if out[k]["hot"]["h"] == 3):   # „sehr interessant“ bleibt die Ausnahme: höchstens 3
+        if i >= 3:
+            out[k]["hot"]["h"] = 2
+    top.sort(key=lambda k: (-out[k]["hot"]["h"], -out[k]["hot"]["pts"]))
+    near = sorted((k for k, v in out.items() if v.get("bo") and v["bo"]["st"] in ("aus", "nah") and v["hot"]["h"] > 0
+                   or (v.get("bo") and v["bo"]["st"] == "aus")),
+                  key=lambda k: (out[k]["bo"]["st"] != "aus", out[k]["bo"]["dist"]))
     res = {"updated": now.isoformat(timespec="minutes"), "weights": W, "names": NAMES, "market": M.get("label"),
-           "stocks": out, "hist": hist}
+           "top": top, "near": near, "stocks": out, "hist": hist}
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, indent=0)
+    print("Chancen: " + (", ".join(f"{k} {'★' * out[k]['hot']['h']} ({out[k]['hot']['pts']})" for k in top) or "keine")
+          + " · kurz vor Ausbruch: " + (", ".join(f"{k} {out[k]['bo']['dist']:+.1f} %" for k in near) or "keine"))
     top = sorted(out.items(), key=lambda z: -z[1]["t"])
     print(f"Gesamtscore für {len(out)} Werte. Oben: " + ", ".join(f"{k} {v['t']}" for k, v in top[:6])
           + " · unten: " + ", ".join(f"{k} {v['t']}" for k, v in top[-4:]))

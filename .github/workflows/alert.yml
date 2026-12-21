@@ -136,6 +136,12 @@ jobs:
           pip install --quiet pypdf
           python scripts/congress.py
 
+      - name: Branchen-Geldfluss (Sektor- und Branchen-ETFs vs. S&P 500, höchstens stündlich)
+        continue-on-error: true
+        env:
+          SECTORS_FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.test || '' }}
+        run: python scripts/sectors.py
+
       - name: Gesamtscore aus allen Daten
         continue-on-error: true
         run: python scripts/score.py
@@ -159,7 +165,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/profile.json data/score.json data/health.json data/de_quotes.json data/de_symbols.json data/telegram_state.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/profile.json data/score.json data/health.json data/de_quotes.json data/de_symbols.json data/telegram_state.json data/sectors.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else

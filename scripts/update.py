@@ -197,8 +197,8 @@ def assess(closes, earn_days):
         why["danger"].append("Death Cross: SMA 50 fällt unter SMA 200")
     if s50 and last < s50 and chg <= -7:
         why["danger"].append(f"Kurssturz {fmt(chg, 1)} % unter SMA 50")
-    if down and dd <= -35:
-        why["danger"].append(f"Abwärtstrend, {fmt(abs(dd), 0)} % unter 52W-Hoch")
+    # Ein tiefer Abwärtstrend ist ein Zustand, kein frisches Ereignis: er steht unter „Warnung“ (unten),
+    # damit „Dringend“ nur das meldet, was sich heute geändert hat.
     if why["danger"]:
         ideas.append("Verkauf oder engen Stop prüfen, keine Nachkäufe")
 
@@ -215,7 +215,7 @@ def assess(closes, earn_days):
         why["warn"].append(f"RSI {fmt(r, 0)}: stark überkauft")
         ideas.append("Teilgewinne oder Stop nachziehen prüfen")
     if down and not why["danger"]:
-        why["warn"].append("Unter SMA 200 im Abwärtstrend")
+        why["warn"].append(f"Abwärtstrend, {fmt(abs(dd), 0)} % unter 52W-Hoch" if dd <= -35 else "Unter SMA 200 im Abwärtstrend")
         ideas.append("Nicht nachkaufen, Erholung bis SMA 200 abwarten")
 
     # 🚀 Chance
@@ -542,7 +542,8 @@ def main():
         oa = o.get("action") or {}
         prev_lvl = oa.get("prevLvl") if o.get("asOf") == rows[-1][0].isoformat() else oa.get("lvl")
         act["prevLvl"] = prev_lvl
-        act["new"] = prev_lvl != act["lvl"]
+        # Herabstufung von „Dringend“ auf „Warnung“ ist keine Neuigkeit (sonst meldet Telegram alte Abwärtstrends neu)
+        act["new"] = prev_lvl != act["lvl"] and not (prev_lvl == "danger" and act["lvl"] == "warn")
 
         prices[tk] = {
             "price": round(last, 4),

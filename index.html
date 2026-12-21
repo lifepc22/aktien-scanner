@@ -27,7 +27,60 @@
   .iconbtn{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 11px;cursor:pointer;font-size:15px;color:var(--txt)}
   .iconbtn.star{color:var(--amb)}
 
-  .fresh{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+  .fresh{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 2px}
+  details.freshd{margin-bottom:10px;width:100%}
+  details.freshd>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--mut)}
+  details.freshd>summary::-webkit-details-marker{display:none}
+  .fsum{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 10px}
+  .fsum.warn{border-color:rgba(245,166,35,.55);color:var(--amb)}
+  /* Jetzt interessant */
+  .hot{margin:10px 0 12px}
+  .hothead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+  .hothead h2{font-size:19px;font-weight:700}
+  .hothead .m{font-size:12px}
+  .hothead a{color:var(--blu);font-size:12px;text-decoration:none;cursor:pointer}
+  .hotgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px}
+  .hcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column;gap:7px;transition:transform .12s,border-color .12s;position:relative}
+  .hcard:hover{transform:translateY(-1px);border-color:var(--blu)}
+  .hcard.h3{border:1.5px solid var(--grn);background:linear-gradient(160deg,rgba(34,197,94,.13),var(--card) 55%)}
+  .hcard.h2{border-color:rgba(34,197,94,.45)}
+  .hc1{display:flex;align-items:center;gap:10px}
+  .hc1 .nm{flex:1;min-width:0}
+  .hc1 .nm b{font-size:16px}
+  .hc1 .nm div{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hstars{font-size:12px;font-weight:700;color:var(--grn);letter-spacing:.5px}
+  .hstars.s1{color:var(--blu)}
+  .hpx{font-size:13px}
+  .htags{display:flex;flex-wrap:wrap;gap:4px}
+  .htag{font-size:11.5px;border-radius:8px;padding:2px 7px;background:var(--card2);border:1px solid var(--line)}
+  .htag.g{border-color:rgba(34,197,94,.45)} .htag.r{border-color:rgba(239,68,68,.45)} .htag.a{border-color:rgba(245,166,35,.45)} .htag.b{border-color:rgba(76,141,255,.45)}
+  .hnone{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:14px 16px;font-size:13.5px;color:var(--mut)}
+  @media(max-width:600px){.hotgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}.hcard{flex:0 0 82%;scroll-snap-align:start}.hothead h2{font-size:17px}}
+  .hot2{display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px}
+  @media(min-width:900px){.hot2{grid-template-columns:1.15fr 1fr}}
+  .hot2 .panel{margin:0}
+  .frow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(70px,1fr) 38px;gap:8px;align-items:center;padding:5px 4px;border-radius:8px;cursor:pointer;font-size:13px}
+  .frow:hover{background:var(--card2)}
+  .frow .fn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .frow .fn .m{font-size:11.5px}
+  .fbar{position:relative;height:8px;background:var(--track);border-radius:4px}
+  .fbar i{position:absolute;top:0;bottom:0;border-radius:4px}
+  .fbar:after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--mut);opacity:.6}
+  .frow .fv{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+  .fsub{font-size:11px;color:var(--mut);grid-column:1/-1;margin-top:-3px}
+  .fsep{font-size:11.5px;color:var(--mut);margin:8px 4px 2px;text-transform:uppercase;letter-spacing:.4px}
+  .ftabs{display:flex;gap:4px}
+  .ftabs span{font-size:11.5px;padding:2px 8px;border-radius:8px;border:1px solid var(--line);cursor:pointer;text-transform:none;letter-spacing:0}
+  .ftabs span.act{background:var(--blu);border-color:var(--blu);color:#fff}
+  .nrow{display:grid;grid-template-columns:minmax(0,1fr) auto 32px;gap:8px;align-items:center;padding:6px 4px;border-radius:8px;cursor:pointer;font-size:13px;border-bottom:1px solid var(--line)}
+  .nrow:last-child{border-bottom:none}
+  .nrow:hover{background:var(--card2)}
+  .nrow .nn2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .nrow .nd{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .nrow .wsc{width:30px;height:30px;font-size:11px}
+  .sigmore{font-size:12.5px;padding:6px 12px;border-radius:20px;border:1px dashed var(--line);cursor:pointer;color:var(--mut)}
+  .infoline{font-size:12.5px;margin-top:6px;padding:7px 9px;border-radius:9px;background:var(--card2)}
+  .srow .stars{color:var(--grn);font-size:10.5px;font-weight:700;margin-left:4px}
   .fr{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--mut);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 10px}
   .dot{width:8px;height:8px;border-radius:50%;flex:none}
   .dot.gr{background:var(--grn)} .dot.ye{background:var(--amb)} .dot.re{background:var(--red)}
@@ -246,7 +299,7 @@
   .srow .wsc{width:30px;height:30px;font-size:11px}
   .srow .sn .newtag{font-size:9.5px;font-weight:700;color:#fff;background:var(--blu);border-radius:6px;padding:0 4px;flex:none;overflow:visible}
   .slist .empty{font-size:12px;color:var(--mut);padding:10px}
-  .sigbar{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+  .sigbar{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px;align-items:center}
   .sig{font-size:12.5px;padding:6px 12px;border-radius:20px;border:1px solid var(--line);background:var(--card);cursor:pointer;user-select:none;white-space:nowrap}
   .sig b{font-weight:700}
   .sig.act{background:var(--blu);border-color:var(--blu);color:#fff}
@@ -331,6 +384,7 @@
     Die Kurse kommen direkt von Finnhub in deinen Browser. Dafür brauchst du einen eigenen kostenlosen Schlüssel: auf <a href="https://finnhub.io/register" target="_blank" rel="noopener">finnhub.io/register</a> anmelden und den „API Key“ vom Dashboard hier einfügen. Der Schlüssel wird nur in diesem Browser gespeichert und nirgends hochgeladen. Feld leeren und speichern schaltet Live wieder aus.<br>
     <input id="liveKey" type="password" placeholder="Finnhub API Key" autocomplete="off"><button onclick="liveSaveKey()">Speichern</button>
   </div>
+  <section class="hot" id="hotbox"></section>
   <div class="sigbar" id="sigbar"></div>
   <div class="minibar" id="minibar"></div>
 
@@ -339,7 +393,8 @@
     <div class="sidehead" onclick="toggleSide()"><b>📋 Watchlist <span class="m" id="scount"></span></b><span class="cur" id="scur"></span><span class="tgl">▾</span></div>
     <div class="sidetools">
       <select id="ssort" onchange="buildWL()" title="Sortierung">
-        <option value="act">Sortiert nach Handlung</option>
+        <option value="hot">Sortiert nach Chancen (🔥 zuerst)</option>
+        <option value="act">nach Handlung (🚨 zuerst)</option>
         <option value="score">nach Gesamtscore</option>
         <option value="chg">nach Tagesänderung</option>
         <option value="hi">nach Nähe zum 52W-Hoch</option>
@@ -400,7 +455,7 @@
   <footer>
     Kurse, Chart, Technik, Momentum und Handlungsideen: täglich automatisch (Yahoo Finance, Earnings-Termine Finnhub) ·
     Fundamentaldaten, Texte, News und Kursziele: Stand der jeweiligen Analyse (siehe Hinweis je Aktie)<br>
-    Score: Qualität 30 % · Bewertung 25 % · Sicherheit 25 % · Momentum 20 % (Momentum live) ·
+    Gesamtscore aus 8 Bausteinen (Technik, Fundamental, Analysten, Branchen-Geldfluss, Insider, Stimmung, Positionierung, Marktumfeld), Erklärung unter ⓘ ·
     Handlungsideen sind regelbasierte Signale aus Kursdaten und <b>keine Anlageberatung</b>.<br>
     Ein Projekt von <a href="https://www.cao24.de/projekt/aktien-scanner" rel="noopener">CAO24</a> ·
     <a href="https://www.cao24.de/impressum.php" rel="noopener">Impressum</a> ·
@@ -415,9 +470,9 @@ const FX_CODE={'$':'USD','£':'GBP','¥':'JPY','₩':'KRW','HK$':'HKD','CHF':'CH
 function money(v,cur,dec){if(v==null)return"n/v";if(CURMODE==='EUR'&&cur!=='€'&&((FXR&&FXR.rates)||window.DEQ_FX)){const c3=FX_CODE[cur]||'USD';const r=c3==='USD'&&window.DEQ_FX?window.DEQ_FX:(FXR&&FXR.rates?FXR.rates[c3]:0);if(r>0){const e=v/r;return de(e,e>=10000?0:(dec==null?2:Math.min(dec,2)))+" €";}}return moneyRaw(v,cur,dec);}
 function moneyRaw(v,cur,dec){if(v==null)return"n/v";if(cur==='¥')return v.toLocaleString('de-DE')+" ¥";if(cur==='€')return de(v,dec)+" €";if(cur==='£')return de(v,dec)+" £";if(cur==='₩')return v.toLocaleString('de-DE')+" ₩";if(cur==='HK$')return de(v,dec)+" HK$";return de(v,dec)+" $";}
 const pctS=x=>x==null?"n/v":(x>0?"+":"")+de(x,1)+" %";
-const colOf=v=>v>=75?'var(--grn)':v>=45?'var(--amb)':'var(--red)';
-const clsOf=v=>v>=75?'':v>=45?'y':'r';
-const txtCls=v=>v>=75?'g':v>=45?'a':'r';
+const colOf=v=>v>=57?'var(--grn)':v>=43?'var(--amb)':'var(--red)';
+const clsOf=v=>v>=57?'':v>=43?'y':'r';
+const txtCls=v=>v>=57?'g':v>=43?'a':'r';
 
 // ===== Aktien-Daten (Stand 14.08.2026, Quellen: stockanalysis.com, IR, Presse) =====
 const STOCKS={
@@ -1456,6 +1511,7 @@ const Z_INFO={tech:'Minervini-Trendvorlage, relative Stärke, Wyckoff-Phase, Ere
   ins:'Insider-Käufe/-Verkäufe (90 Tage, SEC-Formular 4) und Aktiengeschäfte von US-Abgeordneten (90 Tage).',
   pos:'Leerverkaufsquote (viele Wetten auf fallende Kurse = Abzug) und Put/Call-Verhältnis der Optionen.',
   sent:'Einordnung der News der letzten 7 Tage (positiv/negativ, gewichtet nach Relevanz), Nachrichten-Stimmung und Reddit-Aufmerksamkeit.',
+  sect:'Fließt gerade Geld in die Branche und den Sektor der Aktie? Gemessen an Branchen- und Sektor-ETFs gegen den S&P 500: relative Stärke über 1 Woche, 1 und 3 Monate und Chaikin Money Flow (Kauf- oder Verkaufsdruck).',
   mkt:'Marktampel (VIX, Indextrends, Zinsen, Konjunktur) – gleich für alle Aktien, hebt oder senkt den Score je nach Umfeld.'};
 function renderAll(tk){
   currentTk=tk;const s=STOCKS[tk];const t=tech(s);
@@ -2158,8 +2214,9 @@ async function loadDailyData(){
   try{
     const q=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
     const [P,W,S,T,D,X,H,A,M,Z,SE,CG,PR]=await Promise.all([q('data/prices.json'),q('data/watchlist.json'),q('data/signals.json'),q('data/texts.json'),q('data/discover.json'),q('data/details.json'),q('data/health.json'),q('data/analysis.json'),q('data/market.json'),q('data/score.json'),q('data/sec.json'),q('data/congress.json'),q('data/profile.json')]);
+    const SEC=await q('data/sectors.json');
     if(!P)throw new Error('keine prices.json');
-    DATA={P,S,W,T:T||{},D:D||{},X:X||null,H:H||null,A:A||{},M:M||null,Z:Z||null,SE:SE||null,CG:CG||null};
+    DATA={P,S,W,T:T||{},D:D||{},X:X||null,H:H||null,A:A||{},M:M||null,Z:Z||null,SE:SE||null,CG:CG||null,SEC:SEC||null};
     const wl=(W&&W.tickers)||[];
     const keep=new Set(wl.map(x=>x.tk));
     if(keep.size)Object.keys(STOCKS).forEach(tk=>{if(!keep.has(tk))delete STOCKS[tk];});
@@ -2195,7 +2252,7 @@ async function loadDailyData(){
     if(latest){const [y,m,dd]=latest.split('-');ANALYSIS_DATE=new Date(+y,+m-1,+dd);}
     DATA.latest=latest;
   }catch(e){DATA.err=String(e);}
-  renderFresh();renderMarket();renderSigbar();
+  renderFresh();renderMarket();renderHot();renderSigbar();
   const h=decodeURIComponent((location.hash||'').slice(1)).toUpperCase();
   if(h&&STOCKS[h])currentTk=h;
   if(!STOCKS[currentTk])currentTk=Object.keys(STOCKS)[0];
@@ -2274,13 +2331,21 @@ function renderFresh(){
   const d=DATA.latest?new Date(DATA.latest):null;
   const age=ageDays(DEFAULT_ADATE);
   const nA=(DATA.S&&DATA.S.actions||[]).length;
-  box.innerHTML=
+  const H=DATA.H,bad=H?(H.items||[]).filter(i=>i.status!=='ok').length:0,M=DATA.M;
+  const xOk=DATA.X&&hAge(DATA.X.updated)<10;
+  const sum=`<span class="fsum"><span class="dot gr"></span>Kurse: Schluss ${d?WDN[d.getDay()]+' '+isoDE(DATA.latest):'?'}</span>
+    <span class="fsum"><span class="dot ${xOk?'gr':'re'}"></span>News &amp; Analysten ${DATA.X?new Date(DATA.X.updated).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'}):'–'}</span>
+    ${M?`<span class="fsum">${{g:'🟢',a:'🟡',r:'🔴'}[M.st]||''} Markt: ${esc(M.label)}</span>`:''}
+    ${bad||(H&&hAge(H.checked)>3)?`<span class="fsum warn">⚠ ${bad||1} Hinweis${bad>1?'e':''} zum Datenstand</span>`:`<span class="fsum"><span class="dot gr"></span>Systemcheck ok</span>`}
+    <span class="fsum" style="color:var(--blu)">Details ▾</span>`;
+  box.innerHTML=`<details class="freshd"><summary>${sum}</summary><div class="fresh">`+
    `<div class="fr"><span class="dot gr"></span>Kurse &amp; Chart: Schluss ${d?WDN[d.getDay()]+' '+isoDE(DATA.latest):'?'} · Yahoo Finance · aktualisiert ${up.toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})}</div>
     <div class="fr"><span class="dot ${DATA.X&&hAge(DATA.X.updated)<10?'gr':'re'}"></span>News (deutsch), Analysten, Insider, Leerverkäufe, Optionen: ${DATA.X?'letzter Abruf '+new Date(DATA.X.updated).toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})+' · rotierend, jede Aktie etwa alle 3 Stunden':'noch nicht geladen'} · Yahoo/Finnhub/Alpha Vantage/Reddit</div>
     ${ampBox()}
     <div class="fr"><span class="dot ${Object.keys(DATA.A||{}).length?'gr':'ye'}"></span>Einschätzungstexte (Fazit, Risiken, Bilanz): ${Object.keys(DATA.A||{}).length?'automatisch aus aktuellen Daten, '+Object.keys(DATA.A).length+' Werte':'Tiefenanalyse vom '+DEFAULT_ADATE+' ('+age+' Tage alt)'} – jeder Kasten zeigt seinen Stand</div>
     ${healthBox()}
-    <div class="fr"><span class="dot gr"></span>${Object.keys(STOCKS).length} Werte · ${nA} mit Handlungsidee · regelbasiert, keine Anlageberatung</div>`;
+    <div class="fr"><span class="dot gr"></span>${Object.keys(STOCKS).length} Werte · ${nA} mit Handlungsidee · regelbasiert, keine Anlageberatung</div>
+    ${DATA.SEC?`<div class="fr"><span class="dot ${hAge(DATA.SEC.updated)<6?'gr':'ye'}"></span>Branchen-Geldfluss: ${DATA.SEC.items.length} ETFs gegen S&amp;P 500, berechnet ${new Date(DATA.SEC.updated).toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})} · Yahoo</div>`:''}</div></details>`;
 }
 function renderMarket(){
   const box=document.getElementById('mkIdx');if(!box||!DATA.P||!DATA.P.market)return;
@@ -2294,6 +2359,86 @@ function counts(){
     if((a.why||[]).some(w=>w.includes('Quartalszahlen')))c.earn++;});
   return {c,nn};
 }
+
+// ===== Jetzt interessant, Branchen-Geldfluss, Kurz vor Ausbruch =====
+let flowView='all',flowAll=false,nearAll=false,sigMore=false;
+const STARS=h=>h>=3?'★★★':h===2?'★★':h===1?'★':'';
+const HOT_TXT={3:'sehr interessant',2:'interessant',1:'beobachten'};
+function etfOf(tk){const S=DATA.SEC;if(!S)return null;const it={};S.items.forEach(x=>it[x.k]=x);
+  const s=STOCKS[tk],z=s&&s.score&&s.score.sec;if(z&&it[z.k])return it[z.k];
+  const i=(S.ind||{})[tk];if(i&&it[i])return it[i];return null;}
+function tksOfEtf(k){const S=DATA.SEC;if(!S)return [];
+  const sec=Object.entries(S.sec||{}).find(([y,e])=>e===k);
+  return Object.keys(STOCKS).filter(tk=>{const z=STOCKS[tk].score&&STOCKS[tk].score.sec;
+    return (z&&(z.k===k||z.sk===k))||(S.ind||{})[tk]===k||(S.secTk||{})[tk]===k||(sec&&STOCKS[tk].prof&&STOCKS[tk].prof.sec===sec[0]);});}
+// Abstand zur Ausbruchsmarke mit dem aktuellen (ggf. Live-)Kurs
+function boLive(s){const b=s.score&&s.score.bo;if(!b||!b.piv||!(s.price>0))return null;
+  const dist=(b.piv/s.price-1)*100;return {...b,dist,above:s.price>b.piv};}
+function boTxt(s){const b=boLive(s);if(!b)return '';
+  if(b.above)return b.st==='weit'||-b.dist>7?`↗ ${de(-b.dist,1)} % über der Marke`:`🚀 ${de(-b.dist,1)} % über der Ausbruchsmarke`;
+  return `⏳ noch ${de(b.dist,1)} % bis ${money(b.piv,s.cur,b.piv>=1000?0:2)}`;}
+function goTk(tk){selectTk(tk);const el=document.getElementById(innerWidth<1000?'shead':'shead');if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}
+function flowCol(v){return v>=12?'var(--grn)':v<=-12?'var(--red)':'var(--amb)';}
+function renderHot(){
+  const box=document.getElementById('hotbox');if(!box)return;
+  const Z=DATA.Z;if(!Z||!Z.stocks){box.innerHTML='';return;}
+  const top=(Z.top||[]).filter(tk=>STOCKS[tk]&&STOCKS[tk].score&&STOCKS[tk].score.hot).slice(0,6);
+  const M=DATA.M;
+  const t=new Date(Z.updated).toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'});
+  const card=tk=>{const s=STOCKS[tk],h=s.score.hot;
+    const tags=(h.tags||[]).map(([c,x])=>{if(/Ausbruchsmarke|Ausbruch über/.test(x)){const bt=boTxt(s);if(bt)x=bt;}return `<span class="htag ${c}">${esc(x)}</span>`;}).join('');
+    return `<div class="hcard h${h.h}" onclick="goTk('${tk}')" title="Chancen-Punkte ${de(h.pts,0)} · antippen für Details">
+      <div class="hc1"><div class="nm"><div class="hstars ${h.h===1?'s1':''}">${STARS(h.h)} ${HOT_TXT[h.h]}</div><b>${tk}</b> <span class="m" style="font-size:12.5px">${esc(s.n)}</span>
+        <div class="hpx">${money(s.price,s.cur,s.price>=10000?0:2)} <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span></div>${s.disc?'<div class="m" style="font-size:11.5px">🔎 aus dem Nasdaq 100</div>':''}</div>
+        <div class="wsc ${clsOf(s.sc.t)}" title="Gesamtscore">${s.sc.t}</div></div>
+      <div class="htags">${tags}</div></div>`;};
+  const head=`<div class="hothead"><h2>🔥 Jetzt interessant</h2><span class="m">${M?({g:'🟢',a:'🟡',r:'🔴'}[M.st]||'')+' Marktumfeld '+esc(M.label)+' · ':''}Stand ${t} · <a onclick="infoOpen();setTimeout(()=>infoJump('inf-hot'),50)">so wird gerechnet</a></span></div>`;
+  const cards=top.length?`<div class="hotgrid">${top.map(card).join('')}</div>`:
+    `<div class="hnone">Heute erfüllt keine Aktie alle Regeln (Aufwärtstrend, hoher Score, sauberes Setup).${M&&M.st==='r'?' Der Gesamtmarkt bremst gerade, Abwarten ist auch eine Entscheidung.':''} Unten siehst du, wo Geld hinfließt und wer kurz vor einem Ausbruch steht.</div>`;
+  box.innerHTML=head+cards+`<div class="hot2"><div class="panel" id="flowbox"></div><div class="panel" id="nearbox"></div></div>`;
+  renderFlow();renderNear();
+}
+function renderFlow(){
+  const box=document.getElementById('flowbox');if(!box)return;const S=DATA.SEC;
+  if(!S||!S.items){box.innerHTML='<div class="ptitle">💸 Wohin fließt das Geld?</div><div class="m" style="font-size:13px">Branchen-Daten werden beim nächsten Lauf berechnet.</div>';return;}
+  let it=S.items.filter(x=>flowView==='all'||x.typ===flowView);
+  const n=tk=>tksOfEtf(tk).filter(t=>!STOCKS[t].disc).length;
+  const row=x=>{const w=Math.abs(x.score)/2,l=x.score>=0?50:50-w;const k=n(x.k);
+    const tr=x.trend?` · <b style="color:${/Plus|zu/.test(x.trend)?'var(--grn)':'var(--red)'}">${x.trend==='dreht ins Plus'||x.trend==='nimmt zu'?'↑':'↓'} ${esc(x.trend)}</b>`:'';
+    return `<div class="frow" onclick="setFilter('etf:${x.k}')" title="${esc(x.n)} (${x.k}): 1 Woche ${pctS(x.r1w)}, 1 Monat ${pctS(x.r1m)}, 3 Monate ${pctS(x.r3m)} gegenüber S&P 500 · Money Flow ${de(x.cmf,2)} · Rotation: ${esc(x.q)}${k?' · antippen: deine '+k+' Werte zeigen':''}">
+      <div class="fn">${esc(x.n)} <span class="m">${x.k}${k?' · '+k+(k>1?' Werte':' Wert'):''}</span></div>
+      <div class="fbar"><i style="left:${l}%;width:${w}%;background:${flowCol(x.score)}"></i></div>
+      <div class="fv" style="color:${flowCol(x.score)}">${x.score>0?'+':''}${x.score}</div>
+      <div class="fsub">${esc(x.lbl)}${x.since?' seit '+isoDE(x.since).slice(0,6):''} · ${esc(x.q)} · 1 Monat ${pctS(x.r1m)} vs. S&amp;P${tr}${x.rk20&&Math.abs(x.rk20)>=5?` · <span class="${x.rk20>0?'g':'r'}">${x.rk20>0?'▲':'▼'} ${Math.abs(x.rk20)} Plätze in 4 Wo.</span>`:''}</div></div>`;};
+  const inn=it.filter(x=>x.score>=12),out=it.filter(x=>x.score<=-12).reverse(),turn=it.filter(x=>x.trend==='dreht ins Plus');
+  const nz=it.length-inn.length-out.length,coming=it.filter(x=>x.score<12&&(x.rk20||0)>=5).sort((a,b)=>b.rk20-a.rk20);
+  const summ=`<div style="font-size:12.5px;margin:-2px 4px 4px"><b class="g">${inn.length} Zufluss</b> · <span class="a">${nz} ausgeglichen</span> · <b class="r">${out.length} Abfluss</b>${inn.length>out.length?' – Geld wird eher investiert':inn.length<out.length?' – Anleger ziehen eher Geld ab':''}${turn.length?`<br>↑ Neu gedreht ins Plus: ${turn.slice(0,4).map(x=>esc(x.n)).join(', ')}`:''}${coming.length?`<br>⤴ Im Kommen: ${coming.slice(0,3).map(x=>esc(x.n)+' (▲'+x.rk20+')').join(', ')}`:''}</div>`;
+  let body;
+  if(flowAll)body=summ+it.map(row).join('');
+  else body=summ+`<div class="fsep">Zufluss</div>${(inn.slice(0,innerWidth<600?2:3).map(row).join(''))||'<div class="m" style="font-size:12.5px;padding:4px">Gerade keine Branche mit klarem Zufluss.</div>'}
+    <div class="fsep">Abfluss</div>${(out.slice(0,innerWidth<600?2:3).map(row).join(''))||'<div class="m" style="font-size:12.5px;padding:4px">Gerade keine Branche mit klarem Abfluss.</div>'}`;
+  box.innerHTML=`<div class="ptitle"><span>💸 Wohin fließt das Geld?</span><span class="ftabs">
+      <span class="${flowView==='all'?'act':''}" onclick="flowView='all';renderFlow()">alle</span><span class="${flowView==='branche'?'act':''}" onclick="flowView='branche';renderFlow()">Branchen</span><span class="${flowView==='sektor'?'act':''}" onclick="flowView='sektor';renderFlow()">Sektoren</span></span></div>
+    ${body}
+    <div class="moreb" onclick="flowAll=!flowAll;renderFlow()">${flowAll?'weniger ▴':'alle '+it.length+' anzeigen ▾'}</div>
+    <div class="m" style="font-size:11px;margin-top:6px">Geldfluss −100 bis +100 aus Sektor-/Branchen-ETFs gegen den S&amp;P 500 (relative Stärke 1 W/1 M/3 M, Money Flow), Stand ${new Date(S.updated).toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})}. Antippen filtert deine Watchlist.</div>`;
+}
+function renderNear(){
+  const box=document.getElementById('nearbox');if(!box)return;const Z=DATA.Z;
+  const list=Object.keys(STOCKS).filter(tk=>{const b=boLive(STOCKS[tk]);if(!b)return false;
+      const z=STOCKS[tk].score;if(!z)return false;const mm=STOCKS[tk].mm||{};const ok=(mm.of&&mm.n/mm.of>=.75)||(z.hot&&z.hot.h>0);
+      return ok&&((!b.above&&b.dist<=8)||(b.above&&-b.dist<=7&&b.days));})
+    .sort((a,b)=>{const A=boLive(STOCKS[a]),B=boLive(STOCKS[b]);return (A.above?-1:0)-(B.above?-1:0)||(A.above?A.dist-B.dist:A.dist-B.dist);});
+  const NN=innerWidth<600?4:7,show=nearAll?list:list.slice(0,NN);
+  box.innerHTML=`<div class="ptitle"><span>⏳ Kurz vor Ausbruch</span><span class="m" style="text-transform:none;letter-spacing:0">${list.length} Werte · Aufwärtstrend</span></div>
+    ${show.length?show.map(tk=>{const s=STOCKS[tk],b=boLive(s);
+      return `<div class="nrow" onclick="goTk('${tk}')" title="Ausbruchsmarke ${money(b.piv,s.cur,2)} (höchster Schluss der letzten ~3 Monate vor dieser Woche)${b.tight?' · enge Kursspanne':''}${b.dry?' · ruhiges Volumen':''}">
+        <div class="nn2"><b>${tk}</b> <span class="m">${esc(s.n)}</span>${s.score.hot&&s.score.hot.h?` <span class="stars">${STARS(s.score.hot.h)}</span>`:''}<div class="m" style="font-size:11.5px">${b.tight?'🎯 enge Spanne · ':''}${b.dry?'🤫 ruhiges Volumen · ':''}Marke ${money(b.piv,s.cur,b.piv>=1000?0:2)}${s.disc?' · 🔎 Nasdaq 100':''}</div></div>
+        <div class="nd ${b.above?'g':b.dist<=3?'b':''}">${b.above?'🚀 +'+de(-b.dist,1)+' %':'−'+de(b.dist,1)+' %'}</div>
+        <div class="wsc ${clsOf(s.sc.t)}">${s.sc.t}</div></div>`;}).join(''):'<div class="m" style="font-size:13px">Gerade steht keine Aktie im Aufwärtstrend knapp unter ihrer Ausbruchsmarke.</div>'}
+    ${list.length>NN?`<div class="moreb" onclick="nearAll=!nearAll;renderNear()">${nearAll?'weniger ▴':'alle '+list.length+' ▾'}</div>`:''}
+    <div class="m" style="font-size:11px;margin-top:6px">Abstand zur Ausbruchsmarke mit dem aktuellen Kurs. 🚀 = in den letzten Tagen darüber geschlossen. Keine Kaufempfehlung.</div>`;
+}
 function renderSigbar(){
   const bar=document.getElementById('sigbar');if(!bar)return;
   const {c,nn}=counts();
@@ -2303,13 +2448,17 @@ function renderSigbar(){
     chip('warn','⚠️ Warnungen',c.warn,nn.warn?` <span class="nn">(${nn.warn} neu)</span>`:'')+
     chip('buy','🚀 Chancen',c.buy,nn.buy?` <span class="nn">(${nn.buy} neu)</span>`:'')+
     chip('watch','👀 Beobachten',c.watch,'')+
+    chip('hot','🔥 Jetzt interessant',Object.values(STOCKS).filter(s=>s.score&&s.score.hot&&s.score.hot.h>0).length,'')+
     chip('earn','📅 Earnings ≤ 7 Tage',c.earn,'')+
+    (sigMore||/^(teuer|vol|top|cong|ins|disc)$/.test(sigFilter||'')?'':`<div class="sigmore" onclick="sigMore=true;renderSigbar()">mehr Filter ▾</div>`)+
+    (!(sigMore||/^(teuer|vol|top|cong|ins|disc)$/.test(sigFilter||''))?'':
     chip('teuer','💰 Teuer bewertet',Object.values(STOCKS).filter(s=>!s.disc&&s.val&&s.val.lvl==='teuer').length,'')+
     chip('vol','📊 Hohes Volumen',Object.values(STOCKS).filter(s=>s.vol&&s.vol.rvol>=2).length,'')+
     chip('top','⭐ Gesamtscore ≥ 65',Object.values(STOCKS).filter(s=>s.score&&s.score.t>=65).length,'')+
     chip('cong','🏛️ Abgeordnete kaufen',Object.values(STOCKS).filter(s=>s.congSum&&s.congSum.bN).length,'')+
     chip('ins','👤 Insider kaufen',Object.values(STOCKS).filter(s=>s.ins&&s.ins.bN).length,'')+
-    chip('disc','🔎 Neu entdeckt',Object.values(STOCKS).filter(s=>s.disc).length,(()=>{const n=Object.values(STOCKS).filter(s=>s.disc&&s.action&&s.action.new).length;return n?` <span class="nn">(${n} neu)</span>`:'';})())+
+    chip('disc','🔎 Neu entdeckt',Object.values(STOCKS).filter(s=>s.disc).length,(()=>{const n=Object.values(STOCKS).filter(s=>s.disc&&s.action&&s.action.new).length;return n?` <span class="nn">(${n} neu)</span>`:'';})()))+
+    (sigFilter&&sigFilter.startsWith('etf:')?`<div class="sig act">💸 ${esc(((DATA.SEC.items||[]).find(x=>'etf:'+x.k===sigFilter)||{}).n||sigFilter.slice(4))}</div>`:'')+
     (sigFilter?`<div class="sig" onclick="setFilter(null)">✕ Filter aufheben</div>`:'');
 }
 function setFilter(k){sigFilter=sigFilter===k?null:k;renderSigbar();buildWL();
@@ -2324,6 +2473,8 @@ function spark(s){
   return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="1.6"/></svg>`;
 }
 function matchFilter(s){
+  if(sigFilter&&sigFilter.startsWith('etf:'))return tksOfEtf(sigFilter.slice(4)).includes(Object.keys(STOCKS).find(k=>STOCKS[k]===s));
+  if(sigFilter==='hot')return !!(s.score&&s.score.hot&&s.score.hot.h>0);
   if(sigFilter==='disc')return !!s.disc;if(sigFilter==='vol')return !!(s.vol&&s.vol.rvol>=2);
   if(sigFilter==='top')return !!(s.score&&s.score.t>=65);if(sigFilter==='cong')return !!(s.congSum&&s.congSum.bN);if(sigFilter==='ins')return !!(s.ins&&s.ins.bN);
   if(!sigFilter)return true;if(s.disc)return false;if(sigFilter==='teuer')return !!(s.val&&s.val.lvl==='teuer');const a=s.action;if(!a)return false;
@@ -2332,16 +2483,18 @@ function matchFilter(s){
 }
 function buildWL(){
   const list=document.getElementById('slist');if(!list)return;
-  const mode=(document.getElementById('ssort')||{}).value||'act';
+  const mode=(document.getElementById('ssort')||{}).value||'hot';
   const q=((document.getElementById('q')||{}).value||'').toLowerCase().trim();
   const hiD=s=>s.hi52?s.price/s.hi52-1:-1;
   let tks=Object.keys(STOCKS).filter(tk=>matchFilter(STOCKS[tk])&&(!q||(STOCKS[tk].n+' '+tk).toLowerCase().includes(q)));
   const lv=s=>LV_ORDER[(s.action||{}).lvl||'hold'];
+  const hp=s=>s.score&&s.score.hot?s.score.hot.h*1000+s.score.hot.pts:s.sc.t;
   const sorters={
+    hot:(a,b)=>hp(STOCKS[b])-hp(STOCKS[a]),
     act:(a,b)=>lv(STOCKS[a])-lv(STOCKS[b])||((STOCKS[b].action||{}).new?1:0)-((STOCKS[a].action||{}).new?1:0)||STOCKS[b].sc.t-STOCKS[a].sc.t,
     score:(a,b)=>STOCKS[b].sc.t-STOCKS[a].sc.t, chg:(a,b)=>STOCKS[b].chg-STOCKS[a].chg,
     hi:(a,b)=>hiD(STOCKS[b])-hiD(STOCKS[a]), az:(a,b)=>a.localeCompare(b)};
-  tks.sort(sorters[mode]||sorters.act);
+  tks.sort(sorters[mode]||sorters.hot);
   // Entdeckte Nasdaq-Werte immer unten in eigenem Abschnitt
   const dTks=tks.filter(tk=>STOCKS[tk].disc);tks=tks.filter(tk=>!STOCKS[tk].disc);
   const nW=Object.values(STOCKS).filter(x=>!x.disc).length;
@@ -2350,7 +2503,7 @@ function buildWL(){
   list.innerHTML=tks.length?tks.map(tk=>{const s=STOCKS[tk],a=s.action||{lvl:'hold'};
     return `<div class="srow l-${a.lvl}${tk===currentTk?' sel':''}" data-tk="${tk}" title="${esc(a.label||'')}${a.why?' – '+esc(a.why.join(' · ')):''}">
       <div class="si">${LV_ICON[a.lvl]||''}</div>
-      <div class="sn"><div class="l1"><b>${tk}</b>${a.new&&a.lvl!=='hold'?'<span class="newtag">NEU</span>':''}<span>${esc(s.n)}</span></div>
+      <div class="sn"><div class="l1"><b>${tk}</b>${s.score&&s.score.hot&&s.score.hot.h?`<span class="stars" title="${HOT_TXT[s.score.hot.h]}">${STARS(s.score.hot.h)}</span>`:''}${a.new&&a.lvl!=='hold'?'<span class="newtag">NEU</span>':''}<span>${esc(s.n)}</span></div>
         <div class="l2">${money(s.price,s.cur,s.price>=10000?0:2)} · <span class="${s.chg>=0?'g':'r'}">${pctS(s.chg)}</span>${s.val&&s.val.lvl==='teuer'?' · <span class="r">💰 teuer</span>':''}${s.vol&&s.vol.rvol>=2?` · <span class="vtag" title="Handelsvolumen ${de(s.vol.rvol,1)}× über dem 50-Tage-Schnitt">📊 ${de(s.vol.rvol,1)}×</span>`:''}</div></div>
       <div>${spark(s)}</div>
       <div class="wsc ${clsOf(s.sc.t)}">${s.sc.t}</div></div>`;}).join('')
@@ -2380,8 +2533,16 @@ function renderActbox(s){
     <ul>${(a.why||[]).map(w=>`<li>${esc(w)}</li>`).join('')}</ul>
     ${a.idea?`<div class="idea">👉 ${esc(a.idea)}</div>`:''}
     ${volLine(s)}
+    ${secLine(s)}
     ${s.disc?`<div class="dhint">🔎 <b>Vom Nasdaq-Entdecker gefunden</b> – steht nicht in deiner Watchlist. Gefällt sie dir, im Chat „nimm ${esc(s.n)} (${esc(currentTk)}) in die Watchlist auf“ schreiben oder in <code>data/watchlist.json</code> eintragen.</div>`:''}
     <div class="disc">Regelbasierte Handlungsidee aus Kursdaten (Trend, SMA 50/200, RSI, Abstand zum Hoch, Earnings). Keine Anlageberatung – eigene Prüfung und Risikomanagement nötig.</div></div>`+valBox(s);
+}
+function secLine(s){
+  const z=s.score||{},e=etfOf(currentTk),out=[];
+  if(z.hot&&z.hot.h)out.push(`<b style="color:var(--grn)">${STARS(z.hot.h)} ${HOT_TXT[z.hot.h]}</b> (Chancen-Rang)`);
+  if(e)out.push(`💸 Branche <b>${esc(e.n)}</b> (${e.k}): <span style="color:${flowCol(e.score)}">${esc(e.lbl)} ${e.score>0?'+':''}${e.score}</span> · ${esc(e.q)}${e.trend?' · '+esc(e.trend):''}${z.sec&&z.sec.sn?` · Sektor ${esc(z.sec.sn)} <span style="color:${flowCol(z.sec.ss)}">${z.sec.ss>0?'+':''}${z.sec.ss}</span>`:''}`);
+  const bl=boLive(s),bt=bl&&(bl.above||bl.dist<=15)?boTxt(s):'';if(bt)out.push(`${bt}${z.bo&&z.bo.tight?' · 🎯 enge Spanne':''}`);
+  return out.length?`<div class="infoline">${out.join('<br>')}</div>`:'';
 }
 function volLine(s){
   const v=s.vol;if(!v||!v.avg)return '';
@@ -2527,6 +2688,8 @@ function liveFlush(){
       if(typeof renderMinibar==='function')renderMinibar();}
   });
   LIVE.dirty.clear();liveStatus();
+  // Karten „Jetzt interessant“ und „Kurz vor Ausbruch“ höchstens alle 20 s mit Live-Kursen auffrischen
+  if(!LIVE.hotT||Date.now()-LIVE.hotT>20000){LIVE.hotT=Date.now();try{renderHot();}catch(e){}}
 }
 function liveStatus(msg){
   const btn=document.getElementById('mkLiveTxt'),dot=document.querySelector('#mkLive .livedot'),note=document.getElementById('livenote');
@@ -2582,7 +2745,7 @@ document.addEventListener('visibilitychange',()=>{if(!LIVE.key)return;
 <script>
 // ===== Umschalter Originalwährung / Euro (Wechselkurse: Frankfurter/EZB, kostenlos) =====
 function curBtnUpd(){const b=document.getElementById('curBtn');if(b){b.textContent=CURMODE==='EUR'?'€':'$';b.title=CURMODE==='EUR'?'Kurse in Euro (EZB-Kurs'+(FXR&&FXR.date?' vom '+isoDE(FXR.date):'')+') – antippen für Originalwährung':'Kurse in Originalwährung – antippen für Euro';}}
-function curRerender(){try{buildWL();renderAll(currentTk);renderMinibar();}catch(e){}}
+function curRerender(){try{buildWL();renderAll(currentTk);renderMinibar();renderHot();}catch(e){}}
 async function loadFx(){try{const r=await fetch('https://api.frankfurter.dev/v1/latest?from=EUR');if(!r.ok)return;const j=await r.json();
   if(j&&j.rates&&j.rates.USD){FXR={date:j.date,rates:j.rates};localStorage.setItem('fxRates',JSON.stringify(FXR));curBtnUpd();if(CURMODE==='EUR')curRerender();}}catch(e){}}
 function toggleCur(){
@@ -2598,7 +2761,10 @@ curBtnUpd();loadFx();setInterval(loadFx,3600000);
   <div class="warnbox"><b>Nur zur Information – keine Anlageberatung.</b> Alle Werte werden automatisch aus kostenlosen Quellen berechnet und können verspätet, unvollständig oder falsch sein. Sie ersetzen keine eigene Prüfung. Jede Kauf- oder Verkaufsentscheidung triffst du selbst und auf eigenes Risiko.</div>
   <div class="infonav">
    <a href="#" onclick="return infoJump('inf-score')">Gesamtscore</a>
-   <a href="#" onclick="return infoJump('inf-teile')">7 Bausteine</a>
+   <a href="#" onclick="return infoJump('inf-hot')">Jetzt interessant</a>
+   <a href="#" onclick="return infoJump('inf-flow')">Branchen-Geldfluss</a>
+   <a href="#" onclick="return infoJump('inf-bo')">Kurz vor Ausbruch</a>
+   <a href="#" onclick="return infoJump('inf-teile')">8 Bausteine</a>
    <a href="#" onclick="return infoJump('inf-signal')">Signale</a>
    <a href="#" onclick="return infoJump('inf-ampel')">Marktampel</a>
    <a href="#" onclick="return infoJump('inf-ins')">Insider &amp; Politik</a>
@@ -2618,23 +2784,48 @@ curBtnUpd();loadFx();setInterval(loadFx,3600000);
   </table>
   <p class="m" style="font-size:12.5px">Steht dort „Kompakt-Score (vorläufig)“, gibt es für die Aktie noch nicht alle Daten. Dann nur vier einfache Teilwerte (Qualität, Bewertung, Sicherheit, Momentum).</p>
 
-  <h3 id="inf-teile">🧩 Die 7 Bausteine (Gewichtung)</h3>
+  <h3 id="inf-hot">🔥 Jetzt interessant (Chancen-Rang)</h3>
+  <p>Ganz oben stehen die Aktien, bei denen gerade <b>mehrere Dinge zusammenpassen</b>. Grundlage ist der Gesamtscore, dazu kommen Zuschläge und Abzüge:</p>
+  <table>
+   <tr><td>Ausbruch / kurz davor</td><td>Frischer Ausbruch über die Ausbruchsmarke +6, bis 3 % darunter +5, bis 5 % +3, bis 8 % +1, enge Kursspanne +2</td></tr>
+   <tr><td>Minervini 8/8</td><td>+2</td></tr>
+   <tr><td>Branchen-Geldfluss</td><td>−5 bis +5 (Geld fließt in die Branche hinein oder heraus)</td></tr>
+   <tr><td>Warnsignale</td><td>Bruch der 200-Tage-Linie, Death Cross oder Kurssturz −10, Bruch der 50-Tage-Linie −4, überkauft −3</td></tr>
+  </table>
+  <p>Nur Aktien im <b>Aufwärtstrend</b> kommen in Frage (Minervini mind. 6 von 8 oder Kurs über der 50- und 200-Tage-Linie). <b>★★★ sehr interessant</b>: mind. 76 Punkte, Gesamtscore mind. 63, Ausbruch oder höchstens 5 % davor und die Branche nicht im Abfluss (höchstens 3 Aktien). <b>★★ interessant</b>: mind. 71 Punkte und Gesamtscore mind. 60. <b>★ beobachten</b>: mind. 66 Punkte. Steht oben „heute nichts“, erfüllt keine Aktie die Regeln, das ist dann auch eine Aussage.</p>
+
+  <h3 id="inf-flow">💸 Branchen-Geldfluss (wohin fließt das Geld?)</h3>
+  <p>Große Anleger schichten ihr Geld zwischen Branchen um. Das sieht man an den Branchen-ETFs: Steigen sie stärker als der Gesamtmarkt und wird dabei viel gekauft, fließt Geld hinein. Gemessen werden 11 Sektoren und 19 Branchen gegen den S&amp;P 500 (SPY), etwa einmal pro Stunde:</p>
+  <table>
+   <tr><td>Relative Stärke 1 Monat</td><td>30 %</td><td>ETF besser oder schlechter als der S&amp;P 500 in 21 Handelstagen</td></tr>
+   <tr><td>Relative Stärke 3 Monate</td><td>25 %</td><td>der längere Trend</td></tr>
+   <tr><td>Relative Stärke 1 Woche</td><td>15 %</td><td>frische Drehungen</td></tr>
+   <tr><td>Geldfluss (Chaikin Money Flow 20)</td><td>30 %</td><td>schließt der ETF bei viel Umsatz oben in der Tagesspanne, wird gekauft; schließt er unten, wird verkauft</td></tr>
+  </table>
+  <p>Ergebnis: −100 (starker Abfluss) bis +100 (starker Zufluss). Ab +12 Zufluss, ab +35 starker Zufluss (umgekehrt für Abfluss). Dazu die <b>Rotation</b> wie im Relative-Rotation-Graph: <span class="g">führend</span> → <span class="a">schwächer werdend</span> → <span class="r">Nachzügler</span> → <span class="b">erholend</span> → wieder führend. „Dreht ins Plus“ heißt: vor einer Woche noch Abfluss, jetzt Zufluss. „Seit“ zeigt, wann die aktuelle Phase (Zufluss, ausgeglichen, Abfluss) begonnen hat; je länger, desto stabiler. „▲ 8 Plätze“ heißt: in rund 4 Wochen um 8 Ränge aufgestiegen, solche Branchen sind oft „im Kommen“. Die Branche einer Aktie fließt mit 10 % in ihren Gesamtscore ein (Branche 60 %, Sektor 40 %).</p>
+
+  <h3 id="inf-bo">⏳ Kurz vor Ausbruch</h3>
+  <p>Die <b>Ausbruchsmarke</b> ist der höchste Schlusskurs der rund 3 Monate vor der letzten Woche, also der Deckel der letzten Basis. Liegt der Kurs höchstens 8 % darunter, steht die Aktie auf der Liste. Zusätzlich markiert: <b>enge Spanne</b> (die letzten 2 Wochen schwanken deutlich weniger als die letzten 10, der Verkaufsdruck lässt nach) und <b>ruhiges Volumen</b>. Ein Ausbruch gilt als bestätigt, wenn der Kurs mit mind. 1,4-fachem Volumen darüber schließt. Ist er schon mehr als 7 % darüber, gilt er als „weit gelaufen“: Nachkaufen ist dann riskanter.</p>
+  <div class="tipbox">Klassische Idee nach O'Neil/Minervini: Kauf erst beim Ausbruch über die Marke, Stop knapp unter der Basis. Viele Ausbrüche scheitern, besonders bei Gegenwind am Gesamtmarkt.</div>
+
+  <h3 id="inf-teile">🧩 Die 8 Bausteine (Gewichtung)</h3>
   <p>Jeder Baustein hat selbst einen Wert von 0–100. Ein Tipp auf den Balken zeigt, woraus er besteht. Fehlen Daten für einen Baustein, wird er einfach weggelassen.</p>
   <table>
    <tr><td><b>Technik</b> 25 %</td><td>Startwert 50, dann: Minervini-Trendvorlage (8/8 erfüllt = +15, 0/8 = −15), relative Stärke gegenüber den anderen Aktien der Watchlist (±10), Wyckoff-Phase (±6), Ereignisse des Tages wie Bruch der 50-/200-Tage-Linie, Death/Golden Cross, Kurssturz, neues Hoch oder überkauft (−12 bis +8), Schwung der letzten 20 Tage (±5) und auffälliges Volumen (±4). Anstehende Quartalszahlen senken den Wert nicht, sie sind ein Termin, kein Trendsignal.</td></tr>
    <tr><td><b>Fundamental</b> 20 %</td><td>Ist die Firma gesund und fair bewertet? KGV/PEG, Gewinnwachstum je Aktie zum Vorjahresquartal, übertroffene Erwartungen, offizielle SEC-Zahlen (Umsatzwachstum, Free-Cashflow, Netto-Cash, Aktienrückkäufe oder Verwässerung).</td></tr>
    <tr><td><b>Analysten</b> 15 %</td><td>Kaufen/Halten/Verkaufen-Empfehlungen, Hoch- oder Herabstufungen gegenüber dem Vormonat (±8) und wie weit das durchschnittliche Kursziel über dem Kurs liegt. Weil Analysten fast immer optimistisch sind, zählt nur, was über dem Üblichen liegt: ein Kursziel-Plus von ca. 12 % und die durchschnittliche „Kaufen“-Quote gelten als neutral (50).</td></tr>
+   <tr><td><b>Branchen-Geldfluss</b> 10 %</td><td>Fließt Geld in die Branche und den Sektor der Aktie oder heraus? Siehe „Branchen-Geldfluss“.</td></tr>
    <tr><td><b>Insider &amp; Politik</b> 10 %</td><td>Käufe/Verkäufe von Managern (90 Tage) und Aktiengeschäfte von US-Abgeordneten.</td></tr>
-   <tr><td><b>Positionierung</b> 10 %</td><td>Leerverkaufsquote und Put/Call-Verhältnis: Wie viele wetten auf fallende Kurse?</td></tr>
+   <tr><td><b>Positionierung</b> 5 %</td><td>Leerverkaufsquote und Put/Call-Verhältnis: Wie viele wetten auf fallende Kurse?</td></tr>
    <tr><td><b>Stimmung</b> 10 %</td><td>News der letzten 7 Tage (positiv/negativ, nach Wichtigkeit gewichtet) und Reddit-Aufmerksamkeit.</td></tr>
-   <tr><td><b>Marktumfeld</b> 10 %</td><td>Die Marktampel. Für alle Aktien gleich: hebt den Score bei Rückenwind, senkt ihn bei Gegenwind.</td></tr>
+   <tr><td><b>Marktumfeld</b> 5 %</td><td>Die Marktampel. Für alle Aktien gleich: hebt den Score bei Rückenwind, senkt ihn bei Gegenwind.</td></tr>
   </table>
 
   <h3 id="inf-signal">🚦 Signale (Handlungsideen)</h3>
   <p>Signale entstehen nur aus dem Kursverlauf nach festen Regeln. Sie sagen „hier lohnt ein genauer Blick“, nicht „jetzt kaufen/verkaufen“.</p>
   <table>
-   <tr><td>🚨 <b>Dringend prüfen</b></td><td>Langfristiger Trend gebrochen: Schluss unter der 200-Tage-Linie, „Death Cross“, Kurssturz von 7 % oder mehr, oder über 35 % unter dem Jahreshoch im Abwärtstrend. Idee: Stop-Kurs prüfen, nicht nachkaufen.</td></tr>
-   <tr><td>⚠️ <b>Warnung</b></td><td>Kurzfristiger Trend gebrochen (unter 50-Tage-Linie), Quartalszahlen in den nächsten Tagen, stark überkauft (RSI ≥ 78) oder Abwärtstrend. Idee: absichern, Stop nachziehen.</td></tr>
+   <tr><td>🚨 <b>Dringend prüfen</b></td><td>Langfristiger Trend gebrochen: Schluss unter der 200-Tage-Linie, „Death Cross“, oder Kurssturz von 7 % oder mehr. Nur was sich <b>heute</b> geändert hat. Idee: Stop-Kurs prüfen, nicht nachkaufen.</td></tr>
+   <tr><td>⚠️ <b>Warnung</b></td><td>Kurzfristiger Trend gebrochen (unter 50-Tage-Linie), Quartalszahlen in den nächsten Tagen, stark überkauft (RSI ≥ 78) oder Abwärtstrend (auch tief unter dem Jahreshoch). Idee: absichern, Stop nachziehen.</td></tr>
    <tr><td>🚀 <b>Chance</b></td><td>Aufwärtstrend nahe am 52-Wochen-Hoch oder „Golden Cross“. Mit Stop-Idee (unter der 50-Tage-Linie, höchstens ca. 8 % unter Kurs).</td></tr>
    <tr><td>👀 <b>Beobachten</b></td><td>Rücksetzer an die 50-Tage-Linie im Aufwärtstrend. Möglicher Einstieg, wenn der Kurs wieder dreht.</td></tr>
    <tr><td>➖ <b>Keine Aktion</b></td><td>Nichts Auffälliges. Halten bzw. abwarten.</td></tr>
