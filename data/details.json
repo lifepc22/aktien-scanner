@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T15:32:44+00:00",
+"updated": "2026-12-21T16:02:58+00:00",
 "av": {
 "date": "2026-12-21",
 "used": 1,
@@ -246,20 +246,20 @@
 ]
 },
 "batch": [
-"AKAM",
-"ALAB",
-"AMD",
-"BE",
-"DELL",
-"DOCN",
-"GLXY",
-"IBM",
-"IONQ",
-"MRVL",
-"RKLB",
-"SNOW",
-"STRL",
-"TSM"
+"AAPL",
+"AMAT",
+"APLD",
+"ASML",
+"BABA",
+"CLSK",
+"CORZ",
+"CRWV",
+"ECHO",
+"HIVE",
+"HYNIX",
+"MARA",
+"RIOT",
+"ULTA"
 ],
 "stocks": {
 "MU": {
@@ -1199,6 +1199,16 @@
 "tk": "ASML",
 "news": [
 {
+"id": "3e095f88-1ae6-38a8-9d85-4313d0ac55bb",
+"t": "Chip-equipment stocks slide as House readies vote on Senate’s China chip bill",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html",
+"ts": 1797867354,
+"de": "Chipausrüster-Aktien fallen, da das Repräsentantenhaus über das China-Chipgesetz des Senats abstimmen will.",
+"s": "n",
+"r": 3
+},
+{
 "id": "b1c6735d-9625-3546-a767-f19b73301d7c",
 "t": "ASML reports transactions and completion of its current share buyback program",
 "src": "GlobeNewswire",
@@ -1287,19 +1297,9 @@
 "de": "Wells Fargo nennt 8 Halbleiter-Top-Picks für 2027 und erwartet 42 % Branchenwachstum",
 "s": "p",
 "r": 2
-},
-{
-"id": "9aebc07b-ff18-35af-becb-5602e6e35ecd",
-"t": "Lam Research Is Down 54% From Its June High. Wells Fargo Still Sees $215",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-down-54-june-182029813.html",
-"ts": 1797618029,
-"de": "Lam Research 54 % unter Juni-Hoch; Wells Fargo sieht weiterhin Kursziel 215 $",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-21T14:02+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 28,
@@ -1317,10 +1317,10 @@
 "asOf": "2026-12-21"
 },
 "tgt": {
-"a": 1969.0665,
-"md": 2037.2024,
-"h": 2817.3257,
-"l": 829.1961,
+"a": 1967.8011,
+"md": 2035.8933,
+"h": 2815.5151,
+"l": 828.6633,
 "n": 16,
 "src": "Yahoo",
 "asOf": "2026-12-21"
@@ -1346,19 +1346,19 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 1.01,
+"vol": 1.07,
 "oi": 0.89,
-"pv": 8868,
-"cv": 8794,
-"po": 33513,
-"co": 37755,
+"pv": 6575,
+"cv": 6132,
+"po": 33515,
+"co": 37757,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 22.408,
-"pe": 35.4005,
-"mc": 552854749184.0,
+"pf": 21.7859,
+"pe": 34.4178,
+"mc": 537507397632.0,
 "nm": 34.135,
 "gm": 54.337,
 "rg": 55.2,
@@ -1372,7 +1372,7 @@
 "mean": 1.3659,
 "n": 16
 },
-"at": "2026-12-21T14:02+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "AAPL": {
 "rd": {
@@ -1386,6 +1386,36 @@
 },
 "tk": "AAPL",
 "news": [
+{
+"id": "65a5b471-e53e-4a36-ad52-b7ed9d4c3a19",
+"t": "Apple's iPhone settlement deadline is today. Here's how to claim up to $95.",
+"src": "Yahoo Personal Finance",
+"url": "https://finance.yahoo.com/personal-finance/banking/article/apples-iphone-settlement-deadline-is-today-heres-how-to-claim-up-to-95-151147358.html",
+"ts": 1797865907,
+"de": "Frist für den iPhone-Vergleich von Apple endet heute; so fordern Sie bis zu 95 $ zurück.",
+"s": "o",
+"r": 2
+},
+{
+"id": "4b5a9c7d-842e-3700-a9ff-cd3a79bfe8ff",
+"t": "Stock markets firmer on AI recovery",
+"src": "AFP",
+"url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+"ts": 1797865045,
+"de": "Aktienmärkte fester dank Erholung bei KI-Werten.",
+"s": "p",
+"r": 2
+},
+{
+"id": "4c9d12e9-0d78-365a-9a82-382380d77862",
+"t": "Only These 3 Magnificent 7 Stocks Are Up in 2026",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/only-3-magnificent-7-stocks-135225242.html",
+"ts": 1797861145,
+"de": "Nur drei der Magnificent-7-Aktien liegen 2026 im Plus.",
+"s": "o",
+"r": 2
+},
 {
 "id": "e25a8021-7321-3cc7-8789-fa9089689d0c",
 "t": "Apple’s AI Deadline Is 2027. Miss It and There Are “Some Tough Conversations,” per Mark Gurman. Holders Should Keep Score.",
@@ -1455,39 +1485,9 @@
 "de": "Besitzen Sie eines dieser iPhones? Sichern Sie sich Ihren Anteil an Apples 250-Mio.-$-Zahlung.",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144769283",
-"t": "Meta Leads the AI Glasses Race as Apple, OpenAI and Markets Raise the Stakes and More: This Week in Appleverse",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=7aff054db014b0b0c949cbb6ad1f1032c257af62ae22e703573787c8fed4f9de",
-"ts": 1797753607,
-"de": "Meta führt das KI-Brillen-Rennen, während Apple, OpenAI und Märkte den Einsatz erhöhen",
-"s": "o",
-"r": 2
-},
-{
-"id": "4130efef-eced-3e5a-800d-ae57f98b76eb",
-"t": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/apple-magnificent-seven-michael-hartnetts-202002539.html",
-"ts": 1797711602,
-"de": "Apple gehört zu den Magnificent Seven und laut Hartnett zu „Cloud 9“. Welches stimmt wirklich?",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144746866",
-"t": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=3d7bdaef473f027fc6356e8db92dce13167df13ec8f3aacbf792dbb009469993",
-"ts": 1797699450,
-"de": "Trump sagt, er würde Fed-Gouverneurin Lisa Cook „gerne“ entlassen, die Zinserhöhungen befürwortet.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-21T14:02+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -1577,19 +1577,19 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 1.65,
+"vol": 0.55,
 "oi": 1.02,
-"pv": 83671,
-"cv": 50793,
+"pv": 124079,
+"cv": 225430,
 "po": 127778,
 "co": 125232,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 31.9457,
-"pe": 36.5937,
-"mc": 4908390023168.0,
+"pf": 32.3132,
+"pe": 37.0146,
+"mc": 4964846927872.0,
 "nm": 27.604,
 "gm": 48.786,
 "rg": 11.7,
@@ -1603,7 +1603,7 @@
 "mean": 2.1591,
 "n": 38
 },
-"at": "2026-12-21T14:02+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "AMZN": {
 "rd": {
@@ -9535,6 +9535,26 @@
 "tk": "CRWV",
 "news": [
 {
+"id": "235376db-7315-3ec7-967f-ff0cfd4b038f",
+"t": "‘Big Short’ Investor Steve Eisman Says CoreWeave Could Go Bankrupt and Sketched a $100 Million Bet Against Its Debt. CRWV Still Soared 36% Last Week",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/big-short-investor-steve-eisman-142414375.html",
+"ts": 1797863054,
+"de": "Investor Steve Eisman sagt, CoreWeave könnte pleitegehen; CRWV stieg letzte Woche dennoch um 36 %.",
+"s": "n",
+"r": 3
+},
+{
+"id": "f203f52e-eff6-349d-b413-d7f885abf61e",
+"t": "AI’s Build-Out “Really Comes Down to a Financing Question.” Micron’s Neocloud Buyers Feel It First",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/ai-build-really-comes-down-142035222.html",
+"ts": 1797862835,
+"de": "KI-Ausbau hängt laut Aussage wirklich an einer Finanzierungsfrage; Neocloud-Kunden von Micron spüren es zuerst.",
+"s": "n",
+"r": 2
+},
+{
 "id": "18c197bf-1084-36d0-9287-8e60197df2e0",
 "t": "Anthropic's Surprise Nasdaq-100 Entry Could Trigger Millions in ETF Buying",
 "src": "GuruFocus.com",
@@ -9575,6 +9595,16 @@
 "r": 2
 },
 {
+"id": "fh144784471",
+"t": "Cantor Fitzgerald Maintains Overweight on CoreWeave, Raises Price Target to $104",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=924e7451006bb6952564c54941e6fb0e60642908b178246499d58b5cbbbeed76",
+"ts": 1797839961,
+"de": "Cantor Fitzgerald bestätigt Overweight für CoreWeave und hebt Kursziel auf 104 $ an.",
+"s": "p",
+"r": 5
+},
+{
 "id": "021440cb-09e8-3564-a074-ceb767267f78",
 "t": "‘Big Short’ Steve Eisman Says CoreWeave Could Go Bankrupt — Here’s How Wall Street Could Bet $100M Against Its Debt",
 "src": "Stocktwits",
@@ -9585,57 +9615,27 @@
 "r": 4
 },
 {
-"id": "4e90c50c-a572-32a8-bc3c-b7436415e056",
+"id": "fh144781639",
 "t": "CoreWeave Is the Real Loser in OpenAI’s Lender Squeeze. $22.4 Billion Says Why",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-real-loser-openai-lender-022017982.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=38c22d497e6213ebed60bff517a7b542cc18e337fcf09b6c6d477115abd74a33",
 "ts": 1797819617,
-"de": "CoreWeave ist der eigentliche Verlierer der Kreditklemme bei OpenAI; 22,4 Milliarden Dollar zeigen warum.",
-"s": "n",
-"r": 4
-},
-{
-"id": "487a09f4-1b54-387c-811a-537d69ecab1a",
-"t": "3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-watch-010830154.html",
-"ts": 1797815310,
-"de": "3 KI-Infrastruktur-Aktien im Blick nach Anthropic-Verschärfung der Claude-Trainingsregeln",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144779462",
-"t": "Wall Street Stretches Its Rally to Three Days as Washington Tightens the Screws on AI Chips",
-"src": "ChartMill",
-"url": "https://finnhub.io/api/news?id=82be1e286cece5191e03f0b6dc6a60998e4fd3087e7403937dfc38ead181cbab",
-"ts": 1797803178,
-"de": "Wall Street verlängert Rally auf drei Tage, während Washington die Schrauben bei KI-Chips anzieht.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fcb907d4-a153-30c5-813b-304d2d5166a6",
-"t": "“Close to a Trillion Dollars” of AI Debt Is Coming. Oracle and CoreWeave Will Pay Up to Get Theirs",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/close-trillion-dollars-ai-debt-192103542.html",
-"ts": 1797794463,
-"de": "„Fast eine Billion Dollar“ an KI-Schulden kommen; Oracle und CoreWeave zahlen viel, um sie zu bekommen.",
+"de": "CoreWeave ist der eigentliche Verlierer der Kreditklemme bei OpenAI; 22,4 Mrd. $ zeigen warum.",
 "s": "n",
 "r": 3
 },
 {
-"id": "3f5d402c-33c0-34a5-b64a-6aed4aea2281",
-"t": "Insiders Are Pouring Millions Into These 3 Tech Stocks After Major Sell-Offs",
-"src": "MarketBeat",
-"url": "https://finance.yahoo.com/markets/stocks/articles/insiders-pouring-millions-3-tech-162000049.html",
-"ts": 1797783600,
-"de": "Insider kaufen nach starken Verkäufen für Millionen Aktien in drei Technologiewerten.",
-"s": "p",
+"id": "fh144773772",
+"t": "3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=309776059fc19b24f4c81e43289bc4da17fa20115ad72bef8df2afc7a211af8f",
+"ts": 1797815310,
+"de": "Drei KI-Infrastrukturaktien im Blick nach Anthropics strengeren Claude-Trainingsregeln.",
+"s": "o",
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T13:32+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -9725,19 +9725,19 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 1.32,
+"vol": 2.21,
 "oi": 0.99,
-"pv": 99008,
-"cv": 75106,
-"po": 555348,
+"pv": 63000,
+"cv": 28493,
+"po": 555356,
 "co": 561736,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": -34.1962,
+"pf": -33.4631,
 "pe": null,
-"mc": 31259107328.0,
+"mc": 30588987392.0,
 "nm": -25.561,
 "gm": 66.751,
 "rg": 168.2,
@@ -9751,7 +9751,7 @@
 "mean": 1.8139,
 "n": 41
 },
-"at": "2026-12-21T13:32+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "APLD": {
 "rd": {
@@ -9866,7 +9866,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-21T13:32+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 17,
@@ -9956,19 +9956,19 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 0.62,
+"vol": 0.32,
 "oi": 0.4,
-"pv": 13681,
-"cv": 22081,
+"pv": 4566,
+"cv": 14205,
 "po": 127076,
 "co": 316959,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": -17.1743,
+"pf": -14.7975,
 "pe": null,
-"mc": 3710290176.0,
+"mc": 3548513024.0,
 "nm": -53.033,
 "gm": 21.646,
 "rg": 322.4,
@@ -9982,7 +9982,7 @@
 "mean": 1.3529,
 "n": 17
 },
-"at": "2026-12-21T13:32+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "AMAT": {
 "rd": {
@@ -9996,6 +9996,26 @@
 },
 "tk": "AMAT",
 "news": [
+{
+"id": "3e095f88-1ae6-38a8-9d85-4313d0ac55bb",
+"t": "Chip-equipment stocks slide as House readies vote on Senate’s China chip bill",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html",
+"ts": 1797867354,
+"de": "Chipausrüster-Aktien fallen, da das Repräsentantenhaus über das China-Chipgesetz des Senats abstimmen will.",
+"s": "n",
+"r": 3
+},
+{
+"id": "9ad8e9f3-e8c2-3bb1-b5ac-bc414229a9e2",
+"t": "China Will Be “Completely Semiconductor Independent by 2030,” per David Sacks. Nvidia’s China Upside Has an Expiry Date",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/china-completely-semiconductor-independent-2030-143748146.html",
+"ts": 1797863868,
+"de": "David Sacks: China wird bis 2030 komplett halbleiterunabhängig; Nvidias China-Chance hat ein Verfallsdatum.",
+"s": "n",
+"r": 3
+},
 {
 "id": "c5df1eca-4efc-3970-b04f-b4e21722ee63",
 "t": "Micron Can “Hold Everybody Else Up” for Years, per Andrew Ross Sorkin. His Gouging Complaint Is Also a Bull Case",
@@ -10057,23 +10077,13 @@
 "r": 3
 },
 {
-"id": "c7e07870-cea6-3581-996f-2621b58fb59a",
-"t": "Micron’s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/micron-sequential-growth-went-74-193930298.html",
-"ts": 1797622770,
-"de": "Micron-Wachstum fiel auf 74 %, 31 %, 17 %, dann 7 % Prognose; die Verlangsamung, nicht die Nachfrage, drückte die Aktie",
-"s": "n",
-"r": 2
-},
-{
-"id": "9aebc07b-ff18-35af-becb-5602e6e35ecd",
+"id": "fh144734036",
 "t": "Lam Research Is Down 54% From Its June High. Wells Fargo Still Sees $215",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-down-54-june-182029813.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=56c031d441b13640a245013520eda2fce3aba36983a15d3d4093806fa897025b",
 "ts": 1797618029,
-"de": "Lam Research ist 54 % unter dem Juni-Hoch; Wells Fargo sieht weiter 215 Dollar",
-"s": "o",
+"de": "Lam Research ist seit dem Juni-Hoch um 54 % gefallen; Wells Fargo sieht weiterhin 215 $.",
+"s": "p",
 "r": 2
 },
 {
@@ -10085,19 +10095,9 @@
 "de": "Warum steigt die Lam-Research-Aktie?",
 "s": "o",
 "r": 2
-},
-{
-"id": "12484bc4-7dae-38db-ae86-13e5deebd7fc",
-"t": "What Just Happened To Applied Materials Stock?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/just-happened-applied-materials-stock-163101340.html",
-"ts": 1797611461,
-"de": "Was ist gerade mit der Applied-Materials-Aktie passiert?",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-21T13:32+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -10152,19 +10152,19 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 0.52,
+"vol": 0.89,
 "oi": 0.94,
-"pv": 9761,
-"cv": 18778,
+"pv": 6683,
+"cv": 7475,
 "po": 71696,
 "co": 76339,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 13.2388,
-"pe": 25.8676,
-"mc": 258382495744.0,
+"pf": 12.6713,
+"pe": 24.7589,
+"mc": 247307599872.0,
 "nm": 29.286,
 "gm": 49.988,
 "rg": 53.1,
@@ -10178,7 +10178,7 @@
 "mean": 1.45,
 "n": 35
 },
-"at": "2026-12-21T13:32+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "ULTA": {
 "rd": {
@@ -10293,7 +10293,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T13:32+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 16,
@@ -10383,19 +10383,19 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 2.06,
-"oi": 1.01,
-"pv": 2201,
-"cv": 1069,
-"po": 9911,
-"co": 9770,
+"vol": 2.48,
+"oi": 1.02,
+"pv": 2131,
+"cv": 860,
+"po": 10004,
+"co": 9772,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 19.7691,
-"pe": 23.1549,
-"mc": 26676746240.0,
+"pf": 19.2003,
+"pe": 22.0565,
+"mc": 26133655552.0,
 "nm": 9.339,
 "gm": 43.059,
 "rg": 7.8,
@@ -10409,7 +10409,7 @@
 "mean": 1.75,
 "n": 25
 },
-"at": "2026-12-21T13:32+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "MARA": {
 "rd": {
@@ -10432,6 +10432,36 @@
 "de": "Cantor Fitzgerald senkt MARA Holdings auf Neutral von Overweight.",
 "s": "n",
 "r": 5
+},
+{
+"id": "fh144784474",
+"t": "This Nebius Group Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Monday",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=719c0f61baddf1607d769dc911371defd76ad089530c2d76e73d843480594d90",
+"ts": 1797850331,
+"de": "Dieser Nebius-Analyst ist nicht mehr bullisch; hier sind die Top-5-Abstufungen für Montag.",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144784236",
+"t": "Cantor Fitzgerald Downgrades MARA Holdings to Neutral, Lowers Price Target to $5",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=880968422df875b1b4bb40ec442ec2a23c7afc0441cf606c12485e3e3d9f4cd6",
+"ts": 1797840885,
+"de": "Cantor Fitzgerald stuft MARA auf Neutral ab und senkt das Kursziel auf 5 $.",
+"s": "n",
+"r": 5
+},
+{
+"id": "91243c1b-3eb1-3bc0-b3f4-ea830d36ef27",
+"t": "Strategy’s “Triple-Flywheel” Could Reach $100 Trillion, Michael Saylor Claims. It Only Works if the Stock Trades Above Its Bitcoin",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/strategy-triple-flywheel-could-reach-065928911.html",
+"ts": 1797836368,
+"de": "Saylors Triple-Flywheel könnte 100 Bio. $ erreichen, funktioniert aber nur über dem Bitcoin-Wert.",
+"s": "o",
+"r": 2
 },
 {
 "id": "61ac02f5-1175-3d69-a52a-35bffbce6330",
@@ -10492,39 +10522,9 @@
 "de": "Kevin O'Leary hält Bitcoin-Fall auf 25.000 $ für möglich; Citi senkt Kursziel für Strategy auf 105 $.",
 "s": "n",
 "r": 2
-},
-{
-"id": "b5e3d5df-1ae9-3894-9f86-7ce7d257bc7b",
-"t": "Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is “Ten Years Ahead”",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-soars-8-chip-stocks-152700563.html",
-"ts": 1797521220,
-"de": "Nvidia steigt 8% vor der Lutnick-Anhörung; Trump soll laut Berichten gesagt haben, Huang sei „zehn Jahre voraus“.",
-"s": "p",
-"r": 3
-},
-{
-"id": "fh144729024",
-"t": "'Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers'- Bloomberg",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=2b3a9d775db2bb67d49a5414a45c87f7497d9fc366465971be9a089b5aea27fb",
-"ts": 1797518863,
-"de": "Nvidia schlägt neue Umsatzbeteiligungs-Bedingungen für Cloud-Anbieter vor – Bloomberg",
-"s": "o",
-"r": 2
-},
-{
-"id": "8a9756c5-fea6-3771-9a6e-1e3e9162818c",
-"t": "CLSK vs MARA: comparing Bitcoin mining holdings and valuations",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/crypto/articles/clsk-vs-mara-comparing-bitcoin-134048828.html",
-"ts": 1797514848,
-"de": "CLSK vs. MARA: Vergleich von Bitcoin-Mining-Beständen und Bewertungen",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-21T13:32+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 10,
@@ -10600,19 +10600,19 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 0.13,
+"vol": 0.37,
 "oi": 0.68,
-"pv": 16192,
-"cv": 125094,
+"pv": 10080,
+"cv": 27317,
 "po": 282001,
 "co": 413478,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": -6.2415,
+"pf": -5.9009,
 "pe": null,
-"mc": 1952528256.0,
+"mc": 1845991424.0,
 "nm": 0.0,
 "gm": 32.624,
 "rg": -34.9,
@@ -10626,7 +10626,7 @@
 "mean": 2.3125,
 "n": 14
 },
-"at": "2026-12-21T13:32+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "CLSK": {
 "rd": {
@@ -10645,6 +10645,16 @@
 "ts": 1797840357,
 "de": "CleanSpark erhält Texas-Stromgenehmigung für 585 MW: Was hat sich geändert?",
 "s": "p",
+"r": 5
+},
+{
+"id": "fh144784358",
+"t": "Cantor Fitzgerald Maintains Overweight on Cleanspark, Lowers Price Target to $9",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=b9ca651da1c47883e995ae6c7ea01b368cdaccb34fe1bdeece8290279c2bd336",
+"ts": 1797839662,
+"de": "Cantor Fitzgerald bestätigt Overweight für CleanSpark und senkt das Kursziel auf 9 $.",
+"s": "o",
 "r": 5
 },
 {
@@ -10726,19 +10736,9 @@
 "de": "Ist CleanSpark nach Texas-Genehmigung für Grundlast unterbewertet?",
 "s": "p",
 "r": 3
-},
-{
-"id": "fh144736545",
-"t": "Hut 8, Cipher Digital, Galaxy and CleanSpark surge after confirming ERCOT Batch Zero baseload",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=948d9a2c2b0a60ce1685c51f60e6912fadb706050186a3759b84eb0b07d47714",
-"ts": 1797537162,
-"de": "Hut 8, Cipher Digital, Galaxy und CleanSpark steigen nach Bestätigung der ERCOT-Batch-Zero-Grundlast",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-21T13:32+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 15,
@@ -10814,19 +10814,19 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 0.19,
+"vol": 0.2,
 "oi": 0.25,
-"pv": 5401,
-"cv": 28204,
+"pv": 1772,
+"cv": 8875,
 "po": 85819,
 "co": 343017,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": -3.1792,
+"pf": -3.0868,
 "pe": null,
-"mc": 1432803584.0,
+"mc": 1391148032.0,
 "nm": -171.211,
 "gm": 40.627,
 "rg": -45.9,
@@ -10840,7 +10840,7 @@
 "mean": 1.4375,
 "n": 15
 },
-"at": "2026-12-21T13:32+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "RIOT": {
 "rd": {
@@ -10851,6 +10851,16 @@
 },
 "tk": "RIOT",
 "news": [
+{
+"id": "fh144784415",
+"t": "Cantor Fitzgerald Maintains Overweight on Riot Platforms, Lowers Price Target to $33",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=5df306ad4322a45fea69b26a3feb20a5c024a430681bfcedeae20794e78af891",
+"ts": 1797841075,
+"de": "Cantor Fitzgerald bestätigt Overweight für Riot Platforms und senkt das Kursziel auf 33 $.",
+"s": "o",
+"r": 5
+},
 {
 "id": "61ac02f5-1175-3d69-a52a-35bffbce6330",
 "t": "Hut 8 Is Down 55% From Its June High With $35.4 Billion of AI Leases Signed. Is the Selloff Overdone?",
@@ -10940,19 +10950,9 @@
 "de": "BTIG sieht mit 65 $ Kursziel den 83%-Ausverkauf bei IREN als übertrieben an.",
 "s": "o",
 "r": 2
-},
-{
-"id": "a2560bed-635c-3de6-bda5-3a5fe2de344b",
-"t": "Michael Saylor’s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-strategy-bought-just-200212715.html",
-"ts": 1797364932,
-"de": "Strategy kaufte letzte Woche nur 500 Bitcoin; MSTR-Aktie fiel binnen eines Monats um 49% auf ein Mehrjahrestief.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-21T13:32+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -11007,19 +11007,19 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 0.05,
+"vol": 0.06,
 "oi": 0.83,
-"pv": 10964,
-"cv": 224894,
-"po": 226637,
+"pv": 7317,
+"cv": 131891,
+"po": 226683,
 "co": 274567,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": -20.3598,
+"pf": -19.6679,
 "pe": null,
-"mc": 6899633152.0,
+"mc": 6665142784.0,
 "nm": -210.794,
 "gm": 23.855,
 "rg": 0.7,
@@ -11033,7 +11033,7 @@
 "mean": 1.3478,
 "n": 23
 },
-"at": "2026-12-21T13:32+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "HIVE": {
 "rd": {
@@ -11044,6 +11044,16 @@
 },
 "tk": "HIVE",
 "news": [
+{
+"id": "fh144784405",
+"t": "Cantor Fitzgerald Maintains Overweight on HIVE Digital Technologies, Lowers Price Target to $2.4",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=fb4f40e5151c8dbc901283b49b91b7bad0e15324c95451062641ff60a005fec2",
+"ts": 1797840660,
+"de": "Cantor Fitzgerald bestätigt Overweight für HIVE Digital Technologies und senkt das Kursziel auf 2,4 $.",
+"s": "o",
+"r": 5
+},
 {
 "id": "79e5e90a-f980-3180-854d-1b303987b709",
 "t": "Hive CEO says efficient machines keep mining margin near 18%",
@@ -11095,7 +11105,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-21T13:32+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -11150,19 +11160,19 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 0.16,
+"vol": 0.43,
 "oi": 0.13,
-"pv": 189,
-"cv": 1160,
+"pv": 281,
+"cv": 652,
 "po": 14536,
 "co": 107945,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 15.8,
+"pf": 15.1,
 "pe": null,
-"mc": 437467616.0,
+"mc": 418086144.0,
 "nm": -118.346,
 "gm": 31.637,
 "rg": -2.7,
@@ -11176,7 +11186,7 @@
 "mean": null,
 "n": 9
 },
-"at": "2026-12-21T13:32+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "CORZ": {
 "rd": {
@@ -11187,6 +11197,16 @@
 },
 "tk": "CORZ",
 "news": [
+{
+"id": "fh144784028",
+"t": "Cantor Fitzgerald Maintains Overweight on Core Scientific, Lowers Price Target to $21",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=05b233386dc63172db6a407e9fd3d83a0b759fb75fa51a6015726302d61b7cf7",
+"ts": 1797839843,
+"de": "Cantor Fitzgerald bestätigt Overweight für Core Scientific und senkt das Kursziel auf 21 $.",
+"s": "n",
+"r": 5
+},
 {
 "id": "2ba95cfa-6104-3903-adec-626410456f21",
 "t": "CoreWeave Soars 9%, Nebius Up 10% on Anthropic’s $17 Billion Nvidia Chip Hunt",
@@ -11276,19 +11296,9 @@
 "de": "TeraWulf im Monatsverlauf 32% gefallen trotz Wandel zu KI-Rechenzentren; kann WULF das KeyBanc-Ziel von 14 $ bis 2028 erreichen?",
 "s": "n",
 "r": 2
-},
-{
-"id": "9cb75d7a-cd58-3b0e-bf72-2f63a3b52879",
-"t": "The Most Unloved AI Stocks Look Like Opportunities",
-"src": "Barrons.com",
-"url": "https://finance.yahoo.com/m/9cb75d7a-cd58-3b0e-bf72-2f63a3b52879/the-most-unloved-ai-stocks.html",
-"ts": 1797262140,
-"de": "Die am meisten verschmähten KI-Aktien wirken wie Chancen",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-21T13:32+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -11378,19 +11388,19 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 0.95,
+"vol": 2.22,
 "oi": 0.51,
-"pv": 14688,
-"cv": 15395,
-"po": 242166,
+"pv": 10070,
+"cv": 4544,
+"po": 242170,
 "co": 478736,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 61.7513,
+"pf": 64.3973,
 "pe": null,
-"mc": 3853944832.0,
+"mc": 3745995776.0,
 "nm": -18.31,
 "gm": 44.06,
 "rg": 187.1,
@@ -11404,7 +11414,7 @@
 "mean": 1.3043,
 "n": 22
 },
-"at": "2026-12-21T13:32+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "ECHO": {
 "rd": {
@@ -11456,7 +11466,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-21T13:32+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 9,
@@ -11539,19 +11549,19 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 0.6,
+"vol": 0.78,
 "oi": 0.3,
-"pv": 5950,
-"cv": 9926,
-"po": 45106,
-"co": 149058,
+"pv": 5708,
+"cv": 7303,
+"po": 45190,
+"co": 149138,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 5.9452,
-"pe": 3.6998,
-"mc": 29691410432.0,
+"pf": 5.9283,
+"pe": 3.6893,
+"mc": 29607026688.0,
 "nm": 81.288,
 "gm": 32.491,
 "rg": -68.8,
@@ -11565,7 +11575,7 @@
 "mean": 1.4,
 "n": 11
 },
-"at": "2026-12-21T13:32+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "BABA": {
 "rd": {
@@ -11580,6 +11590,16 @@
 "tk": "BABA",
 "news": [
 {
+"id": "9ad8e9f3-e8c2-3bb1-b5ac-bc414229a9e2",
+"t": "China Will Be “Completely Semiconductor Independent by 2030,” per David Sacks. Nvidia’s China Upside Has an Expiry Date",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/china-completely-semiconductor-independent-2030-143748146.html",
+"ts": 1797863868,
+"de": "China wird laut David Sacks bis 2030 vollständig halbleiterunabhängig. Nvidias China-Chance hat ein Ablaufdatum.",
+"s": "o",
+"r": 2
+},
+{
 "id": "4d45644f-1d80-3329-8fd6-971c07c031b6",
 "t": "Explainer-How a new US bill aims to limit chip access for China's AI giants",
 "src": "Reuters",
@@ -11588,6 +11608,16 @@
 "de": "Erklärung: Wie ein neues US-Gesetz den Zugang Chinas zu KI-Chips begrenzen soll.",
 "s": "n",
 "r": 4
+},
+{
+"id": "fh144784153",
+"t": "Why Is Alibaba Stock Surging Monday?",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=329813a33d0692f9a8f680fe1a51613920ffbc804493b986bfbeaa42bc333794",
+"ts": 1797848880,
+"de": "Warum steigt die Alibaba-Aktie am Montag?",
+"s": "p",
+"r": 3
 },
 {
 "id": "054a8e54-b904-392f-ab3d-a30beae96f13",
@@ -11658,29 +11688,9 @@
 "de": "China-Cloud-Riesen wollen Speicherbestellungen laut Berichten kürzen; SK Hynix’ Langfristverträge auf dem Prüfstand.",
 "s": "n",
 "r": 2
-},
-{
-"id": "77880ed7-91fa-3bcb-8b03-19e73f175086",
-"t": "“22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/22-communist-chinese-compute-chips-200517694.html",
-"ts": 1797624317,
-"de": "Senator Ricketts: 22% der chinesischen Rechenleistung stammen von unseren Chips; Nvidias Exportstreit wird schwieriger.",
-"s": "n",
-"r": 2
-},
-{
-"id": "02217b25-da17-3928-ba84-45349cf289d3",
-"t": "Open Models Do Most of the Job “for 10% of the Price,” per Scott Galloway. That’s Bad News for Anthropic",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/open-models-most-job-10-193828603.html",
-"ts": 1797622708,
-"de": "Offene Modelle erledigen den Großteil der Arbeit für 10% des Preises, laut Scott Galloway.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-21T13:32+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11698,10 +11708,10 @@
 "asOf": "2026-12-21"
 },
 "tgt": {
-"a": 154.4313,
-"md": 156.0768,
-"h": 204.4457,
-"l": 77.6912,
+"a": 154.3898,
+"md": 156.0348,
+"h": 204.3907,
+"l": 77.6703,
 "n": 40,
 "src": "Yahoo",
 "asOf": "2026-12-21"
@@ -11756,19 +11766,19 @@
 "asOf": "2026-12-21"
 },
 "pc": {
-"vol": 3.8,
+"vol": 2.18,
 "oi": 0.38,
-"pv": 49945,
-"cv": 13137,
+"pv": 25971,
+"cv": 11936,
 "po": 161509,
 "co": 425827,
 "exp": 4,
 "asOf": "2026-12-21"
 },
 "yfund": {
-"pf": 9.2185,
-"pe": 12.4279,
-"mc": 208223469568.0,
+"pf": 9.4004,
+"pe": 12.6731,
+"mc": 212331167744.0,
 "nm": 10.959,
 "gm": 37.915,
 "rg": 9.6,
@@ -11782,11 +11792,31 @@
 "mean": 1.375,
 "n": 40
 },
-"at": "2026-12-21T13:32+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
 "news": [
+{
+"id": "e583d57d-0d01-3095-b791-edc81d0add15",
+"t": "Asian Equities Traded in the US as American Depositary Receipts Advance in Monday Trading",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154619725.html",
+"ts": 1797867979,
+"de": "Asiatische Aktien steigen im US-Handel als American Depositary Receipts am Montag.",
+"s": "p",
+"r": 2
+},
+{
+"id": "6f9d1b36-edc0-392c-8ea6-85ec79885474",
+"t": "“Sold Out of HBM for Calendar 2027,” Says Micron’s CEO. Samsung’s Faster HBM4E Comes Too Late to Dent It",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/sold-hbm-calendar-2027-says-135103948.html",
+"ts": 1797861063,
+"de": "Micron-CEO: HBM für das Kalenderjahr 2027 ist ausverkauft; Samsungs schnellerer HBM4E kommt zu spät, um dem zu schaden.",
+"s": "p",
+"r": 5
+},
 {
 "id": "0c1f8bc7-3289-33a7-a70a-f1278346b4c9",
 "t": "Global chip stocks climb as Asian gains spark hopes for AI rebound",
@@ -11866,29 +11896,9 @@
 "de": "HBM soll 2027 im Jahresvergleich um das Dreifache wachsen, sagt Micron-CEO; Überhang geht an SK Hynix.",
 "s": "p",
 "r": 3
-},
-{
-"id": "a17695f3-349a-350f-adec-8fa2e35a6649",
-"t": "TD Cowen’s $1,200 Target Says Micron’s Selloff Went Too Far",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/td-cowen-1-200-target-052433361.html",
-"ts": 1797657873,
-"de": "TD Cowens Kursziel von 1.200 $: Micron-Ausverkauf ging zu weit.",
-"s": "p",
-"r": 4
-},
-{
-"id": "38448e5d-8bba-3bcd-b331-b0e866736754",
-"t": "Not Good: China’s Cloud Giants Reportedly Want to Cut Memory Orders. SK Hynix’s Long-Term Deals Face Their First Test",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/not-good-china-cloud-giants-235029228.html",
-"ts": 1797637829,
-"de": "China-Cloudriesen sollen Speicherbestellungen kürzen, erster Test für langfristige SK-hynix-Verträge",
-"s": "n",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-21T13:32+00:00",
+"newsAsOf": "2026-12-21T16:02+00:00",
 "tgt": {
 "a": 2719844.8,
 "md": 2621000.0,
@@ -11915,7 +11925,7 @@
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-21T13:32+00:00"
+"at": "2026-12-21T16:02+00:00"
 },
 "LNVGY": {
 "rd": {
