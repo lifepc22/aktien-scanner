@@ -2333,13 +2333,14 @@ function renderFresh(){
   const nA=(DATA.S&&DATA.S.actions||[]).length;
   const H=DATA.H,bad=H?(H.items||[]).filter(i=>i.status!=='ok').length:0,M=DATA.M;
   const xOk=DATA.X&&hAge(DATA.X.updated)<10;
-  const sum=`<span class="fsum"><span class="dot gr"></span>Kurse: Schluss ${d?WDN[d.getDay()]+' '+isoDE(DATA.latest):'?'}</span>
+  const kAge=hAge(P.updated),kOk=P.intraday?kAge<2:kAge<30;
+  const sum=`<span class="fsum"><span class="dot ${kOk?'gr':'ye'}"></span>${P.intraday?`Kurse: ${WDN[up.getDay()]} ${up.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})} Uhr (Handel läuft)`:`Kurse: Schluss ${d?WDN[d.getDay()]+' '+isoDE(DATA.latest):'?'}`}</span>
     <span class="fsum"><span class="dot ${xOk?'gr':'re'}"></span>News &amp; Analysten ${DATA.X?new Date(DATA.X.updated).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'}):'–'}</span>
     ${M?`<span class="fsum">${{g:'🟢',a:'🟡',r:'🔴'}[M.st]||''} Markt: ${esc(M.label)}</span>`:''}
     ${bad||(H&&hAge(H.checked)>3)?`<span class="fsum warn">⚠ ${bad||1} Hinweis${bad>1?'e':''} zum Datenstand</span>`:`<span class="fsum"><span class="dot gr"></span>Systemcheck ok</span>`}
     <span class="fsum" style="color:var(--blu)">Details ▾</span>`;
   box.innerHTML=`<details class="freshd"><summary>${sum}</summary><div class="fresh">`+
-   `<div class="fr"><span class="dot gr"></span>Kurse &amp; Chart: Schluss ${d?WDN[d.getDay()]+' '+isoDE(DATA.latest):'?'} · Yahoo Finance · aktualisiert ${up.toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})}</div>
+   `<div class="fr"><span class="dot gr"></span>Kurse: ${P.intraday?'Zwischenstand im laufenden US-Handel (ca. stündlich, ~15 Min. verzögert)':'Schluss '+(d?WDN[d.getDay()]+' '+isoDE(DATA.latest):'?')} · Chartverlauf: Tagesschlusskurse · Yahoo Finance · aktualisiert ${up.toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})}</div>
     <div class="fr"><span class="dot ${DATA.X&&hAge(DATA.X.updated)<10?'gr':'re'}"></span>News (deutsch), Analysten, Insider, Leerverkäufe, Optionen: ${DATA.X?'letzter Abruf '+new Date(DATA.X.updated).toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})+' · rotierend, jede Aktie etwa alle 3 Stunden':'noch nicht geladen'} · Yahoo/Finnhub/Alpha Vantage/Reddit</div>
     ${ampBox()}
     <div class="fr"><span class="dot ${Object.keys(DATA.A||{}).length?'gr':'ye'}"></span>Einschätzungstexte (Fazit, Risiken, Bilanz): ${Object.keys(DATA.A||{}).length?'automatisch aus aktuellen Daten, '+Object.keys(DATA.A).length+' Werte':'Tiefenanalyse vom '+DEFAULT_ADATE+' ('+age+' Tage alt)'} – jeder Kasten zeigt seinen Stand</div>
@@ -2659,6 +2660,10 @@ function quoteApply(tk){
   let p=d.price,chg=d.chg,src='Tagesschluss '+isoDE(d.asOf);
   if(st==='offen'&&lp&&now-lp.t<15*60000){
     p=lp.p;const ref=livePrevClose(tk);chg=ref?(p/ref-1)*100:chg;src='live Nasdaq/NYSE '+hhmm(lp.t);
+  }else if(st==='offen'&&ux&&ux.s==='reg'&&now-uT<75*60000&&ux.p>0&&uT>new Date(DATA.P.updated).getTime()){
+    // kein eigener Live-Schlüssel: verzögerter US-Kurs aus dem halbstündlichen Abruf (de_quotes.json)
+    const ref=livePrevClose(tk);
+    p=ux.p;chg=ref?(p/ref-1)*100:chg;src='US-Handel '+hhmm(uT)+' (verzögert)';
   }else if(st!=='offen'&&CURMODE==='EUR'&&q&&window.DEQ_FX&&now-qT<16*3600000&&q.p>0&&!(ux&&ux.s!=='reg'&&uT>qT+30*60000)){
     p=q.p*window.DEQ_FX;chg=q.pc?(q.p/q.pc-1)*100:chg;src=`${q.ex} ${hhmm(qT)} (Euro-Börsenkurs)`;
   }else if(st!=='offen'&&ux&&ux.s!=='reg'&&now-uT<6*3600000&&ux.p>0&&usClose){

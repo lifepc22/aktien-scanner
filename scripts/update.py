@@ -9,6 +9,9 @@ und schreibt:
 
 Nur Standardbibliothek, keine pip-Pakete nötig.
 Umgebungsvariable FINNHUB_KEY (optional): ohne Key fehlen nur die Earnings-Termine.
+INTRADAY=1: Zwischenstand während des US-Handels (Eilmeldungs-Ablauf, etwa stündlich). Der laufende
+Handelstag zählt dann als letzter (verzögerter) Kurs; Chartdateien und Finnhub-Bewertung werden nicht
+neu geschrieben bzw. abgefragt (die Bewertung vom letzten Tageslauf bleibt), damit das Repository klein bleibt.
 """
 import json
 import os
@@ -27,6 +30,7 @@ CHARTS = os.path.join(DATA, "charts")
 HIST_DAYS = 125         # so viele Handelstage (~6 Monate) gehen an die Webseite (Chart, RSI, SMA 20/50)
 EARN_WINDOW = 7         # Earnings-Warnung, wenn Termin in <= 7 Tagen
 SETUP_NEAR_HIGH = 0.05  # Setup: Kurs höchstens 5 % unter dem 52-Wochen-Hoch
+INTRADAY = os.environ.get("INTRADAY", "") == "1"
 
 
 def get_json(url, tries=3):
@@ -479,7 +483,7 @@ def main():
             c = [r[1] for r in rows]
             if sym == "^GSPC":  # Vergleichsmaßstab für die relative Stärke (Minervini)
                 spx_rs = rs_raw(c)
-            if sym == "^NDX":   # Vergleichslinie im Chart
+            if sym == "^NDX" and not INTRADAY:   # Vergleichslinie im Chart
                 write_chart("INDEX_NDX", sym, rows, meta.get("currency"))
             market[label] = {"price": round(c[-1], 2), "chg": round((c[-1] / c[-2] - 1) * 100, 2),
                              "asOf": rows[-1][0].isoformat()}
@@ -501,10 +505,11 @@ def main():
             if old_stocks.get(tk):          # letzten Stand behalten statt die Aktie von der Seite zu nehmen
                 prices[tk] = old_stocks[tk]
             continue
-        try:
-            write_chart(tk, ysym, vrows, meta.get("currency"))
-        except Exception as e:  # noqa: BLE001
-            print(f"    ! Chartdatei {tk}: {e}")
+        if not INTRADAY:
+            try:
+                write_chart(tk, ysym, vrows, meta.get("currency"))
+            except Exception as e:  # noqa: BLE001
+                print(f"    ! Chartdatei {tk}: {e}")
         rows = [r[:2] for r in vrows][-252:]   # Kennzahlen auf Basis von 1 Jahr (52 Wochen, reicht für SMA 200)
         closes = [c for _, c in rows]
         last, prev = closes[-1], closes[-2]
@@ -527,7 +532,9 @@ def main():
             else:
                 act["why"].append(vnote)
         val = None
-        if key:
+        if INTRADAY:
+            val = (old_stocks.get(tk) or {}).get("val")
+        elif key:
             try:
                 val = finnhub_valuation(key, item.get("finnhub", tk), debug=not prices)
             except Exception as e:  # noqa: BLE001
@@ -598,7 +605,8 @@ def main():
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     os.makedirs(DATA, exist_ok=True)
     with open(os.path.join(DATA, "prices.json"), "w", encoding="utf-8") as f:
-        json.dump({"updated": now, "source": "Yahoo Finance", "market": market, "spxRs": spx_rs, "stocks": prices}, f, ensure_ascii=False, indent=1)
+        json.dump({"updated": now, "source": "Yahoo Finance", "intraday": INTRADAY, "market": market, "spxRs": spx_rs,
+                   "stocks": prices}, f, ensure_ascii=False, indent=1)
     with open(os.path.join(DATA, "signals.json"), "w", encoding="utf-8") as f:
         order = {k: i for i, k in enumerate(LEVELS)}
         actions.sort(key=lambda a: order[a["lvl"]])

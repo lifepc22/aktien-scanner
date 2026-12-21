@@ -65,6 +65,25 @@ jobs:
             if [ "$RUNNING" = "0" ]; then gh workflow run update.yml && echo "Tagesupdate gestartet"; fi
           fi
 
+      - name: Kurse während des US-Handels auffrischen (etwa stündlich, ohne Chartdateien)
+        continue-on-error: true
+        env:
+          FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
+        run: |
+          DUE=$(python3 - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          now = datetime.now(timezone.utc)
+          up = datetime.fromisoformat(json.load(open("data/prices.json"))["updated"])
+          # US-Handel Mo–Fr ca. 14:30–21:00 UTC (Winterzeit; im Sommer eine Stunde früher, darum großzügig 13:30–21:00)
+          m = now.hour * 60 + now.minute
+          open_ = now.weekday() < 5 and 13 * 60 + 45 <= m <= 21 * 60
+          print("1" if open_ and (now - up).total_seconds() > 55 * 60 else "0")
+          PY
+          )
+          echo "Zwischenstand fällig: $DUE"
+          if [ "$DUE" = "1" ]; then INTRADAY=1 python scripts/update.py; fi
+
       - name: Morgen-Bericht per Telegram (Di–Sa ab 8 Uhr, einmal täglich)
         # GitHub startet die geplanten Läufe von telegram.yml oft Stunden zu spät (zuletzt erst
         # 13:50 Uhr = außerhalb 8–12 Uhr, also gar keine Nachricht). Dieser Ablauf wird vom externen
@@ -165,7 +184,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/profile.json data/score.json data/health.json data/de_quotes.json data/de_symbols.json data/telegram_state.json data/sectors.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/profile.json data/score.json data/health.json data/de_quotes.json data/de_symbols.json data/telegram_state.json data/sectors.json data/prices.json data/signals.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
