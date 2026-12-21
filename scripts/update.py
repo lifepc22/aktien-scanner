@@ -9,6 +9,9 @@ und schreibt:
 
 Nur Standardbibliothek, keine pip-Pakete nötig.
 Umgebungsvariable FINNHUB_KEY (optional): ohne Key fehlen nur die Earnings-Termine.
+INTRADAY=1: Zwischenstand während des US-Handels (Eilmeldungs-Ablauf, etwa stündlich). Der laufende
+Handelstag zählt dann als letzter (verzögerter) Kurs; Chartdateien und Finnhub-Bewertung werden nicht
+neu geschrieben bzw. abgefragt (die Bewertung vom letzten Tageslauf bleibt), damit das Repository klein bleibt.
 """
 import json
 import os
@@ -27,6 +30,7 @@ CHARTS = os.path.join(DATA, "charts")
 HIST_DAYS = 125         # so viele Handelstage (~6 Monate) gehen an die Webseite (Chart, RSI, SMA 20/50)
 EARN_WINDOW = 7         # Earnings-Warnung, wenn Termin in <= 7 Tagen
 SETUP_NEAR_HIGH = 0.05  # Setup: Kurs höchstens 5 % unter dem 52-Wochen-Hoch
+INTRADAY = os.environ.get("INTRADAY", "") == "1"
 
 
 def get_json(url, tries=3):
@@ -90,6 +94,67 @@ def minervini(c, spx_rs=None):
     return {"c": crit, "n": sum(1 for x in crit if x), "of": sum(1 for x in crit if x is not None),
             "s50": round(s50, 4), "s150": round(s150, 4), "s200": round(s200, 4), "s200m": round(s200m, 4),
             "hi": round(hi, 4), "lo": round(lo, 4), "rs": rs, "spxRs": spx_rs}
+
+
+LF_IN_MM, LF_OUT_MM, LF_BREAK, LF_STOP = 7, 5, 20, 0.10
+
+
+def trend_signal(dates, c, spx):
+    """Trendfolge-Signal „long“/„flat“ nach der Scanner-Regel (Minervini + Ausbruch), über die ganze Historie gerechnet.
+    Einstieg: Trendvorlage mind. 7/8 und Schluss über dem höchsten Schluss der 20 Tage davor.
+    Ausstieg: Trendvorlage unter 5/8 oder Schluss mehr als 10 % unter dem Einstiegskurs.
+    Getestet 21.12.2026 an 137 Aktien über 4 Jahre (siehe Infoseite). spx = {datum: S&P-500-Schluss}."""
+    n = len(c)
+    if n < 300:
+        return None
+    cs = [0.0]
+    for x in c:
+        cs.append(cs[-1] + x)
+    sm = lambda i, k: (cs[i + 1] - cs[i + 1 - k]) / k if i + 1 >= k else None  # noqa: E731
+    sp = [spx.get(d) for d in dates]
+
+    def rs_at(a, i):
+        if i < 252 or any(a[j] is None for j in (i, i - 63, i - 126, i - 189, i - 252)):
+            return None
+        return 0.4 * (a[i] / a[i - 63] - 1) + 0.2 * (a[i] / a[i - 126] - 1) + 0.2 * (a[i] / a[i - 189] - 1) + 0.2 * (a[i] / a[i - 252] - 1)
+
+    def mm_at(i):
+        s50, s150, s200, s200m = sm(i, 50), sm(i, 150), sm(i, 200), sm(i - 21, 200)
+        r, rp = rs_at(c, i), rs_at(sp, i)
+        if s200m is None or r is None or rp is None:
+            return None
+        y = c[max(0, i - 251):i + 1]
+        x = c[i]
+        return sum([x > s150 and x > s200, s150 > s200, s200 > s200m, s50 > s150 and s50 > s200, x > s50,
+                    x >= min(y) * 1.3, x >= max(y) * 0.75, r > rp])
+
+    st, ep, ed, last_exit, why = "flat", None, None, None, ""
+    start = None
+    for i in range(253, n):
+        m = mm_at(i)
+        if m is None:
+            continue
+        start = start or dates[i]
+        if st == "flat":
+            if m >= LF_IN_MM and c[i] > max(c[i - LF_BREAK:i]):
+                st, ep, ed, why = "long", c[i], dates[i], f"Minervini {m}/8 und Schluss über dem 20-Tage-Hoch"
+        else:
+            out = f"Minervini nur noch {m}/8" if m < LF_OUT_MM else \
+                "Schluss mehr als 10 % unter dem Einstieg" if c[i] < ep * (1 - LF_STOP) else None
+            if out:
+                last_exit = {"d": dates[i], "px": round(c[i], 4), "pct": round((c[i] / ep - 1) * 100, 1), "why": out,
+                             "in": ed}
+                st, ep, ed, why = "flat", None, None, out
+    if start is None:
+        return None
+    m = mm_at(n - 1)
+    res = {"st": st, "mm": m, "start": start}
+    if st == "long":
+        res.update(since=ed, ep=round(ep, 4), pct=round((c[-1] / ep - 1) * 100, 1), why=why,
+                   stop=round(ep * (1 - LF_STOP), 4))
+    if last_exit:
+        res["exit"] = last_exit
+    return res
 
 
 WY_RANGE = 40   # Handelstage für die Handelsspanne (ca. 2 Monate)
@@ -197,8 +262,8 @@ def assess(closes, earn_days):
         why["danger"].append("Death Cross: SMA 50 fällt unter SMA 200")
     if s50 and last < s50 and chg <= -7:
         why["danger"].append(f"Kurssturz {fmt(chg, 1)} % unter SMA 50")
-    if down and dd <= -35:
-        why["danger"].append(f"Abwärtstrend, {fmt(abs(dd), 0)} % unter 52W-Hoch")
+    # Ein tiefer Abwärtstrend ist ein Zustand, kein frisches Ereignis: er steht unter „Warnung“ (unten),
+    # damit „Dringend“ nur das meldet, was sich heute geändert hat.
     if why["danger"]:
         ideas.append("Verkauf oder engen Stop prüfen, keine Nachkäufe")
 
@@ -215,7 +280,7 @@ def assess(closes, earn_days):
         why["warn"].append(f"RSI {fmt(r, 0)}: stark überkauft")
         ideas.append("Teilgewinne oder Stop nachziehen prüfen")
     if down and not why["danger"]:
-        why["warn"].append("Unter SMA 200 im Abwärtstrend")
+        why["warn"].append(f"Abwärtstrend, {fmt(abs(dd), 0)} % unter 52W-Hoch" if dd <= -35 else "Unter SMA 200 im Abwärtstrend")
         ideas.append("Nicht nachkaufen, Erholung bis SMA 200 abwarten")
 
     # 🚀 Chance
@@ -472,14 +537,15 @@ def main():
         pass
 
     os.makedirs(CHARTS, exist_ok=True)
-    market, spx_rs = {}, None
+    market, spx_rs, spx_map = {}, None, {}
     for sym, label in MARKET:
         try:
             rows, meta = yahoo_history(sym, with_volume=True)
             c = [r[1] for r in rows]
             if sym == "^GSPC":  # Vergleichsmaßstab für die relative Stärke (Minervini)
                 spx_rs = rs_raw(c)
-            if sym == "^NDX":   # Vergleichslinie im Chart
+                spx_map = {r[0].isoformat(): r[1] for r in rows}
+            if sym == "^NDX" and not INTRADAY:   # Vergleichslinie im Chart
                 write_chart("INDEX_NDX", sym, rows, meta.get("currency"))
             market[label] = {"price": round(c[-1], 2), "chg": round((c[-1] / c[-2] - 1) * 100, 2),
                              "asOf": rows[-1][0].isoformat()}
@@ -501,10 +567,11 @@ def main():
             if old_stocks.get(tk):          # letzten Stand behalten statt die Aktie von der Seite zu nehmen
                 prices[tk] = old_stocks[tk]
             continue
-        try:
-            write_chart(tk, ysym, vrows, meta.get("currency"))
-        except Exception as e:  # noqa: BLE001
-            print(f"    ! Chartdatei {tk}: {e}")
+        if not INTRADAY:
+            try:
+                write_chart(tk, ysym, vrows, meta.get("currency"))
+            except Exception as e:  # noqa: BLE001
+                print(f"    ! Chartdatei {tk}: {e}")
         rows = [r[:2] for r in vrows][-252:]   # Kennzahlen auf Basis von 1 Jahr (52 Wochen, reicht für SMA 200)
         closes = [c for _, c in rows]
         last, prev = closes[-1], closes[-2]
@@ -517,6 +584,15 @@ def main():
         act = assess(closes, earn_days)
         full_c, full_v = [r[1] for r in vrows], [r[2] for r in vrows]
         mm = minervini(full_c, spx_rs)
+        # Trendfolge-Signal nur aus abgeschlossenen Handelstagen (im laufenden Handel ohne den heutigen Teil-Tag)
+        lf_rows = vrows[:-1] if INTRADAY and vrows[-1][0] >= datetime.now(timezone.utc).date() else vrows
+        try:
+            lf = trend_signal([r[0].isoformat() for r in lf_rows], [r[1] for r in lf_rows], spx_map) if spx_map else None
+        except Exception as e:  # noqa: BLE001
+            print(f"    ! Trendfolge-Signal {tk}: {e}")
+            lf = None
+        if lf is None and (old_stocks.get(tk) or {}).get("lf"):
+            lf = old_stocks[tk]["lf"]
         wyk = wyckoff(full_c, full_v)
         vi = volume_info(vrows)
         vnote = volume_note(vi, chg)
@@ -527,7 +603,9 @@ def main():
             else:
                 act["why"].append(vnote)
         val = None
-        if key:
+        if INTRADAY:
+            val = (old_stocks.get(tk) or {}).get("val")
+        elif key:
             try:
                 val = finnhub_valuation(key, item.get("finnhub", tk), debug=not prices)
             except Exception as e:  # noqa: BLE001
@@ -542,7 +620,8 @@ def main():
         oa = o.get("action") or {}
         prev_lvl = oa.get("prevLvl") if o.get("asOf") == rows[-1][0].isoformat() else oa.get("lvl")
         act["prevLvl"] = prev_lvl
-        act["new"] = prev_lvl != act["lvl"]
+        # Herabstufung von „Dringend“ auf „Warnung“ ist keine Neuigkeit (sonst meldet Telegram alte Abwärtstrends neu)
+        act["new"] = prev_lvl != act["lvl"] and not (prev_lvl == "danger" and act["lvl"] == "warn")
 
         prices[tk] = {
             "price": round(last, 4),
@@ -559,6 +638,7 @@ def main():
             "vol": vi,
             "mm": mm,
             "wyk": wyk,
+            "lf": lf,
             "hist": [[d.strftime("%d.%m"), round(c, 4)] for d, c in rows[-HIST_DAYS:]],
         }
         print(f"  ✓ {tk:6} {ysym:10} Yahoo {rows[-1][0]}  {last:.2f} ({chg:+.2f} %)")
@@ -597,7 +677,8 @@ def main():
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     os.makedirs(DATA, exist_ok=True)
     with open(os.path.join(DATA, "prices.json"), "w", encoding="utf-8") as f:
-        json.dump({"updated": now, "source": "Yahoo Finance", "market": market, "spxRs": spx_rs, "stocks": prices}, f, ensure_ascii=False, indent=1)
+        json.dump({"updated": now, "source": "Yahoo Finance", "intraday": INTRADAY, "market": market, "spxRs": spx_rs,
+                   "stocks": prices}, f, ensure_ascii=False, indent=1)
     with open(os.path.join(DATA, "signals.json"), "w", encoding="utf-8") as f:
         order = {k: i for i, k in enumerate(LEVELS)}
         actions.sort(key=lambda a: order[a["lvl"]])

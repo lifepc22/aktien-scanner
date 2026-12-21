@@ -120,6 +120,38 @@ def build_messages(data, prices, market, now):
         out.append("💰 Teuer bewertet: " + ", ".join(tk_link(tk) for tk in exp))
     out.append("")
 
+    # Ganz oben: die Aktien, bei denen gerade am meisten zusammenpasst, und wohin das Geld fließt
+    try:
+        with open(os.path.join(ROOT, "data", "score.json"), encoding="utf-8") as f:
+            ZZ = json.load(f)
+        top = [tk for tk in ZZ.get("top", []) if ZZ["stocks"][tk]["hot"]["h"] >= 2][:5]
+        if top:
+            out.append("🔥 <b>JETZT INTERESSANT</b> <i>– Score, Ausbruch, Branchen-Geldfluss</i>")
+            for tk in top:
+                z = ZZ["stocks"][tk]
+                tags = " · ".join(t[1] for t in z["hot"]["tags"][:3])
+                out.append(f"{'★' * z['hot']['h']} {tk_link(tk)} Score {z['t']} · {esc(tags)}")
+            out.append("")
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        with open(os.path.join(ROOT, "data", "sectors.json"), encoding="utf-8") as f:
+            SE = json.load(f).get("items", [])
+        inn = [x for x in SE if x["score"] >= 12][:3]
+        outf = [x for x in reversed(SE) if x["score"] <= -12][:3]
+        turn = [x for x in SE if x.get("trend") == "dreht ins Plus"][:2]
+        if inn or outf:
+            out.append("💸 <b>GELDFLUSS</b>")
+            if inn:
+                out.append("Zufluss: " + ", ".join(f"{esc(x['n'])} {x['score']:+d}" for x in inn))
+            if turn:
+                out.append("Dreht ins Plus: " + ", ".join(esc(x["n"]) for x in turn))
+            if outf:
+                out.append("Abfluss: " + ", ".join(f"{esc(x['n'])} {x['score']:+d}" for x in outf))
+            out.append("")
+    except Exception:  # noqa: BLE001
+        pass
+
     for lvl, title in SECTIONS:
         items = [a for a in acts if a["lvl"] == lvl]
         if not items:
