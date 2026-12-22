@@ -200,29 +200,29 @@
   "risiken": "Der Gewinn je Aktie lag im letzten Quartal 6,2 % unter Erwartung und sank gegenüber dem Vorjahr um 6,8 %. Die Nettomarge von 5,6 % und das Beta von 1,4 machen die Aktie anfällig für Schwankungen."
  },
  "AMAT": {
-  "asOf": "2026-12-22T16:06+00:00",
+  "asOf": "2026-12-22T17:06+00:00",
   "basis": "2026-12-22",
-  "bilanz": "Netto-Cash, sehr profitabel",
+  "bilanz": "Netto-Cash, solide Marge",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatz im Quartal rund 53 % über Vorjahr",
+    "text": "Kurs unter SMA 50, Trend gebrochen",
+    "typ": "bad"
+   },
+   {
+    "text": "Letztes Quartal Gewinn über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Abwärtstrend, Kurs 59 % unter Hoch",
+    "text": "Exportgesetz belastet Chipwerte",
     "typ": "warn"
-   },
-   {
-    "text": "Exportkontrollgesetz belastet Chipwerte",
-    "typ": "bad"
    }
   ],
-  "fazit": "Die Aktie notiert bei 296,95 USD und damit rund 59 % unter dem 52-Wochen-Hoch; der Trend zeigt klar nach unten, der Scanner meldet eine Warnung. Bewertet wird sie als fair (KGV 26, PEG 0,99), die letzten Zahlen lagen leicht über den Erwartungen, und das Kursziel der Analysten liegt im Schnitt rund 82 % darüber. Im Mittelpunkt der Schlagzeilen steht das US-Exportkontrollgesetz für KI-Chips, das Chipwerte belastet.",
-  "lvl": "warn",
+  "fazit": "Applied Materials notiert bei 295,05 USD und liegt damit 7,1 % unter der 50-Tage-Linie; der Trend gilt als gebrochen, der RSI liegt bei 41. Die Aktie ist 59 % unter ihrem 52-Wochen-Hoch. Das KGV von 26 gilt als fair, und die Analysten sehen laut Ø-Kursziel von 540 USD deutliches Potenzial. Wichtigstes Thema sind die Chip-Exportregeln, nach deren Verabschiedung im US-Repräsentantenhaus Chipwerte unter Druck gerieten.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Das US-Exportkontrollgesetz für Chips und das China-Exportrisiko können das Geschäft belasten. Der Kurs liegt deutlich unter dem Hoch und der Abwärtstrend ist noch intakt."
+  "risiken": "Das neue US-Exportkontrollgesetz für KI-Chips und das China-Exportrisiko belasten das Geschäft direkt. Der Kurs liegt deutlich unter dem Hoch, und die Aktie schwankt mit Beta 1,68 überdurchschnittlich stark."
  },
  "AMD": {
   "asOf": "2026-12-22T16:06+00:00",
@@ -625,29 +625,29 @@
   "risiken": "Die Nettomarge liegt bei 4,5 % und die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 2,7 hoch. Das Kursziel bietet kaum Aufwärtspotenzial, und der Führungswechsel ist ein offener Unsicherheitsfaktor."
  },
  "CLSK": {
-  "asOf": "2026-12-22T15:06+00:00",
+  "asOf": "2026-12-22T17:06+00:00",
   "basis": "2026-12-22",
   "bilanz": "hohe Verschuldung, Verluste",
   "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Umsatz im Quartal minus 46 %",
+    "text": "Kurs 75 % unter 52-Wochen-Hoch",
     "typ": "bad"
    },
    {
-    "text": "Leerverkaufsquote 46 % des Streubesitzes",
-    "typ": "warn"
+    "text": "Nettomarge -171 %, Umsatz rückläufig",
+    "typ": "bad"
    },
    {
-    "text": "Letztes Quartal über Gewinnerwartung",
-    "typ": "ok"
+    "text": "Leerverkaufsquote über 46 %",
+    "typ": "warn"
    }
   ],
-  "fazit": "CleanSpark notiert bei 4,83 USD und damit 74 % unter dem 52-Wochen-Hoch; der Trend ist klar abwärts, das Signal steht auf Warnung. Die Bewertung ist nicht klar einstufbar, da das Unternehmen Verluste schreibt; das Kurs-Umsatz-Verhältnis liegt bei 2,3. Analysten sehen im Schnitt ein Kursziel von 17,7 USD, die Spanne reicht von 9,5 bis 27 USD. Das wichtigste Thema sind die Krypto-Schwäche mit Bitcoin unter 45.000 USD und gesenkte Kursziele bei einzelnen Häusern.",
-  "lvl": "warn",
+  "fazit": "CleanSpark notiert nach einem Tagesverlust von 8,3 % deutlich unter der 50-Tage-Linie, das Trend-Signal ist daher dringend mit Verkauf bzw. Stop-Prüfung gekennzeichnet, der RSI liegt bei 41,4. Das Unternehmen macht Verluste, das KGV ist nicht aussagekräftig, das Kurs-Umsatz-Verhältnis liegt bei 2,3. Analysten sehen im Schnitt ein Kursziel von 17,7 USD, die Spanne reicht von 9,5 bis 27,0 USD. Das wichtigste Thema sind Krypto-Schwäche mit Bitcoin unter 45.000 $ und gesenkte Kursziele wegen Quanten-Sorgen.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Nettomarge liegt bei minus 171 %, der Umsatz im letzten Quartal ist 46 % niedriger als im Vorjahr. Zudem sind 46 % des Streubesitzes leerverkauft und das Beta liegt bei 3,87, die Kursschwankungen sind also stark."
+  "risiken": "Die Nettomarge liegt bei -171 %, der Umsatz im Quartal ist um 46 % gesunken, und die Leerverkaufsquote liegt bei 46 % des Streubesitzes. Der Beta-Wert von 3,87 deutet auf starke Kursschwankungen hin."
  },
  "COIN": {
   "asOf": "2026-12-21T18:35+00:00",
@@ -1625,29 +1625,29 @@
   "risiken": "Das Quartalsergebnis lag mit einem Gewinn je Aktie von -0,052 deutlich unter den erwarteten 0,0038. Die Nettomarge ist mit -0,18 % negativ und die Bruttomarge mit 16,03 % niedrig."
  },
  "LRCX": {
-  "asOf": "2026-12-22T16:06+00:00",
+  "asOf": "2026-12-22T17:06+00:00",
   "basis": "2026-12-22",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Kurs 59 % unter 52-Wochen-Hoch",
+    "text": "Umsatz im Quartal 54 % über Vorjahr",
+    "typ": "ok"
+   },
+   {
+    "text": "Kurs 7,5 % unter der 50-Tage-Linie",
     "typ": "bad"
    },
    {
-    "text": "Neue China-Exportkontrollen belasten Chipausrüster",
+    "text": "Exportkontrollen belasten Chipausrüster",
     "typ": "warn"
-   },
-   {
-    "text": "Umsatz im Quartal +54 %, Netto-Cash 6,3 Mrd. USD",
-    "typ": "ok"
    }
   ],
-  "fazit": "Lam Research notiert bei 178,14 USD und damit 58,9 % unter dem 52-Wochen-Hoch, der Trend ist klar abwärts mit RSI 41,2. Das KGV von 29 liegt über dem erwarteten Wert von 14,5, das PEG von 0,97 spricht dagegen für faire Bewertung. Analysten sehen im Schnitt ein Kursziel von 330 USD, das wären 85 % Potenzial. Das wichtigste Thema sind neue US-Exportkontrollen für Chipanlagen nach China, die am Tag mit -6,8 % belastet haben.",
-  "lvl": "warn",
+  "fazit": "Lam Research notiert bei 176,82 USD und liegt damit 7,5 % unter der 50-Tage-Linie, der Trend ist gebrochen und das Signal steht auf Verkauf/Stop prüfen; das Handelsvolumen ist zuletzt schwach. Mit einem KGV von 29 und einem PEG von 0,97 gilt die Aktie als fair bewertet, die Analystenziele liegen im Schnitt bei 330 USD. Das wichtigste Thema sind neue US-Exportkontrollen für Chipanlagen, die den Chipausrüstersektor belasten.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Exportbeschränkungen für China könnten Umsatz und Ausblick des Chipausrüsters direkt belasten. Das letzte Quartal verfehlte die Gewinnerwartung leicht, und der Kurs fällt trotz starker Wachstumszahlen weiter."
+  "risiken": "Die Exportkontrollen könnten das China-Geschäft der Chipausrüster treffen, und China droht laut Schlagzeilen mit Vergeltung. Zudem liegt die Aktie 59 % unter dem 52-Wochen-Hoch und der Beta von 2,02 deutet auf starke Schwankungen hin."
  },
  "LYV": {
   "asOf": "2026-12-21T22:36+00:00",
