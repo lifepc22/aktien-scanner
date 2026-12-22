@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T03:52+00:00",
+"updated": "2026-12-22T04:05+00:00",
 "weights": {
 "tech": 25,
 "fund": 20,
@@ -22,25 +22,25 @@
 },
 "market": "gemischt",
 "top": [
-"G1A.DE",
 "S",
 "NET",
 "CON.DE",
+"PANW",
 "GEN",
 "FTNT",
-"PANW",
 "FROG",
 "CDW",
 "AMZN",
 "DHR",
+"G1A.DE",
 "AVGO",
 "DIS",
-"P",
 "ANET",
 "GM",
 "MPWR",
 "IBM",
 "CCL",
+"P",
 "AMT",
 "DG",
 "SNOW",
@@ -542,7 +542,7 @@
 "sect": 58,
 "ins": 46,
 "pos": 66,
-"sent": 75,
+"sent": 73,
 "mkt": 62
 },
 "cov": 100,
@@ -633,7 +633,7 @@
 "sect": 66,
 "ins": 50,
 "pos": 63,
-"sent": 61,
+"sent": 55,
 "mkt": 62
 },
 "cov": 100,
@@ -1680,7 +1680,7 @@
 }
 },
 "NET": {
-"t": 66,
+"t": 65,
 "lbl": "positiv",
 "parts": {
 "tech": 89,
@@ -1689,11 +1689,11 @@
 "sect": 78,
 "ins": 42,
 "pos": 50,
-"sent": 66,
+"sent": 62,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
 "Branche Cybersecurity: starker Zufluss, nimmt zu",
 "Technik: Minervini 8/8, rel. Stärke 94/99, nahe 52W-Hoch, RSI 65",
@@ -1745,7 +1745,7 @@
 },
 "hot": {
 "h": 3,
-"pts": 79,
+"pts": 78,
 "tags": [
 [
 "g",
@@ -2155,7 +2155,7 @@
 "sect": 66,
 "ins": 50,
 "pos": 44,
-"sent": 65,
+"sent": 72,
 "mkt": 62
 },
 "cov": 100,
@@ -4654,7 +4654,7 @@
 },
 "sec": null,
 "hot": {
-"h": 2,
+"h": 3,
 "pts": 77,
 "tags": [
 [
@@ -4673,8 +4673,8 @@
 }
 },
 "CVNA": {
-"t": 56,
-"lbl": "neutral",
+"t": 57,
+"lbl": "positiv",
 "parts": {
 "tech": 78,
 "fund": 47,
@@ -4682,11 +4682,11 @@
 "sect": null,
 "ins": 42,
 "pos": 50,
-"sent": 48,
+"sent": 52,
 "mkt": 62
 },
 "cov": 90,
-"chg": 1,
+"chg": 2,
 "why": [
 "Technik: Minervini 7/8, RSI 65",
 "Bewertung: fair",
@@ -4724,7 +4724,7 @@
 "sec": null,
 "hot": {
 "h": 0,
-"pts": 62,
+"pts": 63,
 "tags": [
 [
 "g",
@@ -4827,7 +4827,7 @@
 "sect": null,
 "ins": 50,
 "pos": 62,
-"sent": 80,
+"sent": 81,
 "mkt": 62
 },
 "cov": 90,
@@ -4892,7 +4892,7 @@
 "sect": null,
 "ins": 50,
 "pos": 59,
-"sent": 74,
+"sent": 72,
 "mkt": 62
 },
 "cov": 90,
@@ -5012,7 +5012,7 @@
 }
 },
 "P": {
-"t": 69,
+"t": 67,
 "lbl": "positiv",
 "parts": {
 "tech": 86,
@@ -5021,11 +5021,11 @@
 "sect": null,
 "ins": 42,
 "pos": 62,
-"sent": 85,
+"sent": 69,
 "mkt": 62
 },
 "cov": 90,
-"chg": 0,
+"chg": -2,
 "why": [
 "Technik: Minervini 8/8, RSI 67",
 "Bewertung: fair",
@@ -5062,8 +5062,8 @@
 },
 "sec": null,
 "hot": {
-"h": 2,
-"pts": 71,
+"h": 1,
+"pts": 69,
 "tags": [
 [
 "g",
@@ -5073,7 +5073,7 @@
 }
 },
 "AMT": {
-"t": 63,
+"t": 62,
 "lbl": "positiv",
 "parts": {
 "tech": 77,
@@ -5082,11 +5082,11 @@
 "sect": null,
 "ins": 65,
 "pos": 62,
-"sent": 74,
+"sent": 65,
 "mkt": 62
 },
 "cov": 90,
-"chg": 0,
+"chg": -1,
 "why": [
 "Technik: Minervini 7/8, nahe 52W-Hoch, RSI 68",
 "Bewertung: ambitioniert",
@@ -5125,7 +5125,7 @@
 "sec": null,
 "hot": {
 "h": 1,
-"pts": 69,
+"pts": 68,
 "tags": [
 [
 "g",
@@ -5416,33 +5416,38 @@
 }
 },
 "G1A.DE": {
-"t": 75,
-"lbl": "stark",
+"t": 65,
+"lbl": "positiv",
 "parts": {
 "tech": 78,
 "fund": null,
-"ana": null,
+"ana": 45,
 "sect": null,
 "ins": null,
 "pos": null,
 "sent": null,
 "mkt": 62
 },
-"cov": 30,
+"cov": 45,
 "chg": null,
 "why": [
-"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 51"
+"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 51",
+"Kursziel +6 %"
 ],
 "risk": {
-"s": 6,
+"s": 14,
 "lbl": "niedrig",
 "parts": {
 "vola": 6,
-"dd": 6
+"beta": 11,
+"dd": 6,
+"bil": 35
 },
 "info": {
 "vola": 20,
-"dd": -3.8
+"beta": 0.77,
+"dd": -3.8,
+"bil": "solide"
 }
 },
 "bo": {
@@ -5458,8 +5463,8 @@
 },
 "sec": null,
 "hot": {
-"h": 3,
-"pts": 82,
+"h": 2,
+"pts": 72,
 "tags": [
 [
 "b",
@@ -5872,24 +5877,27 @@
 }
 },
 "PANW": {
-"t": 67,
+"t": 64,
 "lbl": "positiv",
 "parts": {
 "tech": 90,
 "fund": 50,
-"ana": null,
-"sect": null,
-"ins": 46,
-"pos": null,
-"sent": null,
+"ana": 42,
+"sect": 78,
+"ins": 38,
+"pos": 56,
+"sent": 73,
 "mkt": 62
 },
-"cov": 60,
+"cov": 100,
 "chg": null,
 "why": [
+"Branche Cybersecurity: starker Zufluss, nimmt zu",
 "Technik: Minervini 8/8, nahe 52W-Hoch, RSI 71",
 "Bewertung: teuer",
-"Abgeordnete: 2 Käufe/3 Verkäufe"
+"Kursziel -12 %",
+"Abgeordnete: 2 Käufe/3 Verkäufe",
+"News überwiegend positiv"
 ],
 "risk": {
 "s": 42,
@@ -5919,10 +5927,20 @@
 "rv": 0.97,
 "days": 2
 },
-"sec": null,
+"sec": {
+"k": "CIBR",
+"n": "Cybersecurity",
+"s": 94,
+"lbl": "starker Zufluss",
+"tr": "nimmt zu",
+"q": "führend",
+"sk": "XLK",
+"sn": "Technologie",
+"ss": 37
+},
 "hot": {
 "h": 2,
-"pts": 75,
+"pts": 77,
 "tags": [
 [
 "g",
@@ -5931,6 +5949,10 @@
 [
 "g",
 "✅ Minervini 8/8"
+],
+[
+"g",
+"💸 Cybersecurity +94 Zufluss"
 ]
 ]
 }
@@ -6331,7 +6353,7 @@
 "2026-12-19": 63,
 "2026-12-20": 64,
 "2026-12-21": 66,
-"2026-12-22": 66
+"2026-12-22": 65
 },
 "DDOG": {
 "2026-12-07": 53,
@@ -7017,7 +7039,7 @@
 },
 "CVNA": {
 "2026-12-21": 55,
-"2026-12-22": 56
+"2026-12-22": 57
 },
 "CCL": {
 "2026-12-21": 64,
@@ -7033,11 +7055,11 @@
 },
 "P": {
 "2026-12-21": 69,
-"2026-12-22": 69
+"2026-12-22": 67
 },
 "AMT": {
 "2026-12-21": 63,
-"2026-12-22": 63
+"2026-12-22": 62
 },
 "GEN": {
 "2026-12-21": 67,
@@ -7080,10 +7102,10 @@
 "2026-12-22": 59
 },
 "G1A.DE": {
-"2026-12-22": 75
+"2026-12-22": 65
 },
 "PANW": {
-"2026-12-22": 67
+"2026-12-22": 64
 }
 }
 }
