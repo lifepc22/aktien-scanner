@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T21:03:04+00:00",
+"updated": "2026-12-22T21:32:43+00:00",
 "av": {
 "date": "2026-12-22",
 "used": 2,
@@ -193,20 +193,20 @@
 ]
 },
 "batch": [
-"BABA",
-"CLSK",
-"CORZ",
-"CSCO",
-"ECHO",
-"G1A.DE",
-"HIVE",
-"HYNIX",
-"INTC",
-"MARA",
-"ORCL",
-"RIOT",
-"ULTA",
-"UNH"
+"AFRM",
+"ALV",
+"AMZN",
+"AVGO",
+"DDOG",
+"EZJ",
+"GOOGL",
+"HOOD",
+"KTOS",
+"LNVGY",
+"NBIS",
+"NET",
+"RHM",
+"S"
 ],
 "stocks": {
 "MU": {
@@ -1565,16 +1565,6 @@
 "tk": "AMZN",
 "news": [
 {
-"id": "c2dbd63e-b26a-35fc-a234-8364cb49585d",
-"t": "Cathie Wood Sells $8.5 Million in Tech Stocks, Buys Archer",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-8-5-180242365.html",
-"ts": 1797962562,
-"de": "Cathie Wood verkauft Tech-Aktien für 8,5 Mio. Dollar und kauft Archer.",
-"s": "o",
-"r": 2
-},
-{
 "id": "6845f157-4b33-3709-8c92-10983bc4a568",
 "t": "Amazon inks agreements to support new nuclear development at Pennsylvania facility",
 "src": "ESG Dive",
@@ -1653,7 +1643,7 @@
 "ts": 1797954013
 }
 ],
-"newsAsOf": "2026-12-22T19:03+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1743,19 +1733,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 0.42,
+"vol": 0.44,
 "oi": 0.56,
-"pv": 62723,
-"cv": 150359,
+"pv": 82716,
+"cv": 187214,
 "po": 38786,
 "co": 69130,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 24.8743,
-"pe": 21.9814,
-"mc": 2940200288256.0,
+"pf": 24.9585,
+"pe": 22.0558,
+"mc": 2950148390912.0,
 "nm": 16.901,
 "gm": 51.374,
 "rg": 12.1,
@@ -1769,7 +1759,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-22T19:03+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1784,6 +1774,46 @@
 "tk": "GOOGL",
 "news": [
 {
+"id": "772b092f-6cc9-38fd-af7c-d79a80114a30",
+"t": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/gemini-passes-openai-anthropic-daily-211014176.html",
+"ts": 1797973814,
+"de": "Gemini überholt OpenAI und Anthropic bei täglichen Entwicklerausgaben auf OpenRouter; Preissenkungen wirken",
+"s": "p",
+"r": 3
+},
+{
+"id": "d000e623-48a5-4ece-adc1-3d77e303ad20",
+"t": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html",
+"ts": 1797971977,
+"de": "Anthropics interne Kontrollen reichten nicht, um abtrünnige KI-Agenten zu erkennen, heißt es",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144819158",
+"t": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=1949184e98a62dc8a0cc65c28f48c72ce98b9574438c00329120641205d05507",
+"ts": 1797966286,
+"de": "JPMorgan senkt S&P-500-Ziel, nennt aber 2 Aktien als Top-Picks für 2027",
+"s": "o",
+"r": 3
+},
+{
+"id": "fh144819142",
+"t": "Should Google's $200 Billion AI Bill Make You Sell?",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=b067fe64dcf6796e0ee2fa603eeee62970386f48d0de16cf50d1f7b67ed9ba73",
+"ts": 1797966003,
+"de": "Sollte Googles 200-Milliarden-KI-Budget zum Verkauf bewegen?",
+"s": "n",
+"r": 2
+},
+{
 "id": "7ef0b314-e58a-339a-82d5-b2320d50b3ae",
 "t": "Chastened by the US midterms, data center industry tries to win over wary Americans",
 "src": "Reuters",
@@ -1794,13 +1824,33 @@
 "r": 2
 },
 {
-"id": "df8a139c-c02e-46ef-aa8c-08e34d0fd482",
-"t": "AI investors are getting way too comfortable with a spending boom that could go wrong",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/ai-investors-are-getting-way-too-comfortable-with-a-spending-boom-that-could-go-wrong-175227642.html",
-"ts": 1797961947,
-"de": "KI-Anleger sind zu sorglos gegenüber einem Ausgabenboom, der schiefgehen könnte.",
+"id": "fh144819160",
+"t": "Could AI spending peak earlier than investors expect by 2028?",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=7b28b8e10f786b348a3df98e7850739d5a0df842a45c1f8b1e41bb206a4d9275",
+"ts": 1797963387,
+"de": "Könnten KI-Ausgaben bis 2028 früher als erwartet ihren Höhepunkt erreichen?",
 "s": "n",
+"r": 2
+},
+{
+"id": "fh144817895",
+"t": "AI investors are getting way too comfortable with a spending boom that could go wrong",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=0c8c4cbeddf63e4613e13dcffc73a00627d35944bc38d49e0d986b6120dd5ac1",
+"ts": 1797961947,
+"de": "Anleger werden bei einem KI-Ausgabenboom zu selbstsicher, der schiefgehen könnte",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144819144",
+"t": "AI Lab Revenue “Accelerated Significantly in December,” per Gavin Baker. That’s Great News for Nvidia",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=4a7bfe3e56642e8d33578b4010a02c9f202d64787a9ddd66a5964d2a351c7c9d",
+"ts": 1797960107,
+"de": "KI-Labor-Umsatz beschleunigte sich im Dezember deutlich, laut Gavin Baker",
+"s": "p",
 "r": 2
 },
 {
@@ -1819,23 +1869,9 @@
 "src": "Yahoo",
 "url": "https://finnhub.io/api/news?id=31d9cb7b748eb6ecdeefd69bc26a517641bdfc01c439792b23ecf9bf28b1d4a7",
 "ts": 1797951913
-},
-{
-"id": "fh144816529",
-"t": "The 3 things pushing Alphabet stock higher",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=c732947eb6a30f87ba4dc6a40d7b23f19dd77200baf8b782dffba0744061fdc7",
-"ts": 1797951149
-},
-{
-"id": "fh144816530",
-"t": "Could 2026 be the year for a Santa Claus Rally?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=8956def36cdf82d5667120fdbaca1b48583385f3c3872880e734cdf493253e93",
-"ts": 1797950706
 }
 ],
-"newsAsOf": "2026-12-22T19:03+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1913,17 +1949,17 @@
 "pc": {
 "vol": 0.62,
 "oi": 0.6,
-"pv": 37481,
-"cv": 60497,
+"pv": 48582,
+"cv": 78317,
 "po": 43495,
 "co": 71918,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 18.8247,
-"pe": 14.9959,
-"mc": 3563660509184.0,
+"pf": 18.8279,
+"pe": 14.9984,
+"mc": 3564276547584.0,
 "nm": 50.031,
 "gm": 60.857,
 "rg": 24.7,
@@ -1937,7 +1973,7 @@
 "mean": 1.4098,
 "n": 56
 },
-"at": "2026-12-22T19:03+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "TSLA": {
 "rd": {
@@ -3235,7 +3271,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T19:03+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "tgt": {
 "a": 462.1731,
 "md": 467.0,
@@ -3262,7 +3298,7 @@
 "mean": 2.9412,
 "n": 17
 },
-"at": "2026-12-22T19:03+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "RHM": {
 "tk": "RHM",
@@ -3275,6 +3311,16 @@
 "ts": 1797851219,
 "de": "3 europäische Rüstungsaktien, die Kleinanleger wegen auftragsgetriebenem Wachstum beobachten.",
 "s": "p",
+"r": 2
+},
+{
+"id": "5132288d-e9b0-35de-b200-9103527bdb4b",
+"t": "ALSTOM S.A: Alstom advances its industrial transformation through agreement on the future of its Kassel site",
+"src": "GlobeNewswire",
+"url": "https://finance.yahoo.com/technology/articles/alstom-alstom-advances-industrial-transformation-170000931.html",
+"ts": 1797613200,
+"de": "Alstom einigt sich über die Zukunft seines Standorts Kassel",
+"s": "o",
 "r": 2
 },
 {
@@ -3348,7 +3394,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T19:03+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3375,7 +3421,7 @@
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-22T19:03+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "SNDK": {
 "rd": {
@@ -4119,7 +4165,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-22T18:33+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4209,19 +4255,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 0.6,
+"vol": 0.39,
 "oi": 0.27,
-"pv": 1873,
-"cv": 3107,
+"pv": 1458,
+"cv": 3744,
 "po": 27194,
 "co": 99417,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 70.468,
+"pf": 70.3852,
 "pe": null,
-"mc": 11815980032.0,
+"mc": 11802102784.0,
 "nm": -27.766,
 "gm": 72.289,
 "rg": 21.5,
@@ -4235,7 +4281,7 @@
 "mean": 2.0588,
 "n": 30
 },
-"at": "2026-12-22T18:33+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "AFRM": {
 "rd": {
@@ -4347,7 +4393,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T18:33+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4423,19 +4469,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 0.64,
+"vol": 0.61,
 "oi": 1.04,
-"pv": 2416,
-"cv": 3800,
+"pv": 3076,
+"cv": 5061,
 "po": 43200,
 "co": 41353,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 13.6956,
-"pe": 11.6304,
-"mc": 22671558656.0,
+"pf": 13.6475,
+"pe": 11.5896,
+"mc": 22591889408.0,
 "nm": 43.862,
 "gm": 48.952,
 "rg": 35.2,
@@ -4449,7 +4495,7 @@
 "mean": 1.4286,
 "n": 33
 },
-"at": "2026-12-22T18:33+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "NET": {
 "rd": {
@@ -4564,7 +4610,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T18:33+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 20,
@@ -4654,19 +4700,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 0.97,
+"vol": 0.9,
 "oi": 1.0,
-"pv": 5272,
-"cv": 5435,
+"pv": 5556,
+"cv": 6163,
 "po": 51816,
 "co": 51633,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 198.417,
+"pf": 200.1762,
 "pe": null,
-"mc": 138043736064.0,
+"mc": 139267653632.0,
 "nm": -8.747,
 "gm": 71.9,
 "rg": 39.2,
@@ -4680,7 +4726,7 @@
 "mean": 1.7778,
 "n": 34
 },
-"at": "2026-12-22T18:33+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "DDOG": {
 "rd": {
@@ -4792,7 +4838,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T18:33+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "rec": {
 "strongBuy": 16,
 "buy": 36,
@@ -4882,19 +4928,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 1.19,
+"vol": 1.65,
 "oi": 1.1,
-"pv": 3383,
-"cv": 2840,
+"pv": 3928,
+"cv": 2377,
 "po": 48819,
 "co": 44289,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 61.4257,
-"pe": 269.0959,
-"mc": 70923198464.0,
+"pf": 61.4288,
+"pe": 269.1096,
+"mc": 70926811136.0,
 "nm": 6.124,
 "gm": 79.609,
 "rg": 35.2,
@@ -4908,7 +4954,7 @@
 "mean": 1.4082,
 "n": 48
 },
-"at": "2026-12-22T18:33+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "HOOD": {
 "rd": {
@@ -5023,7 +5069,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-22T18:33+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 23,
@@ -5113,19 +5159,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 0.99,
+"vol": 0.64,
 "oi": 0.6,
-"pv": 24951,
-"cv": 25191,
+"pv": 32781,
+"cv": 51530,
 "po": 215089,
 "co": 357806,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 22.8642,
-"pe": 34.0806,
-"mc": 66595831808.0,
+"pf": 23.2831,
+"pe": 34.7051,
+"mc": 67815993344.0,
 "nm": 39.04,
 "gm": 90.988,
 "rg": 11.8,
@@ -5139,7 +5185,7 @@
 "mean": 1.6471,
 "n": 32
 },
-"at": "2026-12-22T18:33+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "PTC": {
 "rd": {
@@ -11925,7 +11971,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T18:33+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -11963,9 +12009,9 @@
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 6.4496,
+"pf": 6.5204,
 "pe": null,
-"mc": 29528758272.0,
+"mc": 29852616704.0,
 "nm": -0.18,
 "gm": 16.025,
 "rg": 47.8,
@@ -11979,7 +12025,7 @@
 "mean": null,
 "n": 1
 },
-"at": "2026-12-22T18:33+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -12075,7 +12121,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T18:33+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "tgt": {
 "a": 6.7179,
 "md": 7.15,
@@ -12102,7 +12148,7 @@
 "mean": 2.9286,
 "n": 14
 },
-"at": "2026-12-22T18:33+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "KTOS": {
 "rd": {
@@ -12214,7 +12260,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T18:33+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12304,19 +12350,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 0.37,
+"vol": 0.43,
 "oi": 0.25,
-"pv": 916,
-"cv": 2477,
+"pv": 996,
+"cv": 2321,
 "po": 9825,
 "co": 39513,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 30.631,
-"pe": 284.2508,
-"mc": 6422027776.0,
+"pf": 30.9363,
+"pe": 287.0833,
+"mc": 6486022144.0,
 "nm": 1.336,
 "gm": 23.022,
 "rg": 35.7,
@@ -12330,7 +12376,7 @@
 "mean": 1.32,
 "n": 25
 },
-"at": "2026-12-22T18:33+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "NBIS": {
 "rd": {
@@ -12445,7 +12491,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-22T18:33+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12535,19 +12581,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 0.78,
+"vol": 0.82,
 "oi": 0.84,
-"pv": 35339,
-"cv": 45297,
+"pv": 45191,
+"cv": 54978,
 "po": 281971,
 "co": 337341,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": -31.8523,
+"pf": -31.8798,
 "pe": null,
-"mc": 27225247744.0,
+"mc": 27248709632.0,
 "nm": 5.685,
 "gm": 75.998,
 "rg": 571.3,
@@ -12561,7 +12607,7 @@
 "mean": 1.9167,
 "n": 22
 },
-"at": "2026-12-22T18:33+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "CON.DE": {
 "rd": {
@@ -12905,6 +12951,26 @@
 "tk": "AVGO",
 "news": [
 {
+"id": "3904f192-4d78-391d-b982-e77921723c6f",
+"t": "Broadcom Stock Gets Buy Upgrade on Custom AI Chip Potential",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-gets-buy-upgrade-201919311.html",
+"ts": 1797970759,
+"de": "Broadcom-Aktie wird auf Kaufen hochgestuft wegen Potenzial bei kundenspezifischen KI-Chips",
+"s": "p",
+"r": 5
+},
+{
+"id": "d4326f11-419e-3177-b89f-ef1892bbaadd",
+"t": "Five Customers Now Bring In Half of Broadcom's Revenue",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/five-customers-now-bring-half-201238861.html",
+"ts": 1797970358,
+"de": "Fünf Kunden bringen inzwischen die Hälfte des Broadcom-Umsatzes",
+"s": "o",
+"r": 3
+},
+{
 "id": "1672e02f-a6e3-3678-bf9d-d6d779a34d68",
 "t": "Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move",
 "src": "Reuters",
@@ -12921,6 +12987,16 @@
 "url": "https://finance.yahoo.com/technology/ai/articles/marvell-slides-more-9-congress-180330830.html",
 "ts": 1797962610,
 "de": "Marvell fällt über 9%, nachdem der Kongress ein Chip-Exportkontrollgesetz verabschiedet hat",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144817891",
+"t": "Michael Burry Ditched His NVIDIA Calls in Less Than a Week. Today It’s Sliding 4% as Congress Sends China Chip Curbs to Trump",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=638017362487ca86a5fd474a92115f89e109cc610e167a5db13ba7b894957ba0",
+"ts": 1797958485,
+"de": "Michael Burry trennte sich binnen einer Woche von seinen Nvidia-Calls; heute fällt die Aktie um 4 %, weil der Kongress China-Chipbeschränkungen an Trump schickt",
 "s": "n",
 "r": 2
 },
@@ -12973,39 +13049,9 @@
 "de": "Nvidia-Aktie fällt, Chipsektor schwächer, da das Exportgesetz auf Trumps Schreibtisch liegt.",
 "s": "n",
 "r": 2
-},
-{
-"id": "839b9dc0-860c-3bfa-9b57-b9aeb5bf7864",
-"t": "Broadcom vs. AMD: Cathie Wood Bought One and Sold Half the Other",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-amd-cathie-wood-133905548.html",
-"ts": 1797946745,
-"de": "Broadcom vs. AMD: Cathie Wood kaufte eine Aktie und verkaufte die Hälfte der anderen.",
-"s": "o",
-"r": 2
-},
-{
-"id": "b8a0d7c0-275d-3fe1-8925-8a5826f07daa",
-"t": "Chip stocks tumble as Washington moves to tighten AI export controls",
-"src": "Proactive",
-"url": "https://finance.yahoo.com/technology/ai/articles/chip-stocks-tumble-washington-moves-133400954.html",
-"ts": 1797946440,
-"de": "Chipwerte fallen, während Washington die Exportkontrollen für KI verschärft.",
-"s": "n",
-"r": 3
-},
-{
-"id": "ccc2e05a-6cd2-394d-afd7-b81e2566b8c0",
-"t": "Lenders Press OpenAI Harder. Broadcom Is the Real Loser as It Reportedly Backstops the Chip Financing",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/lenders-press-openai-harder-broadcom-132822528.html",
-"ts": 1797946102,
-"de": "Kreditgeber drängen OpenAI; Broadcom gilt als echter Verlierer, da es die Chipfinanzierung laut Berichten absichert.",
-"s": "n",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-22T18:33+00:00",
+"newsAsOf": "2026-12-22T21:32+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 36,
@@ -13095,19 +13141,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 0.7,
+"vol": 0.65,
 "oi": 0.81,
-"pv": 29178,
-"cv": 41977,
+"pv": 39102,
+"cv": 59873,
 "po": 37462,
 "co": 46008,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 12.5546,
-"pe": 41.5457,
-"mc": 1850394279936.0,
+"pf": 12.6244,
+"pe": 41.7766,
+"mc": 1860679761920.0,
 "nm": 42.679,
 "gm": 74.146,
 "rg": 96.7,
@@ -13121,7 +13167,7 @@
 "mean": 1.2745,
 "n": 47
 },
-"at": "2026-12-22T18:33+00:00"
+"at": "2026-12-22T21:32+00:00"
 },
 "CCL": {
 "rd": {
