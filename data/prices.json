@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:38:34+00:00",
+ "updated": "2026-12-22T11:47:54+00:00",
  "source": "Yahoo Finance",
  "intraday": false,
  "market": {
@@ -14,13 +14,13 @@
    "asOf": "2026-12-21"
   },
   "DAX": {
-   "price": 26037.75,
-   "chg": 0.97,
+   "price": 25965.52,
+   "chg": 0.69,
    "asOf": "2026-12-22"
   },
   "VIX": {
-   "price": 17.61,
-   "chg": 3.59,
+   "price": 17.76,
+   "chg": 4.47,
    "asOf": "2026-12-22"
   }
  },
@@ -7474,14 +7474,22 @@
     "lvl": null,
     "label": "⚪ Bewertung: keine klare Einstufung",
     "why": [
-     "Verlust – KGV nicht aussagekräftig, Kurs-Umsatz-Verhältnis 5,1"
+     "Verlust – KGV nicht aussagekräftig, Kurs-Umsatz-Verhältnis 5,1",
+     "Letzte Zahlen über Erwartung (+28,6 %), 4 von 4 Quartalen übertroffen"
     ],
     "pe": null,
     "ps": 5.1,
     "peg": null,
     "revG": 12.1,
     "epsG": -30.2,
-    "last": null,
+    "last": {
+     "period": "2026-09-30",
+     "actual": 0.52,
+     "estimate": 0.4043,
+     "surprise": 28.6,
+     "beats": 4,
+     "of": 4
+    },
     "asOf": "2026-12-22"
    },
    "vol": {
@@ -8657,12 +8665,12 @@
    ]
   },
   "ALV": {
-   "price": 474.4,
-   "chg": 1.52,
+   "price": 472.8,
+   "chg": 1.18,
    "hi52": 477.2,
    "lo52": 344.2,
-   "sma50": 453.794,
-   "sma200": 418.0855,
+   "sma50": 453.762,
+   "sma200": 418.0775,
    "asOf": "2026-12-22",
    "currency": "EUR",
    "earn": "2027-01-29",
@@ -8670,13 +8678,13 @@
     "lvl": "buy",
     "label": "🚀 Chance: Einstieg prüfen",
     "why": [
-     "Aufwärtstrend, 0,6 % unter 52W-Hoch"
+     "Aufwärtstrend, 0,9 % unter 52W-Hoch"
     ],
-    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 453,79 (-4,3 %)",
-    "stop": 453.794,
-    "rsi": 61.8,
-    "p20": 4.2,
-    "dd": -0.59,
+    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 453,76 (-4,0 %)",
+    "stop": 453.762,
+    "rsi": 60.9,
+    "p20": 3.84,
+    "dd": -0.92,
     "trend": "auf",
     "ev": [
      "high"
@@ -8719,10 +8727,10 @@
     "asOf": "2026-12-22"
    },
    "vol": {
-    "v": 96241,
+    "v": 137935,
     "avg": 530998,
-    "rvol": 0.18,
-    "rvol5": 1.13
+    "rvol": 0.26,
+    "rvol5": 1.15
    },
    "mm": {
     "c": [
@@ -8737,22 +8745,22 @@
     ],
     "n": 8,
     "of": 8,
-    "s50": 453.794,
-    "s150": 432.4307,
-    "s200": 418.0855,
+    "s50": 453.762,
+    "s150": 432.42,
+    "s200": 418.0775,
     "s200m": 408.019,
     "hi": 477.2,
     "lo": 344.2,
-    "rs": 19.8,
+    "rs": 19.4,
     "spxRs": 1.8,
-    "rsRank": 77
+    "rsRank": 76
    },
    "wyk": {
     "ph": "Seitwärts-Range ohne klaren Vortrend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 1.52,
+    "ud": 1.53,
     "bh": 477.2,
     "bl": 435.3,
     "w": 9.6,
@@ -8765,7 +8773,7 @@
     "start": "2025-12-23",
     "since": "2026-06-22",
     "ep": 406.6,
-    "pct": 16.7,
+    "pct": 16.3,
     "why": "Minervini 7/8 und Schluss über dem 20-Tage-Hoch",
     "stop": 365.94,
     "exit": {
@@ -9275,17 +9283,17 @@
     ],
     [
      "22.12",
-     474.4
+     472.8
     ]
    ]
   },
   "RHM": {
-   "price": 802.7,
-   "chg": 1.42,
+   "price": 793.7,
+   "chg": 0.28,
    "hi52": 1920.0,
    "lo52": 693.4,
-   "sma50": 859.746,
-   "sma200": 1105.625,
+   "sma50": 859.566,
+   "sma200": 1105.58,
    "asOf": "2026-12-22",
    "currency": "EUR",
    "earn": null,
@@ -9293,13 +9301,13 @@
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 58 % unter 52W-Hoch"
+     "Abwärtstrend, 59 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 49.7,
-    "p20": 9.29,
-    "dd": -58.19,
+    "rsi": 47.8,
+    "p20": 8.06,
+    "dd": -58.66,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -9307,10 +9315,10 @@
    },
    "val": null,
    "vol": {
-    "v": 31038,
+    "v": 50258,
     "avg": 247507,
-    "rvol": 0.13,
-    "rvol5": 0.86
+    "rvol": 0.2,
+    "rvol5": 0.87
    },
    "mm": {
     "c": [
@@ -9325,15 +9333,15 @@
     ],
     "n": 0,
     "of": 8,
-    "s50": 859.746,
-    "s150": 1008.088,
-    "s200": 1105.625,
+    "s50": 859.566,
+    "s150": 1008.028,
+    "s200": 1105.58,
     "s200m": 1195.26,
     "hi": 1920.0,
     "lo": 693.4,
-    "rs": -29.0,
+    "rs": -29.8,
     "spxRs": 1.8,
-    "rsRank": 25
+    "rsRank": 22
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
@@ -9858,7 +9866,7 @@
     ],
     [
      "22.12",
-     802.7
+     793.7
     ]
    ]
   },
@@ -17953,7 +17961,7 @@
     "lo": 11.98,
     "rs": -29.3,
     "spxRs": 1.8,
-    "rsRank": 23
+    "rsRank": 25
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
@@ -33333,7 +33341,7 @@
     "lo": 81.08,
     "rs": -29.4,
     "spxRs": 1.8,
-    "rsRank": 22
+    "rsRank": 23
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
@@ -33893,10 +33901,10 @@
    },
    "val": null,
    "vol": {
-    "v": 1868368,
+    "v": 1764513,
     "avg": 3816727,
-    "rvol": 0.49,
-    "rvol5": 0.76
+    "rvol": 0.46,
+    "rvol5": 0.75
    },
    "mm": {
     "c": [
@@ -35065,12 +35073,12 @@
    ]
   },
   "EZJ": {
-   "price": 6.964,
-   "chg": 0.06,
+   "price": 6.9582,
+   "chg": -0.03,
    "hi52": 7.0,
    "lo52": 3.397,
-   "sma50": 6.8827,
-   "sma200": 5.6921,
+   "sma50": 6.8826,
+   "sma200": 5.692,
    "asOf": "2026-12-22",
    "currency": "GBP",
    "earn": null,
@@ -35078,14 +35086,14 @@
     "lvl": "buy",
     "label": "🚀 Chance: Einstieg prüfen",
     "why": [
-     "Aufwärtstrend, 0,5 % unter 52W-Hoch",
+     "Aufwärtstrend, 0,6 % unter 52W-Hoch",
      "Rücksetzer an SMA 50 im Aufwärtstrend"
     ],
-    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,88 (-1,2 %)",
-    "stop": 6.8827,
-    "rsi": 59.8,
-    "p20": 1.04,
-    "dd": -0.51,
+    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,88 (-1,1 %)",
+    "stop": 6.8826,
+    "rsi": 58.6,
+    "p20": 0.96,
+    "dd": -0.6,
     "trend": "auf",
     "ev": [
      "high"
@@ -35120,9 +35128,9 @@
     "asOf": "2026-12-22"
    },
    "vol": {
-    "v": 80286,
+    "v": 182463,
     "avg": 3180060,
-    "rvol": 0.03,
+    "rvol": 0.06,
     "rvol5": 1.29
    },
    "mm": {
@@ -35138,13 +35146,13 @@
     ],
     "n": 8,
     "of": 8,
-    "s50": 6.8827,
+    "s50": 6.8826,
     "s150": 6.3778,
-    "s200": 5.6921,
+    "s200": 5.692,
     "s200m": 5.4445,
     "hi": 7.0,
     "lo": 3.397,
-    "rs": 31.8,
+    "rs": 31.7,
     "spxRs": 1.8,
     "rsRank": 84
    },
@@ -35153,7 +35161,7 @@
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 1.0,
+    "ud": 0.99,
     "bh": 7.0,
     "bl": 6.79,
     "w": 3.1,
@@ -35166,7 +35174,7 @@
     "start": "2025-12-23",
     "since": "2026-08-25",
     "ep": 6.76,
-    "pct": 3.0,
+    "pct": 2.9,
     "why": "Minervini 7/8 und Schluss über dem 20-Tage-Hoch",
     "stop": 6.084,
     "exit": {
@@ -35676,7 +35684,7 @@
     ],
     [
      "22.12",
-     6.964
+     6.9582
     ]
    ]
   },
