@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T04:02:20+00:00",
+"updated": "2026-12-22T04:32:42+00:00",
 "av": {
 "date": "2026-12-22",
 "used": 2,
@@ -247,20 +247,20 @@
 ]
 },
 "batch": [
-"AFRM",
-"AMT",
-"AMZN",
-"CCL",
-"CON.DE",
-"CVNA",
-"DIS",
-"G1A.DE",
-"GM",
-"GOOGL",
-"NET",
-"P",
-"PANW",
-"S"
+"ANET",
+"BR",
+"CDW",
+"DDOG",
+"DG",
+"DHR",
+"FOXA",
+"GEN",
+"HOOD",
+"KEYS",
+"LYV",
+"MPWR",
+"MU",
+"NVDA"
 ],
 "stocks": {
 "MU": {
@@ -376,7 +376,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-22T02:02+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -477,7 +477,7 @@
 },
 "yfund": {
 "pf": 3.8776,
-"pe": 7.6945,
+"pe": 7.7557,
 "mc": 904524070912.0,
 "nm": 69.306,
 "gm": 84.639,
@@ -492,7 +492,7 @@
 "mean": 1.4583,
 "n": 45
 },
-"at": "2026-12-22T02:02+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "NVDA": {
 "rd": {
@@ -507,6 +507,56 @@
 "tk": "NVDA",
 "news": [
 {
+"id": "4d45644f-1d80-3329-8fd6-971c07c031b6",
+"t": "Explainer-How a new US bill aims to limit chip access for China's AI giants",
+"src": "Reuters",
+"url": "https://finance.yahoo.com/technology/ai/articles/explainer-us-bill-aims-limit-103143870.html",
+"ts": 1797913715,
+"de": "Nvidia: Erklärung – wie ein neues US-Gesetz den Chipzugang für Chinas KI-Giganten begrenzen soll",
+"s": "n",
+"r": 4
+},
+{
+"id": "da0bcdf5-f7a7-3824-8280-e35f33016fff",
+"t": "Asian shares mostly fall after US approves chip exports controls on China",
+"src": "Associated Press",
+"url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-fall-us-041823743.html",
+"ts": 1797913103,
+"de": "Nvidia: Asiatische Aktien geben überwiegend nach, nachdem die USA Exportkontrollen für Chips nach China genehmigt haben",
+"s": "n",
+"r": 4
+},
+{
+"id": "db227381-2734-3d59-bf74-21b9202c27b7",
+"t": "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-palantir-face-selling-ark-040720111.html",
+"ts": 1797912440,
+"de": "Nvidia: ARK-Verkaufsdruck auf Nvidia und Palantir – Cathie Wood stockt bei einem gebeutelten Flugtaxi-Titel auf",
+"s": "o",
+"r": 2
+},
+{
+"id": "f5c23c6b-6ba3-36c9-8893-255b79e9d774",
+"t": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-lead-next-big-wave-021543292.html",
+"ts": 1797905743,
+"de": "Nvidia: Morningstar sieht Broadcom als nächste große KI-Chip-Welle nach Nvidia – plus vier weitere Aktientipps für 2027",
+"s": "p",
+"r": 2
+},
+{
+"id": "1eeda7f2-1f22-3124-bced-df25013e963d",
+"t": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
+"src": "Benzinga",
+"url": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html",
+"ts": 1797905262,
+"de": "Nvidia: US-Kongress verabschiedet einstimmig umfassende China-Chip-Verschärfung; Europa zeigt sich verärgert",
+"s": "n",
+"r": 3
+},
+{
 "id": "05df068e-43e4-3396-8e95-9975d9d84d00",
 "t": "Nvidia faces uncertain future as Senate targets AI exports",
 "src": "TheStreet",
@@ -517,12 +567,12 @@
 "r": 4
 },
 {
-"id": "db8d36b5-b732-3711-a9ca-b937586eafdd",
+"id": "fh144794586",
 "t": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/biggest-risk-nvidia-stock-2027-005002685.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=d81d86ee700c429c6eee81e39f9a70af538b94e88d33680c276aff92c85f62ed",
 "ts": 1797900602,
-"de": "Das größte Risiko für die Nvidia-Aktie 2027 ist nicht die KI-Nachfrage, sondern Jensen Huang.",
+"de": "Nvidia: Größtes Risiko für die Nvidia-Aktie 2027 ist nicht die KI-Nachfrage, sondern Jensen Huang",
 "s": "n",
 "r": 2
 },
@@ -555,59 +605,9 @@
 "de": "S&P 500 steigt im vierten Handelstag infolge durch KI-Rally: NVDA, ANT, DKNG, AMZN, UBER im Fokus.",
 "s": "p",
 "r": 2
-},
-{
-"id": "fh144789082",
-"t": "Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=40cfe920c169462d161fe8b5e943adcac50e7ef65f3b883db5036f7d3faf5f97",
-"ts": 1797896448,
-"de": "Kongress beschließt weitreichende KI-Chip-Beschränkungen für China nach Nvidia-Skandal.",
-"s": "n",
-"r": 4
-},
-{
-"id": "fh144789083",
-"t": "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over ‘Laughable’ Valuation",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=2b608f92ef6c64b51f7c1d12393964499530103c3bdfbe3306accdc9af1484d7",
-"ts": 1797895609,
-"de": "Michael Burry trennt sich binnen weniger als einer Woche komplett von Nvidia und shortet Palantir wegen „lächerlicher“ Bewertung.",
-"s": "n",
-"r": 3
-},
-{
-"id": "2306bfbd-f3d0-35f3-baa9-06f0e9434823",
-"t": "Congress passes sweeping AI chip and tool export curbs, sending bill to Trump",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/technology/ai/articles/congress-passes-sweeping-ai-chip-224311451.html",
-"ts": 1797892991,
-"de": "Kongress verabschiedet umfassende Exportbeschränkungen für KI-Chips und Werkzeuge; Gesetz geht an Trump.",
-"s": "n",
-"r": 5
-},
-{
-"id": "6f7275e7-cc12-4881-a72b-bca3f1f9403b",
-"t": "Oracle stock rises on AI trade optimism, US government data initiative",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html",
-"ts": 1797890942,
-"de": "Oracle-Aktie steigt auf Optimismus im KI-Handel und eine US-Regierungsdateninitiative.",
-"s": "p",
-"r": 2
-},
-{
-"id": "b63ce49f-12c8-373f-90dd-b161c82faba5",
-"t": "Data Centers Are “Not Building Fast Enough” for Micron, and an 87% Margin Can’t Fix It",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/data-centers-not-building-fast-220629117.html",
-"ts": 1797890789,
-"de": "Rechenzentren bauen 'nicht schnell genug' für Micron, und eine 87%-Marge kann das nicht ändern.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-22T02:02+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 21,
 "buy": 37,
@@ -708,7 +708,7 @@
 },
 "yfund": {
 "pf": 8.509,
-"pe": 14.826,
+"pe": 14.795,
 "mc": 3394560065536.0,
 "nm": 62.535,
 "gm": 74.921,
@@ -723,7 +723,7 @@
 "mean": 1.6615,
 "n": 58
 },
-"at": "2026-12-22T02:02+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "AMD": {
 "rd": {
@@ -4924,7 +4924,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T02:02+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 16,
 "buy": 36,
@@ -5040,7 +5040,7 @@
 "mean": 1.4082,
 "n": 48
 },
-"at": "2026-12-22T02:02+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "HOOD": {
 "rd": {
@@ -5155,7 +5155,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-22T02:02+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 23,
@@ -5256,7 +5256,7 @@
 },
 "yfund": {
 "pf": 23.1666,
-"pe": 34.2694,
+"pe": 34.5853,
 "mc": 67581870080.0,
 "nm": 39.04,
 "gm": 90.988,
@@ -5271,7 +5271,7 @@
 "mean": 1.6471,
 "n": 32
 },
-"at": "2026-12-22T02:02+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "PTC": {
 "rd": {
@@ -14284,7 +14284,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T01:32+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -14372,13 +14372,13 @@
 "pv": 388,
 "cv": 981,
 "po": 9934,
-"co": 11509,
+"co": 11511,
 "exp": 1,
 "asOf": "2026-12-22"
 },
 "yfund": {
 "pf": 9.6663,
-"pe": 15.8137,
+"pe": 15.6602,
 "mc": 19139086336.0,
 "nm": 23.068,
 "gm": 77.41,
@@ -14393,7 +14393,7 @@
 "mean": 2.0909,
 "n": 10
 },
-"at": "2026-12-22T01:32+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "MPWR": {
 "rd": {
@@ -14478,7 +14478,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-22T01:32+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -14572,14 +14572,14 @@
 "oi": 0.78,
 "pv": 680,
 "cv": 851,
-"po": 3731,
-"co": 4782,
+"po": 3732,
+"co": 4791,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
 "pf": 32.853,
-"pe": 84.5306,
+"pe": 84.0208,
 "mc": 74738909184.0,
 "nm": 23.894,
 "gm": 55.263,
@@ -14594,7 +14594,7 @@
 "mean": null,
 "n": 14
 },
-"at": "2026-12-22T01:32+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "ANET": {
 "rd": {
@@ -14659,7 +14659,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T01:32+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 25,
@@ -14752,7 +14752,7 @@
 "vol": 1.4,
 "oi": 0.89,
 "pv": 9952,
-"cv": 7120,
+"cv": 7122,
 "po": 66639,
 "co": 74606,
 "exp": 4,
@@ -14760,7 +14760,7 @@
 },
 "yfund": {
 "pf": 38.0284,
-"pe": 61.8418,
+"pe": 60.0703,
 "mc": 291429023744.0,
 "nm": 39.966,
 "gm": 62.881,
@@ -14775,7 +14775,7 @@
 "mean": 1.3,
 "n": 29
 },
-"at": "2026-12-22T01:32+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "DHR": {
 "rd": {
@@ -14877,7 +14877,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-22T01:32+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 15,
@@ -14972,12 +14972,12 @@
 "pv": 392,
 "cv": 2054,
 "po": 14561,
-"co": 20897,
+"co": 20898,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 25.6057,
+"pf": 25.6009,
 "pe": 39.6839,
 "mc": 167792099328.0,
 "nm": 16.913,
@@ -14993,7 +14993,7 @@
 "mean": 1.4231,
 "n": 23
 },
-"at": "2026-12-22T01:32+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "G1A.DE": {
 "tk": "G1A.DE",
@@ -15123,7 +15123,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-22T01:32+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 11,
@@ -15209,8 +15209,8 @@
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 16.7025,
-"pe": 18.0507,
+"pf": 16.5293,
+"pe": 17.4611,
 "mc": 30353860608.0,
 "nm": 3.963,
 "gm": 31.311,
@@ -15225,7 +15225,7 @@
 "mean": 2.1875,
 "n": 30
 },
-"at": "2026-12-22T01:32+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "CDW": {
 "rd": {
@@ -15267,7 +15267,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T01:32+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 7,
@@ -15325,7 +15325,7 @@
 },
 "yfund": {
 "pf": 14.7789,
-"pe": 21.4621,
+"pe": 20.783,
 "mc": 22956177408.0,
 "nm": 4.483,
 "gm": 21.003,
@@ -15340,7 +15340,7 @@
 "mean": 1.8,
 "n": 9
 },
-"at": "2026-12-22T01:32+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "FOXA": {
 "rd": {
@@ -15359,6 +15359,16 @@
 "ts": 1797876900,
 "de": "Fox Corporation lädt am 18. Mai 2027 zu einem Investor-Event ein.",
 "s": "o",
+"r": 2
+},
+{
+"id": "96eca4d5-287e-3775-baf8-cf9c6f231dbf",
+"t": "Is Fox Corporation Stock Underperforming the Nasdaq?",
+"src": "Barchart",
+"url": "https://finance.yahoo.com/markets/stocks/articles/fox-corporation-stock-underperforming-nasdaq-125530959.html",
+"ts": 1797857730,
+"de": "Fox-Aktie: Hinkt sie dem Nasdaq hinterher?",
+"s": "n",
 "r": 2
 },
 {
@@ -15440,19 +15450,9 @@
 "de": "Netflix hat die WM-Rechte für 2030 und 2034 gewonnen.",
 "s": "n",
 "r": 4
-},
-{
-"id": "078bf61a-44e7-3b05-9c67-7e19f361e820",
-"t": "Fox Paid $22 Billion for Roku. Now It Has to Work Down 2.8x Leverage",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/fox-paid-22-billion-roku-074427320.html",
-"ts": 1797061467,
-"de": "Fox zahlte 22 Milliarden Dollar für Roku und muss nun den Verschuldungsgrad von 2,8x abbauen.",
-"s": "n",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-22T01:32+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 14,
@@ -15525,7 +15525,7 @@
 "mean": 1.7727,
 "n": 21
 },
-"at": "2026-12-22T01:32+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "LYV": {
 "rd": {
@@ -15577,7 +15577,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-22T01:32+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 16,
@@ -15667,10 +15667,10 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 1.19,
+"vol": 1.2,
 "oi": 1.6,
-"pv": 1028,
-"cv": 867,
+"pv": 1037,
+"cv": 866,
 "po": 71056,
 "co": 44396,
 "exp": 4,
@@ -15693,7 +15693,7 @@
 "mean": 1.64,
 "n": 24
 },
-"at": "2026-12-22T01:32+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "BR": {
 "rd": {
@@ -15805,7 +15805,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T01:32+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 3,
 "buy": 9,
@@ -15885,7 +15885,7 @@
 },
 "yfund": {
 "pf": 16.408,
-"pe": 21.2442,
+"pe": 21.1507,
 "mc": 21745805312.0,
 "nm": 13.945,
 "gm": 31.523,
@@ -15900,7 +15900,7 @@
 "mean": 2.2727,
 "n": 10
 },
-"at": "2026-12-22T01:32+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "KEYS": {
 "rd": {
@@ -15911,6 +15911,16 @@
 },
 "tk": "KEYS",
 "news": [
+{
+"id": "43ac0e9c-9c52-32f4-94b1-f03b5fb275a6",
+"t": "Electromagnetic Simulation Software Market Forecast to Grow from $2.87 Billion (2025) to $11.37 Billion by 2035, Profiling ANSYS, Dassault Systemes, Keysight Technologies & Other Key Players",
+"src": "GlobeNewswire",
+"url": "https://finance.yahoo.com/technology/articles/electromagnetic-simulation-software-market-forecast-152500406.html",
+"ts": 1797866700,
+"de": "Markt für elektromagnetische Simulationssoftware soll von 2,87 Mrd. (2025) auf 11,37 Mrd. USD (2035) wachsen",
+"s": "o",
+"r": 2
+},
 {
 "id": "c84a5a59-0a69-39b5-80a8-9299660b566b",
 "t": "Keysight Technologies Insider Sold Shares Worth $975,565, According to a Recent SEC Filing",
@@ -15930,6 +15940,16 @@
 "de": "Wächst Keysights Rekordumsatz weiterhin schneller?",
 "s": "p",
 "r": 3
+},
+{
+"id": "8a4c45ec-8583-344d-bd69-c45a2cadb45e",
+"t": "Electronic Load Market Forecast to Grow from $3.98 Billion (2026) to $6.21 Billion by 2032, Profiling AMETEK, Keysight Technologies, Chroma ATE & 18 Other Key Players",
+"src": "GlobeNewswire",
+"url": "https://finance.yahoo.com/energy/articles/electronic-load-market-forecast-grow-170500238.html",
+"ts": 1797527100,
+"de": "Markt für elektronische Lasten soll von 3,98 Mrd. (2026) auf 6,21 Mrd. USD (2032) wachsen",
+"s": "o",
+"r": 2
 },
 {
 "id": "55285eb7-37bc-30b0-a467-85cf19820075",
@@ -15992,7 +16012,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-22T01:32+00:00",
+"newsAsOf": "2026-12-22T04:32+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 12,
@@ -16108,7 +16128,7 @@
 "mean": 1.5833,
 "n": 12
 },
-"at": "2026-12-22T01:32+00:00"
+"at": "2026-12-22T04:32+00:00"
 },
 "PANW": {
 "tk": "PANW",
