@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T22:30+00:00",
+"updated": "2026-12-22T22:32+00:00",
 "weights": {
 "tech": 25,
 "fund": 20,
@@ -25,6 +25,7 @@
 "S",
 "NET",
 "CON.DE",
+"PANW",
 "FTNT",
 "GEN",
 "ANET",
@@ -33,7 +34,6 @@
 "AVGO",
 "FROG",
 "DIS",
-"PANW",
 "DHR",
 "IBM",
 "AMZN",
@@ -43,6 +43,7 @@
 "FOXA",
 "CSCO",
 "BR",
+"META",
 "CCL",
 "DG"
 ],
@@ -70,7 +71,8 @@
 "IBM",
 "G1A.DE",
 "CCL",
-"FROG"
+"FROG",
+"META"
 ],
 "stocks": {
 "MU": {
@@ -5435,21 +5437,22 @@
 }
 },
 "META": {
-"t": 61,
+"t": 62,
 "lbl": "positiv",
 "parts": {
 "tech": 80,
 "fund": 62,
 "ana": 56,
-"sect": null,
+"sect": 66,
 "ins": 50,
 "pos": 58,
 "sent": 37,
 "mkt": 56
 },
-"cov": 90,
+"cov": 100,
 "chg": null,
 "why": [
+"Branche Internet: Zufluss",
 "Technik: Minervini 8/8, RSI 68",
 "Bewertung: fair",
 "Kursziel +15 %",
@@ -5484,10 +5487,20 @@
 "rv": 0.62,
 "days": null
 },
-"sec": null,
+"sec": {
+"k": "FDN",
+"n": "Internet",
+"s": 17,
+"lbl": "Zufluss",
+"tr": null,
+"q": "führend",
+"sk": "XLC",
+"sn": "Kommunikation & Medien",
+"ss": 76
+},
 "hot": {
-"h": 0,
-"pts": 64,
+"h": 1,
+"pts": 66.7,
 "tags": [
 [
 "b",
@@ -5496,6 +5509,10 @@
 [
 "g",
 "✅ Minervini 8/8"
+],
+[
+"g",
+"💸 Internet +17 Zufluss"
 ]
 ]
 }
@@ -5766,21 +5783,22 @@
 }
 },
 "PANW": {
-"t": 63,
+"t": 64,
 "lbl": "positiv",
 "parts": {
 "tech": 90,
 "fund": 50,
 "ana": 42,
-"sect": null,
+"sect": 79,
 "ins": 42,
 "pos": 54,
 "sent": 78,
 "mkt": 56
 },
-"cov": 90,
+"cov": 100,
 "chg": null,
 "why": [
+"Branche Cybersecurity: starker Zufluss, nimmt zu",
 "Technik: Minervini 8/8, nahe 52W-Hoch, RSI 71",
 "Bewertung: teuer",
 "Kursziel -12 %",
@@ -5815,10 +5833,20 @@
 "rv": 0.75,
 "days": 3
 },
-"sec": null,
+"sec": {
+"k": "CIBR",
+"n": "Cybersecurity",
+"s": 93,
+"lbl": "starker Zufluss",
+"tr": "nimmt zu",
+"q": "führend",
+"sk": "XLK",
+"sn": "Technologie",
+"ss": 41
+},
 "hot": {
 "h": 2,
-"pts": 71,
+"pts": 77,
 "tags": [
 [
 "g",
@@ -5827,6 +5855,10 @@
 [
 "g",
 "✅ Minervini 8/8"
+],
+[
+"g",
+"💸 Cybersecurity +93 Zufluss"
 ]
 ]
 }
@@ -7038,10 +7070,10 @@
 "2026-12-22": 59
 },
 "META": {
-"2026-12-22": 61
+"2026-12-22": 62
 },
 "PANW": {
-"2026-12-22": 63
+"2026-12-22": 64
 }
 }
 }
