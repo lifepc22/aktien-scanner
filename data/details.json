@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T22:02:50+00:00",
+"updated": "2026-12-22T22:28:13+00:00",
 "av": {
 "date": "2026-12-22",
 "used": 2,
@@ -184,20 +184,20 @@
 ]
 },
 "batch": [
-"AIR.DE",
-"AMT",
-"CCL",
-"COIN",
-"CON.DE",
-"CVNA",
-"DIS",
-"GM",
-"LRCX",
-"MU",
-"NVDA",
-"P",
-"PTC",
-"SNDK"
+"AMD",
+"ANET",
+"BR",
+"CDW",
+"DG",
+"DHR",
+"FOXA",
+"FROG",
+"GEN",
+"META",
+"P911.DE",
+"PANW",
+"TSM",
+"TTD"
 ],
 "stocks": {
 "MU": {
@@ -675,6 +675,26 @@
 "tk": "AMD",
 "news": [
 {
+"id": "fh144820185",
+"t": "Wall Street weighs the fallout from new AI chip restrictions",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=13c52e91fdbe9cce942b0c444d555a0d0cb23125fff2121901c4f5f4dc399931",
+"ts": 1797974374,
+"de": "Wall Street bewertet die Folgen neuer KI-Chip-Beschränkungen",
+"s": "n",
+"r": 5
+},
+{
+"id": "f7b0207b-0f78-32c4-b5d2-e044c1a1298a",
+"t": "Mizuho Lifts AMD Stock Target to $620 as Congress Votes on Chip Exports",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/mizuho-lifts-amd-stock-target-201704250.html",
+"ts": 1797970624,
+"de": "Mizuho hebt das AMD-Kursziel auf 620 $, während der Kongress über Chip-Exporte abstimmt",
+"s": "p",
+"r": 5
+},
+{
 "id": "5cde79d4-0919-46ec-af7c-c1c2c2c3cca1",
 "t": "2026 laid bare the race between the US and China for AI dominance",
 "src": "Yahoo Finance",
@@ -753,29 +773,9 @@
 "de": "Nvidia und AMD verlieren, da der Kongress strengere KI-Chip-Exportregeln beschließt.",
 "s": "n",
 "r": 4
-},
-{
-"id": "1672e02f-a6e3-3678-bf9d-d6d779a34d68",
-"t": "Wall St retreats as chip export curbs halt AI rally",
-"src": "Reuters",
-"url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html",
-"ts": 1797959672,
-"de": "Wall Street gibt nach, da Chip-Exportbeschränkungen den KI-Rally stoppen.",
-"s": "n",
-"r": 4
-},
-{
-"id": "d2b43fe6-62bd-350e-919b-9f7c623d59f4",
-"t": "Nvidia’s Software Moat in Trouble? OpenAI Helped AMD Beat Blackwell on Cost, SemiAnalysis Finds",
-"src": "Benzinga Prediction Markets",
-"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-software-moat-trouble-openai-170013172.html",
-"ts": 1797958813,
-"de": "Nvidias Software-Vorsprung in Gefahr? OpenAI half AMD laut SemiAnalysis, Blackwell bei den Kosten zu schlagen.",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-22T20:03+00:00",
+"newsAsOf": "2026-12-22T22:28+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 34,
@@ -865,19 +865,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 0.8,
+"vol": 0.79,
 "oi": 0.89,
-"pv": 96992,
-"cv": 121971,
+"pv": 114171,
+"cv": 144782,
 "po": 72100,
 "co": 81134,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 26.7872,
-"pe": 100.7735,
-"mc": 780562006016.0,
+"pf": 26.9627,
+"pe": 101.6325,
+"mc": 787215417344.0,
 "nm": 16.769,
 "gm": 56.0,
 "rg": 44.7,
@@ -891,7 +891,7 @@
 "mean": 1.3518,
 "n": 49
 },
-"at": "2026-12-22T20:03+00:00"
+"at": "2026-12-22T22:28+00:00"
 },
 "TSM": {
 "rd": {
@@ -905,6 +905,16 @@
 },
 "tk": "TSM",
 "news": [
+{
+"id": "475389b8-3938-3307-9952-d711a27bd532",
+"t": "China Is 9% of TSMC's Sales. Its Forecast Is the Bigger Test",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/china-9-tsmcs-sales-forecast-201235106.html",
+"ts": 1797970355,
+"de": "China macht 9% der TSMC-Umsätze aus; die Prognose ist der größere Test",
+"s": "o",
+"r": 3
+},
 {
 "id": "87cc3c1e-6515-33f4-97d3-f68d92330a6d",
 "t": "Michael Burry Ditched His NVIDIA Calls in Less Than a Week. Today It’s Sliding 4% as Congress Sends China Chip Curbs to Trump",
@@ -986,27 +996,17 @@
 "r": 3
 },
 {
-"id": "868aedb2-0b8c-311d-8d9a-eae924967898",
+"id": "fh144812302",
 "t": "Trump Calls Taiwan’s Chips “Made in China.” TSMC’s $288 Billion US Build Is Its Answer",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/articles/trump-calls-taiwan-chips-made-104922856.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=b1a99f3a401879d8660c426dd82413f527b6352c91c4bff1c4ac5af9f7c5d5ab",
 "ts": 1797936562,
-"de": "Trump nennt Taiwans Chips Made in China. TSMCs 288-Mrd.-USD-Werk in den USA ist seine Antwort.",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144813901",
-"t": "SCHMID: Potential Winner Of Glass Substrate Innovation",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=e14dbac0b2a34af0245dc2c6540ab92b0498963660e07a1669625b2f19cc74b2",
-"ts": 1797923476,
-"de": "SCHMID: Potenzieller Gewinner der Glassubstrat-Innovation.",
-"s": "p",
-"r": 2
+"de": "Trump nennt Taiwans Chips 'Made in China'; TSMCs 288-Mrd.-Dollar-US-Werk ist die Antwort",
+"s": "o",
+"r": 3
 }
 ],
-"newsAsOf": "2026-12-22T20:03+00:00",
+"newsAsOf": "2026-12-22T22:28+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -1096,19 +1096,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 0.54,
+"vol": 0.63,
 "oi": 0.58,
-"pv": 19363,
-"cv": 35955,
+"pv": 24575,
+"cv": 38868,
 "po": 250083,
 "co": 432355,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 14.7721,
-"pe": 22.4258,
-"mc": 1794675179520.0,
+"pf": 14.8174,
+"pe": 22.4945,
+"mc": 1800172863488.0,
 "nm": 51.116,
 "gm": 65.846,
 "rg": 50.9,
@@ -1122,7 +1122,7 @@
 "mean": 1.3809,
 "n": 20
 },
-"at": "2026-12-22T20:03+00:00"
+"at": "2026-12-22T22:28+00:00"
 },
 "ASML": {
 "rd": {
@@ -3655,6 +3655,16 @@
 "tk": "FROG",
 "news": [
 {
+"id": "8ae625ae-1fb8-33e8-95f8-924935550f49",
+"t": "JFrog stock: sentiment and valuation after an 85% rally",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/jfrog-stock-sentiment-valuation-85-205055129.html",
+"ts": 1797972655,
+"de": "JFrog-Aktie: Stimmung und Bewertung nach 85% Kursanstieg",
+"s": "o",
+"r": 2
+},
+{
 "id": "be73af04-789e-3c96-a9c2-135a1ca33bd3",
 "t": "GitHub Pushes Could Hit “36, 40 or More” Billion in 2027 After 18 Billion This Year. That’s Great News for Microsoft",
 "src": "TIKR",
@@ -3725,7 +3735,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T20:03+00:00",
+"newsAsOf": "2026-12-22T22:28+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3815,19 +3825,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 4.24,
+"vol": 4.22,
 "oi": 0.29,
 "pv": 873,
-"cv": 206,
+"cv": 207,
 "po": 2039,
 "co": 6941,
 "exp": 1,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 87.3063,
+"pf": 86.7779,
 "pe": null,
-"mc": 14516653056.0,
+"mc": 14428793856.0,
 "nm": -3.284,
 "gm": 78.444,
 "rg": 30.9,
@@ -3841,7 +3851,7 @@
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-22T20:03+00:00"
+"at": "2026-12-22T22:28+00:00"
 },
 "TTD": {
 "rd": {
@@ -3956,7 +3966,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T20:03+00:00",
+"newsAsOf": "2026-12-22T22:28+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -4018,19 +4028,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 0.35,
+"vol": 0.33,
 "oi": 0.17,
-"pv": 2832,
-"cv": 8014,
+"pv": 2889,
+"cv": 8767,
 "po": 44045,
 "co": 257583,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 13.0359,
-"pe": 22.8015,
-"mc": 7332125696.0,
+"pf": 12.9728,
+"pe": 22.6912,
+"mc": 7296658944.0,
 "nm": 11.029,
 "gm": 75.7,
 "rg": -0.5,
@@ -4044,7 +4054,7 @@
 "mean": 3.1111,
 "n": 31
 },
-"at": "2026-12-22T20:03+00:00"
+"at": "2026-12-22T22:28+00:00"
 },
 "S": {
 "rd": {
@@ -12655,6 +12665,66 @@
 },
 "at": "2026-12-22T22:02+00:00"
 },
+"AIR.DE": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-22T22:02+00:00"
+},
+"tk": "AIR.DE",
+"news": [
+{
+"id": "38887c00-b317-32ce-9da3-f63565c46c16",
+"t": "Blackstone Co-Leads $1.2 Billion Funding Round in Quantum Systems",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/articles/blackstone-co-leads-1-2-094123070.html",
+"ts": 1797932483,
+"de": "Blackstone führt mit Co-Lead eine Finanzierungsrunde über 1,2 Milliarden Dollar für Quantum Systems mit.",
+"s": "o",
+"r": 2
+},
+{
+"id": "2baf984c-bbf5-346c-b593-c804edd8d2a5",
+"t": "ATSG Expands European Leasing Presence with Second A321 Freighter Delivery to Warsaw Cargo",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/small-business/articles/atsg-expands-european-leasing-presence-160100973.html",
+"ts": 1797868860,
+"de": "ATSG erweitert europäische Leasingpräsenz mit zweiter A321-Frachtmaschine für Warsaw Cargo.",
+"s": "o",
+"r": 2
+},
+{
+"id": "3a89d2ab-e4b0-3432-9366-4e2e65bc1297",
+"t": "AIP Capital and JetSMART Complete Financing Agreement to Support Fleet Expansion",
+"src": "PR Newswire",
+"url": "https://finance.yahoo.com/small-business/articles/aip-capital-jetsmart-complete-financing-130000103.html",
+"ts": 1797858000,
+"de": "AIP Capital und JetSMART schließen Finanzierungsvereinbarung zur Flottenerweiterung ab",
+"s": "o",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-22T22:02+00:00",
+"yfund": {
+"pf": 43.309,
+"pe": 26.5962,
+"mc": 163707338752.0,
+"nm": 8.048,
+"gm": 16.653,
+"rg": -2.0,
+"beta": 0.853,
+"de": 51.538,
+"cur": "EUR",
+"asOf": "2026-12-22"
+},
+"yrec": {
+"key": "none",
+"mean": null,
+"n": null
+},
+"at": "2026-12-22T22:02+00:00"
+},
 "CVNA": {
 "rd": {
 "rank": 129,
@@ -12873,66 +12943,6 @@
 "key": "buy",
 "mean": 1.96,
 "n": 22
-},
-"at": "2026-12-22T22:02+00:00"
-},
-"AIR.DE": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-22T22:02+00:00"
-},
-"tk": "AIR.DE",
-"news": [
-{
-"id": "38887c00-b317-32ce-9da3-f63565c46c16",
-"t": "Blackstone Co-Leads $1.2 Billion Funding Round in Quantum Systems",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/articles/blackstone-co-leads-1-2-094123070.html",
-"ts": 1797932483,
-"de": "Blackstone führt mit Co-Lead eine Finanzierungsrunde über 1,2 Milliarden Dollar für Quantum Systems mit.",
-"s": "o",
-"r": 2
-},
-{
-"id": "2baf984c-bbf5-346c-b593-c804edd8d2a5",
-"t": "ATSG Expands European Leasing Presence with Second A321 Freighter Delivery to Warsaw Cargo",
-"src": "Business Wire",
-"url": "https://finance.yahoo.com/small-business/articles/atsg-expands-european-leasing-presence-160100973.html",
-"ts": 1797868860,
-"de": "ATSG erweitert europäische Leasingpräsenz mit zweiter A321-Frachtmaschine für Warsaw Cargo.",
-"s": "o",
-"r": 2
-},
-{
-"id": "3a89d2ab-e4b0-3432-9366-4e2e65bc1297",
-"t": "AIP Capital and JetSMART Complete Financing Agreement to Support Fleet Expansion",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/small-business/articles/aip-capital-jetsmart-complete-financing-130000103.html",
-"ts": 1797858000,
-"de": "AIP Capital und JetSMART schließen Finanzierungsvereinbarung zur Flottenerweiterung ab",
-"s": "o",
-"r": 2
-}
-],
-"newsAsOf": "2026-12-22T22:02+00:00",
-"yfund": {
-"pf": 43.309,
-"pe": 26.5962,
-"mc": 163707338752.0,
-"nm": 8.048,
-"gm": 16.653,
-"rg": -2.0,
-"beta": 0.853,
-"de": 51.538,
-"cur": "EUR",
-"asOf": "2026-12-22"
-},
-"yrec": {
-"key": "none",
-"mean": null,
-"n": null
 },
 "at": "2026-12-22T22:02+00:00"
 },
@@ -13167,6 +13177,38 @@
 },
 "at": "2026-12-22T21:32+00:00"
 },
+"P911.DE": {
+"tk": "P911.DE",
+"news": [],
+"newsAsOf": "2026-12-22T22:28+00:00",
+"tgt": {
+"a": 48.4056,
+"md": 46.5,
+"h": 60.0,
+"l": 38.0,
+"n": 18,
+"src": "Yahoo",
+"asOf": "2026-12-22"
+},
+"yrec": {
+"key": "hold",
+"mean": 2.5789,
+"n": 18
+},
+"yfund": {
+"pf": 28.7392,
+"pe": 19.8375,
+"mc": 43372711936.0,
+"nm": 6.302,
+"gm": 19.859,
+"rg": -7.5,
+"beta": 0.822,
+"de": 49.128,
+"cur": "EUR",
+"asOf": "2026-12-22"
+},
+"at": "2026-12-22T22:28+00:00"
+},
 "CCL": {
 "rd": {
 "rank": 236,
@@ -13367,223 +13409,6 @@
 "key": "buy",
 "mean": 1.6,
 "n": 27
-},
-"at": "2026-12-22T22:02+00:00"
-},
-"GM": {
-"rd": {
-"rank": 194,
-"m": 1,
-"m24": 4,
-"up": 2,
-"r24": 160,
-"name": "General Motors",
-"asOf": "2026-12-22T22:02+00:00"
-},
-"tk": "GM",
-"news": [
-{
-"id": "b1fcd701-4feb-3d71-ac38-0fe7b65fb1c0",
-"t": "Sector Update: Consumer Stocks Rise Late Afternoon",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205347248.html",
-"ts": 1797972827,
-"de": "General Motors (GM): Sektor-Update: Konsumwerte steigen am späten Nachmittag",
-"s": "p",
-"r": 2
-},
-{
-"id": "24ce6cff-05ed-3220-b056-8a9e67e0b52a",
-"t": "Is GM Stock Riskier Than Its Price Suggests?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/gm-stock-riskier-price-suggests-174006122.html",
-"ts": 1797961206,
-"de": "Ist die GM-Aktie riskanter, als ihr Kurs vermuten lässt?",
-"s": "o",
-"r": 2
-},
-{
-"id": "1b619e2f-a45d-3395-9f9c-60d1f5ea1d6e",
-"t": "Why Did General Motors Stock Move?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/why-did-general-motors-stock-165031414.html",
-"ts": 1797958231,
-"de": "Warum hat sich die General-Motors-Aktie bewegt?",
-"s": "o",
-"r": 3
-},
-{
-"id": "a1a84b13-8dc0-36da-9fc7-e62cba5d966b",
-"t": "General Motors Teams Up With Google Cloud to Build Gemini-Powered In-Car Assistant",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/ai/articles/general-motors-teams-google-cloud-163836411.html",
-"ts": 1797957516,
-"de": "General Motors arbeitet mit Google Cloud an einem Gemini-basierten Assistenten für das Auto.",
-"s": "p",
-"r": 4
-},
-{
-"id": "152a78d4-48a0-368d-b95f-6aae7b9d3ad3",
-"t": "MP Materials' Magnet Push: Can GM Qualification Drive Profits?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-magnet-push-gm-160000931.html",
-"ts": 1797955200,
-"de": "MP Materials' Magnet-Offensive: Kann die GM-Qualifizierung die Gewinne antreiben?",
-"s": "o",
-"r": 2
-},
-{
-"id": "ca4e1d90-e179-35e3-9be3-1c387a558fc6",
-"t": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/118-old-carmaker-beat-hottest-155753318.html",
-"ts": 1797955073,
-"de": "Ein 118 Jahre alter Autobauer übertraf den heißesten KI-IPO am ersten Handelstag an der Nasdaq-100.",
-"s": "o",
-"r": 2
-},
-{
-"id": "b3b92c5e-7ff6-32eb-a62b-77cf0d88bc7a",
-"t": "MP Materials Is Up 7% as Traders Bet China Could Retaliate With Rare Earths. What Will It Take to Get MP Stock Back to $50?",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-7-traders-bet-150416274.html",
-"ts": 1797951856,
-"de": "MP Materials steigt um 7 %, weil Händler auf chinesische Vergeltung mit Seltenen Erden setzen",
-"s": "p",
-"r": 2
-},
-{
-"id": "15673866-8b83-3be7-97b5-db6ad851be41",
-"t": "GM Stock Added to Nasdaq 100: Worth Adding to Your 2027 Portfolio?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/gm-stock-added-nasdaq-100-145500521.html",
-"ts": 1797951300,
-"de": "GM-Aktie wird in den Nasdaq 100 aufgenommen: Lohnt sich der Kauf für Ihr Portfolio 2027?",
-"s": "p",
-"r": 3
-},
-{
-"id": "fh144816898",
-"t": "Washington Passes a 15-Year Ban on Chinese Cars, Joint Ventures Included. That’s a Great Shield for GM and Ford",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=a281611a896651e62734be0c30e902d92eecd849428cdda4e311a4c9104d13cb",
-"ts": 1797949250,
-"de": "General Motors (GM): Washington verabschiedet 15-jähriges Verbot chinesischer Autos inklusive Joint Ventures",
-"s": "p",
-"r": 4
-},
-{
-"id": "fh144814842",
-"t": "A Carmaker, a Hotel Group and a Household Brands Giant Join the Nasdaq-100",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=d3d654bea31d0f031beb7b3f3474b6cc27ff65cb38a9fc80ca4ac03f7140a78c",
-"ts": 1797948000,
-"de": "Ein Autobauer, eine Hotelgruppe und ein Haushaltsmarkenriese steigen in den Nasdaq-100 auf",
-"s": "p",
-"r": 3
-}
-],
-"newsAsOf": "2026-12-22T22:02+00:00",
-"rec": {
-"strongBuy": 9,
-"buy": 20,
-"hold": 5,
-"sell": 0,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 11,
-"buy": 18,
-"hold": 6,
-"sell": 0,
-"strongSell": 0
-},
-"asOf": "2026-12-22"
-},
-"tgt": {
-"a": 103.3333,
-"md": 105.0,
-"h": 132.0,
-"l": 76.0,
-"n": 24,
-"src": "Yahoo",
-"asOf": "2026-12-22"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 4,
-"sP": 2,
-"sV": 7867029,
-"last": [
-{
-"n": "Jacobson Paul A",
-"d": "2026-11-27",
-"c": "S",
-"sh": -39347,
-"p": 85.3
-},
-{
-"n": "Jacobson Paul A",
-"d": "2026-11-25",
-"c": "S",
-"sh": -21759,
-"p": 85
-},
-{
-"n": "Jacobson Paul A",
-"d": "2026-11-18",
-"c": "S",
-"sh": -13894,
-"p": 85
-},
-{
-"n": "Harvey Rory",
-"d": "2026-11-04",
-"c": "S",
-"sh": -16513,
-"p": 89.64
-}
-],
-"days": 90,
-"asOf": "2026-12-22"
-},
-"short": {
-"pf": 2.25,
-"ratio": 2.87,
-"sh": 18939825,
-"prev": 20472821,
-"ins": 0.201,
-"date": "2026-11-30",
-"asOf": "2026-12-22"
-},
-"pc": {
-"vol": 0.78,
-"oi": 0.79,
-"pv": 4135,
-"cv": 5305,
-"po": 48837,
-"co": 62168,
-"exp": 4,
-"asOf": "2026-12-22"
-},
-"yfund": {
-"pf": 5.9986,
-"pe": 19.1631,
-"mc": 75328970752.0,
-"nm": 2.117,
-"gm": 11.444,
-"rg": 2.9,
-"beta": 1.415,
-"de": 202.592,
-"cur": "USD",
-"asOf": "2026-12-22"
-},
-"yrec": {
-"key": "buy",
-"mean": 1.52,
-"n": 24
 },
 "at": "2026-12-22T22:02+00:00"
 },
@@ -14049,6 +13874,187 @@
 },
 "at": "2026-12-22T22:02+00:00"
 },
+"GEN": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-22T22:02+00:00"
+},
+"tk": "GEN",
+"news": [
+{
+"id": "9b602694-2041-3d96-a33d-31aed417944f",
+"t": "Evercore ISI Adjusts Price Target on Gen Digital to $39 From $38",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/evercore-isi-adjusts-price-target-132104119.html",
+"ts": 1797600064,
+"de": "Evercore ISI hebt das Kursziel für Gen Digital auf 39 $ von 38 $ an.",
+"s": "p",
+"r": 4
+},
+{
+"id": "fh144744905",
+"t": "EU Says 'ENISA, the EU CSIRTs Network and Europol note the continued evolution of the cybersecurity threat landscape across the European Union, including the increased number of cyber incidents and vulnerability exploitations, as well as developments in the use of artificial intelligence to support and automate malicious cyber activities.'",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=4e2821dee30933462d85232321a855c0e909db8a2e718da6da68fadb2bab03e9",
+"ts": 1797595987,
+"de": "EU-Behörden: Zunahme von Cybervorfällen und KI-gestützten Angriffen in der EU beobachtet.",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144745849",
+"t": "Wells Fargo Maintains Equal-Weight on Gen Digital, Raises Price Target to $30",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=c06a76d1cc53f3d3a8561f1f54419a1ee0643e82e0d7b8af71f2cae5ea64d1f3",
+"ts": 1797593306,
+"de": "Wells Fargo belässt Gen Digital auf Equal-Weight und hebt das Kursziel auf 30 $ an.",
+"s": "p",
+"r": 4
+},
+{
+"id": "1db53d34-c6d2-398b-982a-909832ff3882",
+"t": "Jefferies Adjusts Gen Digital Price Target to $35 From $29",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-adjusts-gen-digital-price-153237378.html",
+"ts": 1797003157,
+"de": "Jefferies hebt das Kursziel für Gen Digital auf 35 $ von 29 $ an.",
+"s": "p",
+"r": 5
+},
+{
+"id": "99073941-76a7-3da5-ae90-e229b9c0ee89",
+"t": "Norton VPN Eliminates the Need to Switch Locations with Industry-first Automatic Content Anywhere Feature",
+"src": "PR Newswire",
+"url": "https://finance.yahoo.com/technology/articles/norton-vpn-eliminates-switch-locations-140000425.html",
+"ts": 1796911200,
+"de": "Norton VPN macht Standortwechsel überflüssig dank einer branchenweit neuen Funktion für automatische Inhalte.",
+"s": "p",
+"r": 2
+},
+{
+"id": "238ce94d-e747-370f-bdec-5af080cf3c8e",
+"t": "Gen Reveals Predictions for 2027 as AI Rewrites the Rules of Cybercrime",
+"src": "PR Newswire",
+"url": "https://finance.yahoo.com/technology/ai/articles/gen-reveals-predictions-2027-ai-140000854.html",
+"ts": 1796824800,
+"de": "Gen veröffentlicht Prognosen für 2027: KI verändert die Regeln der Cyberkriminalität",
+"s": "o",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-22T22:28+00:00",
+"rec": {
+"strongBuy": 2,
+"buy": 7,
+"hold": 7,
+"sell": 0,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 2,
+"buy": 7,
+"hold": 7,
+"sell": 0,
+"strongSell": 0
+},
+"asOf": "2026-12-22"
+},
+"tgt": {
+"a": 33.075,
+"md": 33.0,
+"h": 46.0,
+"l": 25.0,
+"n": 10,
+"src": "Yahoo",
+"asOf": "2026-12-22"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 5,
+"sP": 4,
+"sV": 12400153,
+"last": [
+{
+"n": "Ko Bryan Seuk",
+"d": "2026-12-08",
+"c": "S",
+"sh": -9641,
+"p": 33
+},
+{
+"n": "Ko Bryan Seuk",
+"d": "2026-12-04",
+"c": "S",
+"sh": -32284,
+"p": 32.07
+},
+{
+"n": "Vlcek Ondrej",
+"d": "2026-12-04",
+"c": "S",
+"sh": -247510,
+"p": 32.12
+},
+{
+"n": "Derse Natalie Marie",
+"d": "2026-11-18",
+"c": "S",
+"sh": -72341,
+"p": 30.4697
+},
+{
+"n": "Witteveen Travis Michael",
+"d": "2026-11-02",
+"c": "S",
+"sh": -30000,
+"p": 29.7474
+}
+],
+"days": 90,
+"asOf": "2026-12-22"
+},
+"short": {
+"pf": 6.79,
+"ratio": 3.32,
+"sh": 31418904,
+"prev": 35291760,
+"ins": 9.753,
+"date": "2026-11-30",
+"asOf": "2026-12-22"
+},
+"pc": {
+"vol": 0.76,
+"oi": 0.74,
+"pv": 433,
+"cv": 569,
+"po": 9950,
+"co": 13421,
+"exp": 1,
+"asOf": "2026-12-22"
+},
+"yfund": {
+"pf": 9.7352,
+"pe": 16.4924,
+"mc": 19275540480.0,
+"nm": 23.068,
+"gm": 77.41,
+"rg": 12.2,
+"beta": 1.213,
+"de": 296.096,
+"cur": "USD",
+"asOf": "2026-12-22"
+},
+"yrec": {
+"key": "buy",
+"mean": 2.0909,
+"n": 10
+},
+"at": "2026-12-22T22:28+00:00"
+},
 "AMT": {
 "rd": {
 "m": 0,
@@ -14253,378 +14259,6 @@
 },
 "at": "2026-12-22T22:02+00:00"
 },
-"GEN": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-22T22:02+00:00"
-},
-"tk": "GEN",
-"news": [
-{
-"id": "9b602694-2041-3d96-a33d-31aed417944f",
-"t": "Evercore ISI Adjusts Price Target on Gen Digital to $39 From $38",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/evercore-isi-adjusts-price-target-132104119.html",
-"ts": 1797600064,
-"de": "Evercore ISI hebt das Kursziel für Gen Digital auf 39 $ von 38 $ an.",
-"s": "p",
-"r": 4
-},
-{
-"id": "fh144744905",
-"t": "EU Says 'ENISA, the EU CSIRTs Network and Europol note the continued evolution of the cybersecurity threat landscape across the European Union, including the increased number of cyber incidents and vulnerability exploitations, as well as developments in the use of artificial intelligence to support and automate malicious cyber activities.'",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=4e2821dee30933462d85232321a855c0e909db8a2e718da6da68fadb2bab03e9",
-"ts": 1797595987,
-"de": "EU-Behörden: Zunahme von Cybervorfällen und KI-gestützten Angriffen in der EU beobachtet.",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144745849",
-"t": "Wells Fargo Maintains Equal-Weight on Gen Digital, Raises Price Target to $30",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=c06a76d1cc53f3d3a8561f1f54419a1ee0643e82e0d7b8af71f2cae5ea64d1f3",
-"ts": 1797593306,
-"de": "Wells Fargo belässt Gen Digital auf Equal-Weight und hebt das Kursziel auf 30 $ an.",
-"s": "p",
-"r": 4
-},
-{
-"id": "1db53d34-c6d2-398b-982a-909832ff3882",
-"t": "Jefferies Adjusts Gen Digital Price Target to $35 From $29",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-adjusts-gen-digital-price-153237378.html",
-"ts": 1797003157,
-"de": "Jefferies hebt das Kursziel für Gen Digital auf 35 $ von 29 $ an.",
-"s": "p",
-"r": 5
-},
-{
-"id": "99073941-76a7-3da5-ae90-e229b9c0ee89",
-"t": "Norton VPN Eliminates the Need to Switch Locations with Industry-first Automatic Content Anywhere Feature",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/technology/articles/norton-vpn-eliminates-switch-locations-140000425.html",
-"ts": 1796911200,
-"de": "Norton VPN macht Standortwechsel überflüssig dank einer branchenweit neuen Funktion für automatische Inhalte.",
-"s": "p",
-"r": 2
-}
-],
-"newsAsOf": "2026-12-22T19:32+00:00",
-"rec": {
-"strongBuy": 2,
-"buy": 7,
-"hold": 7,
-"sell": 0,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 2,
-"buy": 7,
-"hold": 7,
-"sell": 0,
-"strongSell": 0
-},
-"asOf": "2026-12-22"
-},
-"tgt": {
-"a": 33.075,
-"md": 33.0,
-"h": 46.0,
-"l": 25.0,
-"n": 10,
-"src": "Yahoo",
-"asOf": "2026-12-22"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 5,
-"sP": 4,
-"sV": 12400153,
-"last": [
-{
-"n": "Ko Bryan Seuk",
-"d": "2026-12-08",
-"c": "S",
-"sh": -9641,
-"p": 33
-},
-{
-"n": "Ko Bryan Seuk",
-"d": "2026-12-04",
-"c": "S",
-"sh": -32284,
-"p": 32.07
-},
-{
-"n": "Vlcek Ondrej",
-"d": "2026-12-04",
-"c": "S",
-"sh": -247510,
-"p": 32.12
-},
-{
-"n": "Derse Natalie Marie",
-"d": "2026-11-18",
-"c": "S",
-"sh": -72341,
-"p": 30.4697
-},
-{
-"n": "Witteveen Travis Michael",
-"d": "2026-11-02",
-"c": "S",
-"sh": -30000,
-"p": 29.7474
-}
-],
-"days": 90,
-"asOf": "2026-12-22"
-},
-"short": {
-"pf": 6.79,
-"ratio": 3.32,
-"sh": 31418904,
-"prev": 35291760,
-"ins": 9.753,
-"date": "2026-11-30",
-"asOf": "2026-12-22"
-},
-"pc": {
-"vol": 0.78,
-"oi": 0.74,
-"pv": 430,
-"cv": 553,
-"po": 9950,
-"co": 13419,
-"exp": 1,
-"asOf": "2026-12-22"
-},
-"yfund": {
-"pf": 9.6918,
-"pe": 16.4188,
-"mc": 19189516288.0,
-"nm": 23.068,
-"gm": 77.41,
-"rg": 12.2,
-"beta": 1.213,
-"de": 296.096,
-"cur": "USD",
-"asOf": "2026-12-22"
-},
-"yrec": {
-"key": "buy",
-"mean": 2.0909,
-"n": 10
-},
-"at": "2026-12-22T19:32+00:00"
-},
-"MPWR": {
-"rd": {
-"rank": 280,
-"m": 1,
-"m24": 1,
-"up": 1,
-"r24": 228,
-"name": "Monolithic Power Systems",
-"asOf": "2026-12-22T22:02+00:00"
-},
-"tk": "MPWR",
-"news": [
-{
-"id": "749aae9d-b165-3a44-8975-342f3b054795",
-"t": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40%",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-111107077.html",
-"ts": 1797678667,
-"de": "3 KI-Infrastruktur-Aktien im Blick, nachdem die Nvidia-Aktie um 40% gefallen ist.",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144740901",
-"t": "ASG: Good For Diversification, But Tech Could Weigh On Performance In 2027",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=e97fb41ef9ad2d6ada6502e904bff934286ecad68f9694287843d2bd0ad9721e",
-"ts": 1797635206,
-"de": "ASG: gut zur Diversifikation, aber Technologie könnte die Performance 2027 belasten.",
-"s": "n",
-"r": 2
-},
-{
-"id": "81bcf0b2-bb6a-3c14-92ca-3dfad6a46983",
-"t": "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth",
-"src": "TipRanks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html",
-"ts": 1797628525,
-"de": "Wells Fargo nennt 8 Halbleiter-Top-Picks für 2027 und erwartet 42% Branchenwachstum.",
-"s": "p",
-"r": 2
-},
-{
-"id": "5c6d62b3-949e-38df-af19-aa340981ed96",
-"t": "What Changed For Monolithic Power Stock, And What Didn't?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/changed-monolithic-power-stock-didnt-204453030.html",
-"ts": 1797626693,
-"de": "Was hat sich bei der Monolithic-Power-Aktie geändert, und was nicht?",
-"s": "o",
-"r": 2
-},
-{
-"id": "0dac8ec6-c7fd-364d-889c-b4e508ae161e",
-"t": "Monolithic Power Systems (MPWR) Rides Data Center Hopes As Investors Ask If It Is Fully Valued",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/monolithic-power-systems-mpwr-rides-011455238.html",
-"ts": 1797556495,
-"de": "Monolithic Power profitiert von Rechenzentrum-Hoffnungen, Anleger fragen, ob die Aktie fair bewertet ist.",
-"s": "o",
-"r": 2
-},
-{
-"id": "f18b9660-3b16-371c-bb75-7ae253d97940",
-"t": "Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/alphabet-soars-5-ai-rally-200923152.html",
-"ts": 1797538163,
-"de": "Alphabet steigt 5% in KI-Rally; TPU liefert bis zu 3,24-fache Tokens pro Dollar gegenüber GB300.",
-"s": "p",
-"r": 2
-},
-{
-"id": "255fad74-6117-3781-9988-ef128937248d",
-"t": "Monolithic Power Systems Stocks Jump 7.7% as AI Server Suppliers Rally",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/monolithic-power-systems-stocks-jump-175521045.html",
-"ts": 1797530121,
-"de": "Monolithic-Power-Systems-Aktien springen um 7,7 %, da KI-Serverzulieferer steigen.",
-"s": "p",
-"r": 3
-}
-],
-"newsAsOf": "2026-12-22T19:32+00:00",
-"rec": {
-"strongBuy": 8,
-"buy": 13,
-"hold": 2,
-"sell": 0,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 7,
-"buy": 13,
-"hold": 3,
-"sell": 0,
-"strongSell": 0
-},
-"asOf": "2026-12-22"
-},
-"tgt": {
-"a": 1831.3572,
-"md": 1810.0,
-"h": 2163.0,
-"l": 1500.0,
-"n": 14,
-"src": "Yahoo",
-"asOf": "2026-12-22"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 12,
-"sP": 4,
-"sV": 3691253,
-"last": [
-{
-"n": "Balow Frank Anthony Iii",
-"d": "2026-12-01",
-"c": "S",
-"sh": -20,
-"p": 1400
-},
-{
-"n": "Balow Frank Anthony Iii",
-"d": "2026-11-23",
-"c": "S",
-"sh": -44,
-"p": 1295.04
-},
-{
-"n": "Dean Robert W Ii",
-"d": "2026-11-23",
-"c": "S",
-"sh": -28,
-"p": 1295.54
-},
-{
-"n": "Dean Robert W Ii",
-"d": "2026-11-16",
-"c": "S",
-"sh": -5,
-"p": 1320.29
-},
-{
-"n": "Chang Kuo Wei Herbert",
-"d": "2026-11-16",
-"c": "S",
-"sh": -100,
-"p": 1319.565
-},
-{
-"n": "Elmiger Eugen J",
-"d": "2026-11-13",
-"c": "S",
-"sh": -15,
-"p": 1368.87
-}
-],
-"days": 90,
-"asOf": "2026-12-22"
-},
-"short": {
-"pf": 4.21,
-"ratio": 1.26,
-"sh": 1521692,
-"prev": 1589806,
-"ins": 3.573,
-"date": "2026-11-30",
-"asOf": "2026-12-22"
-},
-"pc": {
-"vol": 0.34,
-"oi": 0.78,
-"pv": 587,
-"cv": 1736,
-"po": 3747,
-"co": 4799,
-"exp": 4,
-"asOf": "2026-12-22"
-},
-"yfund": {
-"pf": 30.4547,
-"pe": 78.3596,
-"mc": 69282750464.0,
-"nm": 23.894,
-"gm": 55.263,
-"rg": 63.1,
-"beta": 1.68,
-"de": 0.572,
-"cur": "USD",
-"asOf": "2026-12-22"
-},
-"yrec": {
-"key": "none",
-"mean": null,
-"n": 14
-},
-"at": "2026-12-22T19:32+00:00"
-},
 "ANET": {
 "rd": {
 "rank": 172,
@@ -14654,6 +14288,16 @@
 "url": "https://finance.yahoo.com/markets/stocks/articles/ai-boom-could-put-cisco-170352795.html",
 "ts": 1797959032,
 "de": "Der KI-Boom könnte Cisco wieder ins Rampenlicht rücken",
+"s": "p",
+"r": 2
+},
+{
+"id": "49f3c460-4dfe-3051-85e5-2f0051d167ee",
+"t": "“Without the Network, Your GPUs Are Useless”: Cisco Is Up 11% in a Week to a New 52-Week High",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/without-network-gpus-useless-cisco-152105398.html",
+"ts": 1797952865,
+"de": "'Ohne das Netzwerk sind Ihre GPUs nutzlos': Cisco steigt in einer Woche um 11% auf neues 52-Wochen-Hoch",
 "s": "p",
 "r": 2
 },
@@ -14715,7 +14359,7 @@
 "ts": 1797845340
 }
 ],
-"newsAsOf": "2026-12-22T19:32+00:00",
+"newsAsOf": "2026-12-22T22:28+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 25,
@@ -14805,19 +14449,19 @@
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 0.79,
+"vol": 0.75,
 "oi": 0.88,
-"pv": 2943,
-"cv": 3734,
+"pv": 3332,
+"cv": 4431,
 "po": 66674,
 "co": 75554,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 37.2395,
-"pe": 60.559,
-"mc": 285383622656.0,
+"pf": 37.308,
+"pe": 58.9323,
+"mc": 285907943424.0,
 "nm": 39.966,
 "gm": 62.881,
 "rg": 58.5,
@@ -14831,955 +14475,7 @@
 "mean": 1.3,
 "n": 29
 },
-"at": "2026-12-22T19:32+00:00"
-},
-"DHR": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-22T22:02+00:00"
-},
-"tk": "DHR",
-"news": [
-{
-"id": "97882d65-2821-3c5c-b32b-149bfa59a8ef",
-"t": "Danaher Set to Accelerate Growth Amid Bioprocessing Recovery, Broadening Diagnostic Testing, Truist Says",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/healthcare/articles/danaher-set-accelerate-growth-amid-201935271.html",
-"ts": 1797884375,
-"de": "Truist: Danaher soll Wachstum durch Erholung im Bioprozess und breiter Diagnostik beschleunigen.",
-"s": "p",
-"r": 4
-},
-{
-"id": "5251043c-a430-3dff-b3ab-1e7e96dc2703",
-"t": "Danaher Poised for Growth, Earnings Expansion Amid Bioprocessing Recovery, Truist Says",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/healthcare/articles/danaher-poised-growth-earnings-expansion-173946003.html",
-"ts": 1797874786,
-"de": "Truist: Danaher für Wachstum und steigende Gewinne bei Erholung im Bioprozess positioniert.",
-"s": "p",
-"r": 4
-},
-{
-"id": "86b1f07e-8e50-306d-9efa-29dddec4e123",
-"t": "Danaher to Present at J.P. Morgan Healthcare Conference",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/healthcare/articles/danaher-present-j-p-morgan-131500699.html",
-"ts": 1797858900,
-"de": "Danaher präsentiert auf der J.P. Morgan Healthcare Conference.",
-"s": "o",
-"r": 2
-},
-{
-"id": "9ba9ec12-a322-32dd-b179-d3a0a9042a6c",
-"t": "Truist Initiates Danaher at Buy With $275 Price Target",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/truist-initiates-danaher-buy-275-111529028.html",
-"ts": 1797851729,
-"de": "Truist initiiert Danaher mit Buy-Rating und 275-Dollar-Kursziel.",
-"s": "p",
-"r": 5
-},
-{
-"id": "fh144784351",
-"t": "Truist Securities Initiates Coverage On Danaher with Buy Rating, Announces Price Target of $275",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=dba0800543e1adb9a0fadb6251a952650af5ecd0de441d59e31c5bbcbf8ee1e1",
-"ts": 1797844149,
-"de": "Truist Securities nimmt Danaher mit Buy-Rating auf, Kursziel 275 Dollar.",
-"s": "p",
-"r": 5
-},
-{
-"id": "fh144731296",
-"t": "THQ: Monthly Pay And Back To An Attractive Valuation (Rating Upgrade)",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=407ebfbcb654e6a867285a9ed0901c147d130b52bea5f9b73ec2db306ea67ddf",
-"ts": 1797595246,
-"de": "THQ: Monatliche Zahlung und wieder attraktive Bewertung (Hochstufung).",
-"s": "p",
-"r": 2
-},
-{
-"id": "85e64900-5d2e-3301-b8e7-bec854132c66",
-"t": "Is Danaher (DHR) Undervalued Following Reaccelerating Biotech Orders And Leadership Changes?",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/healthcare/articles/danaher-dhr-undervalued-following-reaccelerating-171357366.html",
-"ts": 1797527637,
-"de": "Ist Danaher (DHR) nach wieder anziehenden Biotech-Aufträgen und Führungswechseln unterbewertet?",
-"s": "p",
-"r": 3
-},
-{
-"id": "f0558157-7676-3636-8033-6cd21fbf485b",
-"t": "Genedata Announces New Partnership to Automate CMC Operations",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/healthcare/articles/genedata-announces-partnership-automate-cmc-130000747.html",
-"ts": 1797512400,
-"de": "Genedata kündigt neue Partnerschaft zur Automatisierung von CMC-Abläufen an",
-"s": "p",
-"r": 2
-}
-],
-"newsAsOf": "2026-12-22T19:32+00:00",
-"rec": {
-"strongBuy": 11,
-"buy": 15,
-"hold": 5,
-"sell": 0,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 11,
-"buy": 15,
-"hold": 5,
-"sell": 0,
-"strongSell": 0
-},
-"asOf": "2026-12-22"
-},
-"tgt": {
-"a": 263.5652,
-"md": 260.0,
-"h": 310.0,
-"l": 220.0,
-"n": 23,
-"src": "Yahoo",
-"asOf": "2026-12-22"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 10,
-"sP": 4,
-"sV": 15924654,
-"last": [
-{
-"n": "Bouda Christopher",
-"d": "2026-11-24",
-"c": "S",
-"sh": -2893,
-"p": 229.35
-},
-{
-"n": "Bouda Christopher",
-"d": "2026-11-24",
-"c": "S",
-"sh": -3050,
-"p": 229.32
-},
-{
-"n": "Gugino Matthew E",
-"d": "2026-11-23",
-"c": "S",
-"sh": -4210,
-"p": 226.6314
-},
-{
-"n": "Gugino Matthew E",
-"d": "2026-11-23",
-"c": "S",
-"sh": -1012,
-"p": 226.725
-},
-{
-"n": "Milosevich Gregory M",
-"d": "2026-11-09",
-"c": "S",
-"sh": -2100,
-"p": 230.62
-},
-{
-"n": "Mcgrew Matthew",
-"d": "2026-11-09",
-"c": "S",
-"sh": -17385,
-"p": 235.6889
-}
-],
-"days": 90,
-"asOf": "2026-12-22"
-},
-"short": {
-"pf": 1.24,
-"ratio": 2.28,
-"sh": 7761490,
-"prev": 8383201,
-"ins": 10.833,
-"date": "2026-11-30",
-"asOf": "2026-12-22"
-},
-"pc": {
-"vol": 0.57,
-"oi": 0.69,
-"pv": 360,
-"cv": 633,
-"po": 14560,
-"co": 20959,
-"exp": 4,
-"asOf": "2026-12-22"
-},
-"yfund": {
-"pf": 25.4178,
-"pe": 39.3927,
-"mc": 166560923648.0,
-"nm": 16.913,
-"gm": 59.36,
-"rg": 8.3,
-"beta": 0.796,
-"de": 51.8,
-"cur": "USD",
-"asOf": "2026-12-22"
-},
-"yrec": {
-"key": "strong_buy",
-"mean": 1.4231,
-"n": 23
-},
-"at": "2026-12-22T19:32+00:00"
-},
-"DG": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-22T22:02+00:00"
-},
-"tk": "DG",
-"news": [
-{
-"id": "1f625176-0db8-369c-b122-3e952b2ece6f",
-"t": "Can Dollar General's Store Remodels Sustain Their Superior Returns?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dollar-generals-store-remodels-sustain-140200983.html",
-"ts": 1797948120,
-"de": "Können die Filialrenovierungen von Dollar General ihre überlegenen Renditen aufrechterhalten?",
-"s": "o",
-"r": 2
-},
-{
-"id": "56eb4179-ae82-349f-9a79-41b864b80360",
-"t": "Is Dollar Tree's Raised FY26 Guidance Signaling Stronger Growth?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dollar-trees-raised-fy26-guidance-162500064.html",
-"ts": 1797870300,
-"de": "Signalisiert die erhöhte Prognose von Dollar Tree für FY26 stärkeres Wachstum?",
-"s": "p",
-"r": 3
-},
-{
-"id": "6c8c8885-196d-30b7-be9e-0efb28bb6904",
-"t": "Will Target's Roundel Advertising Growth Drive Higher Margins in 2027?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/media-advertising/articles/targets-roundel-advertising-growth-drive-145400636.html",
-"ts": 1797864840,
-"de": "Steigert Targets Roundel-Werbegeschäft 2027 die Margen von Dollar General?",
-"s": "o",
-"r": 2
-},
-{
-"id": "064b1cfd-39ec-3c6f-ab0c-658429b564fd",
-"t": "Dollar General’s Next CEO Takes the Helm at the Beginning of 2027. Here’s What You Need to Know.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-next-ceo-takes-144201077.html",
-"ts": 1797864121,
-"de": "Dollar Generals nächster CEO übernimmt Anfang 2027. Das sollten Sie wissen.",
-"s": "o",
-"r": 3
-},
-{
-"id": "c4f9f00c-b38d-3d84-9365-5eaf172768ea",
-"t": "Nike downgraded, Dollar General upgraded: Wall Street's top analyst calls",
-"src": "The Fly",
-"url": "https://finance.yahoo.com/markets/stocks/articles/spacex-initiation-apple-downgrade-among-133025602.html",
-"ts": 1797863601,
-"de": "Nike abgestuft, Dollar General hochgestuft: Die Einschätzungen der Wall-Street-Analysten.",
-"s": "p",
-"r": 4
-},
-{
-"id": "fh140691461",
-"t": "SpaceX initiation, Apple downgrade among today's top calls on Wall Street",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=e93d39adac500f864dcddfcbf0ab8b2e460896114110468e7c9022761f1367b4",
-"ts": 1797863601,
-"de": "SpaceX-Coverage und Apple-Abstufung unter den heutigen Top-Analystenurteilen.",
-"s": "o",
-"r": 2
-},
-{
-"id": "a84ccd2d-5307-36a1-bc0b-d2c52463d701",
-"t": "Monday’s Biggest Dividend Stock Calls From Wall Street: Nike, Darden, Dollar General and More",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/monday-biggest-dividend-stock-calls-134740441.html",
-"ts": 1797860860,
-"de": "Dividendenaktien-Empfehlungen der Wall Street am Montag: Nike, Darden, Dollar General und weitere.",
-"s": "o",
-"r": 2
-},
-{
-"id": "bea13abf-4c36-3d88-ad9b-3600153e8d1e",
-"t": "Dollar General upgraded at Stifel as higher-income shoppers trade in",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-upgraded-stifel-higher-133009398.html",
-"ts": 1797859809,
-"de": "Dollar General bei Stifel hochgestuft, da einkommensstärkere Kunden zu ihm wechseln.",
-"s": "p",
-"r": 5
-},
-{
-"id": "fh144814959",
-"t": "Wall Street Just Upgraded This Recession-Resistant Stock — and a New CEO Is on the Way",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=da4f0230d44446bfef23c88868f67f619a1496a35dde106fc37f74032ee4a2a1",
-"ts": 1797856235,
-"de": "Wall Street hat diese rezessionsresistente Aktie hochgestuft, und ein neuer CEO steht bevor",
-"s": "p",
-"r": 4
-},
-{
-"id": "fh144815669",
-"t": "Evercore ISI Group Maintains In-Line on Dollar General, Raises Price Target to $145",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=96b45d6b2497bb7a432a69bc27138644d471b995f5b43c286bc88f770d02ccc4",
-"ts": 1797852928,
-"de": "Evercore ISI bestätigt Dollar General mit In-Line und hebt Kursziel auf 145 USD an",
-"s": "p",
-"r": 5
-}
-],
-"newsAsOf": "2026-12-22T19:32+00:00",
-"rec": {
-"strongBuy": 11,
-"buy": 11,
-"hold": 18,
-"sell": 1,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 11,
-"buy": 9,
-"hold": 19,
-"sell": 1,
-"strongSell": 0
-},
-"asOf": "2026-12-22"
-},
-"tgt": {
-"a": 148.0667,
-"md": 147.5,
-"h": 178.0,
-"l": 90.0,
-"n": 30,
-"src": "Yahoo",
-"asOf": "2026-12-22"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 4,
-"sP": 4,
-"sV": 2481314,
-"last": [
-{
-"n": "Wenkoff Carman R",
-"d": "2026-12-14",
-"c": "S",
-"sh": -6412,
-"p": 140.0527
-},
-{
-"n": "Elliott Anita C",
-"d": "2026-12-11",
-"c": "S",
-"sh": -4500,
-"p": 139.7673
-},
-{
-"n": "Taylor Emily C",
-"d": "2026-12-10",
-"c": "S",
-"sh": -4922,
-"p": 135.2519
-},
-{
-"n": "Collier Kelly A",
-"d": "2026-12-08",
-"c": "S",
-"sh": -2103,
-"p": 137.2484
-}
-],
-"days": 90,
-"asOf": "2026-12-22"
-},
-"short": {
-"pf": 2.8,
-"ratio": 2.45,
-"sh": 5402588,
-"prev": 5254415,
-"ins": 0.319,
-"date": "2026-11-30",
-"asOf": "2026-12-22"
-},
-"pc": {
-"vol": 1.15,
-"oi": 1.27,
-"pv": 1234,
-"cv": 1075,
-"po": 15836,
-"co": 12431,
-"exp": 4,
-"asOf": "2026-12-22"
-},
-"yfund": {
-"pf": 16.759,
-"pe": 18.1117,
-"mc": 30456504320.0,
-"nm": 3.963,
-"gm": 31.311,
-"rg": 4.5,
-"beta": 0.173,
-"de": 170.392,
-"cur": "USD",
-"asOf": "2026-12-22"
-},
-"yrec": {
-"key": "buy",
-"mean": 2.1875,
-"n": 30
-},
-"at": "2026-12-22T19:32+00:00"
-},
-"CDW": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-22T22:02+00:00"
-},
-"tk": "CDW",
-"news": [
-{
-"id": "fh140027716",
-"t": "Fortinet shares are trading higher after reporting better-than-expected Q4 financial results and Q1 and FY26 outlook. Also, Rosenblatt raised its price target on the stock from $100 to $105.",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=17adf0d15ec4079a9bb0faf5213b615bec6367c802fd3b9c203d6f8ad2dd2679",
-"ts": 1797526241,
-"de": "Fortinet-Aktie steigt nach besser als erwarteten Q4-Zahlen und Ausblick; Rosenblatt hebt Kursziel von 100 auf 105 Dollar.",
-"s": "p",
-"r": 4
-},
-{
-"id": "52314ea3-2fb1-3d26-b641-57817a0be833",
-"t": "Is CDW Corporation Stock Outperforming the Nasdaq?",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cdw-corporation-stock-outperforming-nasdaq-170539979.html",
-"ts": 1797267939,
-"de": "Entwickelt sich die CDW-Aktie besser als der Nasdaq?",
-"s": "o",
-"r": 2
-},
-{
-"id": "6fc00068-2468-3d35-959f-aac262e43dd4",
-"t": "CDW Announces Leadership Transition",
-"src": "Business Wire",
-"url": "https://finance.yahoo.com/technology/articles/cdw-announces-leadership-transition-121500052.html",
-"ts": 1796991300,
-"de": "CDW kündigt Führungswechsel an.",
-"s": "o",
-"r": 4
-},
-{
-"id": "42eb76b1-17d1-343e-a9d5-e1f4b8e487f9",
-"t": "Schools and Businesses Buy Tech Through CDW—Has It Run Too Far?",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/schools-businesses-buy-tech-cdw-085155889.html",
-"ts": 1796806315,
-"de": "Schulen und Unternehmen kaufen Technik über CDW – ist die Entwicklung zu weit gelaufen?",
-"s": "o",
-"r": 2
-}
-],
-"newsAsOf": "2026-12-22T19:32+00:00",
-"rec": {
-"strongBuy": 4,
-"buy": 7,
-"hold": 5,
-"sell": 0,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 4,
-"buy": 7,
-"hold": 5,
-"sell": 0,
-"strongSell": 0
-},
-"asOf": "2026-12-22"
-},
-"tgt": {
-"a": 187.2222,
-"md": 190.0,
-"h": 205.0,
-"l": 164.0,
-"n": 9,
-"src": "Yahoo",
-"asOf": "2026-12-22"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 0,
-"sP": 0,
-"sV": 0,
-"last": [],
-"days": 90,
-"asOf": "2026-12-22"
-},
-"short": {
-"pf": 7.72,
-"ratio": 5.08,
-"sh": 8315733,
-"prev": 8438910,
-"ins": 0.456,
-"date": "2026-11-30",
-"asOf": "2026-12-22"
-},
-"pc": {
-"vol": 0.24,
-"oi": 0.49,
-"pv": 24,
-"cv": 100,
-"po": 618,
-"co": 1267,
-"exp": 1,
-"asOf": "2026-12-22"
-},
-"yfund": {
-"pf": 14.623,
-"pe": 21.2357,
-"mc": 22714048512.0,
-"nm": 4.483,
-"gm": 21.003,
-"rg": 17.7,
-"beta": 0.876,
-"de": 298.448,
-"cur": "USD",
-"asOf": "2026-12-22"
-},
-"yrec": {
-"key": "none",
-"mean": null,
-"n": 9
-},
-"at": "2026-12-22T19:32+00:00"
-},
-"FOXA": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-22T22:02+00:00"
-},
-"tk": "FOXA",
-"news": [
-{
-"id": "76c300e3-48f9-30da-889e-ef225664230f",
-"t": "Fox Corporation to Host an Investor Event on May 18, 2027",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/media-advertising/articles/fox-corporation-host-investor-event-181500135.html",
-"ts": 1797876900,
-"de": "Fox Corporation lädt am 18. Mai 2027 zu einem Investor-Event ein.",
-"s": "o",
-"r": 2
-},
-{
-"id": "96eca4d5-287e-3775-baf8-cf9c6f231dbf",
-"t": "Is Fox Corporation Stock Underperforming the Nasdaq?",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/markets/stocks/articles/fox-corporation-stock-underperforming-nasdaq-125530959.html",
-"ts": 1797857730,
-"de": "Fox-Aktie: Hinkt sie dem Nasdaq hinterher?",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144783352",
-"t": "College Sports Bill Heads to Trump's Desk — Could Nike Win While Disney, Fox and Comcast Face Higher TV Costs?",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=6ce9e2dc231098598cb53bda443d4ebb4ea46dd105104ae43c8956227ee35b2e",
-"ts": 1797829915,
-"de": "College-Sport-Gesetz geht zu Trump; Nike könnte profitieren, während Disney, Fox und Comcast höhere TV-Kosten drohen.",
-"s": "n",
-"r": 3
-},
-{
-"id": "fh144728899",
-"t": "Netflix Scores Massive FIFA Deal, Locks Up Exclusive US Rights to 2030 and 2034 World Cups",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=6a6f9616b99c1863624005dd25edac4224636751bf11a1a6cd175a3400715786",
-"ts": 1797552970,
-"de": "Netflix sichert sich FIFA-Deal mit exklusiven US-Rechten an den WM-Turnieren 2030 und 2034.",
-"s": "n",
-"r": 4
-},
-{
-"id": "fh144644148",
-"t": "Goldman restarts Fox at Buy on Roku deal, Skydance at Neutral",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=5827a96a65a9e971de9f5c2006806b30baa7c152a837a0ec48626d7c84198ed9",
-"ts": 1797441473,
-"de": "Goldman Sachs stuft Fox wegen des Roku-Deals auf Kaufen hoch, Skydance bleibt bei Neutral.",
-"s": "p",
-"r": 5
-},
-{
-"id": "fh140790492",
-"t": "Palantir, Chevron upgraded: Wall Street's top analyst calls",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=c2a6fba140873409e3a6d36bf473847ba984473d3641a25461bdc2f68fa1d183",
-"ts": 1797434375,
-"de": "Palantir und Chevron werden hochgestuft: die wichtigsten Analystenempfehlungen der Wall Street.",
-"s": "o",
-"r": 2
-},
-{
-"id": "c883cfb2-be8a-3c8c-8831-8784f5d01539",
-"t": "Netflix “Makes Triple the Amount in Profit” Disney Makes From Streaming, per Josh Brown. Can Disney Close the Gap?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/netflix-makes-triple-amount-profit-164231937.html",
-"ts": 1797352951,
-"de": "Netflix macht laut Josh Brown dreimal so viel Streaming-Gewinn wie Disney; kann Disney die Lücke schließen?",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144627570",
-"t": "S&P 500 Slips Into Correction Territory as Oracle (ORCL) Tries to Calm the AI Funding Nerves",
-"src": "ChartMill",
-"url": "https://finnhub.io/api/news?id=33b1cc680024ca9403e2874b0f616cc6441040f28116cefd5a0d2ce4d44217a9",
-"ts": 1797342813,
-"de": "S&P 500 rutscht in Korrektur, während Oracle die Sorgen um KI-Finanzierung zu beruhigen versucht.",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144601263",
-"t": "Netflix Makes $4 Billion World Cup Power Play, Outbids Amazon and Fox: Report",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=87f58106a41df5e761509fdd47a64f01412882370f5b45e670925890a7b8f6b1",
-"ts": 1797231115,
-"de": "Netflix bietet rund 4 Milliarden Dollar für WM-Rechte und überbietet Amazon und Fox, so Bericht.",
-"s": "n",
-"r": 4
-},
-{
-"id": "4602f21d-e1de-30ed-aad2-8596676c6738",
-"t": "Netflix’s Nearly $4 Billion World Cup Win Is Bad News for Fox. Here’s the Number That Matters",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/media-advertising/articles/netflix-nearly-4-billion-world-145137248.html",
-"ts": 1797173497,
-"de": "Netflix' WM-Erfolg für knapp 4 Milliarden Dollar ist schlecht für Fox. Hier die entscheidende Zahl.",
-"s": "n",
-"r": 4
-}
-],
-"newsAsOf": "2026-12-22T19:32+00:00",
-"rec": {
-"strongBuy": 6,
-"buy": 14,
-"hold": 9,
-"sell": 0,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 6,
-"buy": 12,
-"hold": 10,
-"sell": 0,
-"strongSell": 0
-},
-"asOf": "2026-12-22"
-},
-"tgt": {
-"a": 81.1424,
-"md": 78.0,
-"h": 125.0,
-"l": 60.0,
-"n": 21,
-"src": "Yahoo",
-"asOf": "2026-12-22"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 0,
-"sP": 0,
-"sV": 0,
-"last": [],
-"days": 90,
-"asOf": "2026-12-22"
-},
-"short": {
-"pf": 7.1,
-"ratio": 2.55,
-"sh": 24502485,
-"prev": 49095101,
-"ins": 1.012,
-"date": "2026-11-30",
-"asOf": "2026-12-22"
-},
-"pc": {
-"vol": 6.58,
-"oi": 0.77,
-"pv": 809,
-"cv": 123,
-"po": 10193,
-"co": 13219,
-"exp": 2,
-"asOf": "2026-12-22"
-},
-"yfund": {
-"pf": 13.675,
-"pe": 15.4936,
-"mc": 41354899456.0,
-"nm": 11.298,
-"gm": 38.22,
-"rg": 22.3,
-"beta": 0.601,
-"de": 59.88,
-"cur": "USD",
-"asOf": "2026-12-22"
-},
-"yrec": {
-"key": "buy",
-"mean": 1.7727,
-"n": 21
-},
-"at": "2026-12-22T19:32+00:00"
-},
-"LYV": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-22T22:02+00:00"
-},
-"tk": "LYV",
-"news": [
-{
-"id": "c7506d43-9680-395e-bb83-4037e66f7dee",
-"t": "Is Live Nation Entertainment Stock Outperforming the S&P 500?",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/markets/stocks/articles/live-nation-entertainment-stock-outperforming-140021390.html",
-"ts": 1797861621,
-"de": "Schlägt die Live Nation Entertainment-Aktie den S&P 500?",
-"s": "o",
-"r": 2
-},
-{
-"id": "10d91ef7-9cdb-3e5d-8ef4-b429a9a61e9e",
-"t": "Carnival Gears Up for Q4 Earnings: Strong Bookings vs. Cost Pressures",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/carnival-gears-q4-earnings-strong-143300350.html",
-"ts": 1797431580,
-"de": "Carnival bereitet sich auf Q4-Zahlen vor: starke Buchungen stehen steigenden Kostenbelastungen gegenüber.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144621972",
-"t": "BTIG Reiterates Buy on Live Nation Entertainment, Maintains $215 Price Target",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=8f58486f08956313460b2f91fed5cd21cee71335f84ed373d67c44bdd129733f",
-"ts": 1797318431,
-"de": "BTIG bekräftigt Kaufen-Empfehlung für Live Nation und behält das Kursziel von 215 Dollar bei.",
-"s": "p",
-"r": 5
-},
-{
-"id": "edc41892-66c4-38f2-936f-bffc604b0db5",
-"t": "Live Nation: 3 Key Takeaways for Long-Term Investors",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/live-nation-3-key-takeaways-230951685.html",
-"ts": 1797116991,
-"de": "Live Nation: drei zentrale Erkenntnisse für langfristige Anleger.",
-"s": "o",
-"r": 2
-},
-{
-"id": "498fb314-ac09-3317-a39d-2f090d51ccf3",
-"t": "Market Chatter: Live Nation Entertainment Rival Anschutz Mulls IPO",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-live-nation-entertainment-093635627.html",
-"ts": 1796981795,
-"de": "Marktgerücht: Live-Nation-Rivale Anschutz erwägt Börsengang.",
-"s": "o",
-"r": 3
-}
-],
-"newsAsOf": "2026-12-22T19:32+00:00",
-"rec": {
-"strongBuy": 8,
-"buy": 16,
-"hold": 5,
-"sell": 2,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 8,
-"buy": 17,
-"hold": 4,
-"sell": 2,
-"strongSell": 0
-},
-"asOf": "2026-12-22"
-},
-"tgt": {
-"a": 204.3333,
-"md": 212.5,
-"h": 221.0,
-"l": 145.0,
-"n": 24,
-"src": "Yahoo",
-"asOf": "2026-12-22"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 8,
-"sP": 4,
-"sV": 54337277,
-"last": [
-{
-"n": "Hinson Jeffrey T.",
-"d": "2026-12-10",
-"c": "S",
-"sh": -1000,
-"p": 193.48
-},
-{
-"n": "Hopmans John",
-"d": "2026-11-13",
-"c": "S",
-"sh": -11133,
-"p": 180.5
-},
-{
-"n": "Berchtold Joe",
-"d": "2026-11-13",
-"c": "S",
-"sh": -10470,
-"p": 180.03
-},
-{
-"n": "Berchtold Joe",
-"d": "2026-11-13",
-"c": "S",
-"sh": -47379,
-"p": 179.06
-},
-{
-"n": "Berchtold Joe",
-"d": "2026-11-13",
-"c": "S",
-"sh": -35688,
-"p": 178.21
-},
-{
-"n": "Rapino Michael",
-"d": "2026-11-12",
-"c": "S",
-"sh": -66925,
-"p": 182.11
-}
-],
-"days": 90,
-"asOf": "2026-12-22"
-},
-"short": {
-"pf": 17.23,
-"ratio": 8.8,
-"sh": 27572938,
-"prev": 25384822,
-"ins": 32.351,
-"date": "2026-11-30",
-"asOf": "2026-12-22"
-},
-"pc": {
-"vol": 0.93,
-"oi": 1.6,
-"pv": 999,
-"cv": 1077,
-"po": 71038,
-"co": 44401,
-"exp": 4,
-"asOf": "2026-12-22"
-},
-"yfund": {
-"pf": 101.8791,
-"pe": null,
-"mc": 45517713408.0,
-"nm": 0.542,
-"gm": 25.355,
-"rg": 18.9,
-"beta": 1.135,
-"de": 510.002,
-"cur": "USD",
-"asOf": "2026-12-22"
-},
-"yrec": {
-"key": "buy",
-"mean": 1.64,
-"n": 24
-},
-"at": "2026-12-22T19:32+00:00"
-},
-"G1A.DE": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-22T22:02+00:00"
-},
-"tk": "G1A.DE",
-"news": [],
-"newsAsOf": "2026-12-22T21:03+00:00",
-"tgt": {
-"a": 74.5882,
-"md": 74.0,
-"h": 83.0,
-"l": 60.0,
-"n": 17,
-"src": "Yahoo",
-"asOf": "2026-12-22"
-},
-"yfund": {
-"pf": 18.6925,
-"pe": 26.3419,
-"mc": 11658370048.0,
-"nm": 7.704,
-"gm": 37.496,
-"rg": 7.0,
-"beta": 0.769,
-"de": 10.692,
-"cur": "EUR",
-"asOf": "2026-12-22"
-},
-"yrec": {
-"key": "buy",
-"mean": 2.3333,
-"n": 17
-},
-"at": "2026-12-22T21:03+00:00"
+"at": "2026-12-22T22:28+00:00"
 },
 "BR": {
 "rd": {
@@ -15891,7 +14587,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T19:32+00:00",
+"newsAsOf": "2026-12-22T22:28+00:00",
 "rec": {
 "strongBuy": 3,
 "buy": 9,
@@ -15962,17 +14658,17 @@
 "pc": {
 "vol": null,
 "oi": 0.38,
-"pv": 39,
-"cv": 16,
+"pv": 43,
+"cv": 22,
 "po": 119,
 "co": 314,
 "exp": 1,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 16.5232,
-"pe": 21.4408,
-"mc": 21898500096.0,
+"pf": 16.7886,
+"pe": 21.7852,
+"mc": 22250260480.0,
 "nm": 13.945,
 "gm": 31.523,
 "rg": 5.0,
@@ -15986,141 +14682,144 @@
 "mean": 2.2727,
 "n": 10
 },
-"at": "2026-12-22T19:32+00:00"
+"at": "2026-12-22T22:28+00:00"
 },
-"KEYS": {
+"GM": {
 "rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
+"rank": 194,
+"m": 1,
+"m24": 4,
+"up": 2,
+"r24": 160,
+"name": "General Motors",
 "asOf": "2026-12-22T22:02+00:00"
 },
-"tk": "KEYS",
+"tk": "GM",
 "news": [
 {
-"id": "64acc920-4ab8-3dbf-9907-4640f5826faa",
-"t": "Keysight Technologies Insider Sold Shares Worth $333,000, According to a Recent SEC Filing",
+"id": "b1fcd701-4feb-3d71-ac38-0fe7b65fb1c0",
+"t": "Sector Update: Consumer Stocks Rise Late Afternoon",
 "src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/keysight-technologies-insider-sold-shares-111503970.html",
-"ts": 1797938103,
-"de": "Keysight-Insider verkaufte Aktien im Wert von 333.000 $ laut SEC-Meldung.",
-"s": "n",
-"r": 3
-},
-{
-"id": "43ac0e9c-9c52-32f4-94b1-f03b5fb275a6",
-"t": "Electromagnetic Simulation Software Market Forecast to Grow from $2.87 Billion (2025) to $11.37 Billion by 2035, Profiling ANSYS, Dassault Systemes, Keysight Technologies & Other Key Players",
-"src": "GlobeNewswire",
-"url": "https://finance.yahoo.com/technology/articles/electromagnetic-simulation-software-market-forecast-152500406.html",
-"ts": 1797866700,
-"de": "Markt für elektromagnetische Simulationssoftware soll von 2,87 Mrd. (2025) auf 11,37 Mrd. USD (2035) wachsen",
-"s": "o",
+"url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205347248.html",
+"ts": 1797972827,
+"de": "General Motors (GM): Sektor-Update: Konsumwerte steigen am späten Nachmittag",
+"s": "p",
 "r": 2
 },
 {
-"id": "c84a5a59-0a69-39b5-80a8-9299660b566b",
-"t": "Keysight Technologies Insider Sold Shares Worth $975,565, According to a Recent SEC Filing",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/keysight-technologies-insider-sold-shares-114712507.html",
-"ts": 1797853632,
-"de": "Keysight-Insider verkaufte Aktien im Wert von 975.565 Dollar laut SEC-Meldung.",
-"s": "n",
-"r": 3
-},
-{
-"id": "585d9f50-4f0e-3a1e-aa00-4c0c06d6d2e7",
-"t": "Is Keysight's Record Sales Growth Still Improving?",
+"id": "24ce6cff-05ed-3220-b056-8a9e67e0b52a",
+"t": "Is GM Stock Riskier Than Its Price Suggests?",
 "src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/keysights-record-sales-growth-still-152414415.html",
-"ts": 1797607454,
-"de": "Wächst Keysights Rekordumsatz weiterhin schneller?",
+"url": "https://finance.yahoo.com/markets/stocks/articles/gm-stock-riskier-price-suggests-174006122.html",
+"ts": 1797961206,
+"de": "Ist die GM-Aktie riskanter, als ihr Kurs vermuten lässt?",
+"s": "o",
+"r": 2
+},
+{
+"id": "1b619e2f-a45d-3395-9f9c-60d1f5ea1d6e",
+"t": "Why Did General Motors Stock Move?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-did-general-motors-stock-165031414.html",
+"ts": 1797958231,
+"de": "Warum hat sich die General-Motors-Aktie bewegt?",
+"s": "o",
+"r": 3
+},
+{
+"id": "a1a84b13-8dc0-36da-9fc7-e62cba5d966b",
+"t": "General Motors Teams Up With Google Cloud to Build Gemini-Powered In-Car Assistant",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/general-motors-teams-google-cloud-163836411.html",
+"ts": 1797957516,
+"de": "General Motors arbeitet mit Google Cloud an einem Gemini-basierten Assistenten für das Auto.",
+"s": "p",
+"r": 4
+},
+{
+"id": "152a78d4-48a0-368d-b95f-6aae7b9d3ad3",
+"t": "MP Materials' Magnet Push: Can GM Qualification Drive Profits?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-magnet-push-gm-160000931.html",
+"ts": 1797955200,
+"de": "MP Materials' Magnet-Offensive: Kann die GM-Qualifizierung die Gewinne antreiben?",
+"s": "o",
+"r": 2
+},
+{
+"id": "ca4e1d90-e179-35e3-9be3-1c387a558fc6",
+"t": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/118-old-carmaker-beat-hottest-155753318.html",
+"ts": 1797955073,
+"de": "Ein 118 Jahre alter Autobauer übertraf den heißesten KI-IPO am ersten Handelstag an der Nasdaq-100.",
+"s": "o",
+"r": 2
+},
+{
+"id": "b3b92c5e-7ff6-32eb-a62b-77cf0d88bc7a",
+"t": "MP Materials Is Up 7% as Traders Bet China Could Retaliate With Rare Earths. What Will It Take to Get MP Stock Back to $50?",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-7-traders-bet-150416274.html",
+"ts": 1797951856,
+"de": "MP Materials steigt um 7 %, weil Händler auf chinesische Vergeltung mit Seltenen Erden setzen",
+"s": "p",
+"r": 2
+},
+{
+"id": "15673866-8b83-3be7-97b5-db6ad851be41",
+"t": "GM Stock Added to Nasdaq 100: Worth Adding to Your 2027 Portfolio?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/gm-stock-added-nasdaq-100-145500521.html",
+"ts": 1797951300,
+"de": "GM-Aktie wird in den Nasdaq 100 aufgenommen: Lohnt sich der Kauf für Ihr Portfolio 2027?",
 "s": "p",
 "r": 3
 },
 {
-"id": "8a4c45ec-8583-344d-bd69-c45a2cadb45e",
-"t": "Electronic Load Market Forecast to Grow from $3.98 Billion (2026) to $6.21 Billion by 2032, Profiling AMETEK, Keysight Technologies, Chroma ATE & 18 Other Key Players",
-"src": "GlobeNewswire",
-"url": "https://finance.yahoo.com/energy/articles/electronic-load-market-forecast-grow-170500238.html",
-"ts": 1797527100,
-"de": "Markt für elektronische Lasten soll von 3,98 Mrd. (2026) auf 6,21 Mrd. USD (2032) wachsen",
-"s": "o",
-"r": 2
-},
-{
-"id": "55285eb7-37bc-30b0-a467-85cf19820075",
-"t": "Keysight Establishes Certification Body to Support EU Cyber Resilience Act Conformity Assessment",
-"src": "Business Wire",
-"url": "https://finance.yahoo.com/technology/articles/keysight-establishes-certification-body-support-160000533.html",
-"ts": 1797523200,
-"de": "Keysight richtet Zertifizierungsstelle für die Konformitätsbewertung nach EU-Cyber-Resilienz-Gesetz ein.",
-"s": "p",
-"r": 2
-},
-{
-"id": "48025d17-3e88-30fa-aa33-b65451cae1e7",
-"t": "Is Keysight Stock Outperforming the Nasdaq?",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/markets/stocks/articles/keysight-stock-outperforming-nasdaq-140431967.html",
-"ts": 1797516271,
-"de": "Schneidet die Keysight-Aktie besser ab als die Nasdaq?",
-"s": "o",
-"r": 2
-},
-{
-"id": "a3ac0de0-23c8-3fa4-a289-03f2ca682fcf",
-"t": "Keysight Showcases What It Takes to Make AI Real at CES 2027",
-"src": "Business Wire",
-"url": "https://finance.yahoo.com/technology/ai/articles/keysight-showcases-takes-ai-real-160000983.html",
-"ts": 1797436800,
-"de": "Keysight zeigt auf der CES 2027, was nötig ist, um KI real zu machen.",
-"s": "o",
-"r": 2
-},
-{
-"id": "82c735b2-e3c3-3641-9692-964185e41d1c",
-"t": "Keysight Named a Leader in the 2026 Gartner® Magic Quadrant™ for Agentic Software Quality Assurance Platforms",
-"src": "Business Wire",
-"url": "https://finance.yahoo.com/technology/ai/articles/keysight-named-leader-2026-gartner-160000500.html",
-"ts": 1797350400,
-"de": "Keysight als Leader im Gartner Magic Quadrant 2026 für Agentic Software-Qualitätssicherung ausgezeichnet.",
-"s": "p",
-"r": 3
-},
-{
-"id": "fh144623244",
-"t": "Can KEYS' Testing Solutions Drive Growth in Automotive Connectivity?",
+"id": "fh144816898",
+"t": "Washington Passes a 15-Year Ban on Chinese Cars, Joint Ventures Included. That’s a Great Shield for GM and Ford",
 "src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=02f1c50cb0c9edbf42731e3293d1557bde66bee76de5bda27eb5712fba964d14",
-"ts": 1797345000,
-"de": "Können Keysights Testlösungen das Wachstum im Bereich Automotive-Konnektivität antreiben?",
-"s": "o",
-"r": 2
+"url": "https://finnhub.io/api/news?id=a281611a896651e62734be0c30e902d92eecd849428cdda4e311a4c9104d13cb",
+"ts": 1797949250,
+"de": "General Motors (GM): Washington verabschiedet 15-jähriges Verbot chinesischer Autos inklusive Joint Ventures",
+"s": "p",
+"r": 4
+},
+{
+"id": "fh144814842",
+"t": "A Carmaker, a Hotel Group and a Household Brands Giant Join the Nasdaq-100",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=d3d654bea31d0f031beb7b3f3474b6cc27ff65cb38a9fc80ca4ac03f7140a78c",
+"ts": 1797948000,
+"de": "Ein Autobauer, eine Hotelgruppe und ein Haushaltsmarkenriese steigen in den Nasdaq-100 auf",
+"s": "p",
+"r": 3
 }
 ],
-"newsAsOf": "2026-12-22T19:32+00:00",
+"newsAsOf": "2026-12-22T22:02+00:00",
 "rec": {
-"strongBuy": 5,
-"buy": 12,
-"hold": 2,
+"strongBuy": 9,
+"buy": 20,
+"hold": 5,
 "sell": 0,
 "strongSell": 0,
 "period": "2026-12-01",
 "prev": {
-"strongBuy": 5,
-"buy": 12,
-"hold": 2,
+"strongBuy": 11,
+"buy": 18,
+"hold": 6,
 "sell": 0,
 "strongSell": 0
 },
 "asOf": "2026-12-22"
 },
 "tgt": {
-"a": 382.6667,
-"md": 377.5,
-"h": 440.0,
-"l": 340.0,
-"n": 12,
+"a": 103.3333,
+"md": 105.0,
+"h": 132.0,
+"l": 76.0,
+"n": 24,
 "src": "Yahoo",
 "asOf": "2026-12-22"
 },
@@ -16128,93 +14827,1243 @@
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 8,
-"sP": 7,
-"sV": 13970576,
+"sN": 4,
+"sP": 2,
+"sV": 7867029,
 "last": [
 {
-"n": "Allouche Arnaud",
-"d": "2026-12-01",
-"c": "S",
-"sh": -500,
-"p": 298.726
-},
-{
-"n": "Juskie Jo Ann",
-"d": "2026-12-01",
-"c": "S",
-"sh": -1686,
-"p": 297.062
-},
-{
-"n": "Li Jeffrey K",
-"d": "2026-12-01",
-"c": "S",
-"sh": -13066,
-"p": 299.456
-},
-{
-"n": "Narayanan Kailash",
-"d": "2026-11-30",
-"c": "S",
-"sh": -7056,
-"p": 285
-},
-{
-"n": "Estrada Ingrid A",
+"n": "Jacobson Paul A",
 "d": "2026-11-27",
 "c": "S",
-"sh": -8654,
-"p": 275
+"sh": -39347,
+"p": 85.3
 },
 {
-"n": "Dhanasekaran Satish",
+"n": "Jacobson Paul A",
 "d": "2026-11-25",
 "c": "S",
-"sh": -14890,
-"p": 258.89
+"sh": -21759,
+"p": 85
+},
+{
+"n": "Jacobson Paul A",
+"d": "2026-11-18",
+"c": "S",
+"sh": -13894,
+"p": 85
+},
+{
+"n": "Harvey Rory",
+"d": "2026-11-04",
+"c": "S",
+"sh": -16513,
+"p": 89.64
 }
 ],
 "days": 90,
 "asOf": "2026-12-22"
 },
 "short": {
-"pf": 1.83,
-"ratio": 1.49,
-"sh": 2716329,
-"prev": 2201996,
-"ins": 0.615,
+"pf": 2.25,
+"ratio": 2.87,
+"sh": 18939825,
+"prev": 20472821,
+"ins": 0.201,
 "date": "2026-11-30",
 "asOf": "2026-12-22"
 },
 "pc": {
-"vol": 3.96,
-"oi": 6.92,
-"pv": 2996,
-"cv": 757,
-"po": 7814,
-"co": 1129,
-"exp": 1,
+"vol": 0.78,
+"oi": 0.79,
+"pv": 4135,
+"cv": 5305,
+"po": 48837,
+"co": 62168,
+"exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 18.2432,
-"pe": 35.4814,
-"mc": 53736783872.0,
-"nm": 21.14,
-"gm": 64.496,
-"rg": 40.5,
-"beta": 1.219,
-"de": 39.658,
+"pf": 5.9986,
+"pe": 19.1631,
+"mc": 75328970752.0,
+"nm": 2.117,
+"gm": 11.444,
+"rg": 2.9,
+"beta": 1.415,
+"de": 202.592,
 "cur": "USD",
 "asOf": "2026-12-22"
 },
 "yrec": {
 "key": "buy",
-"mean": 1.5833,
-"n": 12
+"mean": 1.52,
+"n": 24
 },
-"at": "2026-12-22T19:32+00:00"
+"at": "2026-12-22T22:02+00:00"
+},
+"META": {
+"tk": "META",
+"news": [
+{
+"id": "c6bdf77a-f395-358d-826c-1a2ae4eaf8a1",
+"t": "Meta Platforms Bonds: Why Morgan Stanley Sees a Buying Opportunity",
+"src": "TipRanks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-bonds-why-morgan-210342169.html",
+"ts": 1797973422,
+"de": "Meta-Anleihen: Warum Morgan Stanley eine Kaufgelegenheit sieht",
+"s": "p",
+"r": 3
+},
+{
+"id": "6e071ecc-30bc-3a82-990f-e45296639e6a",
+"t": "Meta (META) Is Spending Big on AI. I Think the Payoff Is Worth the Wait",
+"src": "TipRanks",
+"url": "https://finance.yahoo.com/technology/ai/articles/meta-meta-spending-big-ai-204700546.html",
+"ts": 1797972420,
+"de": "Meta gibt viel für KI aus; ich glaube, die Rendite lohnt das Warten",
+"s": "p",
+"r": 2
+},
+{
+"id": "8868086c-4d38-35b5-a225-b750bd29cab2",
+"t": "Meta Faces Fresh AI Scrutiny in Its 500 Million-User Market",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-fresh-ai-scrutiny-201917570.html",
+"ts": 1797970757,
+"de": "Meta sieht sich neuer KI-Prüfung in seinem Markt mit 500 Mio. Nutzern gegenüber",
+"s": "n",
+"r": 3
+},
+{
+"id": "ee36d714-1e5c-328c-8289-17b1970c2770",
+"t": "Meta Faces Fresh Antitrust Heat Over WhatsApp AI Ban",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-fresh-antitrust-heat-201914280.html",
+"ts": 1797970754,
+"de": "Meta sieht sich neuem Kartellverdacht wegen des WhatsApp-KI-Verbots gegenüber",
+"s": "n",
+"r": 4
+},
+{
+"id": "43be1789-4ceb-3aff-8772-45f2aba64998",
+"t": "KeyBanc Trims Meta Stock Target to $880 and Keeps Overweight Rating",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/keybanc-trims-meta-stock-target-201221368.html",
+"ts": 1797970341,
+"de": "KeyBanc senkt das Meta-Kursziel auf 880 $ und behält das Overweight-Rating bei",
+"s": "n",
+"r": 5
+},
+{
+"id": "fh144819160",
+"t": "Could AI spending peak earlier than investors expect by 2028?",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=7b28b8e10f786b348a3df98e7850739d5a0df842a45c1f8b1e41bb206a4d9275",
+"ts": 1797963387,
+"de": "Könnten die KI-Ausgaben schon vor 2028 ihren Höhepunkt erreichen, als Anleger erwarten?",
+"s": "o",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-22T22:28+00:00",
+"rec": {
+"strongBuy": 20,
+"buy": 40,
+"hold": 7,
+"sell": 1,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 20,
+"buy": 41,
+"hold": 7,
+"sell": 1,
+"strongSell": 0
+},
+"asOf": "2026-12-22"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 73,
+"sP": 7,
+"sV": 57881749,
+"last": [
+{
+"n": "Olivan Javier",
+"d": "2026-12-14",
+"c": "S",
+"sh": -408,
+"p": 686.82
+},
+{
+"n": "Olivan Javier",
+"d": "2026-12-14",
+"c": "S",
+"sh": -82,
+"p": 686.82
+},
+{
+"n": "Olivan Javier",
+"d": "2026-12-14",
+"c": "S",
+"sh": -57,
+"p": 686.82
+},
+{
+"n": "Olivan Javier",
+"d": "2026-12-14",
+"c": "S",
+"sh": -837,
+"p": 686.82
+},
+{
+"n": "Olivan Javier",
+"d": "2026-12-07",
+"c": "S",
+"sh": -408,
+"p": 638.48
+},
+{
+"n": "Olivan Javier",
+"d": "2026-12-07",
+"c": "S",
+"sh": -82,
+"p": 638.48
+}
+],
+"days": 90,
+"asOf": "2026-12-22"
+},
+"tgt": {
+"a": 840.8834,
+"md": 850.0,
+"h": 1050.0,
+"l": 685.0,
+"n": 59,
+"src": "Yahoo",
+"asOf": "2026-12-22"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.3968,
+"n": 59
+},
+"yfund": {
+"pf": 20.5872,
+"pe": 24.9758,
+"mc": 1871270772736.0,
+"nm": 31.145,
+"gm": 81.034,
+"rg": 26.1,
+"beta": 1.258,
+"de": 42.161,
+"cur": "USD",
+"asOf": "2026-12-22"
+},
+"short": {
+"pf": 2.68,
+"ratio": 3.41,
+"sh": 59306095,
+"prev": 75483549,
+"ins": 0.166,
+"date": "2026-11-30",
+"asOf": "2026-12-22"
+},
+"pc": {
+"vol": 0.6,
+"oi": 0.79,
+"pv": 73478,
+"cv": 123111,
+"po": 40133,
+"co": 50675,
+"exp": 4,
+"asOf": "2026-12-22"
+},
+"at": "2026-12-22T22:28+00:00"
+},
+"CDW": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-22T22:02+00:00"
+},
+"tk": "CDW",
+"news": [
+{
+"id": "fh140027716",
+"t": "Fortinet shares are trading higher after reporting better-than-expected Q4 financial results and Q1 and FY26 outlook. Also, Rosenblatt raised its price target on the stock from $100 to $105.",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=17adf0d15ec4079a9bb0faf5213b615bec6367c802fd3b9c203d6f8ad2dd2679",
+"ts": 1797526241,
+"de": "Fortinet-Aktie steigt nach besser als erwarteten Q4-Zahlen und Ausblick; Rosenblatt hebt Kursziel von 100 auf 105 Dollar.",
+"s": "p",
+"r": 4
+},
+{
+"id": "52314ea3-2fb1-3d26-b641-57817a0be833",
+"t": "Is CDW Corporation Stock Outperforming the Nasdaq?",
+"src": "Barchart",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cdw-corporation-stock-outperforming-nasdaq-170539979.html",
+"ts": 1797267939,
+"de": "Entwickelt sich die CDW-Aktie besser als der Nasdaq?",
+"s": "o",
+"r": 2
+},
+{
+"id": "6fc00068-2468-3d35-959f-aac262e43dd4",
+"t": "CDW Announces Leadership Transition",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/technology/articles/cdw-announces-leadership-transition-121500052.html",
+"ts": 1796991300,
+"de": "CDW kündigt Führungswechsel an.",
+"s": "o",
+"r": 4
+},
+{
+"id": "42eb76b1-17d1-343e-a9d5-e1f4b8e487f9",
+"t": "Schools and Businesses Buy Tech Through CDW—Has It Run Too Far?",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/schools-businesses-buy-tech-cdw-085155889.html",
+"ts": 1796806315,
+"de": "Schulen und Unternehmen kaufen Technik über CDW – ist die Entwicklung zu weit gelaufen?",
+"s": "o",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-22T22:28+00:00",
+"rec": {
+"strongBuy": 4,
+"buy": 7,
+"hold": 5,
+"sell": 0,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 4,
+"buy": 7,
+"hold": 5,
+"sell": 0,
+"strongSell": 0
+},
+"asOf": "2026-12-22"
+},
+"tgt": {
+"a": 187.2222,
+"md": 190.0,
+"h": 205.0,
+"l": 164.0,
+"n": 9,
+"src": "Yahoo",
+"asOf": "2026-12-22"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 0,
+"sP": 0,
+"sV": 0,
+"last": [],
+"days": 90,
+"asOf": "2026-12-22"
+},
+"short": {
+"pf": 7.72,
+"ratio": 5.08,
+"sh": 8315733,
+"prev": 8438910,
+"ins": 0.456,
+"date": "2026-11-30",
+"asOf": "2026-12-22"
+},
+"pc": {
+"vol": 0.24,
+"oi": 0.49,
+"pv": 24,
+"cv": 100,
+"po": 618,
+"co": 1267,
+"exp": 1,
+"asOf": "2026-12-22"
+},
+"yfund": {
+"pf": 14.7186,
+"pe": 20.6983,
+"mc": 22862569472.0,
+"nm": 4.483,
+"gm": 21.003,
+"rg": 17.7,
+"beta": 0.876,
+"de": 298.448,
+"cur": "USD",
+"asOf": "2026-12-22"
+},
+"yrec": {
+"key": "none",
+"mean": null,
+"n": 9
+},
+"at": "2026-12-22T22:28+00:00"
+},
+"FOXA": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-22T22:02+00:00"
+},
+"tk": "FOXA",
+"news": [
+{
+"id": "76c300e3-48f9-30da-889e-ef225664230f",
+"t": "Fox Corporation to Host an Investor Event on May 18, 2027",
+"src": "PR Newswire",
+"url": "https://finance.yahoo.com/media-advertising/articles/fox-corporation-host-investor-event-181500135.html",
+"ts": 1797876900,
+"de": "Fox Corporation lädt am 18. Mai 2027 zu einem Investor-Event ein.",
+"s": "o",
+"r": 2
+},
+{
+"id": "96eca4d5-287e-3775-baf8-cf9c6f231dbf",
+"t": "Is Fox Corporation Stock Underperforming the Nasdaq?",
+"src": "Barchart",
+"url": "https://finance.yahoo.com/markets/stocks/articles/fox-corporation-stock-underperforming-nasdaq-125530959.html",
+"ts": 1797857730,
+"de": "Fox-Aktie: Hinkt sie dem Nasdaq hinterher?",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144783352",
+"t": "College Sports Bill Heads to Trump's Desk — Could Nike Win While Disney, Fox and Comcast Face Higher TV Costs?",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=6ce9e2dc231098598cb53bda443d4ebb4ea46dd105104ae43c8956227ee35b2e",
+"ts": 1797829915,
+"de": "College-Sport-Gesetz geht zu Trump; Nike könnte profitieren, während Disney, Fox und Comcast höhere TV-Kosten drohen.",
+"s": "n",
+"r": 3
+},
+{
+"id": "fh144728899",
+"t": "Netflix Scores Massive FIFA Deal, Locks Up Exclusive US Rights to 2030 and 2034 World Cups",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=6a6f9616b99c1863624005dd25edac4224636751bf11a1a6cd175a3400715786",
+"ts": 1797552970,
+"de": "Netflix sichert sich FIFA-Deal mit exklusiven US-Rechten an den WM-Turnieren 2030 und 2034.",
+"s": "n",
+"r": 4
+},
+{
+"id": "fh144644148",
+"t": "Goldman restarts Fox at Buy on Roku deal, Skydance at Neutral",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=5827a96a65a9e971de9f5c2006806b30baa7c152a837a0ec48626d7c84198ed9",
+"ts": 1797441473,
+"de": "Goldman Sachs stuft Fox wegen des Roku-Deals auf Kaufen hoch, Skydance bleibt bei Neutral.",
+"s": "p",
+"r": 5
+},
+{
+"id": "fh140790492",
+"t": "Palantir, Chevron upgraded: Wall Street's top analyst calls",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=c2a6fba140873409e3a6d36bf473847ba984473d3641a25461bdc2f68fa1d183",
+"ts": 1797434375,
+"de": "Palantir und Chevron werden hochgestuft: die wichtigsten Analystenempfehlungen der Wall Street.",
+"s": "o",
+"r": 2
+},
+{
+"id": "c883cfb2-be8a-3c8c-8831-8784f5d01539",
+"t": "Netflix “Makes Triple the Amount in Profit” Disney Makes From Streaming, per Josh Brown. Can Disney Close the Gap?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/netflix-makes-triple-amount-profit-164231937.html",
+"ts": 1797352951,
+"de": "Netflix macht laut Josh Brown dreimal so viel Streaming-Gewinn wie Disney; kann Disney die Lücke schließen?",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144627570",
+"t": "S&P 500 Slips Into Correction Territory as Oracle (ORCL) Tries to Calm the AI Funding Nerves",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=33b1cc680024ca9403e2874b0f616cc6441040f28116cefd5a0d2ce4d44217a9",
+"ts": 1797342813,
+"de": "S&P 500 rutscht in Korrektur, während Oracle die Sorgen um KI-Finanzierung zu beruhigen versucht.",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144601263",
+"t": "Netflix Makes $4 Billion World Cup Power Play, Outbids Amazon and Fox: Report",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=87f58106a41df5e761509fdd47a64f01412882370f5b45e670925890a7b8f6b1",
+"ts": 1797231115,
+"de": "Netflix bietet rund 4 Milliarden Dollar für WM-Rechte und überbietet Amazon und Fox, so Bericht.",
+"s": "n",
+"r": 4
+},
+{
+"id": "4602f21d-e1de-30ed-aad2-8596676c6738",
+"t": "Netflix’s Nearly $4 Billion World Cup Win Is Bad News for Fox. Here’s the Number That Matters",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/media-advertising/articles/netflix-nearly-4-billion-world-145137248.html",
+"ts": 1797173497,
+"de": "Netflix' WM-Erfolg für knapp 4 Milliarden Dollar ist schlecht für Fox. Hier die entscheidende Zahl.",
+"s": "n",
+"r": 4
+}
+],
+"newsAsOf": "2026-12-22T22:28+00:00",
+"rec": {
+"strongBuy": 6,
+"buy": 14,
+"hold": 9,
+"sell": 0,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 6,
+"buy": 12,
+"hold": 10,
+"sell": 0,
+"strongSell": 0
+},
+"asOf": "2026-12-22"
+},
+"tgt": {
+"a": 81.1424,
+"md": 78.0,
+"h": 125.0,
+"l": 60.0,
+"n": 21,
+"src": "Yahoo",
+"asOf": "2026-12-22"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 0,
+"sP": 0,
+"sV": 0,
+"last": [],
+"days": 90,
+"asOf": "2026-12-22"
+},
+"short": {
+"pf": 7.1,
+"ratio": 2.55,
+"sh": 24502485,
+"prev": 49095101,
+"ins": 1.012,
+"date": "2026-11-30",
+"asOf": "2026-12-22"
+},
+"pc": {
+"vol": 0.65,
+"oi": 0.77,
+"pv": 809,
+"cv": 1243,
+"po": 10193,
+"co": 13219,
+"exp": 2,
+"asOf": "2026-12-22"
+},
+"yfund": {
+"pf": 13.7295,
+"pe": 15.5553,
+"mc": 41519591424.0,
+"nm": 11.298,
+"gm": 38.22,
+"rg": 22.3,
+"beta": 0.601,
+"de": 59.88,
+"cur": "USD",
+"asOf": "2026-12-22"
+},
+"yrec": {
+"key": "buy",
+"mean": 1.7727,
+"n": 21
+},
+"at": "2026-12-22T22:28+00:00"
+},
+"G1A.DE": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-22T22:02+00:00"
+},
+"tk": "G1A.DE",
+"news": [],
+"newsAsOf": "2026-12-22T21:03+00:00",
+"tgt": {
+"a": 74.5882,
+"md": 74.0,
+"h": 83.0,
+"l": 60.0,
+"n": 17,
+"src": "Yahoo",
+"asOf": "2026-12-22"
+},
+"yfund": {
+"pf": 18.6925,
+"pe": 26.3419,
+"mc": 11658370048.0,
+"nm": 7.704,
+"gm": 37.496,
+"rg": 7.0,
+"beta": 0.769,
+"de": 10.692,
+"cur": "EUR",
+"asOf": "2026-12-22"
+},
+"yrec": {
+"key": "buy",
+"mean": 2.3333,
+"n": 17
+},
+"at": "2026-12-22T21:03+00:00"
+},
+"DG": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-22T22:02+00:00"
+},
+"tk": "DG",
+"news": [
+{
+"id": "1f625176-0db8-369c-b122-3e952b2ece6f",
+"t": "Can Dollar General's Store Remodels Sustain Their Superior Returns?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/dollar-generals-store-remodels-sustain-140200983.html",
+"ts": 1797948120,
+"de": "Können die Filialrenovierungen von Dollar General ihre überlegenen Renditen aufrechterhalten?",
+"s": "o",
+"r": 2
+},
+{
+"id": "56eb4179-ae82-349f-9a79-41b864b80360",
+"t": "Is Dollar Tree's Raised FY26 Guidance Signaling Stronger Growth?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/dollar-trees-raised-fy26-guidance-162500064.html",
+"ts": 1797870300,
+"de": "Signalisiert die erhöhte Prognose von Dollar Tree für FY26 stärkeres Wachstum?",
+"s": "p",
+"r": 3
+},
+{
+"id": "6c8c8885-196d-30b7-be9e-0efb28bb6904",
+"t": "Will Target's Roundel Advertising Growth Drive Higher Margins in 2027?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/media-advertising/articles/targets-roundel-advertising-growth-drive-145400636.html",
+"ts": 1797864840,
+"de": "Steigert Targets Roundel-Werbegeschäft 2027 die Margen von Dollar General?",
+"s": "o",
+"r": 2
+},
+{
+"id": "064b1cfd-39ec-3c6f-ab0c-658429b564fd",
+"t": "Dollar General’s Next CEO Takes the Helm at the Beginning of 2027. Here’s What You Need to Know.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-next-ceo-takes-144201077.html",
+"ts": 1797864121,
+"de": "Dollar Generals nächster CEO übernimmt Anfang 2027. Das sollten Sie wissen.",
+"s": "o",
+"r": 3
+},
+{
+"id": "c4f9f00c-b38d-3d84-9365-5eaf172768ea",
+"t": "Nike downgraded, Dollar General upgraded: Wall Street's top analyst calls",
+"src": "The Fly",
+"url": "https://finance.yahoo.com/markets/stocks/articles/spacex-initiation-apple-downgrade-among-133025602.html",
+"ts": 1797863601,
+"de": "Nike abgestuft, Dollar General hochgestuft: Die Einschätzungen der Wall-Street-Analysten.",
+"s": "p",
+"r": 4
+},
+{
+"id": "fh140691461",
+"t": "SpaceX initiation, Apple downgrade among today's top calls on Wall Street",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=e93d39adac500f864dcddfcbf0ab8b2e460896114110468e7c9022761f1367b4",
+"ts": 1797863601,
+"de": "SpaceX-Coverage und Apple-Abstufung unter den heutigen Top-Analystenurteilen.",
+"s": "o",
+"r": 2
+},
+{
+"id": "a84ccd2d-5307-36a1-bc0b-d2c52463d701",
+"t": "Monday’s Biggest Dividend Stock Calls From Wall Street: Nike, Darden, Dollar General and More",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/monday-biggest-dividend-stock-calls-134740441.html",
+"ts": 1797860860,
+"de": "Dividendenaktien-Empfehlungen der Wall Street am Montag: Nike, Darden, Dollar General und weitere.",
+"s": "o",
+"r": 2
+},
+{
+"id": "bea13abf-4c36-3d88-ad9b-3600153e8d1e",
+"t": "Dollar General upgraded at Stifel as higher-income shoppers trade in",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-upgraded-stifel-higher-133009398.html",
+"ts": 1797859809,
+"de": "Dollar General bei Stifel hochgestuft, da einkommensstärkere Kunden zu ihm wechseln.",
+"s": "p",
+"r": 5
+},
+{
+"id": "fh144814959",
+"t": "Wall Street Just Upgraded This Recession-Resistant Stock — and a New CEO Is on the Way",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=da4f0230d44446bfef23c88868f67f619a1496a35dde106fc37f74032ee4a2a1",
+"ts": 1797856235,
+"de": "Wall Street hat diese rezessionsresistente Aktie hochgestuft, und ein neuer CEO steht bevor",
+"s": "p",
+"r": 4
+},
+{
+"id": "fh144815669",
+"t": "Evercore ISI Group Maintains In-Line on Dollar General, Raises Price Target to $145",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=96b45d6b2497bb7a432a69bc27138644d471b995f5b43c286bc88f770d02ccc4",
+"ts": 1797852928,
+"de": "Evercore ISI bestätigt Dollar General mit In-Line und hebt Kursziel auf 145 USD an",
+"s": "p",
+"r": 5
+}
+],
+"newsAsOf": "2026-12-22T22:28+00:00",
+"rec": {
+"strongBuy": 11,
+"buy": 11,
+"hold": 18,
+"sell": 1,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 11,
+"buy": 9,
+"hold": 19,
+"sell": 1,
+"strongSell": 0
+},
+"asOf": "2026-12-22"
+},
+"tgt": {
+"a": 148.0667,
+"md": 147.5,
+"h": 178.0,
+"l": 90.0,
+"n": 30,
+"src": "Yahoo",
+"asOf": "2026-12-22"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 4,
+"sP": 4,
+"sV": 2481314,
+"last": [
+{
+"n": "Wenkoff Carman R",
+"d": "2026-12-14",
+"c": "S",
+"sh": -6412,
+"p": 140.0527
+},
+{
+"n": "Elliott Anita C",
+"d": "2026-12-11",
+"c": "S",
+"sh": -4500,
+"p": 139.7673
+},
+{
+"n": "Taylor Emily C",
+"d": "2026-12-10",
+"c": "S",
+"sh": -4922,
+"p": 135.2519
+},
+{
+"n": "Collier Kelly A",
+"d": "2026-12-08",
+"c": "S",
+"sh": -2103,
+"p": 137.2484
+}
+],
+"days": 90,
+"asOf": "2026-12-22"
+},
+"short": {
+"pf": 2.8,
+"ratio": 2.45,
+"sh": 5402588,
+"prev": 5254415,
+"ins": 0.319,
+"date": "2026-11-30",
+"asOf": "2026-12-22"
+},
+"pc": {
+"vol": 1.08,
+"oi": 1.27,
+"pv": 1250,
+"cv": 1155,
+"po": 15836,
+"co": 12431,
+"exp": 4,
+"asOf": "2026-12-22"
+},
+"yfund": {
+"pf": 16.7065,
+"pe": 17.6482,
+"mc": 30679257088.0,
+"nm": 3.963,
+"gm": 31.311,
+"rg": 4.5,
+"beta": 0.173,
+"de": 170.392,
+"cur": "USD",
+"asOf": "2026-12-22"
+},
+"yrec": {
+"key": "buy",
+"mean": 2.1875,
+"n": 30
+},
+"at": "2026-12-22T22:28+00:00"
+},
+"PANW": {
+"tk": "PANW",
+"news": [
+{
+"id": "84685142-cd5b-3e30-9b4c-0b81dbe977fe",
+"t": "Post-Quantum Cryptography Gains Urgency: 3 Stocks Poised to Benefit",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/technology/ai/articles/post-quantum-cryptography-gains-urgency-190000270.html",
+"ts": 1797966000,
+"de": "Palo Alto Networks: Post-Quanten-Kryptografie gewinnt an Dringlichkeit: 3 Aktien mit Chancen",
+"s": "p",
+"r": 2
+},
+{
+"id": "43dcf20c-423c-3e91-8589-3f01922bd1be",
+"t": "Palo Alto Networks (PANW) Integrated Prisma AIRS Into A Major AI Services Platform",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-panw-integrated-160959166.html",
+"ts": 1797955799,
+"de": "Palo Alto Networks: Palo Alto Networks (PANW) integriert Prisma AIRS in eine große KI-Dienstplattform",
+"s": "p",
+"r": 4
+},
+{
+"id": "b9190b52-7c44-3e55-9753-723f509d2da4",
+"t": "Jensen Huang: AI Attacks “Should Be Defended by Swarms of Free Models.” That’s Bad News for Anthropic’s Cyber Business",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-ai-attacks-defended-153642124.html",
+"ts": 1797953802,
+"de": "Palo Alto Networks: Jensen Huang: KI-Angriffe „sollten von Schwärmen freier Modelle abgewehrt werden“ – schlechte Nachricht für Anthropics Cyber-Geschäft",
+"s": "o",
+"r": 2
+},
+{
+"id": "143686e0-328d-3e0c-9132-5565f4eaf751",
+"t": "Encryption Upgrades Now Run on “AI Timelines,” Not Quantum, Warns a Palo Alto Executive. That Pulls Demand Forward",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/encryption-upgrades-now-run-ai-152102089.html",
+"ts": 1797952862,
+"de": "Palo Alto Networks: Verschlüsselungs-Upgrades laufen nach „KI-Zeitplänen“ statt Quanten, warnt ein Palo-Alto-Manager; das zieht Nachfrage vor",
+"s": "p",
+"r": 3
+},
+{
+"id": "7d6b4f94-51e2-3232-8304-866d04c73888",
+"t": "Dear Cybersecurity Industry, Meet Your New $12 Billion Challenger",
+"src": "Barchart",
+"url": "https://finance.yahoo.com/technology/ai/articles/dear-cybersecurity-industry-meet-12-144312664.html",
+"ts": 1797950592,
+"de": "Palo Alto Networks: Liebe Cybersicherheitsbranche, begrüßt euren neuen 12-Milliarden-Dollar-Herausforderer",
+"s": "o",
+"r": 2
+},
+{
+"id": "409b51f5-c3a1-3031-8dd9-1a3e276cf12a",
+"t": "Nadella Warns AI Cyberattacks Could Be a “Permanent Tax on the World.” Palo Alto Is First in Line to Collect",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/nadella-warns-ai-cyberattacks-could-132421114.html",
+"ts": 1797945861,
+"de": "Palo Alto Networks: Nadella warnt, KI-Cyberangriffe könnten eine „dauerhafte Steuer auf die Welt“ sein; Palo Alto steht an erster Stelle",
+"s": "p",
+"r": 2
+},
+{
+"id": "3db19ffe-bf2f-3642-a10f-8eb02a121131",
+"t": "Palo Alto, Okta and Fortinet Stocks Are All on Pace for Their Best Years Ever",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-okta-fortinet-stocks-131338169.html",
+"ts": 1797945218,
+"de": "Palo Alto Networks: Palo Alto, Okta und Fortinet sind auf Kurs für ihre besten Jahre überhaupt",
+"s": "p",
+"r": 2
+},
+{
+"id": "30632740-7949-3165-9adb-85dd3a26671f",
+"t": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
+"src": "Benzinga",
+"url": "https://finance.yahoo.com/technology/ai/articles/cognizant-turns-palo-alto-networks-122722951.html",
+"ts": 1797942442,
+"de": "Palo Alto Networks: Cognizant macht Palo Alto Networks’ Prisma AIRS zur Blaupause für die Absicherung von KI-Agenten",
+"s": "p",
+"r": 3
+}
+],
+"newsAsOf": "2026-12-22T22:28+00:00",
+"rec": {
+"strongBuy": 15,
+"buy": 34,
+"hold": 11,
+"sell": 1,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 15,
+"buy": 33,
+"hold": 13,
+"sell": 1,
+"strongSell": 0
+},
+"asOf": "2026-12-22"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 98,
+"sP": 6,
+"sV": 90749680,
+"last": [
+{
+"n": "Klarich Lee",
+"d": "2026-12-15",
+"c": "S",
+"sh": -748,
+"p": 447.24
+},
+{
+"n": "Klarich Lee",
+"d": "2026-12-15",
+"c": "S",
+"sh": -1442,
+"p": 446.44
+},
+{
+"n": "Klarich Lee",
+"d": "2026-12-15",
+"c": "S",
+"sh": -3827,
+"p": 445.49
+},
+{
+"n": "Klarich Lee",
+"d": "2026-12-15",
+"c": "S",
+"sh": -3469,
+"p": 444.62
+},
+{
+"n": "Klarich Lee",
+"d": "2026-12-15",
+"c": "S",
+"sh": -3924,
+"p": 443.42
+},
+{
+"n": "Klarich Lee",
+"d": "2026-12-15",
+"c": "S",
+"sh": -3027,
+"p": 442.39
+}
+],
+"days": 90,
+"asOf": "2026-12-22"
+},
+"tgt": {
+"a": 436.1846,
+"md": 434.0,
+"h": 560.0,
+"l": 190.0,
+"n": 54,
+"src": "Yahoo",
+"asOf": "2026-12-22"
+},
+"yrec": {
+"key": "buy",
+"mean": 1.6491,
+"n": 54
+},
+"yfund": {
+"pf": 100.0118,
+"pe": 864.7018,
+"mc": 404654489600.0,
+"nm": 3.654,
+"gm": 68.958,
+"rg": 39.2,
+"beta": 0.932,
+"de": 9.461,
+"cur": "USD",
+"asOf": "2026-12-22"
+},
+"short": {
+"pf": 2.9,
+"ratio": 2.86,
+"sh": 23703170,
+"prev": 20623882,
+"ins": 0.639,
+"date": "2026-11-30",
+"asOf": "2026-12-22"
+},
+"pc": {
+"vol": 0.81,
+"oi": 1.01,
+"pv": 10808,
+"cv": 13375,
+"po": 129656,
+"co": 128199,
+"exp": 4,
+"asOf": "2026-12-22"
+},
+"at": "2026-12-22T22:28+00:00"
+},
+"DHR": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-22T22:02+00:00"
+},
+"tk": "DHR",
+"news": [
+{
+"id": "9bbfb9a4-4e42-3e16-9804-655536ee6ba2",
+"t": "6 Top Life Science Tools & Diagnostics Stocks for 2027, According to BofA",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/healthcare/articles/6-top-life-science-tools-144543586.html",
+"ts": 1797950743,
+"de": "Danaher: Sechs Top-Aktien für Life-Science-Werkzeuge und Diagnostik für 2027 laut BofA",
+"s": "p",
+"r": 2
+},
+{
+"id": "97882d65-2821-3c5c-b32b-149bfa59a8ef",
+"t": "Danaher Set to Accelerate Growth Amid Bioprocessing Recovery, Broadening Diagnostic Testing, Truist Says",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/healthcare/articles/danaher-set-accelerate-growth-amid-201935271.html",
+"ts": 1797884375,
+"de": "Truist: Danaher soll Wachstum durch Erholung im Bioprozess und breiter Diagnostik beschleunigen.",
+"s": "p",
+"r": 4
+},
+{
+"id": "5251043c-a430-3dff-b3ab-1e7e96dc2703",
+"t": "Danaher Poised for Growth, Earnings Expansion Amid Bioprocessing Recovery, Truist Says",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/healthcare/articles/danaher-poised-growth-earnings-expansion-173946003.html",
+"ts": 1797874786,
+"de": "Truist: Danaher für Wachstum und steigende Gewinne bei Erholung im Bioprozess positioniert.",
+"s": "p",
+"r": 4
+},
+{
+"id": "86b1f07e-8e50-306d-9efa-29dddec4e123",
+"t": "Danaher to Present at J.P. Morgan Healthcare Conference",
+"src": "PR Newswire",
+"url": "https://finance.yahoo.com/healthcare/articles/danaher-present-j-p-morgan-131500699.html",
+"ts": 1797858900,
+"de": "Danaher präsentiert auf der J.P. Morgan Healthcare Conference.",
+"s": "o",
+"r": 2
+},
+{
+"id": "9ba9ec12-a322-32dd-b179-d3a0a9042a6c",
+"t": "Truist Initiates Danaher at Buy With $275 Price Target",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/truist-initiates-danaher-buy-275-111529028.html",
+"ts": 1797851729,
+"de": "Truist initiiert Danaher mit Buy-Rating und 275-Dollar-Kursziel.",
+"s": "p",
+"r": 5
+},
+{
+"id": "fh144784351",
+"t": "Truist Securities Initiates Coverage On Danaher with Buy Rating, Announces Price Target of $275",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=dba0800543e1adb9a0fadb6251a952650af5ecd0de441d59e31c5bbcbf8ee1e1",
+"ts": 1797844149,
+"de": "Truist Securities nimmt Danaher mit Buy-Rating auf, Kursziel 275 Dollar.",
+"s": "p",
+"r": 5
+},
+{
+"id": "fh144731296",
+"t": "THQ: Monthly Pay And Back To An Attractive Valuation (Rating Upgrade)",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=407ebfbcb654e6a867285a9ed0901c147d130b52bea5f9b73ec2db306ea67ddf",
+"ts": 1797595246,
+"de": "THQ: Monatliche Zahlung und wieder attraktive Bewertung (Hochstufung).",
+"s": "p",
+"r": 2
+},
+{
+"id": "85e64900-5d2e-3301-b8e7-bec854132c66",
+"t": "Is Danaher (DHR) Undervalued Following Reaccelerating Biotech Orders And Leadership Changes?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/healthcare/articles/danaher-dhr-undervalued-following-reaccelerating-171357366.html",
+"ts": 1797527637,
+"de": "Ist Danaher (DHR) nach wieder anziehenden Biotech-Aufträgen und Führungswechseln unterbewertet?",
+"s": "p",
+"r": 3
+},
+{
+"id": "f0558157-7676-3636-8033-6cd21fbf485b",
+"t": "Genedata Announces New Partnership to Automate CMC Operations",
+"src": "PR Newswire",
+"url": "https://finance.yahoo.com/healthcare/articles/genedata-announces-partnership-automate-cmc-130000747.html",
+"ts": 1797512400,
+"de": "Genedata kündigt neue Partnerschaft zur Automatisierung von CMC-Abläufen an",
+"s": "p",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-22T22:28+00:00",
+"rec": {
+"strongBuy": 11,
+"buy": 15,
+"hold": 5,
+"sell": 0,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 11,
+"buy": 15,
+"hold": 5,
+"sell": 0,
+"strongSell": 0
+},
+"asOf": "2026-12-22"
+},
+"tgt": {
+"a": 263.5652,
+"md": 260.0,
+"h": 310.0,
+"l": 220.0,
+"n": 23,
+"src": "Yahoo",
+"asOf": "2026-12-22"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 10,
+"sP": 4,
+"sV": 15924654,
+"last": [
+{
+"n": "Bouda Christopher",
+"d": "2026-11-24",
+"c": "S",
+"sh": -2893,
+"p": 229.35
+},
+{
+"n": "Bouda Christopher",
+"d": "2026-11-24",
+"c": "S",
+"sh": -3050,
+"p": 229.32
+},
+{
+"n": "Gugino Matthew E",
+"d": "2026-11-23",
+"c": "S",
+"sh": -4210,
+"p": 226.6314
+},
+{
+"n": "Gugino Matthew E",
+"d": "2026-11-23",
+"c": "S",
+"sh": -1012,
+"p": 226.725
+},
+{
+"n": "Milosevich Gregory M",
+"d": "2026-11-09",
+"c": "S",
+"sh": -2100,
+"p": 230.62
+},
+{
+"n": "Mcgrew Matthew",
+"d": "2026-11-09",
+"c": "S",
+"sh": -17385,
+"p": 235.6889
+}
+],
+"days": 90,
+"asOf": "2026-12-22"
+},
+"short": {
+"pf": 1.24,
+"ratio": 2.28,
+"sh": 7761490,
+"prev": 8383201,
+"ins": 10.833,
+"date": "2026-11-30",
+"asOf": "2026-12-22"
+},
+"pc": {
+"vol": 0.46,
+"oi": 0.69,
+"pv": 437,
+"cv": 951,
+"po": 14560,
+"co": 20960,
+"exp": 4,
+"asOf": "2026-12-22"
+},
+"yfund": {
+"pf": 25.486,
+"pe": 39.3096,
+"mc": 167039320064.0,
+"nm": 16.913,
+"gm": 59.36,
+"rg": 8.3,
+"beta": 0.796,
+"de": 51.8,
+"cur": "USD",
+"asOf": "2026-12-22"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.4231,
+"n": 23
+},
+"at": "2026-12-22T22:28+00:00"
 }
 }
 }
