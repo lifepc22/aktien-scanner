@@ -225,29 +225,29 @@
   "risiken": "Das neue US-Exportkontrollgesetz für KI-Chips und das China-Exportrisiko belasten das Geschäft direkt. Der Kurs liegt deutlich unter dem Hoch, und die Aktie schwankt mit Beta 1,68 überdurchschnittlich stark."
  },
  "AMD": {
-  "asOf": "2026-12-22T16:06+00:00",
+  "asOf": "2026-12-22T18:07+00:00",
   "basis": "2026-12-22",
-  "bilanz": "Netto-Cash, solide Marge",
+  "bilanz": "Netto-Cash, solide Liquidität",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Kurs unter 50-Tage-Linie, Trend gebrochen",
-    "typ": "warn"
+    "text": "Kurs unter 50-Tage-Linie gebrochen",
+    "typ": "bad"
    },
    {
-    "text": "4 von 4 Quartalen Gewinn übertroffen",
+    "text": "Vier von vier Quartalen Gewinn übertroffen",
     "typ": "ok"
    },
    {
-    "text": "Exportkontroll-Risiko für Chipsektor",
-    "typ": "bad"
+    "text": "Hohes Beta von 2,59",
+    "typ": "warn"
    }
   ],
-  "fazit": "AMD notiert bei 470,16 USD und liegt 27,6 % unter dem 52-Wochen-Hoch, nachdem der Kurs am Schluss unter die 50-Tage-Linie gefallen ist; der kurzfristige Trend ist damit gebrochen, der übergeordnete Trend bleibt aufwärts. Die Bewertung gilt als ambitioniert (KGV erwartet 26,3, PEG 2,0). Analysten sehen im Schnitt 36,8 % Kurspotenzial bei einem Kursziel von 643 USD, und die letzten Quartale wurden stets übertroffen. Das wichtigste Thema sind die verschärften KI-Exportkontrollen aus Washington, die den Chipsektor belasten.",
-  "lvl": "warn",
+  "fazit": "AMD notiert mit 467,35 USD klar unter der 50-Tage-Linie, der kurzfristige Trend ist gebrochen, das Signal lautet Stop prüfen. Die Aktie liegt 28 % unter dem 52-Wochen-Hoch und ist mit KGV 26,5 erwartet und PEG 2,0 als ambitioniert bewertet. Analysten sehen im Schnitt 643 USD Kursziel, rund 38 % Potenzial, bei 51 Empfehlungen zu Kauf. Im Fokus stehen aktuell Chip-Exportbeschränkungen und Berichte über Nvidia-Konkurrenz, die den Sektor belasten.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die verschärften US-Exportkontrollen für KI-Chips und mögliche chinesische Vergeltung treffen den Chipsektor. Die Aktie ist mit einem Beta von 2,59 sehr schwankungsanfällig und bewertet ihr Wachstum bereits hoch."
+  "risiken": "Die Aktie hat ein hohes Beta von 2,59 und reagiert stark auf Sektor- und Zinsbewegungen. Der Kurs ist bereits gebrochen, die Bewertung mit KGV ttm 107 hoch."
  },
  "AMGN": {
   "asOf": "2026-12-17T22:35+00:00",
@@ -2350,29 +2350,29 @@
   "risiken": "Die hohe Bewertung birgt Rückschlagrisiko, falls das Wachstum nachlässt. Mit einem Beta von 2,56 schwankt die Aktie deutlich stärker als der Markt, in einem angespannten Marktumfeld mit VIX bei 24,9."
  },
  "SNDK": {
-  "asOf": "2026-12-21T18:35+00:00",
-  "basis": "2026-12-21",
+  "asOf": "2026-12-22T18:07+00:00",
+  "basis": "2026-12-22",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Alle letzten 4 Quartale über Erwartung",
+    "text": "Netto-Cash 5,1 Mrd. USD, keine Schulden",
     "typ": "ok"
    },
    {
-    "text": "Kurs 69 % unter 52-Wochen-Hoch",
-    "typ": "warn"
+    "text": "Kurs 71 % unter Jahreshoch, Trend negativ",
+    "typ": "bad"
    },
    {
-    "text": "Abwärtstrend und schwacher NAND-Ausblick",
-    "typ": "bad"
+    "text": "Beta 3,39, starke Schwankungen möglich",
+    "typ": "warn"
    }
   ],
-  "fazit": "SanDisk notiert bei 90,96 USD und liegt rund 69 % unter dem 52-Wochen-Hoch, der Trend ist klar abwärts (RSI 44). Rechnerisch wirkt die Aktie günstig (KGV ttm 5,7), und die Analysten sehen im Schnitt ein Kursziel von 220,45 USD. Das wichtigste Thema sind die Berichte über einen schwachen NAND-Ausblick und die Belastung der Speicherwerte. Die Leerverkaufsquote liegt bei 5,12 % und damit unauffällig.",
-  "lvl": "warn",
+  "fazit": "SanDisk notiert mit -7,3 % am Tag deutlich unter der 50-Tage-Linie, das Signal steht auf Verkauf/Stop prüfen, der RSI liegt bei 41. Vom 52-Wochen-Hoch ist die Aktie rund 71 % entfernt. Das KGV von 5,4 wirkt günstig, und die letzten vier Quartale wurden übertroffen. Analysten sehen im Schnitt 220 USD Kursziel, bei 24 Analysten. Im Fokus stehen Branchennews: Micron-Berichte zur schwächeren NAND-Nachfrage und Exportsorgen im Chipsektor belasten.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Aktie reagiert auf Ausblicke im Speichermarkt stark, bei einem Beta von 3,47 sind große Kursschwankungen möglich. Zudem werden schwache NAND-Preise und eine nachlassende Nachfrage bei Verbrauchern genannt."
+  "risiken": "Der Kurs ist stark gefallen und der Trend hat sich gedreht, das Beta von 3,39 bedeutet hohe Schwankungen. Die Branche gerät durch Micron-Nachfrageberichte und mögliche chinesische Gegenmaßnahmen unter Druck."
  },
  "SNOW": {
   "asOf": "2026-12-22T05:34+00:00",
@@ -2475,29 +2475,29 @@
   "risiken": "Der Gewinn je Aktie ist im Quartal um knapp 43 % gesunken und die Marge ist mit 3,1 % netto gering. Die Bewertung lässt wenig Spielraum, falls Wachstum oder Gewinne enttäuschen, und die Sicherheitsprüfung in Texas ist ein offenes Risiko."
  },
  "TSM": {
-  "asOf": "2026-12-19T18:03+00:00",
-  "basis": "2026-12-18",
+  "asOf": "2026-12-22T18:07+00:00",
+  "basis": "2026-12-22",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Kurs unter 200-Tage-Linie, Abwärtstrend",
+    "text": "Netto-Cash 64,9 Mrd. USD, Nettomarge 51,5 %",
+    "typ": "ok"
+   },
+   {
+    "text": "Kurs unter 200-Tage-Linie im Abwärtstrend",
     "typ": "warn"
    },
    {
-    "text": "Faire Bewertung, KGV 21, PEG 0,68",
-    "typ": "ok"
-   },
-   {
-    "text": "Starke Insider-Käufe, 98 Käufe in 90 Tagen",
-    "typ": "ok"
+    "text": "China-Chipbeschränkungen belasten den Kurs",
+    "typ": "bad"
    }
   ],
-  "fazit": "TSMC notiert bei 355,06 USD und liegt rund 27 % unter dem 52-Wochen-Hoch. Der Kurs liegt unter der 200-Tage-Linie im Abwärtstrend, der Scanner rät daher zur Absicherung. Bewertet wird die Aktie als fair (KGV 21, PEG 0,68), die letzten Quartalszahlen lagen leicht über den Erwartungen. Analysten sehen ein Kursziel von rund 592 USD, das wären etwa 67 % Potenzial, bei 40 Empfehlungen überwiegend Kauf. Im Fokus stehen aktuell KI-Chip-Nachfrage und Berichte über Chipschmuggel.",
+  "fazit": "TSMC notiert mit 342,60 USD deutlich unter der 200-Tage-Linie im Abwärtstrend, rund 29,5 % unter dem 52-Wochen-Hoch. Die Bewertung wird als fair eingestuft (KGV 21,6, PEG 0,68), bei einem Kursziel von rund 592 USD und überwiegend Kauf-Empfehlungen der Analysten. Im Mittelpunkt stehen aktuell die China-Chipbeschränkungen, die den Kurs am 22.12. um 4 % drücken ließen. Insider haben in den letzten 90 Tagen deutlich gekauft.",
   "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Kurs liegt im Abwärtstrend unter der 200-Tage-Linie. Die Marktlage ist gemischt, die US-Zinsen liegen bei knapp 5 Prozent."
+  "risiken": "Die Aktie liegt im Abwärtstrend unter der 200-Tage-Linie, und neue China-Chipbeschränkungen belasten den Sektor. Zudem sind die Anleger laut Marktumfeld derzeit gemischt, bei steigender 10-Jahres-Rendite von 5,01 %."
  },
  "TTD": {
   "asOf": "2026-12-21T18:35+00:00",
