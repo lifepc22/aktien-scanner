@@ -150,29 +150,29 @@
   "risiken": "Der Gewinn je Aktie ging im Quartal um knapp 20 % zurück und der Gewinn der SEC-Zahlen sank um 16,5 %. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,47 spürbar, und die Bewertung lässt wenig Spielraum bei Enttäuschungen."
  },
  "ALAB": {
-  "asOf": "2026-12-22T19:06+00:00",
+  "asOf": "2026-12-22T20:07+00:00",
   "basis": "2026-12-22",
-  "bilanz": "Netto-Cash, hohe Profitabilität",
+  "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Netto-Cash von 1,4 Mrd. USD",
+    "text": "Netto-Cash 1,4 Mrd. USD, keine Schulden",
     "typ": "ok"
    },
    {
-    "text": "Umsatz im Quartal um 154 % gestiegen",
-    "typ": "ok"
+    "text": "Kurs unter SMA 50, Trend negativ",
+    "typ": "warn"
    },
    {
-    "text": "Abwärtstrend, 57 % unter Hoch",
+    "text": "Sehr hohe Insider-Verkäufe, keine Käufe",
     "typ": "bad"
    }
   ],
-  "fazit": "Astera Labs notiert bei 209,11 USD und damit 57 % unter dem 52-Wochen-Hoch, das Trend-Signal ist eine Abwärtstrend-Warnung. Die Bewertung gilt als ambitioniert (KGV erwartet 28,3, PEG 2,9), gedeckt durch sehr hohes Umsatzwachstum von 115 %. Analysten sehen im Schnitt ein Kursziel von 326,3 USD, das wären rund 56 % Potenzial. Das wichtigste Thema sind die chinesischen Chip-Exportkontrollen und der Druck im Halbleitersektor.",
-  "lvl": "warn",
+  "fazit": "Astera Labs notiert bei 207,59 USD und liegt damit unter der 50-Tage-Linie, das Signal ist klar negativ mit Verkaufs- bzw. Stop-Prüfung. Der Kurs ist 57 % vom 52-Wochen-Hoch entfernt. Bewertet wird die Aktie als ambitioniert (PEG 2,9, KUV 27), gestützt durch 115 % Umsatzwachstum. Analysten sehen im Schnitt 326 USD Kursziel, also rund 57 % Potenzial, bei 22 Empfehlungen zum Kaufen. Das wichtigste Thema ist die Diskussion um Chip-Exportbeschränkungen, die den Kurs am 22.12. um 7 % drückten.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Kurs ist stark gefallen und der Trend ist klar negativ. Die Bewertung setzt hohes Wachstum voraus, und die Aktie schwankt mit einem Beta von 3,92 deutlich stärker als der Markt."
+  "risiken": "Die Aktie ist sehr schwankungsanfällig (Beta 3,92) und reagiert stark auf Exportkontrollen für Chips. Die Bewertung setzt anhaltend hohes Wachstum voraus, und 76 Insider-Verkäufe über 92 Mio. USD in 90 Tagen fallen auf."
  },
  "ALV": {
   "asOf": "2026-12-21T09:05+00:00",
@@ -625,29 +625,29 @@
   "risiken": "Die Nettomarge liegt bei 4,5 % und die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 2,7 hoch. Das Kursziel bietet kaum Aufwärtspotenzial, und der Führungswechsel ist ein offener Unsicherheitsfaktor."
  },
  "CLSK": {
-  "asOf": "2026-12-22T17:06+00:00",
+  "asOf": "2026-12-22T20:07+00:00",
   "basis": "2026-12-22",
   "bilanz": "hohe Verschuldung, Verluste",
   "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Kurs 75 % unter 52-Wochen-Hoch",
+    "text": "Umsatz im Quartal deutlich rückläufig",
     "typ": "bad"
    },
    {
-    "text": "Nettomarge -171 %, Umsatz rückläufig",
-    "typ": "bad"
-   },
-   {
-    "text": "Leerverkaufsquote über 46 %",
+    "text": "Leerverkaufsquote über 46 % des Streubesitzes",
     "typ": "warn"
+   },
+   {
+    "text": "Liquiditätsgrad 2,8 als Puffer",
+    "typ": "ok"
    }
   ],
-  "fazit": "CleanSpark notiert nach einem Tagesverlust von 8,3 % deutlich unter der 50-Tage-Linie, das Trend-Signal ist daher dringend mit Verkauf bzw. Stop-Prüfung gekennzeichnet, der RSI liegt bei 41,4. Das Unternehmen macht Verluste, das KGV ist nicht aussagekräftig, das Kurs-Umsatz-Verhältnis liegt bei 2,3. Analysten sehen im Schnitt ein Kursziel von 17,7 USD, die Spanne reicht von 9,5 bis 27,0 USD. Das wichtigste Thema sind Krypto-Schwäche mit Bitcoin unter 45.000 $ und gesenkte Kursziele wegen Quanten-Sorgen.",
-  "lvl": "danger",
+  "fazit": "CleanSpark notiert bei 4,77 USD und liegt im Abwärtstrend, rund 75 % unter dem 52-Wochen-Hoch, der RSI liegt bei 42. Das KGV ist wegen des Verlusts nicht aussagekräftig, das Kurs-Umsatz-Verhältnis liegt bei 2,3. Analysten sehen im Schnitt ein Kursziel von 17,37 USD, allerdings bei nur zwei Halten und ohne Verkaufsempfehlungen. Das wichtigste Thema sind die gesenkten Kursziele von KBW wegen Sorgen über Kryptografie und Quantenrisiken; zudem ist die Leerverkaufsquote mit 46 % des Streubesitzes sehr hoch.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Nettomarge liegt bei -171 %, der Umsatz im Quartal ist um 46 % gesunken, und die Leerverkaufsquote liegt bei 46 % des Streubesitzes. Der Beta-Wert von 3,87 deutet auf starke Kursschwankungen hin."
+  "risiken": "Die Verluste sind erheblich, der Umsatz ist im Quartalsvergleich um knapp 46 % gefallen und die Nettomarge liegt bei minus 171 %. Der Verschuldungsgrad von 5,2 sowie ein Beta von 3,9 zeigen hohe Schwankungsrisiken."
  },
  "COIN": {
   "asOf": "2026-12-21T18:35+00:00",
