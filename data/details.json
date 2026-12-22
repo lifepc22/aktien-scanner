@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T06:02:32+00:00",
+"updated": "2026-12-22T06:32:35+00:00",
 "av": {
 "date": "2026-12-22",
 "used": 2,
@@ -247,20 +247,20 @@
 ]
 },
 "batch": [
-"AMAT",
-"BABA",
-"CLSK",
-"CORZ",
-"CSCO",
-"ECHO",
-"HIVE",
-"HYNIX",
-"INTC",
-"MARA",
-"ORCL",
-"RIOT",
-"ULTA",
-"UNH"
+"AFRM",
+"ALV",
+"AMZN",
+"AVGO",
+"EZJ",
+"FROG",
+"GOOGL",
+"KTOS",
+"LNVGY",
+"NBIS",
+"RHM",
+"S",
+"SNDK",
+"TTD"
 ],
 "stocks": {
 "MU": {
@@ -1619,6 +1619,26 @@
 "tk": "AMZN",
 "news": [
 {
+"id": "893745df-45d8-3c6f-bd1b-89b6524ac31d",
+"t": "XE Stock Eyes Best Month Ever — Wall Street Sees Shares Doubling As Another Amazon-Backed Nuclear Project Clears NRC Hurdle",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/xe-stock-eyes-best-month-054234365.html",
+"ts": 1797918154,
+"de": "XE-Aktie vor bestem Monat aller Zeiten – Wall Street sieht Kurs sich verdoppeln, da weiteres Amazon-gestütztes Kernkraftprojekt NRC-Hürde nimmt",
+"s": "p",
+"r": 3
+},
+{
+"id": "ce10295f-4e85-328f-8efb-57fe3b16b79f",
+"t": "X-Energy (XE) Powers Higher After Landing New Major Nuclear Deal",
+"src": "Insider Monkey",
+"url": "https://finance.yahoo.com/markets/stocks/articles/x-energy-xe-powers-higher-042212239.html",
+"ts": 1797913332,
+"de": "X-Energy (XE) steigt nach neuem großen Kernkraftdeal deutlich",
+"s": "p",
+"r": 3
+},
+{
 "id": "df7ff7e9-c8f7-37b5-8577-1b3bb5c6bc3e",
 "t": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
 "src": "Stocktwits",
@@ -1649,10 +1669,10 @@
 "r": 3
 },
 {
-"id": "e22de729-96a8-3548-a243-b920805e7269",
+"id": "fh144788304",
 "t": "Oracle's Off-Book Promises Equal 6.9 Years Of Cash",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/oracles-off-book-promises-equal-204016113.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=38d380b572f222089a6127786369d8df7af10cbab9db8ff75fdbaebcf4c45dd7",
 "ts": 1797885616,
 "de": "Oracles außerbilanzielle Zusagen entsprechen 6,9 Jahren Cashflow",
 "s": "n",
@@ -1697,29 +1717,9 @@
 "de": "Amazon hebt Verbot externer KI-Agenten auf und kooperiert mit Startup Instinct.",
 "s": "p",
 "r": 4
-},
-{
-"id": "fh144787177",
-"t": "Vistra Jumped Nearly 7% on a 20-Year Amazon Nuclear Deal. The Stock Makes Up About 3% of the Utilities ETF XLU",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=c946bb97fbb4284abaab71a06487d0cdb07658226e9b7290574149e35abf2b40",
-"ts": 1797878612,
-"de": "Vistra steigt nach 20-jährigem Amazon-Atomdeal fast 7 %; Aktie macht rund 3 % des Versorger-ETFs XLU aus",
-"s": "p",
-"r": 3
-},
-{
-"id": "fh144787159",
-"t": "Vistra Just Teamed Up With Amazon and X-Energy on a Nuclear Project. Is VST Stock a Buy for 2027?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=715143e4124fb3985c94c4345fa804ae3cc08933b6f6672864de57eeca72c165",
-"ts": 1797878585,
-"de": "Vistra kooperiert mit Amazon und X-Energy bei Atomprojekt: Ist VST 2027 ein Kauf?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-22T04:02+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1835,7 +1835,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-22T04:02+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1950,7 +1950,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T04:02+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -2052,7 +2052,7 @@
 "mean": 1.4098,
 "n": 56
 },
-"at": "2026-12-22T04:02+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "TSLA": {
 "rd": {
@@ -3357,7 +3357,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T03:32+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "tgt": {
 "a": 462.1731,
 "md": 467.0,
@@ -3369,7 +3369,7 @@
 },
 "yfund": {
 "pf": 13.9908,
-"pe": 15.3113,
+"pe": 15.4479,
 "mc": 174320795648.0,
 "nm": 9.812,
 "gm": 23.734,
@@ -3384,7 +3384,7 @@
 "mean": 2.9412,
 "n": 17
 },
-"at": "2026-12-22T03:32+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "RHM": {
 "tk": "RHM",
@@ -3470,7 +3470,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T03:32+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3482,7 +3482,7 @@
 },
 "yfund": {
 "pf": 17.117,
-"pe": 27.8501,
+"pe": 28.3895,
 "mc": 36937773056.0,
 "nm": 7.018,
 "gm": 51.983,
@@ -3497,7 +3497,7 @@
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-22T03:32+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "SNDK": {
 "rd": {
@@ -3612,7 +3612,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T03:32+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3704,16 +3704,16 @@
 "pc": {
 "vol": 0.62,
 "oi": 0.98,
-"pv": 100199,
+"pv": 100197,
 "cv": 161325,
-"po": 1144306,
+"po": 1144309,
 "co": 1167960,
 "exp": 4,
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 2.6007,
-"pe": 6.1438,
+"pf": 2.5888,
+"pe": 5.8728,
 "mc": 104554217472.0,
 "nm": 67.039,
 "gm": 79.952,
@@ -3728,7 +3728,7 @@
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-22T03:32+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "FROG": {
 "rd": {
@@ -3820,7 +3820,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T03:32+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3936,7 +3936,7 @@
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-22T03:32+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "TTD": {
 "rd": {
@@ -4051,7 +4051,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T03:32+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -4124,7 +4124,7 @@
 },
 "yfund": {
 "pf": 12.8551,
-"pe": 21.2361,
+"pe": 22.4853,
 "mc": 7230454784.0,
 "nm": 11.029,
 "gm": 75.7,
@@ -4139,7 +4139,7 @@
 "mean": 3.1111,
 "n": 31
 },
-"at": "2026-12-22T03:32+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "S": {
 "rd": {
@@ -4251,7 +4251,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-22T04:02+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4351,7 +4351,7 @@
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 73.8756,
+"pf": 70.4473,
 "pe": null,
 "mc": 11812510720.0,
 "nm": -27.766,
@@ -4367,7 +4367,7 @@
 "mean": 2.0588,
 "n": 30
 },
-"at": "2026-12-22T04:02+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "AFRM": {
 "rd": {
@@ -4479,7 +4479,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T04:02+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4557,7 +4557,7 @@
 "pc": {
 "vol": 0.88,
 "oi": 1.05,
-"pv": 5012,
+"pv": 5017,
 "cv": 5705,
 "po": 42832,
 "co": 40899,
@@ -4581,7 +4581,7 @@
 "mean": 1.4286,
 "n": 33
 },
-"at": "2026-12-22T04:02+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "NET": {
 "rd": {
@@ -12027,7 +12027,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T03:32+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -12081,7 +12081,7 @@
 "mean": null,
 "n": 1
 },
-"at": "2026-12-22T03:32+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -12187,7 +12187,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T03:32+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "tgt": {
 "a": 6.7179,
 "md": 7.15,
@@ -12214,7 +12214,7 @@
 "mean": 2.9286,
 "n": 14
 },
-"at": "2026-12-22T03:32+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "KTOS": {
 "rd": {
@@ -12225,6 +12225,16 @@
 },
 "tk": "KTOS",
 "news": [
+{
+"id": "be6bcd23-2c9a-3bfd-9058-60daaa1184d2",
+"t": "Ondas Jumps 11% as Oppenheimer Calls the Army’s DZYNE Counter-Drone Pick a ‘Massive Win,’ Putting It on Track to Snap a Three-Month Losing Streak",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ondas-jumps-11-oppenheimer-calls-190250602.html",
+"ts": 1797879770,
+"de": "Ondas steigt 11 %, da Oppenheimer die Drohnenabwehr-Vergabe der Armee an DZYNE als „massiven Erfolg“ bezeichnet",
+"s": "p",
+"r": 2
+},
 {
 "id": "c8a5bd01-f7f1-3299-a5b2-2c6f2aed5f96",
 "t": "Cathie Wood Is Dumping Nvidia to Buy Kratos, a Drone Stock Down 75%. Why You Shouldn’t Just Copy Her Trade.",
@@ -12253,6 +12263,16 @@
 "ts": 1797868381,
 "de": "Ondas steigt um 10%, nachdem seine DZYNE-Einheit einen Army-Auftrag über bis zu 500 Millionen Dollar gewann.",
 "s": "p",
+"r": 2
+},
+{
+"id": "3898bb2f-7433-3a18-ab6e-66f8a30e7d94",
+"t": "Ondas Is Down 52% This Year. One Analyst Says the Stock Could Quintuple",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ondas-down-52-one-analyst-120329892.html",
+"ts": 1797854609,
+"de": "Ondas ist dieses Jahr 52 % im Minus; ein Analyst sagt, die Aktie könnte sich verfünffachen",
+"s": "o",
 "r": 2
 },
 {
@@ -12304,29 +12324,9 @@
 "de": "Kratos: Die Wachstumschance ist real, aber die Umsetzung entscheidet.",
 "s": "o",
 "r": 2
-},
-{
-"id": "c19f0cb3-6250-3b37-9b2a-8fcdd526fdf7",
-"t": "Kratos Defense & Security Solutions (KTOS) Lands $200 Million In New Hypersonics Funding",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/kratos-defense-security-solutions-ktos-180851951.html",
-"ts": 1797530931,
-"de": "Kratos erhält 200 Millionen Dollar neue Finanzierung für Hyperschall-Projekte.",
-"s": "p",
-"r": 4
-},
-{
-"id": "ef24dae9-8821-32b8-b46c-8d93072556c2",
-"t": "Can Kratos' New Production Award Expand Its Air Defense Role?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/kratos-production-award-expand-air-153400274.html",
-"ts": 1797521640,
-"de": "Kann Kratos' neuer Produktionsauftrag seine Rolle in der Luftverteidigung ausbauen?",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-22T03:32+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12418,9 +12418,9 @@
 "pc": {
 "vol": 0.25,
 "oi": 0.25,
-"pv": 1061,
+"pv": 1068,
 "cv": 4296,
-"po": 9771,
+"po": 9790,
 "co": 39407,
 "exp": 4,
 "asOf": "2026-12-22"
@@ -12442,7 +12442,7 @@
 "mean": 1.32,
 "n": 25
 },
-"at": "2026-12-22T03:32+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "NBIS": {
 "rd": {
@@ -12557,7 +12557,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T03:32+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12657,7 +12657,7 @@
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": -34.1908,
+"pf": -34.0524,
 "pe": null,
 "mc": 29105713152.0,
 "nm": 5.685,
@@ -12673,7 +12673,7 @@
 "mean": 1.9167,
 "n": 22
 },
-"at": "2026-12-22T03:32+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "CON.DE": {
 "rd": {
@@ -12947,6 +12947,16 @@
 "r": 2
 },
 {
+"id": "6f7275e7-cc12-4881-a72b-bca3f1f9403b",
+"t": "Oracle stock rises on AI trade optimism, US government data initiative",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html",
+"ts": 1797890942,
+"de": "Oracle-Aktie steigt auf KI-Optimismus und US-Regierungsdateninitiative",
+"s": "p",
+"r": 2
+},
+{
 "id": "f7bf46f1-7fac-352b-914c-c23aefe2ceb6",
 "t": "Broadcom (AVGO) Is Growing Faster than Ever, and I Think the Stock Has Room to Run",
 "src": "TipRanks",
@@ -13025,19 +13035,9 @@
 "de": "Cantors Top 3 Chipaktien für 2027 – und die eine Aktie auf der Liste, die ich verkaufen würde.",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144780312",
-"t": "ORCL, AMZN Stocks In Focus As Lenders Reportedly Impose Terms On OpenAI — Broadcom Agrees To Backstop Jalapeno Chip Deployment",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=c8ceb70f7295591797b45835ca61862c7d07be612b83c60a01e7e1fb4d67b089",
-"ts": 1797845632,
-"de": "ORCL und AMZN im Fokus, da Kreditgeber OpenAI Bedingungen auferlegen; Broadcom sichert Jalapeño-Chip-Einsatz ab.",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-22T03:32+00:00",
+"newsAsOf": "2026-12-22T06:32+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 36,
@@ -13129,7 +13129,7 @@
 "pc": {
 "vol": 0.51,
 "oi": 0.7,
-"pv": 21485,
+"pv": 21488,
 "cv": 41764,
 "po": 27102,
 "co": 38952,
@@ -13137,8 +13137,8 @@
 "asOf": "2026-12-22"
 },
 "yfund": {
-"pf": 13.028,
-"pe": 42.7126,
+"pf": 12.9766,
+"pe": 42.942,
 "mc": 1912585977856.0,
 "nm": 42.679,
 "gm": 74.146,
@@ -13153,7 +13153,7 @@
 "mean": 1.2745,
 "n": 47
 },
-"at": "2026-12-22T03:32+00:00"
+"at": "2026-12-22T06:32+00:00"
 },
 "CCL": {
 "rd": {
