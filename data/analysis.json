@@ -350,29 +350,29 @@
   "risiken": "Die Bewertung ist hoch, das KGV liegt ttm bei 60,1 und das KUV bei 24,0, sodass Wachstumsenttäuschungen stark ins Gewicht fielen. Insider verkauften im Zeitraum von 90 Tagen Aktien für rund 750 Mio. Dollar, und das Put/Call-Verhältnis von 1,4 zeigt eine vorsichtige Stimmung bei Optionshändlern."
  },
  "APLD": {
-  "asOf": "2026-12-23T16:05+00:00",
+  "asOf": "2026-12-23T17:06+00:00",
   "basis": "2026-12-23",
-  "bilanz": "hohe Verschuldung, Verluste",
+  "bilanz": "Hohe Verschuldung, aber Netto-Cash",
   "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Kurs 7,2 % unter SMA 50, Trend negativ",
+    "text": "Letztes Quartal deutlich unter Erwartung",
     "typ": "bad"
    },
    {
-    "text": "Letztes Quartal 168 % unter Gewinnerwartung",
-    "typ": "bad"
+    "text": "Leerverkaufsquote über 26 % des Streubesitzes",
+    "typ": "warn"
    },
    {
-    "text": "Netto-Cash 2,9 Mrd. USD laut SEC-Zahlen",
+    "text": "Analysten mehrheitlich mit Kaufempfehlung",
     "typ": "ok"
    }
   ],
-  "fazit": "Die Aktie notiert mit 10,56 USD deutlich unter der 50-Tage-Linie, das Trendsignal ist klar negativ, der RSI liegt bei 37,6 und der Kurs ist rund 79 % unter dem 52-Wochen-Hoch. Eine klare Bewertung fehlt, da das Unternehmen Verluste schreibt und das letzte Quartal die Erwartungen deutlich verfehlte. Analysten sehen im Schnitt ein Kursziel von 49,12 USD, doch die Spanne ist sehr breit. Das wichtigste Thema sind Berichte über ein Chipgesetz, das die GPU-Vermietung treffen könnte. Auffällig sind die hohe Leerverkaufsquote von 26,3 % des Streubesitzes und die Insider-Käufe über 7,91 Mio. USD.",
-  "lvl": "danger",
+  "fazit": "Applied Digital notiert mit 10,67 USD klar im Abwärtstrend, rund 79 % unter dem 52-Wochen-Hoch, der RSI liegt bei 38. Die Aktie ist mangels Gewinn nicht sinnvoll über das KGV bewertbar, das Kurs-Umsatz-Verhältnis liegt bei 4,0. Analysten sehen im Schnitt ein Kursziel von 49,12 USD, die Spanne reicht von 17 bis 93 USD. Das wichtigste Thema sind Chip-Regeln, die die GPU-Vermietung treffen könnten, was Branchenwerte wie IREN bereits belastet hat. Die Zahlen zum Quartal bis September lagen deutlich unter Erwartung.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Nettomarge liegt bei -54 %, und die Verschuldung ist mit einem Schulden/Eigenkapital-Verhältnis von 3,6 hoch. Zudem droht durch das mögliche Chipgesetz Gegenwind für das GPU-Vermietungsgeschäft, und der Beta-Wert von 5,4 zeigt starke Kursschwankungen."
+  "risiken": "Das Quartalsergebnis verfehlte die Erwartungen deutlich und die Leerverkaufsquote liegt bei 26,27 % des Streubesitzes. Hinzu kommen Regulierungsrisiken bei der GPU-Vermietung und eine hohe Verschuldung mit einem Verhältnis von Schulden zu Eigenkapital von 3,6."
  },
  "APP": {
   "asOf": "2026-12-18T22:43+00:00",
@@ -625,29 +625,29 @@
   "risiken": "Die Nettomarge liegt bei 4,5 % und die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 2,7 hoch. Das Kursziel bietet kaum Aufwärtspotenzial, und der Führungswechsel ist ein offener Unsicherheitsfaktor."
  },
  "CLSK": {
-  "asOf": "2026-12-23T16:05+00:00",
+  "asOf": "2026-12-23T17:06+00:00",
   "basis": "2026-12-23",
-  "bilanz": "Netto-Cash, aber Verluste",
-  "bilanzKlasse": "a",
+  "bilanz": "hohe Verschuldung, Verluste",
+  "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Kurs 7,7 % unter SMA 50",
+    "text": "Umsatz im Quartal minus 46 % zum Vorjahr",
     "typ": "bad"
    },
    {
-    "text": "Leerverkaufsquote über 46 %",
+    "text": "Leerverkaufsquote 46 % des Streubesitzes",
     "typ": "warn"
    },
    {
-    "text": "Quartalsgewinn über Erwartung",
+    "text": "Liquiditätsgrad 2,82 (current ratio)",
     "typ": "ok"
    }
   ],
-  "fazit": "CleanSpark notiert bei 4,72 USD und liegt 74,9 % unter dem 52-Wochen-Hoch. Der Kurs hat den SMA 50 deutlich nach unten verlassen, das Signal lautet Verkauf bzw. Stop prüfen. Die Bewertung ist mangels Gewinnen nicht aussagekräftig, das Kurs-Umsatz-Verhältnis liegt bei 2,3. Analysten sehen im Schnitt ein Kursziel von 17,37 USD, die Spanne reicht aber von 9 bis 27 USD. Aktuelles Thema ist die Abstufung durch KBW wegen Quantenrisiken bei Krypto-Aktien, die das Kursziel auf 7,5 USD senkte.",
-  "lvl": "danger",
+  "fazit": "CleanSpark notiert mit 4,79 USD klar im Abwärtstrend und liegt rund 75 % unter dem 52-Wochen-Hoch, der RSI ist mit 42 nicht überverkauft. Die Bewertung ist nicht aussagekräftig, da das Unternehmen Verluste schreibt; das KUV liegt bei 2,3. Analysten sehen im Schnitt ein Kursziel von 17,37 USD, die Spanne reicht aber von 9 bis 27 USD. Das wichtigste Thema ist die Abkehr vom Bitcoin und der Verkauf der Hälfte der Bestände, zudem hat KBW das Kursziel wegen Quantenrisiken auf 7,50 USD gesenkt. Auffällig ist die Leerverkaufsquote von 46 % des Streubesitzes.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Umsätze sinken deutlich, im Quartal um 45,9 %, und das Unternehmen macht Verluste mit einer Nettomarge von -171,2 %. Die Leerverkaufsquote liegt bei 46,1 % des Streubesitzes, das Beta bei 3,88."
+  "risiken": "Die Nettomarge liegt bei minus 171 % und der Umsatz ist im Quartalsvergleich um knapp 46 % gesunken. Die Verschuldung ist mit einem Schulden-Eigenkapital-Verhältnis von 5,19 hoch, und die hohe Leerverkaufsquote sowie das Beta von 3,88 deuten auf starke Kursschwankungen hin."
  },
  "COIN": {
   "asOf": "2026-12-21T18:35+00:00",
@@ -1850,29 +1850,29 @@
   "risiken": "Der Kurs hat den Aufwärtstrend verloren und schwankt stark (Beta 2,46). Zudem droht ein neues US-Chipgesetz, das Zulieferer und Verbündete zusätzlich belasten könnte, und Phillip Securities hat das Kursziel auf 1.800 USD gesenkt."
  },
  "NBIS": {
-  "asOf": "2026-12-23T16:05+00:00",
+  "asOf": "2026-12-23T17:06+00:00",
   "basis": "2026-12-23",
-  "bilanz": "Hohe Verschuldung, aber gute Liquidität",
+  "bilanz": "Netto-Cash, aber hohe Verschuldung",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Kurs 7,1 % unter der 50-Tage-Linie",
+    "text": "Abwärtstrend, 68 % unter dem 52-Wochen-Hoch",
     "typ": "bad"
-   },
-   {
-    "text": "KGV rund 234 bei schrumpfendem Gewinn",
-    "typ": "warn"
    },
    {
     "text": "Leerverkaufsquote über 21 % des Streubesitzes",
     "typ": "warn"
+   },
+   {
+    "text": "Letztes Quartal deutlich über Erwartung",
+    "typ": "ok"
    }
   ],
-  "fazit": "Die Aktie notiert bei 92,27 USD und liegt 67,8 % unter dem 52-Wochen-Hoch. Der Kurs ist 7,1 % unter die 50-Tage-Linie gefallen, das Signal steht auf Verkauf bzw. Stop prüfen. Mit einem KGV von rund 234 gilt die Aktie als teuer, obwohl die letzten vier Quartale die Erwartungen übertrafen. Analysten sehen im Schnitt ein Kursziel von 218,27 USD. Das wichtigste Thema sind Berichte über Cantor Fitzgerald, die den Ausblick für 2027 betreffen, sowie Chip-Exportbeschränkungen, die den Israel-Deal überschatten.",
-  "lvl": "danger",
+  "fazit": "Nebius notiert mit 92,75 USD klar im Abwärtstrend, rund 68 % unter dem 52-Wochen-Hoch, und die Tagesbewegung war mit -6,66 % deutlich negativ. Das KGV liegt bei 234 bei schrumpfendem Gewinn, während das letzte Quartal die Erwartungen deutlich übertraf. Analysten sehen im Schnitt ein Kursziel von 218 USD und damit über 130 % Potenzial, die Spanne ist aber sehr breit. Im Fokus stehen aktuell Cantor Fitzgerald mit einer skeptischen Einschätzung zu 2027 und Exportbeschränkungen für Chips, die den KI-Rechnerdeal mit Israel überschatten.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Chip-Exportbeschränkungen und ein schrumpfender Gewinn belasten die Aktie. Die Leerverkaufsquote liegt bei 21,6 % des Streubesitzes."
+  "risiken": "Die Aktie ist hoch bewertet, der Gewinn schrumpft, und die Leerverkaufsquote liegt bei rund 22 % des Streubesitzes. Der Free-Cashflow ist stark negativ, und Exportbeschränkungen für Chips belasten das Sektorumfeld."
  },
  "NET": {
   "asOf": "2026-12-21T09:05+00:00",
@@ -2450,29 +2450,29 @@
   "risiken": "Die Leerverkaufsquote liegt bei 17,89 % des Streubesitzes, und der Free-Cashflow ist laut SEC-Zahlen stark negativ. Zudem stieg die Aktienanzahl im Jahresvergleich um 7,62 %, was die Gewinne je Aktie verwässern kann."
  },
  "STRL": {
-  "asOf": "2026-12-23T16:05+00:00",
+  "asOf": "2026-12-23T17:06+00:00",
   "basis": "2026-12-23",
-  "bilanz": "Netto-Cash, Verschuldung gering, profitabel",
+  "bilanz": "Netto-Cash, solide Verschuldung",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Letztes Quartal Gewinn 21 % über Erwartung",
+    "text": "Quartalsgewinn 21,1 % über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Kurs unter SMA 50, Trend negativ",
+    "text": "Abwärtstrend, 70 % unter 52W-Hoch",
     "typ": "warn"
    },
    {
-    "text": "Analysten mehrheitlich Kaufempfehlung",
-    "typ": "ok"
+    "text": "Langsameres Wachstum 2027 erwartet",
+    "typ": "bad"
    }
   ],
-  "fazit": "Die Aktie liegt laut Trend-Signal deutlich unter ihrer 50-Tage-Linie nach einem Rückgang von 7,1 % am Schlusstag, mit Kurs 71 % unter dem 52-Wochen-Hoch. Bewertet wird sie als fair mit KGV 17 und PEG 0,23, die Analysten sehen ein Kursziel von rund 668 USD im Schnitt bei überwiegend Kaufempfehlungen. Das wichtigste Thema aktuell ist die geplante Übernahme von Birdsong Construction für 405 Mio. USD, die als Wachstumsimpuls gesehen wird, während einzelne Stimmen langsameres Wachstum 2027 erwarten.",
-  "lvl": "danger",
+  "fazit": "Die Aktie notiert bei 293,19 USD und damit rund 70 % unter dem 52-Wochen-Hoch; das Trend-Signal warnt vor einem Abwärtstrend, der RSI liegt neutral bei 46,9. Mit einem KGV von 17 und einem PEG von 0,23 gilt sie als fair bewertet, nachdem das letzte Quartal die Erwartungen um 21,1 % übertraf. Die Analysten sehen das Kursziel im Schnitt bei 667,88 USD, und das wichtigste Thema ist die angekündigte Übernahme von Birdsong für 405 Mio. USD.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Aktie hat ein hohes Beta von 2,09 und das Trend-Signal ist negativ. Die Nettomarge von 12,85 % und die Abhängigkeit von Zinsen und dem Marktumfeld mit 10-Jahres-Rendite bei 5,02 % bleiben als Belastung."
+  "risiken": "Der Kurs ist stark gefallen, und das Beta von 2,09 deutet auf deutlich überdurchschnittliche Schwankungen hin. Zudem wird ein langsameres Wachstum im Jahr 2027 erwartet."
  },
  "TSLA": {
   "asOf": "2026-12-21T22:36+00:00",
