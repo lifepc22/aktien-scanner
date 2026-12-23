@@ -1,58 +1,59 @@
 {
- "updated": "2026-12-23T14:01:54+00:00",
+ "updated": "2026-12-23T15:01:41+00:00",
  "source": "Yahoo Finance",
  "intraday": true,
  "market": {
   "Nasdaq 100": {
-   "price": 27897.92,
-   "chg": 0.26,
-   "asOf": "2026-12-21"
+   "price": 27683.72,
+   "chg": -0.77,
+   "asOf": "2026-12-23"
   },
   "S&P 500": {
-   "price": 7349.16,
-   "chg": 0.66,
-   "asOf": "2026-12-21"
+   "price": 7343.53,
+   "chg": -0.08,
+   "asOf": "2026-12-23"
   },
   "DAX": {
-   "price": 26259.29,
-   "chg": 1.83,
+   "price": 26373.92,
+   "chg": 2.28,
    "asOf": "2026-12-23"
   },
   "VIX": {
-   "price": 17.35,
-   "chg": 2.06,
+   "price": 16.89,
+   "chg": -0.65,
    "asOf": "2026-12-23"
   }
  },
- "spxRs": 1.8,
+ "spxRs": 2.0,
  "stocks": {
   "MU": {
-   "price": 800.0,
-   "chg": -0.79,
+   "price": 775.41,
+   "chg": -3.07,
    "hi52": 1213.5601,
-   "lo52": 265.92,
-   "sma50": 787.2654,
-   "sma200": 804.5684,
-   "asOf": "2026-12-21",
+   "lo52": 276.27,
+   "sma50": 782.9928,
+   "sma200": 806.4988,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-03-16",
    "action": {
-    "lvl": "danger",
-    "label": "🚨 Dringend: Verkauf / Stop prüfen",
+    "lvl": "warn",
+    "label": "⚠️ Warnung: absichern",
     "why": [
-     "Schluss unter SMA 200 – langfristiger Trend gebrochen"
+     "Schluss unter SMA 50 – kurzfristiger Trend gebrochen",
+     "Abwärtstrend, 36 % unter 52W-Hoch"
     ],
-    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 54.1,
-    "p20": 34.56,
-    "dd": -34.08,
+    "rsi": 51.6,
+    "p20": 9.57,
+    "dd": -36.1,
     "trend": "ab",
     "ev": [
-     "br200"
+     "br50"
     ],
-    "prevLvl": "warn",
-    "new": true
+    "prevLvl": "danger",
+    "new": false
    },
    "val": {
     "fund": {
@@ -89,10 +90,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 29984200,
-    "avg": 35326398,
-    "rvol": 0.85,
-    "rvol5": 1.35
+    "v": 5227154,
+    "avg": 35527704,
+    "rvol": 0.15,
+    "rvol5": 1.13
    },
    "mm": {
     "c": [
@@ -100,33 +101,33 @@
      true,
      true,
      false,
-     true,
+     false,
      true,
      false,
      true
     ],
-    "n": 5,
+    "n": 4,
     "of": 8,
-    "s50": 787.2654,
-    "s150": 908.6037,
-    "s200": 804.5684,
-    "s200m": 771.4846,
+    "s50": 782.9928,
+    "s150": 909.1148,
+    "s200": 806.4988,
+    "s200m": 772.5427,
     "hi": 1213.5601,
-    "lo": 265.92,
-    "rs": 48.3,
-    "spxRs": 1.8,
-    "rsRank": 91
+    "lo": 276.27,
+    "rs": 41.3,
+    "spxRs": 2.0,
+    "rsRank": 92
    },
    "wyk": {
-    "ph": "Übergang – kein eindeutiger Trend",
+    "ph": "Markdown – Abwärtsphase",
     "ev": null,
-    "sc": 0,
-    "conf": "niedrig",
-    "ud": 0.73,
+    "sc": -2,
+    "conf": "mittel",
+    "ud": 0.7,
     "bh": 983.23,
     "bl": 594.51,
     "w": 65.4,
-    "pre": -7.4,
+    "pre": -5.7,
     "rng": false
    },
    "lf": {
@@ -142,10 +143,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     1213.5601
-    ],
     [
      "26.06",
      1132.33
@@ -641,30 +638,34 @@
     [
      "21.12",
      800.0
+    ],
+    [
+     "23.12",
+     775.41
     ]
    ]
   },
   "NVDA": {
-   "price": 141.44,
-   "chg": 0.16,
+   "price": 136.285,
+   "chg": -3.64,
    "hi52": 239.24,
    "lo52": 119.22,
-   "sma50": 172.3816,
-   "sma200": 198.748,
-   "asOf": "2026-12-21",
+   "sma50": 170.5809,
+   "sma200": 198.5161,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-23",
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 41 % unter 52W-Hoch"
+     "Abwärtstrend, 43 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 46.2,
-    "p20": 12.67,
-    "dd": -40.88,
+    "rsi": 43.2,
+    "p20": -17.43,
+    "dd": -43.03,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -705,10 +706,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 239648200,
-    "avg": 257323988,
-    "rvol": 0.93,
-    "rvol5": 1.27
+    "v": 37890969,
+    "avg": 260424040,
+    "rvol": 0.15,
+    "rvol5": 1.05
    },
    "mm": {
     "c": [
@@ -723,26 +724,26 @@
     ],
     "n": 1,
     "of": 8,
-    "s50": 172.3816,
-    "s150": 200.3435,
-    "s200": 198.748,
-    "s200m": 203.5772,
+    "s50": 170.5809,
+    "s150": 199.7814,
+    "s200": 198.5161,
+    "s200m": 203.3454,
     "hi": 239.24,
     "lo": 119.22,
-    "rs": -28.8,
-    "spxRs": 1.8,
-    "rsRank": 25
+    "rs": -31.5,
+    "spxRs": 2.0,
+    "rsRank": 22
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
-    "ev": "Spring: kurz unter die Spanne gefallen und zurückgekehrt",
-    "sc": -1,
+    "ev": null,
+    "sc": -2,
     "conf": "mittel",
-    "ud": 0.53,
+    "ud": 0.51,
     "bh": 217.94,
-    "bl": 123.62,
-    "w": 76.3,
-    "pre": 10.9,
+    "bl": 119.22,
+    "w": 82.8,
+    "pre": 11.4,
     "rng": false
    },
    "lf": {
@@ -758,10 +759,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     195.74
-    ],
     [
      "26.06",
      192.53
@@ -1257,33 +1254,39 @@
     [
      "21.12",
      141.44
+    ],
+    [
+     "23.12",
+     136.285
     ]
    ]
   },
   "AMD": {
-   "price": 504.94,
-   "chg": -1.54,
+   "price": 478.25,
+   "chg": -5.29,
    "hi52": 649.42,
    "lo52": 190.95,
-   "sma50": 491.969,
-   "sma200": 453.9099,
-   "asOf": "2026-12-21",
+   "sma50": 489.6492,
+   "sma200": 455.2877,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-01",
    "action": {
-    "lvl": "watch",
-    "label": "👀 Beobachten",
+    "lvl": "warn",
+    "label": "⚠️ Warnung: absichern",
     "why": [
-     "Rücksetzer an SMA 50 im Aufwärtstrend"
+     "Schluss unter SMA 50 – kurzfristiger Trend gebrochen"
     ],
-    "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
+    "idea": "Stop nachziehen, nächste Unterstützung SMA 200 (455,29)",
     "stop": null,
-    "rsi": 56.2,
-    "p20": 18.98,
-    "dd": -22.25,
+    "rsi": 51.7,
+    "p20": 5.47,
+    "dd": -26.36,
     "trend": "auf",
-    "ev": [],
-    "prevLvl": "warn",
+    "ev": [
+     "br50"
+    ],
+    "prevLvl": "watch",
     "new": true
    },
    "val": {
@@ -1321,10 +1324,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 19962500,
-    "avg": 32861258,
-    "rvol": 0.61,
-    "rvol5": 0.86
+    "v": 2917278,
+    "avg": 32985842,
+    "rvol": 0.09,
+    "rvol5": 0.73
    },
    "mm": {
     "c": [
@@ -1332,33 +1335,33 @@
      true,
      true,
      false,
+     false,
      true,
-     true,
-     true,
+     false,
      true
     ],
-    "n": 6,
+    "n": 4,
     "of": 8,
-    "s50": 491.969,
-    "s150": 510.6185,
-    "s200": 453.9099,
-    "s200m": 428.6267,
+    "s50": 489.6492,
+    "s150": 511.0465,
+    "s200": 455.2877,
+    "s200m": 429.7861,
     "hi": 649.42,
     "lo": 190.95,
-    "rs": 51.9,
-    "spxRs": 1.8,
-    "rsRank": 92
+    "rs": 40.9,
+    "spxRs": 2.0,
+    "rsRank": 91
    },
    "wyk": {
-    "ph": "Markup – Aufwärtsphase",
+    "ph": "Übergang – kein eindeutiger Trend",
     "ev": null,
-    "sc": 2,
+    "sc": 0,
     "conf": "niedrig",
-    "ud": 1.09,
+    "ud": 1.06,
     "bh": 585.3,
     "bl": 404.4,
     "w": 44.7,
-    "pre": 2.6,
+    "pre": 1.5,
     "rng": false
    },
    "lf": {
@@ -1379,10 +1382,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     532.57
-    ],
     [
      "26.06",
      521.58
@@ -1878,17 +1877,21 @@
     [
      "21.12",
      504.94
+    ],
+    [
+     "23.12",
+     478.25
     ]
    ]
   },
   "TSM": {
-   "price": 358.04,
-   "chg": 0.84,
+   "price": 345.735,
+   "chg": -3.44,
    "hi52": 485.8,
-   "lo52": 288.95,
-   "sma50": 381.4908,
-   "sma200": 401.9495,
-   "asOf": "2026-12-21",
+   "lo52": 293.28,
+   "sma50": 379.5185,
+   "sma200": 401.9347,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": null,
    "action": {
@@ -1899,9 +1902,9 @@
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 50.3,
-    "p20": 12.34,
-    "dd": -26.3,
+    "rsi": 46.4,
+    "p20": -4.91,
+    "dd": -28.83,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -1942,10 +1945,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 10674100,
-    "avg": 15549520,
-    "rvol": 0.69,
-    "rvol5": 0.83
+    "v": 1908421,
+    "avg": 15578162,
+    "rvol": 0.12,
+    "rvol5": 0.71
    },
    "mm": {
     "c": [
@@ -1960,26 +1963,26 @@
     ],
     "n": 1,
     "of": 8,
-    "s50": 381.4908,
-    "s150": 413.0214,
-    "s200": 401.9495,
-    "s200m": 403.6243,
+    "s50": 379.5185,
+    "s150": 412.7089,
+    "s200": 401.9347,
+    "s200m": 403.5642,
     "hi": 485.8,
-    "lo": 288.95,
-    "rs": -5.6,
-    "spxRs": 1.8,
+    "lo": 293.28,
+    "rs": -9.3,
+    "spxRs": 2.0,
     "rsRank": 50
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
-    "ev": "Spring: kurz unter die Spanne gefallen und zurückgekehrt – bei wenig Volumen (gutes Zeichen)",
-    "sc": 0,
-    "conf": "niedrig",
-    "ud": 0.71,
+    "ev": null,
+    "sc": -2,
+    "conf": "mittel",
+    "ud": 0.68,
     "bh": 439.51,
-    "bl": 318.71,
-    "w": 37.9,
-    "pre": -2.3,
+    "bl": 317.41,
+    "w": 38.5,
+    "pre": -3.3,
     "rng": false
    },
    "lf": {
@@ -1995,10 +1998,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     434.99
-    ],
     [
      "26.06",
      432.35
@@ -2494,17 +2493,21 @@
     [
      "21.12",
      358.04
+    ],
+    [
+     "23.12",
+     345.735
     ]
    ]
   },
   "ASML": {
-   "price": 1408.5601,
-   "chg": -1.8,
+   "price": 1349.6899,
+   "chg": -4.18,
    "hi52": 1989.4399,
-   "lo52": 1056.02,
-   "sma50": 1459.8268,
-   "sma200": 1591.7696,
-   "asOf": "2026-12-21",
+   "lo52": 1056.98,
+   "sma50": 1451.8158,
+   "sma200": 1591.731,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": null,
    "action": {
@@ -2515,9 +2518,9 @@
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 53.1,
-    "p20": 11.24,
-    "dd": -29.2,
+    "rsi": 47.6,
+    "p20": -2.46,
+    "dd": -32.16,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -2559,10 +2562,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 1324300,
-    "avg": 1770618,
-    "rvol": 0.75,
-    "rvol5": 0.95
+    "v": 162400,
+    "avg": 1773030,
+    "rvol": 0.09,
+    "rvol5": 0.84
    },
    "mm": {
     "c": [
@@ -2571,20 +2574,20 @@
      false,
      false,
      false,
-     true,
+     false,
      false,
      false
     ],
-    "n": 2,
+    "n": 1,
     "of": 8,
-    "s50": 1459.8268,
-    "s150": 1648.7225,
-    "s200": 1591.7696,
-    "s200m": 1601.9235,
+    "s50": 1451.8158,
+    "s150": 1647.9908,
+    "s200": 1591.731,
+    "s200m": 1601.5038,
     "hi": 1989.4399,
-    "lo": 1056.02,
-    "rs": -4.2,
-    "spxRs": 1.8,
+    "lo": 1056.98,
+    "rs": -8.9,
+    "spxRs": 2.0,
     "rsRank": 52
    },
    "wyk": {
@@ -2592,11 +2595,11 @@
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.78,
+    "ud": 0.73,
     "bh": 1675.7,
     "bl": 1247.01,
     "w": 34.4,
-    "pre": -10.1,
+    "pre": -10.4,
     "rng": false
    },
    "lf": {
@@ -2612,10 +2615,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     1841.1801
-    ],
     [
      "26.06",
      1794.62
@@ -3111,17 +3110,21 @@
     [
      "21.12",
      1408.5601
+    ],
+    [
+     "23.12",
+     1349.6899
     ]
    ]
   },
   "AAPL": {
-   "price": 342.01,
-   "chg": 1.26,
+   "price": 342.425,
+   "chg": 0.12,
    "hi52": 358.54,
    "lo52": 246.63,
-   "sma50": 345.5998,
-   "sma200": 311.0715,
-   "asOf": "2026-12-21",
+   "sma50": 345.6289,
+   "sma200": 311.4842,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-01-27",
    "action": {
@@ -3132,9 +3135,9 @@
     ],
     "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
     "stop": null,
-    "rsi": 49.4,
-    "p20": -0.16,
-    "dd": -4.61,
+    "rsi": 49.8,
+    "p20": -1.91,
+    "dd": -4.49,
     "trend": "auf",
     "ev": [
      "high"
@@ -3177,10 +3180,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 39083800,
-    "avg": 46974278,
-    "rvol": 0.83,
-    "rvol5": 1.46
+    "v": 2399596,
+    "avg": 46998330,
+    "rvol": 0.05,
+    "rvol5": 1.3
    },
    "mm": {
     "c": [
@@ -3195,26 +3198,26 @@
     ],
     "n": 7,
     "of": 8,
-    "s50": 345.5998,
-    "s150": 325.763,
-    "s200": 311.0715,
-    "s200m": 302.9074,
+    "s50": 345.6289,
+    "s150": 326.0527,
+    "s200": 311.4842,
+    "s200m": 303.2406,
     "hi": 358.54,
     "lo": 246.63,
-    "rs": 15.8,
-    "spxRs": 1.8,
-    "rsRank": 74
+    "rs": 16.2,
+    "spxRs": 2.0,
+    "rsRank": 76
    },
    "wyk": {
     "ph": "Seitwärts-Range ohne klaren Vortrend",
-    "ev": "Spring: kurz unter die Spanne gefallen und zurückgekehrt",
-    "sc": 1,
+    "ev": "Spring: kurz unter die Spanne gefallen und zurückgekehrt – bei wenig Volumen (gutes Zeichen)",
+    "sc": 2,
     "conf": "niedrig",
-    "ud": 0.73,
+    "ud": 0.77,
     "bh": 358.54,
-    "bl": 331.9,
-    "w": 8.0,
-    "pre": 11.4,
+    "bl": 327.68,
+    "w": 9.4,
+    "pre": 11.0,
     "rng": true
    },
    "lf": {
@@ -3235,10 +3238,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     275.15
-    ],
     [
      "26.06",
      283.78
@@ -3734,33 +3733,39 @@
     [
      "21.12",
      342.01
+    ],
+    [
+     "23.12",
+     342.425
     ]
    ]
   },
   "AMZN": {
-   "price": 269.62,
-   "chg": 1.98,
+   "price": 272.39,
+   "chg": 1.03,
    "hi52": 284.02,
    "lo52": 198.79,
-   "sma50": 256.7364,
-   "sma200": 249.9893,
-   "asOf": "2026-12-21",
+   "sma50": 256.9936,
+   "sma200": 250.2838,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-03",
    "action": {
-    "lvl": "hold",
-    "label": "➖ Keine Aktion",
+    "lvl": "buy",
+    "label": "🚀 Chance: Einstieg prüfen",
     "why": [
-     "Aufwärtstrend intakt"
+     "Aufwärtstrend, 4,1 % unter 52W-Hoch"
     ],
-    "idea": "Halten bzw. abwarten",
-    "stop": null,
-    "rsi": 60.7,
-    "p20": 9.24,
-    "dd": -5.07,
+    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 256,99 (-5,7 %)",
+    "stop": 256.9936,
+    "rsi": 62.5,
+    "p20": 6.66,
+    "dd": -4.09,
     "trend": "auf",
-    "ev": [],
-    "prevLvl": "buy",
+    "ev": [
+     "high"
+    ],
+    "prevLvl": "hold",
     "new": true
    },
    "val": {
@@ -3798,10 +3803,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 42072900,
-    "avg": 45717880,
-    "rvol": 0.92,
-    "rvol5": 1.17
+    "v": 3312637,
+    "avg": 45863938,
+    "rvol": 0.07,
+    "rvol5": 1.01
    },
    "mm": {
     "c": [
@@ -3816,26 +3821,26 @@
     ],
     "n": 8,
     "of": 8,
-    "s50": 256.7364,
-    "s150": 254.0721,
-    "s200": 249.9893,
-    "s200m": 245.0299,
+    "s50": 256.9936,
+    "s150": 254.1591,
+    "s200": 250.2838,
+    "s200m": 245.1506,
     "hi": 284.02,
     "lo": 198.79,
-    "rs": 14.8,
-    "spxRs": 1.8,
-    "rsRank": 70
+    "rs": 17.2,
+    "spxRs": 2.0,
+    "rsRank": 77
    },
    "wyk": {
     "ph": "Seitwärts-Range ohne klaren Vortrend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 1.06,
+    "ud": 1.03,
     "bh": 270.87,
     "bl": 240.35,
     "w": 12.7,
-    "pre": 2.6,
+    "pre": 3.7,
     "rng": true
    },
    "lf": {
@@ -3856,10 +3861,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     227.01
-    ],
     [
      "26.06",
      232.69
@@ -4355,17 +4356,21 @@
     [
      "21.12",
      269.62
+    ],
+    [
+     "23.12",
+     272.39
     ]
    ]
   },
   "GOOGL": {
-   "price": 290.16,
-   "chg": 2.72,
+   "price": 289.68,
+   "chg": -0.17,
    "hi52": 402.62,
    "lo52": 262.57,
-   "sma50": 296.2614,
-   "sma200": 334.1474,
-   "asOf": "2026-12-21",
+   "sma50": 295.0006,
+   "sma200": 334.064,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-02",
    "action": {
@@ -4376,9 +4381,9 @@
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 54.2,
-    "p20": 9.37,
-    "dd": -27.93,
+    "rsi": 53.8,
+    "p20": 2.69,
+    "dd": -28.05,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -4419,10 +4424,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 37831000,
-    "avg": 37329076,
-    "rvol": 1.01,
-    "rvol5": 1.06
+    "v": 2950159,
+    "avg": 37740066,
+    "rvol": 0.08,
+    "rvol5": 0.91
    },
    "mm": {
     "c": [
@@ -4437,26 +4442,26 @@
     ],
     "n": 0,
     "of": 8,
-    "s50": 296.2614,
-    "s150": 333.9602,
-    "s200": 334.1474,
-    "s200m": 337.3032,
+    "s50": 295.0006,
+    "s150": 333.307,
+    "s200": 334.064,
+    "s200m": 336.9734,
     "hi": 402.62,
     "lo": 262.57,
-    "rs": -11.8,
-    "spxRs": 1.8,
-    "rsRank": 44
+    "rs": -10.1,
+    "spxRs": 2.0,
+    "rsRank": 47
    },
    "wyk": {
     "ph": "Re-Distribution – Pause im Abwärtstrend, Angebot überwiegt",
-    "ev": "Spring: kurz unter die Spanne gefallen und zurückgekehrt – bei wenig Volumen (gutes Zeichen)",
-    "sc": 0,
-    "conf": "niedrig",
-    "ud": 0.81,
+    "ev": null,
+    "sc": -2,
+    "conf": "mittel",
+    "ud": 0.83,
     "bh": 324.89,
-    "bl": 265.29,
-    "w": 22.5,
-    "pre": -12.0,
+    "bl": 262.57,
+    "w": 23.7,
+    "pre": -12.5,
     "rng": true
    },
    "lf": {
@@ -4472,10 +4477,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     343.71
-    ],
     [
      "26.06",
      337.39
@@ -4971,17 +4972,21 @@
     [
      "21.12",
      290.16
+    ],
+    [
+     "23.12",
+     289.68
     ]
    ]
   },
   "TSLA": {
-   "price": 391.54,
-   "chg": -0.46,
+   "price": 386.6705,
+   "chg": -1.24,
    "hi52": 488.73,
    "lo52": 298.32,
-   "sma50": 381.783,
-   "sma200": 379.0478,
-   "asOf": "2026-12-21",
+   "sma50": 381.9558,
+   "sma200": 378.9878,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-01-26",
    "action": {
@@ -4992,9 +4997,9 @@
     ],
     "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
     "stop": null,
-    "rsi": 54.6,
-    "p20": 13.22,
-    "dd": -19.89,
+    "rsi": 52.6,
+    "p20": 0.31,
+    "dd": -20.88,
     "trend": "auf",
     "ev": [],
     "prevLvl": "watch",
@@ -5036,10 +5041,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 27114600,
-    "avg": 36882904,
-    "rvol": 0.74,
-    "rvol5": 0.92
+    "v": 3892701,
+    "avg": 36646148,
+    "rvol": 0.11,
+    "rvol5": 0.78
    },
    "mm": {
     "c": [
@@ -5048,32 +5053,32 @@
      false,
      true,
      true,
-     true,
+     false,
      true,
      false
     ],
-    "n": 5,
+    "n": 4,
     "of": 8,
-    "s50": 381.783,
-    "s150": 376.3822,
-    "s200": 379.0478,
-    "s200m": 381.9198,
+    "s50": 381.9558,
+    "s150": 376.2659,
+    "s200": 378.9878,
+    "s200m": 381.6629,
     "hi": 488.73,
     "lo": 298.32,
-    "rs": -1.4,
-    "spxRs": 1.8,
-    "rsRank": 55
+    "rs": -2.5,
+    "spxRs": 2.0,
+    "rsRank": 57
    },
    "wyk": {
     "ph": "Seitwärts-Range ohne klaren Vortrend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 1.02,
+    "ud": 0.94,
     "bh": 424.76,
     "bl": 343.69,
     "w": 23.6,
-    "pre": -0.5,
+    "pre": -2.9,
     "rng": true
    },
    "lf": {
@@ -5089,10 +5094,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     375.12
-    ],
     [
      "26.06",
      379.71
@@ -5588,17 +5589,21 @@
     [
      "21.12",
      391.54
+    ],
+    [
+     "23.12",
+     386.6705
     ]
    ]
   },
   "NFLX": {
-   "price": 63.07,
-   "chg": 2.5,
+   "price": 64.065,
+   "chg": 1.58,
    "hi52": 107.79,
    "lo52": 56.73,
-   "sma50": 62.7548,
-   "sma200": 77.4523,
-   "asOf": "2026-12-21",
+   "sma50": 62.6239,
+   "sma200": 77.281,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-01-21",
    "action": {
@@ -5609,9 +5614,9 @@
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 57.2,
-    "p20": 11.18,
-    "dd": -41.49,
+    "rsi": 60.0,
+    "p20": 10.27,
+    "dd": -40.56,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -5652,10 +5657,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 46011100,
-    "avg": 42579766,
-    "rvol": 1.08,
-    "rvol5": 1.28
+    "v": 3249653,
+    "avg": 42917502,
+    "rvol": 0.08,
+    "rvol5": 1.09
    },
    "mm": {
     "c": [
@@ -5670,26 +5675,26 @@
     ],
     "n": 1,
     "of": 8,
-    "s50": 62.7548,
-    "s150": 71.8481,
-    "s200": 77.4523,
-    "s200m": 80.0596,
+    "s50": 62.6239,
+    "s150": 71.6797,
+    "s200": 77.281,
+    "s200m": 79.9389,
     "hi": 107.79,
     "lo": 56.73,
-    "rs": -20.8,
-    "spxRs": 1.8,
-    "rsRank": 34
+    "rs": -18.6,
+    "spxRs": 2.0,
+    "rsRank": 39
    },
    "wyk": {
     "ph": "Akkumulation – Bodenbildung, Nachfrage nimmt zu",
     "ev": null,
     "sc": 1,
     "conf": "mittel",
-    "ud": 1.28,
+    "ud": 1.39,
     "bh": 66.39,
     "bl": 56.73,
     "w": 17.0,
-    "pre": -17.7,
+    "pre": -17.8,
     "rng": true
    },
    "lf": {
@@ -5698,10 +5703,6 @@
     "start": "2025-12-29"
    },
    "hist": [
-    [
-     "25.06",
-     70.9
-    ],
     [
      "26.06",
      73.81
@@ -6197,30 +6198,34 @@
     [
      "21.12",
      63.07
+    ],
+    [
+     "23.12",
+     64.065
     ]
    ]
   },
   "ORCL": {
-   "price": 120.98,
-   "chg": 0.43,
+   "price": 118.25,
+   "chg": -2.26,
    "hi52": 248.15,
    "lo52": 94.8,
-   "sma50": 117.9566,
-   "sma200": 148.5751,
-   "asOf": "2026-12-21",
+   "sma50": 117.5738,
+   "sma200": 148.4086,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-03-08",
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 51 % unter 52W-Hoch"
+     "Abwärtstrend, 52 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 59.7,
-    "p20": 19.56,
-    "dd": -51.25,
+    "rsi": 56.6,
+    "p20": 4.02,
+    "dd": -52.35,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -6261,10 +6266,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 27180300,
-    "avg": 38752050,
-    "rvol": 0.7,
-    "rvol5": 1.42
+    "v": 2113137,
+    "avg": 38785058,
+    "rvol": 0.05,
+    "rvol5": 0.92
    },
    "mm": {
     "c": [
@@ -6279,26 +6284,26 @@
     ],
     "n": 1,
     "of": 8,
-    "s50": 117.9566,
-    "s150": 143.2182,
-    "s200": 148.5751,
-    "s200m": 153.2763,
+    "s50": 117.5738,
+    "s150": 142.7968,
+    "s200": 148.4086,
+    "s200m": 153.0998,
     "hi": 248.15,
     "lo": 94.8,
-    "rs": -23.8,
-    "spxRs": 1.8,
-    "rsRank": 32
+    "rs": -23.9,
+    "spxRs": 2.0,
+    "rsRank": 35
    },
    "wyk": {
     "ph": "Übergang – kein eindeutiger Trend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 1.11,
+    "ud": 1.14,
     "bh": 144.54,
     "bl": 94.8,
     "w": 52.5,
-    "pre": -10.1,
+    "pre": -9.2,
     "rng": false
    },
    "lf": {
@@ -6307,10 +6312,6 @@
     "start": "2025-12-29"
    },
    "hist": [
-    [
-     "25.06",
-     152.46
-    ],
     [
      "26.06",
      148.53
@@ -6806,17 +6807,21 @@
     [
      "21.12",
      120.98
+    ],
+    [
+     "23.12",
+     118.25
     ]
    ]
   },
   "CSCO": {
-   "price": 131.5,
-   "chg": 0.4,
-   "hi52": 131.5,
+   "price": 131.97,
+   "chg": 0.36,
+   "hi52": 131.97,
    "lo52": 73.35,
-   "sma50": 106.645,
-   "sma200": 105.8355,
-   "asOf": "2026-12-21",
+   "sma50": 106.9776,
+   "sma200": 106.1143,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-09",
    "action": {
@@ -6825,10 +6830,10 @@
     "why": [
      "Neues 52W-Hoch – Ausbruch"
     ],
-    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 120,98 (-8,0 %)",
-    "stop": 120.98,
-    "rsi": 76.4,
-    "p20": 45.08,
+    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 121,41 (-8,0 %)",
+    "stop": 121.4124,
+    "rsi": 76.7,
+    "p20": 36.33,
     "dd": 0.0,
     "trend": "auf",
     "ev": [
@@ -6872,10 +6877,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 33654300,
-    "avg": 23693774,
-    "rvol": 1.42,
-    "rvol5": 1.88
+    "v": 1462541,
+    "avg": 24138490,
+    "rvol": 0.06,
+    "rvol5": 1.61
    },
    "mm": {
     "c": [
@@ -6890,14 +6895,14 @@
     ],
     "n": 7,
     "of": 8,
-    "s50": 106.645,
-    "s150": 112.2067,
-    "s200": 105.8355,
-    "s200m": 102.6419,
-    "hi": 131.5,
+    "s50": 106.9776,
+    "s150": 112.3173,
+    "s200": 106.1143,
+    "s200m": 102.6833,
+    "hi": 131.97,
     "lo": 73.35,
-    "rs": 38.7,
-    "spxRs": 1.8,
+    "rs": 37.9,
+    "spxRs": 2.0,
     "rsRank": 86
    },
    "wyk": {
@@ -6905,11 +6910,11 @@
     "ev": "Ausbruch über die Spanne mit hohem Volumen (Sign of Strength)",
     "sc": 2,
     "conf": "mittel",
-    "ud": 2.0,
+    "ud": 1.95,
     "bh": 120.57,
     "bl": 90.64,
     "w": 33.0,
-    "pre": -2.2,
+    "pre": -2.3,
     "rng": false
    },
    "lf": {
@@ -6930,10 +6935,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     118.97
-    ],
     [
      "26.06",
      113.77
@@ -7429,30 +7430,34 @@
     [
      "21.12",
      131.5
+    ],
+    [
+     "23.12",
+     131.97
     ]
    ]
   },
   "INTC": {
-   "price": 59.2,
-   "chg": 0.68,
+   "price": 56.6899,
+   "chg": -4.24,
    "hi52": 140.94,
    "lo52": 36.16,
-   "sma50": 67.4944,
-   "sma200": 88.6483,
-   "asOf": "2026-12-21",
+   "sma50": 66.6012,
+   "sma200": 88.7039,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": null,
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 58 % unter 52W-Hoch"
+     "Abwärtstrend, 60 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 49.3,
-    "p20": 15.44,
-    "dd": -58.0,
+    "rsi": 45.8,
+    "p20": -4.98,
+    "dd": -59.78,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -7493,10 +7498,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 76375700,
-    "avg": 123175416,
-    "rvol": 0.62,
-    "rvol5": 0.89
+    "v": 12790523,
+    "avg": 123202574,
+    "rvol": 0.1,
+    "rvol5": 0.76
    },
    "mm": {
     "c": [
@@ -7511,26 +7516,26 @@
     ],
     "n": 3,
     "of": 8,
-    "s50": 67.4944,
-    "s150": 94.5995,
-    "s200": 88.6483,
-    "s200m": 87.5387,
+    "s50": 66.6012,
+    "s150": 94.2388,
+    "s200": 88.7039,
+    "s200m": 87.5539,
     "hi": 140.94,
     "lo": 36.16,
-    "rs": -12.4,
-    "spxRs": 1.8,
-    "rsRank": 42
+    "rs": -16.4,
+    "spxRs": 2.0,
+    "rsRank": 40
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.74,
+    "ud": 0.71,
     "bh": 95.53,
     "bl": 51.28,
     "w": 86.3,
-    "pre": -24.8,
+    "pre": -23.3,
     "rng": false
    },
    "lf": {
@@ -7546,10 +7551,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     132.87
-    ],
     [
      "26.06",
      128.32
@@ -8045,17 +8046,21 @@
     [
      "21.12",
      59.2
+    ],
+    [
+     "23.12",
+     56.6899
     ]
    ]
   },
   "UNH": {
-   "price": 348.73,
-   "chg": 0.42,
+   "price": 348.33,
+   "chg": -0.11,
    "hi52": 436.35,
    "lo52": 259.02,
-   "sma50": 378.6298,
-   "sma200": 374.9603,
-   "asOf": "2026-12-21",
+   "sma50": 378.026,
+   "sma200": 375.2761,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-01-25",
    "action": {
@@ -8066,9 +8071,9 @@
     ],
     "idea": "Halten bzw. abwarten",
     "stop": null,
-    "rsi": 43.3,
-    "p20": 2.61,
-    "dd": -20.08,
+    "rsi": 43.0,
+    "p20": 3.64,
+    "dd": -20.17,
     "trend": "seitwärts",
     "ev": [],
     "prevLvl": "hold",
@@ -8109,10 +8114,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 5846100,
-    "avg": 6873482,
-    "rvol": 0.85,
-    "rvol5": 0.94
+    "v": 384026,
+    "avg": 6841158,
+    "rvol": 0.06,
+    "rvol5": 0.81
    },
    "mm": {
     "c": [
@@ -8127,26 +8132,26 @@
     ],
     "n": 4,
     "of": 8,
-    "s50": 378.6298,
-    "s150": 392.4898,
-    "s200": 374.9603,
-    "s200m": 368.1846,
+    "s50": 378.026,
+    "s150": 392.2171,
+    "s200": 375.2761,
+    "s200m": 368.5411,
     "hi": 436.35,
     "lo": 259.02,
     "rs": 1.6,
-    "spxRs": 1.8,
-    "rsRank": 59
+    "spxRs": 2.0,
+    "rsRank": 60
    },
    "wyk": {
     "ph": "Schwächephase – Kurs unter SMA 50 und 200",
     "ev": null,
     "sc": -1,
     "conf": "mittel",
-    "ud": 0.74,
+    "ud": 0.76,
     "bh": 412.02,
     "bl": 330.48,
     "w": 24.7,
-    "pre": -3.4,
+    "pre": -1.8,
     "rng": false
    },
    "lf": {
@@ -8162,10 +8167,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     415.53
-    ],
     [
      "26.06",
      427.89
@@ -8661,16 +8662,20 @@
     [
      "21.12",
      348.73
+    ],
+    [
+     "23.12",
+     348.33
     ]
    ]
   },
   "ALV": {
-   "price": 482.3,
-   "chg": 1.52,
-   "hi52": 482.3,
+   "price": 483.6,
+   "chg": 1.79,
+   "hi52": 483.6,
    "lo52": 344.2,
-   "sma50": 454.93,
-   "sma200": 418.73,
+   "sma50": 454.956,
+   "sma200": 418.7365,
    "asOf": "2026-12-23",
    "currency": "EUR",
    "earn": "2027-01-29",
@@ -8680,10 +8685,10 @@
     "why": [
      "Neues 52W-Hoch – Ausbruch"
     ],
-    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 454,93 (-5,7 %)",
-    "stop": 454.93,
-    "rsi": 66.1,
-    "p20": 6.35,
+    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 454,96 (-5,9 %)",
+    "stop": 454.956,
+    "rsi": 66.8,
+    "p20": 6.64,
     "dd": 0.0,
     "trend": "auf",
     "ev": [
@@ -8727,10 +8732,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 209359,
+    "v": 252870,
     "avg": 534399,
-    "rvol": 0.39,
-    "rvol5": 1.11
+    "rvol": 0.47,
+    "rvol5": 1.13
    },
    "mm": {
     "c": [
@@ -8745,22 +8750,22 @@
     ],
     "n": 8,
     "of": 8,
-    "s50": 454.93,
-    "s150": 433.0547,
-    "s200": 418.73,
+    "s50": 454.956,
+    "s150": 433.0633,
+    "s200": 418.7365,
     "s200m": 408.4605,
-    "hi": 482.3,
+    "hi": 483.6,
     "lo": 344.2,
-    "rs": 20.7,
-    "spxRs": 1.8,
-    "rsRank": 79
+    "rs": 21.0,
+    "spxRs": 2.0,
+    "rsRank": 81
    },
    "wyk": {
     "ph": "Seitwärts-Range ohne klaren Vortrend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 1.56,
+    "ud": 1.57,
     "bh": 477.2,
     "bl": 438.7,
     "w": 8.8,
@@ -9283,17 +9288,17 @@
     ],
     [
      "23.12",
-     482.3
+     483.6
     ]
    ]
   },
   "RHM": {
-   "price": 810.7,
-   "chg": 1.85,
+   "price": 824.9,
+   "chg": 3.63,
    "hi52": 1920.0,
    "lo52": 693.4,
-   "sma50": 856.16,
-   "sma200": 1101.6825,
+   "sma50": 856.444,
+   "sma200": 1101.7535,
    "asOf": "2026-12-23",
    "currency": "EUR",
    "earn": null,
@@ -9301,13 +9306,13 @@
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 58 % unter 52W-Hoch"
+     "Abwärtstrend, 57 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 51.4,
-    "p20": 10.18,
-    "dd": -57.78,
+    "rsi": 54.1,
+    "p20": 12.11,
+    "dd": -57.04,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -9315,10 +9320,10 @@
    },
    "val": null,
    "vol": {
-    "v": 65387,
+    "v": 89425,
     "avg": 248198,
-    "rvol": 0.26,
-    "rvol5": 0.81
+    "rvol": 0.36,
+    "rvol5": 0.83
    },
    "mm": {
     "c": [
@@ -9333,15 +9338,15 @@
     ],
     "n": 0,
     "of": 8,
-    "s50": 856.16,
-    "s150": 1005.2293,
-    "s200": 1101.6825,
+    "s50": 856.444,
+    "s150": 1005.324,
+    "s200": 1101.7535,
     "s200m": 1191.035,
     "hi": 1920.0,
     "lo": 693.4,
-    "rs": -28.5,
-    "spxRs": 1.8,
-    "rsRank": 27
+    "rs": -27.2,
+    "spxRs": 2.0,
+    "rsRank": 29
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
@@ -9866,31 +9871,31 @@
     ],
     [
      "23.12",
-     810.7
+     824.9
     ]
    ]
   },
   "SNDK": {
-   "price": 91.85,
-   "chg": -0.51,
+   "price": 86.1301,
+   "chg": -6.23,
    "hi52": 291.875,
    "lo52": 29.6725,
-   "sma50": 119.0749,
-   "sma200": 162.0766,
-   "asOf": "2026-12-21",
+   "sma50": 117.0792,
+   "sma200": 162.1393,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-01-27",
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 69 % unter 52W-Hoch"
+     "Abwärtstrend, 70 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 44.9,
-    "p20": 15.91,
-    "dd": -68.53,
+    "rsi": 41.5,
+    "p20": -1.8,
+    "dd": -70.49,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -9931,10 +9936,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 96314800,
-    "avg": 102472264,
-    "rvol": 0.94,
-    "rvol5": 1.07
+    "v": 14644851,
+    "avg": 103501472,
+    "rvol": 0.14,
+    "rvol5": 0.9
    },
    "mm": {
     "c": [
@@ -9945,30 +9950,30 @@
      false,
      true,
      false,
-     true
+     false
     ],
-    "n": 4,
+    "n": 3,
     "of": 8,
-    "s50": 119.0749,
-    "s150": 176.9868,
-    "s200": 162.0766,
-    "s200m": 160.6893,
+    "s50": 117.0792,
+    "s150": 176.4083,
+    "s200": 162.1393,
+    "s200m": 160.7254,
     "hi": 291.875,
     "lo": 29.6725,
-    "rs": 10.9,
-    "spxRs": 1.8,
-    "rsRank": 65
+    "rs": -0.0,
+    "spxRs": 2.0,
+    "rsRank": 59
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.79,
+    "ud": 0.76,
     "bh": 175.5963,
     "bl": 73.61,
     "w": 138.5,
-    "pre": -28.0,
+    "pre": -25.2,
     "rng": false
    },
    "lf": {
@@ -9984,10 +9989,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     291.875
-    ],
     [
      "26.06",
      261.3387
@@ -10483,31 +10484,35 @@
     [
      "21.12",
      91.85
+    ],
+    [
+     "23.12",
+     86.1301
     ]
    ]
   },
   "FROG": {
-   "price": 120.8,
-   "chg": 0.26,
+   "price": 115.62,
+   "chg": -4.29,
    "hi52": 120.8,
    "lo52": 34.75,
-   "sma50": 104.074,
-   "sma200": 81.9765,
-   "asOf": "2026-12-21",
+   "sma50": 104.406,
+   "sma200": 82.3437,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-10",
    "action": {
     "lvl": "buy",
     "label": "🚀 Chance: Einstieg prüfen",
     "why": [
-     "Neues 52W-Hoch – Ausbruch",
+     "Aufwärtstrend, 4,3 % unter 52W-Hoch",
      "Achtung: hoch bewertet – Rückschlagrisiko größer"
     ],
-    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 111,14 (-8,0 %)",
-    "stop": 111.136,
-    "rsi": 59.5,
-    "p20": 19.65,
-    "dd": 0.0,
+    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 106,37 (-8,0 %)",
+    "stop": 106.3704,
+    "rsi": 54.4,
+    "p20": 8.4,
+    "dd": -4.29,
     "trend": "auf",
     "ev": [
      "high"
@@ -10551,10 +10556,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 2039800,
-    "avg": 2629146,
-    "rvol": 0.78,
-    "rvol5": 0.95
+    "v": 52202,
+    "avg": 2647162,
+    "rvol": 0.02,
+    "rvol5": 0.76
    },
    "mm": {
     "c": [
@@ -10569,26 +10574,26 @@
     ],
     "n": 8,
     "of": 8,
-    "s50": 104.074,
-    "s150": 93.041,
-    "s200": 81.9765,
-    "s200m": 74.9285,
+    "s50": 104.406,
+    "s150": 93.341,
+    "s200": 82.3437,
+    "s200m": 75.1951,
     "hi": 120.8,
     "lo": 34.75,
-    "rs": 77.8,
-    "spxRs": 1.8,
-    "rsRank": 97
+    "rs": 68.9,
+    "spxRs": 2.0,
+    "rsRank": 96
    },
    "wyk": {
     "ph": "Markup – Aufwärtsphase nahe Hoch",
-    "ev": "Ausbruch über die Spanne mit hohem Volumen (Sign of Strength)",
-    "sc": 2,
+    "ev": "Upthrust: kurz über die Spanne gestiegen und zurückgefallen",
+    "sc": 1,
     "conf": "niedrig",
-    "ud": 0.94,
+    "ud": 0.96,
     "bh": 120.1,
     "bl": 74.62,
     "w": 60.9,
-    "pre": 5.1,
+    "pre": 2.4,
     "rng": false
    },
    "lf": {
@@ -10602,10 +10607,6 @@
     "stop": 47.322
    },
    "hist": [
-    [
-     "25.06",
-     78.8
-    ],
     [
      "26.06",
      87.58
@@ -11101,17 +11102,21 @@
     [
      "21.12",
      120.8
+    ],
+    [
+     "23.12",
+     115.62
     ]
    ]
   },
   "TTD": {
-   "price": 15.29,
-   "chg": -1.35,
+   "price": 15.065,
+   "chg": -1.47,
    "hi52": 40.11,
    "lo52": 11.92,
-   "sma50": 13.9476,
-   "sma200": 17.5967,
-   "asOf": "2026-12-21",
+   "sma50": 14.0101,
+   "sma200": 17.5293,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-23",
    "action": {
@@ -11122,9 +11127,9 @@
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 56.3,
-    "p20": 14.28,
-    "dd": -61.88,
+    "rsi": 54.1,
+    "p20": 7.15,
+    "dd": -62.44,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -11165,10 +11170,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 11541000,
-    "avg": 18587174,
-    "rvol": 0.62,
-    "rvol5": 0.8
+    "v": 1345032,
+    "avg": 18610196,
+    "rvol": 0.07,
+    "rvol5": 0.67
    },
    "mm": {
     "c": [
@@ -11183,26 +11188,26 @@
     ],
     "n": 1,
     "of": 8,
-    "s50": 13.9476,
-    "s150": 15.7513,
-    "s200": 17.5967,
-    "s200m": 18.7844,
+    "s50": 14.0101,
+    "s150": 15.7107,
+    "s200": 17.5293,
+    "s200m": 18.7201,
     "hi": 40.11,
     "lo": 11.92,
-    "rs": -15.6,
-    "spxRs": 1.8,
-    "rsRank": 37
+    "rs": -13.9,
+    "spxRs": 2.0,
+    "rsRank": 42
    },
    "wyk": {
     "ph": "Übergang – kein eindeutiger Trend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 2.62,
+    "ud": 2.71,
     "bh": 15.98,
     "bl": 12.29,
     "w": 30.0,
-    "pre": -33.1,
+    "pre": -34.2,
     "rng": false
    },
    "lf": {
@@ -11211,10 +11216,6 @@
     "start": "2025-12-29"
    },
    "hist": [
-    [
-     "25.06",
-     17.33
-    ],
     [
      "26.06",
      18.37
@@ -11710,17 +11711,21 @@
     [
      "21.12",
      15.29
+    ],
+    [
+     "23.12",
+     15.065
     ]
    ]
   },
   "S": {
-   "price": 34.05,
-   "chg": 0.12,
-   "hi52": 34.05,
+   "price": 34.18,
+   "chg": 0.38,
+   "hi52": 34.18,
    "lo52": 11.94,
-   "sma50": 25.7702,
-   "sma200": 19.8916,
-   "asOf": "2026-12-21",
+   "sma50": 25.9406,
+   "sma200": 19.9907,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-03-10",
    "action": {
@@ -11730,10 +11735,10 @@
      "Neues 52W-Hoch – Ausbruch",
      "Achtung: hoch bewertet – Rückschlagrisiko größer"
     ],
-    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 31,33 (-8,0 %)",
-    "stop": 31.326,
-    "rsi": 71.5,
-    "p20": 48.63,
+    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 31,45 (-8,0 %)",
+    "stop": 31.4456,
+    "rsi": 71.8,
+    "p20": 39.57,
     "dd": 0.0,
     "trend": "auf",
     "ev": [
@@ -11777,10 +11782,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 9599000,
-    "avg": 13027960,
-    "rvol": 0.74,
-    "rvol5": 0.93
+    "v": 640966,
+    "avg": 13072156,
+    "rvol": 0.05,
+    "rvol5": 0.76
    },
    "mm": {
     "c": [
@@ -11795,14 +11800,14 @@
     ],
     "n": 8,
     "of": 8,
-    "s50": 25.7702,
-    "s150": 21.7451,
-    "s200": 19.8916,
-    "s200m": 18.2312,
-    "hi": 34.05,
+    "s50": 25.9406,
+    "s150": 21.8553,
+    "s200": 19.9907,
+    "s200m": 18.2811,
+    "hi": 34.18,
     "lo": 11.94,
-    "rs": 96.1,
-    "spxRs": 1.8,
+    "rs": 100.8,
+    "spxRs": 2.0,
     "rsRank": 99
    },
    "wyk": {
@@ -11810,11 +11815,11 @@
     "ev": "Ausbruch über die Spanne mit hohem Volumen (Sign of Strength)",
     "sc": 2,
     "conf": "mittel",
-    "ud": 1.83,
+    "ud": 1.76,
     "bh": 33.68,
     "bl": 21.15,
     "w": 59.2,
-    "pre": 45.6,
+    "pre": 41.3,
     "rng": false
    },
    "lf": {
@@ -11828,10 +11833,6 @@
     "stop": 18.045
    },
    "hist": [
-    [
-     "25.06",
-     14.96
-    ],
     [
      "26.06",
      15.91
@@ -12327,33 +12328,39 @@
     [
      "21.12",
      34.05
+    ],
+    [
+     "23.12",
+     34.18
     ]
    ]
   },
   "AFRM": {
-   "price": 67.78,
-   "chg": -0.78,
+   "price": 66.44,
+   "chg": -1.98,
    "hi52": 85.78,
    "lo52": 42.53,
-   "sma50": 67.3187,
-   "sma200": 67.6766,
-   "asOf": "2026-12-21",
+   "sma50": 67.0749,
+   "sma200": 67.7548,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-03",
    "action": {
-    "lvl": "hold",
-    "label": "➖ Keine Aktion",
+    "lvl": "danger",
+    "label": "🚨 Dringend: Verkauf / Stop prüfen",
     "why": [
-     "Seitwärts / kein klares Signal"
+     "Schluss unter SMA 200 – langfristiger Trend gebrochen"
     ],
-    "idea": "Halten bzw. abwarten",
+    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
     "stop": null,
-    "rsi": 56.2,
-    "p20": 25.52,
-    "dd": -20.98,
-    "trend": "seitwärts",
-    "ev": [],
-    "prevLvl": "danger",
+    "rsi": 52.7,
+    "p20": 13.75,
+    "dd": -22.55,
+    "trend": "ab",
+    "ev": [
+     "br200"
+    ],
+    "prevLvl": "hold",
     "new": true
    },
    "val": {
@@ -12391,10 +12398,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 3430100,
-    "avg": 4557056,
-    "rvol": 0.75,
-    "rvol5": 0.91
+    "v": 102820,
+    "avg": 4516128,
+    "rvol": 0.02,
+    "rvol5": 0.72
    },
    "mm": {
     "c": [
@@ -12402,33 +12409,33 @@
      true,
      true,
      false,
-     true,
+     false,
      true,
      true,
      true
     ],
-    "n": 6,
+    "n": 5,
     "of": 8,
-    "s50": 67.3187,
-    "s150": 71.6783,
-    "s200": 67.6766,
-    "s200m": 66.4431,
+    "s50": 67.0749,
+    "s150": 71.6859,
+    "s200": 67.7548,
+    "s200m": 66.416,
     "hi": 85.78,
     "lo": 42.53,
-    "rs": 3.8,
-    "spxRs": 1.8,
-    "rsRank": 62
+    "rs": 3.2,
+    "spxRs": 2.0,
+    "rsRank": 64
    },
    "wyk": {
-    "ph": "Übergang – kein eindeutiger Trend",
+    "ph": "Markdown – Abwärtsphase",
     "ev": null,
-    "sc": 0,
+    "sc": -2,
     "conf": "niedrig",
-    "ud": 0.86,
+    "ud": 0.88,
     "bh": 75.59,
     "bl": 54.0,
     "w": 40.0,
-    "pre": -17.8,
+    "pre": -15.3,
     "rng": false
    },
    "lf": {
@@ -12444,10 +12451,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     76.85
-    ],
     [
      "26.06",
      79.49
@@ -12943,31 +12946,35 @@
     [
      "21.12",
      67.78
+    ],
+    [
+     "23.12",
+     66.44
     ]
    ]
   },
   "NET": {
-   "price": 398.0,
-   "chg": 6.18,
+   "price": 387.5898,
+   "chg": -2.62,
    "hi52": 398.0,
    "lo52": 160.19,
-   "sma50": 316.5446,
-   "sma200": 272.0229,
-   "asOf": "2026-12-21",
+   "sma50": 317.279,
+   "sma200": 272.9535,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-08",
    "action": {
     "lvl": "buy",
     "label": "🚀 Chance: Einstieg prüfen",
     "why": [
-     "Neues 52W-Hoch – Ausbruch",
+     "Aufwärtstrend, 2,6 % unter 52W-Hoch",
      "Achtung: hoch bewertet – Rückschlagrisiko größer"
     ],
-    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 366,16 (-8,0 %)",
-    "stop": 366.16,
-    "rsi": 65.1,
-    "p20": 44.75,
-    "dd": 0.0,
+    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 356,58 (-8,0 %)",
+    "stop": 356.5826,
+    "rsi": 61.9,
+    "p20": 33.13,
+    "dd": -2.62,
     "trend": "auf",
     "ev": [
      "high"
@@ -13011,10 +13018,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 4472200,
-    "avg": 4869834,
-    "rvol": 0.92,
-    "rvol5": 1.38
+    "v": 207783,
+    "avg": 4906824,
+    "rvol": 0.04,
+    "rvol5": 0.89
    },
    "mm": {
     "c": [
@@ -13029,14 +13036,14 @@
     ],
     "n": 8,
     "of": 8,
-    "s50": 316.5446,
-    "s150": 293.4254,
-    "s200": 272.0229,
-    "s200m": 255.6992,
+    "s50": 317.279,
+    "s150": 294.6311,
+    "s200": 272.9535,
+    "s200m": 256.2588,
     "hi": 398.0,
     "lo": 160.19,
-    "rs": 57.6,
-    "spxRs": 1.8,
+    "rs": 54.7,
+    "spxRs": 2.0,
     "rsRank": 94
    },
    "wyk": {
@@ -13044,11 +13051,11 @@
     "ev": null,
     "sc": 2,
     "conf": "mittel",
-    "ud": 1.33,
+    "ud": 1.29,
     "bh": 384.01,
     "bl": 244.51,
     "w": 57.1,
-    "pre": 36.9,
+    "pre": 32.4,
     "rng": false
    },
    "lf": {
@@ -13069,10 +13076,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     226.65
-    ],
     [
      "26.06",
      237.24
@@ -13568,37 +13571,39 @@
     [
      "21.12",
      398.0
+    ],
+    [
+     "23.12",
+     387.5898
     ]
    ]
   },
   "DDOG": {
-   "price": 204.14,
-   "chg": 0.5,
+   "price": 195.195,
+   "chg": -4.38,
    "hi52": 293.26,
    "lo52": 102.615,
-   "sma50": 207.1058,
-   "sma200": 208.8831,
-   "asOf": "2026-12-21",
+   "sma50": 205.2639,
+   "sma200": 209.2163,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-09",
    "action": {
-    "lvl": "danger",
-    "label": "🚨 Dringend: Verkauf / Stop prüfen",
+    "lvl": "warn",
+    "label": "⚠️ Warnung: absichern",
     "why": [
-     "Death Cross: SMA 50 fällt unter SMA 200",
+     "Unter SMA 200 im Abwärtstrend",
      "Dazu: hoch bewertet"
     ],
-    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 57.6,
-    "p20": 29.72,
-    "dd": -30.39,
+    "rsi": 52.6,
+    "p20": 15.49,
+    "dd": -33.44,
     "trend": "ab",
-    "ev": [
-     "death"
-    ],
-    "prevLvl": "warn",
-    "new": true
+    "ev": [],
+    "prevLvl": "danger",
+    "new": false
    },
    "val": {
     "fund": {
@@ -13635,10 +13640,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 3134600,
-    "avg": 5020502,
-    "rvol": 0.62,
-    "rvol5": 1.09
+    "v": 109114,
+    "avg": 5009106,
+    "rvol": 0.02,
+    "rvol5": 0.82
    },
    "mm": {
     "c": [
@@ -13653,26 +13658,26 @@
     ],
     "n": 4,
     "of": 8,
-    "s50": 207.1058,
-    "s150": 232.6,
-    "s200": 208.8831,
-    "s200m": 202.253,
+    "s50": 205.2639,
+    "s150": 232.467,
+    "s200": 209.2163,
+    "s200m": 202.5062,
     "hi": 293.26,
     "lo": 102.615,
-    "rs": 12.6,
-    "spxRs": 1.8,
-    "rsRank": 69
+    "rs": 8.2,
+    "spxRs": 2.0,
+    "rsRank": 67
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
-    "conf": "niedrig",
-    "ud": 0.87,
+    "conf": "mittel",
+    "ud": 0.84,
     "bh": 280.82,
     "bl": 157.37,
     "w": 78.4,
-    "pre": 7.6,
+    "pre": 10.0,
     "rng": false
    },
    "lf": {
@@ -13688,10 +13693,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     220.94
-    ],
     [
      "26.06",
      239.77
@@ -14187,30 +14188,34 @@
     [
      "21.12",
      204.14
+    ],
+    [
+     "23.12",
+     195.195
     ]
    ]
   },
   "HOOD": {
-   "price": 75.05,
-   "chg": 2.61,
+   "price": 75.98,
+   "chg": 1.24,
    "hi52": 124.72,
    "lo52": 62.17,
-   "sma50": 80.522,
-   "sma200": 90.1548,
-   "asOf": "2026-12-21",
+   "sma50": 79.8572,
+   "sma200": 90.1379,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-08",
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 40 % unter 52W-Hoch"
+     "Abwärtstrend, 39 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 52.8,
-    "p20": 20.72,
-    "dd": -39.83,
+    "rsi": 54.0,
+    "p20": 12.78,
+    "dd": -39.08,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -14251,10 +14256,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 15219100,
-    "avg": 19604778,
-    "rvol": 0.78,
-    "rvol5": 1.01
+    "v": 2422231,
+    "avg": 19634076,
+    "rvol": 0.12,
+    "rvol5": 0.85
    },
    "mm": {
     "c": [
@@ -14269,26 +14274,26 @@
     ],
     "n": 1,
     "of": 8,
-    "s50": 80.522,
-    "s150": 94.7145,
-    "s200": 90.1548,
-    "s200m": 91.0192,
+    "s50": 79.8572,
+    "s150": 94.7267,
+    "s200": 90.1379,
+    "s200m": 90.9666,
     "hi": 124.72,
     "lo": 62.17,
-    "rs": -27.8,
-    "spxRs": 1.8,
-    "rsRank": 29
+    "rs": -25.1,
+    "spxRs": 2.0,
+    "rsRank": 34
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "niedrig",
-    "ud": 0.87,
+    "ud": 0.91,
     "bh": 94.56,
     "bl": 62.17,
     "w": 52.1,
-    "pre": -17.6,
+    "pre": -19.6,
     "rng": false
    },
    "lf": {
@@ -14297,10 +14302,6 @@
     "start": "2025-12-29"
    },
    "hist": [
-    [
-     "25.06",
-     93.47
-    ],
     [
      "26.06",
      98.69
@@ -14796,31 +14797,35 @@
     [
      "21.12",
      75.05
+    ],
+    [
+     "23.12",
+     75.98
     ]
    ]
   },
   "PTC": {
-   "price": 196.57,
-   "chg": 0.34,
+   "price": 196.655,
+   "chg": 0.04,
    "hi52": 196.9,
    "lo52": 112.33,
-   "sma50": 195.4374,
-   "sma200": 153.699,
-   "asOf": "2026-12-21",
+   "sma50": 195.4827,
+   "sma200": 153.8652,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-03",
    "action": {
     "lvl": "buy",
     "label": "🚀 Chance: Einstieg prüfen",
     "why": [
-     "Aufwärtstrend, 0,2 % unter 52W-Hoch",
+     "Aufwärtstrend, 0,1 % unter 52W-Hoch",
      "Rücksetzer an SMA 50 im Aufwärtstrend"
     ],
-    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 195,44 (-0,6 %)",
-    "stop": 195.4374,
-    "rsi": 60.5,
-    "p20": 0.75,
-    "dd": -0.17,
+    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 195,48 (-0,6 %)",
+    "stop": 195.4827,
+    "rsi": 61.0,
+    "p20": 0.33,
+    "dd": -0.12,
     "trend": "auf",
     "ev": [
      "high"
@@ -14863,10 +14868,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 1136300,
-    "avg": 1910586,
-    "rvol": 0.59,
-    "rvol5": 1.04
+    "v": 35405,
+    "avg": 1860100,
+    "rvol": 0.02,
+    "rvol5": 0.93
    },
    "mm": {
     "c": [
@@ -14881,26 +14886,26 @@
     ],
     "n": 8,
     "of": 8,
-    "s50": 195.4374,
-    "s150": 157.1243,
-    "s200": 153.699,
-    "s200m": 149.5663,
+    "s50": 195.4827,
+    "s150": 157.4674,
+    "s200": 153.8652,
+    "s200m": 149.7721,
     "hi": 196.9,
     "lo": 112.33,
-    "rs": 39.9,
-    "spxRs": 1.8,
-    "rsRank": 87
+    "rs": 40.4,
+    "spxRs": 2.0,
+    "rsRank": 89
    },
    "wyk": {
     "ph": "Distribution möglich – Topbildung, Angebot überwiegt",
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.75,
+    "ud": 0.71,
     "bh": 196.9,
     "bl": 194.06,
     "w": 1.5,
-    "pre": 56.0,
+    "pre": 55.7,
     "rng": true
    },
    "lf": {
@@ -14914,10 +14919,6 @@
     "stop": 175.158
    },
    "hist": [
-    [
-     "25.06",
-     112.55
-    ],
     [
      "26.06",
      115.72
@@ -15413,34 +15414,40 @@
     [
      "21.12",
      196.57
+    ],
+    [
+     "23.12",
+     196.655
     ]
    ]
   },
   "LRCX": {
-   "price": 191.13,
-   "chg": -3.07,
+   "price": 177.545,
+   "chg": -7.11,
    "hi52": 433.33,
    "lo52": 171.18,
-   "sma50": 219.825,
-   "sma200": 279.372,
-   "asOf": "2026-12-21",
+   "sma50": 217.1847,
+   "sma200": 279.204,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-01-26",
    "action": {
-    "lvl": "warn",
-    "label": "⚠️ Warnung: absichern",
+    "lvl": "danger",
+    "label": "🚨 Dringend: Verkauf / Stop prüfen",
     "why": [
-     "Abwärtstrend, 56 % unter 52W-Hoch"
+     "Kurssturz -7,1 % unter SMA 50"
     ],
-    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
+    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
     "stop": null,
-    "rsi": 46.0,
-    "p20": 4.29,
-    "dd": -55.89,
+    "rsi": 41.0,
+    "p20": -15.36,
+    "dd": -59.03,
     "trend": "ab",
-    "ev": [],
+    "ev": [
+     "crash"
+    ],
     "prevLvl": "warn",
-    "new": false
+    "new": true
    },
    "val": {
     "fund": {
@@ -15477,10 +15484,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 11709100,
-    "avg": 13133022,
-    "rvol": 0.89,
-    "rvol5": 1.16
+    "v": 1056642,
+    "avg": 13274100,
+    "rvol": 0.08,
+    "rvol5": 1.01
    },
    "mm": {
     "c": [
@@ -15495,26 +15502,26 @@
     ],
     "n": 1,
     "of": 8,
-    "s50": 219.825,
-    "s150": 289.3492,
-    "s200": 279.372,
-    "s200m": 283.5019,
+    "s50": 217.1847,
+    "s150": 288.7103,
+    "s200": 279.204,
+    "s200m": 283.3517,
     "hi": 433.33,
     "lo": 171.18,
-    "rs": -25.5,
-    "spxRs": 1.8,
-    "rsRank": 30
+    "rs": -31.9,
+    "spxRs": 2.0,
+    "rsRank": 20
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
-    "ev": "Spring: kurz unter die Spanne gefallen und zurückgekehrt – bei wenig Volumen (gutes Zeichen)",
-    "sc": 0,
-    "conf": "niedrig",
-    "ud": 0.77,
+    "ev": null,
+    "sc": -2,
+    "conf": "mittel",
+    "ud": 0.73,
     "bh": 254.39,
-    "bl": 174.49,
-    "w": 45.8,
-    "pre": -32.4,
+    "bl": 171.27,
+    "w": 48.5,
+    "pre": -31.2,
     "rng": false
    },
    "lf": {
@@ -15530,10 +15537,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     401.82
-    ],
     [
      "26.06",
      379.09
@@ -16029,17 +16032,21 @@
     [
      "21.12",
      191.13
+    ],
+    [
+     "23.12",
+     177.545
     ]
    ]
   },
   "COIN": {
-   "price": 96.83,
-   "chg": 3.37,
+   "price": 97.72,
+   "chg": 0.92,
    "hi52": 255.86,
    "lo52": 86.57,
-   "sma50": 128.8868,
-   "sma200": 165.0805,
-   "asOf": "2026-12-21",
+   "sma50": 127.2334,
+   "sma200": 164.5701,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-02",
    "action": {
@@ -16050,9 +16057,9 @@
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 41.4,
-    "p20": -5.04,
-    "dd": -62.16,
+    "rsi": 42.3,
+    "p20": -10.17,
+    "dd": -61.81,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -16093,10 +16100,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 9094200,
-    "avg": 9458668,
-    "rvol": 0.96,
-    "rvol5": 1.08
+    "v": 1239082,
+    "avg": 9393508,
+    "rvol": 0.13,
+    "rvol5": 0.89
    },
    "mm": {
     "c": [
@@ -16111,26 +16118,26 @@
     ],
     "n": 0,
     "of": 8,
-    "s50": 128.8868,
-    "s150": 156.2487,
-    "s200": 165.0805,
-    "s200m": 172.6692,
+    "s50": 127.2334,
+    "s150": 155.6105,
+    "s200": 164.5701,
+    "s200m": 172.4484,
     "hi": 255.86,
     "lo": 86.57,
-    "rs": -50.7,
-    "spxRs": 1.8,
-    "rsRank": 10
+    "rs": -48.5,
+    "spxRs": 2.0,
+    "rsRank": 8
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": "Spring: kurz unter die Spanne gefallen und zurückgekehrt – bei wenig Volumen (gutes Zeichen)",
     "sc": 0,
     "conf": "niedrig",
-    "ud": 0.59,
+    "ud": 0.61,
     "bh": 162.32,
-    "bl": 91.32,
-    "w": 77.7,
-    "pre": -3.6,
+    "bl": 90.3,
+    "w": 79.8,
+    "pre": -4.6,
     "rng": false
    },
    "lf": {
@@ -16139,10 +16146,6 @@
     "start": "2025-12-29"
    },
    "hist": [
-    [
-     "25.06",
-     142.52
-    ],
     [
      "26.06",
      149.06
@@ -16638,17 +16641,21 @@
     [
      "21.12",
      96.83
+    ],
+    [
+     "23.12",
+     97.72
     ]
    ]
   },
   "RDDT": {
-   "price": 113.44,
-   "chg": 5.19,
+   "price": 114.415,
+   "chg": 0.86,
    "hi52": 258.93,
    "lo52": 85.33,
-   "sma50": 110.9038,
-   "sma200": 147.1119,
-   "asOf": "2026-12-21",
+   "sma50": 109.9935,
+   "sma200": 146.9897,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-03",
    "action": {
@@ -16659,9 +16666,9 @@
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 65.8,
-    "p20": 32.94,
-    "dd": -56.19,
+    "rsi": 66.6,
+    "p20": 28.9,
+    "dd": -55.81,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -16702,10 +16709,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 5609100,
-    "avg": 5736676,
-    "rvol": 0.98,
-    "rvol5": 1.09
+    "v": 227425,
+    "avg": 5747664,
+    "rvol": 0.04,
+    "rvol5": 0.93
    },
    "mm": {
     "c": [
@@ -16720,26 +16727,26 @@
     ],
     "n": 2,
     "of": 8,
-    "s50": 110.9038,
-    "s150": 146.821,
-    "s200": 147.1119,
-    "s200m": 152.1454,
+    "s50": 109.9935,
+    "s150": 146.5512,
+    "s200": 146.9897,
+    "s200m": 151.8168,
     "hi": 258.93,
     "lo": 85.33,
-    "rs": -31.3,
-    "spxRs": 1.8,
-    "rsRank": 20
+    "rs": -29.0,
+    "spxRs": 2.0,
+    "rsRank": 23
    },
    "wyk": {
     "ph": "Übergang – kein eindeutiger Trend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 0.71,
-    "bh": 138.45,
+    "ud": 0.76,
+    "bh": 136.46,
     "bl": 85.33,
-    "w": 62.3,
-    "pre": -28.9,
+    "w": 59.9,
+    "pre": -32.1,
     "rng": false
    },
    "lf": {
@@ -16755,10 +16762,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     158.02
-    ],
     [
      "26.06",
      166.94
@@ -17254,17 +17257,21 @@
     [
      "21.12",
      113.44
+    ],
+    [
+     "23.12",
+     114.415
     ]
    ]
   },
   "FTNT": {
-   "price": 195.13,
-   "chg": 2.8,
-   "hi52": 195.13,
+   "price": 198.425,
+   "chg": 1.69,
+   "hi52": 198.425,
    "lo52": 75.23,
-   "sma50": 155.3562,
-   "sma200": 140.0645,
-   "asOf": "2026-12-21",
+   "sma50": 155.4659,
+   "sma200": 140.6376,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-03",
    "action": {
@@ -17274,10 +17281,10 @@
      "Neues 52W-Hoch – Ausbruch",
      "Achtung: hoch bewertet – Rückschlagrisiko größer"
     ],
-    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 179,52 (-8,0 %)",
-    "stop": 179.5196,
-    "rsi": 70.3,
-    "p20": 56.66,
+    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 182,55 (-8,0 %)",
+    "stop": 182.551,
+    "rsi": 71.5,
+    "p20": 51.35,
     "dd": 0.0,
     "trend": "auf",
     "ev": [
@@ -17321,10 +17328,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 5438400,
-    "avg": 6071168,
-    "rvol": 0.9,
-    "rvol5": 1.31
+    "v": 354549,
+    "avg": 6138544,
+    "rvol": 0.06,
+    "rvol5": 1.16
    },
    "mm": {
     "c": [
@@ -17339,26 +17346,26 @@
     ],
     "n": 7,
     "of": 8,
-    "s50": 155.3562,
-    "s150": 157.238,
-    "s200": 140.0645,
-    "s200m": 131.6517,
-    "hi": 195.13,
+    "s50": 155.4659,
+    "s150": 157.7099,
+    "s200": 140.6376,
+    "s200m": 131.8798,
+    "hi": 198.425,
     "lo": 75.23,
-    "rs": 67.2,
-    "spxRs": 1.8,
-    "rsRank": 96
+    "rs": 71.2,
+    "spxRs": 2.0,
+    "rsRank": 97
    },
    "wyk": {
     "ph": "Markup – Aufwärtsphase nahe Hoch",
     "ev": "Ausbruch über die Spanne mit hohem Volumen (Sign of Strength)",
     "sc": 2,
     "conf": "mittel",
-    "ud": 1.42,
+    "ud": 1.39,
     "bh": 185.0,
     "bl": 118.84,
     "w": 55.7,
-    "pre": 17.3,
+    "pre": 14.0,
     "rng": false
    },
    "lf": {
@@ -17372,10 +17379,6 @@
     "stop": 105.921
    },
    "hist": [
-    [
-     "25.06",
-     149.93
-    ],
     [
      "26.06",
      151.35
@@ -17871,17 +17874,21 @@
     [
      "21.12",
      195.13
+    ],
+    [
+     "23.12",
+     198.425
     ]
    ]
   },
   "SOFI": {
-   "price": 13.06,
-   "chg": -0.53,
+   "price": 13.03,
+   "chg": -0.23,
    "hi52": 29.28,
    "lo52": 11.98,
-   "sma50": 14.4467,
-   "sma200": 16.4984,
-   "asOf": "2026-12-21",
+   "sma50": 14.4027,
+   "sma200": 16.4696,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-01-28",
    "action": {
@@ -17892,9 +17899,9 @@
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 45.9,
-    "p20": 4.65,
-    "dd": -55.4,
+    "rsi": 45.6,
+    "p20": -0.46,
+    "dd": -55.5,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -17935,10 +17942,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 49707300,
-    "avg": 54919704,
-    "rvol": 0.91,
-    "rvol5": 1.04
+    "v": 3818053,
+    "avg": 55327974,
+    "rvol": 0.07,
+    "rvol5": 0.79
    },
    "mm": {
     "c": [
@@ -17953,26 +17960,26 @@
     ],
     "n": 0,
     "of": 8,
-    "s50": 14.4467,
-    "s150": 16.3364,
-    "s200": 16.4984,
-    "s200m": 17.1704,
+    "s50": 14.4027,
+    "s150": 16.3218,
+    "s200": 16.4696,
+    "s200m": 17.1355,
     "hi": 29.28,
     "lo": 11.98,
-    "rs": -29.3,
-    "spxRs": 1.8,
-    "rsRank": 23
+    "rs": -28.3,
+    "spxRs": 2.0,
+    "rsRank": 25
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
-    "ev": "Spring: kurz unter die Spanne gefallen und zurückgekehrt",
-    "sc": -1,
-    "conf": "mittel",
-    "ud": 0.85,
+    "ev": "Spring: kurz unter die Spanne gefallen und zurückgekehrt – bei wenig Volumen (gutes Zeichen)",
+    "sc": 0,
+    "conf": "niedrig",
+    "ud": 0.87,
     "bh": 17.61,
-    "bl": 12.45,
-    "w": 41.4,
-    "pre": -20.7,
+    "bl": 12.04,
+    "w": 46.3,
+    "pre": -11.9,
     "rng": false
    },
    "lf": {
@@ -17981,10 +17988,6 @@
     "start": "2025-12-29"
    },
    "hist": [
-    [
-     "25.06",
-     17.3
-    ],
     [
      "26.06",
      17.88
@@ -18480,17 +18483,21 @@
     [
      "21.12",
      13.06
+    ],
+    [
+     "23.12",
+     13.03
     ]
    ]
   },
   "AXON": {
-   "price": 445.76,
-   "chg": 1.12,
+   "price": 429.43,
+   "chg": -3.66,
    "hi52": 645.72,
    "lo52": 291.14,
-   "sma50": 375.6708,
-   "sma200": 452.2674,
-   "asOf": "2026-12-21",
+   "sma50": 375.9708,
+   "sma200": 451.6193,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-22",
    "action": {
@@ -18502,9 +18509,9 @@
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 70.3,
-    "p20": 53.11,
-    "dd": -30.97,
+    "rsi": 63.5,
+    "p20": 39.61,
+    "dd": -33.5,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -18545,10 +18552,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 1415600,
-    "avg": 1501204,
-    "rvol": 0.94,
-    "rvol5": 1.13
+    "v": 45927,
+    "avg": 1514636,
+    "rvol": 0.03,
+    "rvol5": 1.01
    },
    "mm": {
     "c": [
@@ -18563,26 +18570,26 @@
     ],
     "n": 3,
     "of": 8,
-    "s50": 375.6708,
-    "s150": 461.3621,
-    "s200": 452.2674,
-    "s200m": 463.3021,
+    "s50": 375.9708,
+    "s150": 461.6093,
+    "s200": 451.6193,
+    "s200m": 462.7596,
     "hi": 645.72,
     "lo": 291.14,
-    "rs": -7.2,
-    "spxRs": 1.8,
+    "rs": -9.8,
+    "spxRs": 2.0,
     "rsRank": 49
    },
    "wyk": {
     "ph": "Übergang – kein eindeutiger Trend",
-    "ev": "Ausbruch über die Spanne mit hohem Volumen (Sign of Strength)",
-    "sc": 2,
+    "ev": "Upthrust: kurz über die Spanne gestiegen und zurückgefallen",
+    "sc": -1,
     "conf": "niedrig",
-    "ud": 1.1,
+    "ud": 1.08,
     "bh": 438.05,
     "bl": 291.14,
     "w": 50.5,
-    "pre": -28.9,
+    "pre": -31.6,
     "rng": false
    },
    "lf": {
@@ -18591,10 +18598,6 @@
     "start": "2025-12-29"
    },
    "hist": [
-    [
-     "25.06",
-     444.73
-    ],
     [
      "26.06",
      464.83
@@ -19090,34 +19093,40 @@
     [
      "21.12",
      445.76
+    ],
+    [
+     "23.12",
+     429.43
     ]
    ]
   },
   "IREN": {
-   "price": 13.5,
-   "chg": -4.8,
+   "price": 12.37,
+   "chg": -8.37,
    "hi52": 67.84,
    "lo52": 11.54,
-   "sma50": 19.5644,
-   "sma200": 38.9024,
-   "asOf": "2026-12-21",
+   "sma50": 19.1158,
+   "sma200": 38.77,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-03",
    "action": {
-    "lvl": "warn",
-    "label": "⚠️ Warnung: absichern",
+    "lvl": "danger",
+    "label": "🚨 Dringend: Verkauf / Stop prüfen",
     "why": [
-     "Abwärtstrend, 80 % unter 52W-Hoch"
+     "Kurssturz -8,4 % unter SMA 50"
     ],
-    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
+    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
     "stop": null,
-    "rsi": 42.2,
-    "p20": 14.21,
-    "dd": -80.1,
+    "rsi": 38.8,
+    "p20": -15.51,
+    "dd": -81.77,
     "trend": "ab",
-    "ev": [],
-    "prevLvl": "danger",
-    "new": false
+    "ev": [
+     "crash"
+    ],
+    "prevLvl": "warn",
+    "new": true
    },
    "val": {
     "fund": {
@@ -19154,10 +19163,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 67308700,
-    "avg": 75514332,
-    "rvol": 0.89,
-    "rvol5": 1.06
+    "v": 13302088,
+    "avg": 76089972,
+    "rvol": 0.17,
+    "rvol5": 0.91
    },
    "mm": {
     "c": [
@@ -19172,14 +19181,14 @@
     ],
     "n": 0,
     "of": 8,
-    "s50": 19.5644,
-    "s150": 36.8711,
-    "s200": 38.9024,
-    "s200m": 41.8676,
+    "s50": 19.1158,
+    "s150": 36.6353,
+    "s200": 38.77,
+    "s200m": 41.7278,
     "hi": 67.84,
     "lo": 11.54,
-    "rs": -70.0,
-    "spxRs": 1.8,
+    "rs": -72.4,
+    "spxRs": 2.0,
     "rsRank": 0
    },
    "wyk": {
@@ -19187,11 +19196,11 @@
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.79,
+    "ud": 0.75,
     "bh": 28.84,
     "bl": 11.54,
     "w": 149.9,
-    "pre": -34.5,
+    "pre": -37.5,
     "rng": false
    },
    "lf": {
@@ -19207,10 +19216,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     47.74
-    ],
     [
      "26.06",
      47.21
@@ -19706,35 +19711,41 @@
     [
      "21.12",
      13.5
+    ],
+    [
+     "23.12",
+     12.37
     ]
    ]
   },
   "MRVL": {
-   "price": 174.9,
-   "chg": -0.17,
+   "price": 160.93,
+   "chg": -7.99,
    "hi52": 316.43,
    "lo52": 73.73,
-   "sma50": 177.6386,
-   "sma200": 195.7847,
-   "asOf": "2026-12-21",
+   "sma50": 175.54,
+   "sma200": 196.1261,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-03-03",
    "action": {
-    "lvl": "warn",
-    "label": "⚠️ Warnung: absichern",
+    "lvl": "danger",
+    "label": "🚨 Dringend: Verkauf / Stop prüfen",
     "why": [
-     "Abwärtstrend, 45 % unter 52W-Hoch",
+     "Kurssturz -8,0 % unter SMA 50",
      "Dazu: hoch bewertet"
     ],
-    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
+    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
     "stop": null,
-    "rsi": 57.6,
-    "p20": 43.03,
-    "dd": -44.73,
+    "rsi": 49.8,
+    "p20": 11.19,
+    "dd": -49.14,
     "trend": "ab",
-    "ev": [],
-    "prevLvl": "danger",
-    "new": false
+    "ev": [
+     "crash"
+    ],
+    "prevLvl": "warn",
+    "new": true
    },
    "val": {
     "fund": {
@@ -19771,10 +19782,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 16246200,
-    "avg": 28347414,
-    "rvol": 0.57,
-    "rvol5": 0.91
+    "v": 2537439,
+    "avg": 28370682,
+    "rvol": 0.09,
+    "rvol5": 0.79
    },
    "mm": {
     "c": [
@@ -19789,26 +19800,26 @@
     ],
     "n": 4,
     "of": 8,
-    "s50": 177.6386,
-    "s150": 217.7866,
-    "s200": 195.7847,
-    "s200m": 188.3549,
+    "s50": 175.54,
+    "s150": 217.6843,
+    "s200": 196.1261,
+    "s200m": 188.5953,
     "hi": 316.43,
     "lo": 73.73,
-    "rs": 19.4,
-    "spxRs": 1.8,
-    "rsRank": 76
+    "rs": 9.4,
+    "spxRs": 2.0,
+    "rsRank": 69
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "niedrig",
-    "ud": 0.88,
+    "ud": 0.86,
     "bh": 251.65,
     "bl": 122.28,
     "w": 105.8,
-    "pre": -4.7,
+    "pre": -2.3,
     "rng": false
    },
    "lf": {
@@ -19824,10 +19835,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     281.26
-    ],
     [
      "26.06",
      266.77
@@ -20323,17 +20330,21 @@
     [
      "21.12",
      174.9
+    ],
+    [
+     "23.12",
+     160.93
     ]
    ]
   },
   "DELL": {
-   "price": 355.68,
-   "chg": 0.4,
+   "price": 355.025,
+   "chg": -0.18,
    "hi52": 588.4,
    "lo52": 111.07,
-   "sma50": 380.9518,
-   "sma200": 368.6293,
-   "asOf": "2026-12-21",
+   "sma50": 376.5171,
+   "sma200": 369.6719,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-26",
    "action": {
@@ -20344,9 +20355,9 @@
     ],
     "idea": "Halten bzw. abwarten",
     "stop": null,
-    "rsi": 52.2,
-    "p20": 27.93,
-    "dd": -39.55,
+    "rsi": 52.0,
+    "p20": 6.01,
+    "dd": -39.66,
     "trend": "seitwärts",
     "ev": [],
     "prevLvl": "hold",
@@ -20387,10 +20398,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 4480900,
-    "avg": 8737338,
-    "rvol": 0.51,
-    "rvol5": 0.8
+    "v": 860561,
+    "avg": 8716636,
+    "rvol": 0.1,
+    "rvol5": 0.68
    },
    "mm": {
     "c": [
@@ -20405,26 +20416,26 @@
     ],
     "n": 4,
     "of": 8,
-    "s50": 380.9518,
-    "s150": 427.397,
-    "s200": 368.6293,
-    "s200m": 347.3814,
+    "s50": 376.5171,
+    "s150": 428.1954,
+    "s200": 369.6719,
+    "s200m": 348.1945,
     "hi": 588.4,
     "lo": 111.07,
-    "rs": 43.6,
-    "spxRs": 1.8,
-    "rsRank": 89
+    "rs": 38.5,
+    "spxRs": 2.0,
+    "rsRank": 87
    },
    "wyk": {
     "ph": "Schwächephase – Kurs unter SMA 50 und 200",
     "ev": null,
     "sc": -1,
     "conf": "niedrig",
-    "ud": 0.97,
+    "ud": 0.94,
     "bh": 501.96,
     "bl": 278.02,
     "w": 80.5,
-    "pre": 18.5,
+    "pre": 21.9,
     "rng": false
    },
    "lf": {
@@ -20440,10 +20451,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     409.45
-    ],
     [
      "26.06",
      399.49
@@ -20939,17 +20946,21 @@
     [
      "21.12",
      355.68
+    ],
+    [
+     "23.12",
+     355.025
     ]
    ]
   },
   "AKAM": {
-   "price": 119.34,
-   "chg": 0.14,
+   "price": 118.565,
+   "chg": -0.65,
    "hi52": 161.14,
    "lo52": 77.84,
-   "sma50": 95.5608,
-   "sma200": 112.1343,
-   "asOf": "2026-12-21",
+   "sma50": 95.8991,
+   "sma200": 112.2166,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-17",
    "action": {
@@ -20960,9 +20971,9 @@
     ],
     "idea": "Halten bzw. abwarten",
     "stop": null,
-    "rsi": 71.8,
-    "p20": 40.22,
-    "dd": -25.94,
+    "rsi": 70.2,
+    "p20": 32.89,
+    "dd": -26.42,
     "trend": "seitwärts",
     "ev": [],
     "prevLvl": "hold",
@@ -21003,10 +21014,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 4275900,
-    "avg": 6411144,
-    "rvol": 0.67,
-    "rvol5": 0.92
+    "v": 280679,
+    "avg": 6380740,
+    "rvol": 0.04,
+    "rvol5": 0.74
    },
    "mm": {
     "c": [
@@ -21021,26 +21032,26 @@
     ],
     "n": 5,
     "of": 8,
-    "s50": 95.5608,
-    "s150": 111.9711,
-    "s200": 112.1343,
-    "s200m": 111.8321,
+    "s50": 95.8991,
+    "s150": 111.8193,
+    "s200": 112.2166,
+    "s200m": 111.8002,
     "hi": 161.14,
     "lo": 77.84,
-    "rs": 8.1,
-    "spxRs": 1.8,
-    "rsRank": 64
+    "rs": 7.2,
+    "spxRs": 2.0,
+    "rsRank": 65
    },
    "wyk": {
     "ph": "Übergang – kein eindeutiger Trend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 1.81,
+    "ud": 1.74,
     "bh": 113.8,
     "bl": 77.84,
     "w": 46.2,
-    "pre": -13.0,
+    "pre": -11.7,
     "rng": false
    },
    "lf": {
@@ -21056,10 +21067,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     112.89
-    ],
     [
      "26.06",
      113.29
@@ -21555,17 +21562,21 @@
     [
      "21.12",
      119.34
+    ],
+    [
+     "23.12",
+     118.565
     ]
    ]
   },
   "SNOW": {
-   "price": 296.92,
-   "chg": 0.69,
+   "price": 294.46,
+   "chg": -0.83,
    "hi52": 368.89,
    "lo52": 121.11,
-   "sma50": 297.6982,
-   "sma200": 256.7224,
-   "asOf": "2026-12-21",
+   "sma50": 296.38,
+   "sma200": 257.2805,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-23",
    "action": {
@@ -21576,9 +21587,9 @@
     ],
     "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
     "stop": null,
-    "rsi": 54.1,
-    "p20": 16.52,
-    "dd": -19.51,
+    "rsi": 52.8,
+    "p20": 8.55,
+    "dd": -20.18,
     "trend": "auf",
     "ev": [],
     "prevLvl": "watch",
@@ -21619,10 +21630,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 4175600,
-    "avg": 5657494,
-    "rvol": 0.74,
-    "rvol5": 0.83
+    "v": 271668,
+    "avg": 5580494,
+    "rvol": 0.05,
+    "rvol5": 0.69
    },
    "mm": {
     "c": [
@@ -21637,26 +21648,26 @@
     ],
     "n": 7,
     "of": 8,
-    "s50": 297.6982,
-    "s150": 291.0111,
-    "s200": 256.7224,
-    "s200m": 245.0794,
+    "s50": 296.38,
+    "s150": 291.8439,
+    "s200": 257.2805,
+    "s200m": 245.57,
     "hi": 368.89,
     "lo": 121.11,
-    "rs": 22.0,
-    "spxRs": 1.8,
-    "rsRank": 81
+    "rs": 24.2,
+    "spxRs": 2.0,
+    "rsRank": 82
    },
    "wyk": {
     "ph": "Übergang – kein eindeutiger Trend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 0.77,
+    "ud": 0.75,
     "bh": 339.91,
     "bl": 254.82,
     "w": 33.4,
-    "pre": 28.8,
+    "pre": 28.7,
     "rng": false
    },
    "lf": {
@@ -21677,10 +21688,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     227.06
-    ],
     [
      "26.06",
      248.96
@@ -22176,37 +22183,40 @@
     [
      "21.12",
      296.92
+    ],
+    [
+     "23.12",
+     294.46
     ]
    ]
   },
   "ALAB": {
-   "price": 224.49,
-   "chg": -6.7,
+   "price": 207.57,
+   "chg": -7.54,
    "hi52": 483.02,
    "lo52": 100.27,
-   "sma50": 231.8238,
-   "sma200": 265.9542,
-   "asOf": "2026-12-21",
+   "sma50": 229.493,
+   "sma200": 266.3805,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-08",
    "action": {
-    "lvl": "warn",
-    "label": "⚠️ Warnung: absichern",
+    "lvl": "danger",
+    "label": "🚨 Dringend: Verkauf / Stop prüfen",
     "why": [
-     "Schluss unter SMA 50 – kurzfristiger Trend gebrochen",
-     "Abwärtstrend, 54 % unter 52W-Hoch"
+     "Kurssturz -7,5 % unter SMA 50"
     ],
-    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
+    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
     "stop": null,
-    "rsi": 53.0,
-    "p20": 24.47,
-    "dd": -53.52,
+    "rsi": 48.3,
+    "p20": -6.55,
+    "dd": -57.03,
     "trend": "ab",
     "ev": [
-     "br50"
+     "crash"
     ],
-    "prevLvl": "danger",
-    "new": false
+    "prevLvl": "warn",
+    "new": true
    },
    "val": {
     "fund": {
@@ -22244,10 +22254,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 4758700,
-    "avg": 4940192,
-    "rvol": 0.96,
-    "rvol5": 0.97
+    "v": 338474,
+    "avg": 4954086,
+    "rvol": 0.07,
+    "rvol5": 0.86
    },
    "mm": {
     "c": [
@@ -22258,30 +22268,30 @@
      false,
      true,
      false,
-     true
+     false
     ],
-    "n": 4,
+    "n": 3,
     "of": 8,
-    "s50": 231.8238,
-    "s150": 301.0493,
-    "s200": 265.9542,
-    "s200m": 258.644,
+    "s50": 229.493,
+    "s150": 300.8047,
+    "s200": 266.3805,
+    "s200m": 258.8317,
     "hi": 483.02,
     "lo": 100.27,
-    "rs": 3.0,
-    "spxRs": 1.8,
-    "rsRank": 60
+    "rs": -7.2,
+    "spxRs": 2.0,
+    "rsRank": 54
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.84,
+    "ud": 0.82,
     "bh": 297.2,
     "bl": 179.47,
     "w": 65.6,
-    "pre": -36.1,
+    "pre": -33.8,
     "rng": false
    },
    "lf": {
@@ -22297,10 +22307,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     398.0
-    ],
     [
      "26.06",
      391.74
@@ -22796,30 +22802,34 @@
     [
      "21.12",
      224.49
+    ],
+    [
+     "23.12",
+     207.57
     ]
    ]
   },
   "STRL": {
-   "price": 310.1,
-   "chg": -2.13,
+   "price": 291.64,
+   "chg": -5.95,
    "hi52": 993.74,
    "lo52": 244.34,
-   "sma50": 325.9368,
-   "sma200": 533.0632,
-   "asOf": "2026-12-21",
+   "sma50": 321.7458,
+   "sma200": 532.4645,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-23",
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 69 % unter 52W-Hoch"
+     "Abwärtstrend, 71 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 51.6,
-    "p20": 25.08,
-    "dd": -68.79,
+    "rsi": 46.5,
+    "p20": 4.62,
+    "dd": -70.65,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -22860,10 +22870,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 673700,
-    "avg": 927668,
-    "rvol": 0.73,
-    "rvol5": 0.89
+    "v": 62597,
+    "avg": 933514,
+    "rvol": 0.07,
+    "rvol5": 0.79
    },
    "mm": {
     "c": [
@@ -22878,14 +22888,14 @@
     ],
     "n": 1,
     "of": 8,
-    "s50": 325.9368,
-    "s150": 536.2363,
-    "s200": 533.0632,
-    "s200m": 546.8382,
+    "s50": 321.7458,
+    "s150": 533.3253,
+    "s200": 532.4645,
+    "s200m": 546.2525,
     "hi": 993.74,
     "lo": 244.34,
-    "rs": -33.8,
-    "spxRs": 1.8,
+    "rs": -38.5,
+    "spxRs": 2.0,
     "rsRank": 17
    },
    "wyk": {
@@ -22893,11 +22903,11 @@
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.84,
+    "ud": 0.8,
     "bh": 388.87,
     "bl": 244.34,
     "w": 59.2,
-    "pre": -48.5,
+    "pre": -48.8,
     "rng": false
    },
    "lf": {
@@ -22913,10 +22923,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     881.92
-    ],
     [
      "26.06",
      804.76
@@ -23412,17 +23418,21 @@
     [
      "21.12",
      310.1
+    ],
+    [
+     "23.12",
+     291.64
     ]
    ]
   },
   "IBM": {
-   "price": 281.44,
-   "chg": 1.76,
+   "price": 282.13,
+   "chg": 0.25,
    "hi52": 329.23,
    "lo52": 205.77,
-   "sma50": 251.298,
-   "sma200": 245.6609,
-   "asOf": "2026-12-21",
+   "sma50": 252.4002,
+   "sma200": 245.8049,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-01-26",
    "action": {
@@ -23433,9 +23443,9 @@
     ],
     "idea": "Halten bzw. abwarten",
     "stop": null,
-    "rsi": 64.8,
-    "p20": 25.4,
-    "dd": -14.52,
+    "rsi": 65.1,
+    "p20": 21.09,
+    "dd": -14.31,
     "trend": "auf",
     "ev": [],
     "prevLvl": "hold",
@@ -23476,10 +23486,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 5181100,
-    "avg": 5813432,
-    "rvol": 0.89,
-    "rvol5": 1.57
+    "v": 351704,
+    "avg": 5850028,
+    "rvol": 0.06,
+    "rvol5": 1.35
    },
    "mm": {
     "c": [
@@ -23494,26 +23504,26 @@
     ],
     "n": 8,
     "of": 8,
-    "s50": 251.298,
-    "s150": 247.9312,
-    "s200": 245.6609,
-    "s200m": 245.3001,
+    "s50": 252.4002,
+    "s150": 248.3299,
+    "s200": 245.8049,
+    "s200m": 244.9729,
     "hi": 329.23,
     "lo": 205.77,
-    "rs": 11.3,
-    "spxRs": 1.8,
-    "rsRank": 67
+    "rs": 12.1,
+    "spxRs": 2.0,
+    "rsRank": 70
    },
    "wyk": {
     "ph": "Markup – Aufwärtsphase",
     "ev": null,
     "sc": 2,
     "conf": "niedrig",
-    "ud": 1.02,
+    "ud": 1.05,
     "bh": 286.19,
     "bl": 223.88,
     "w": 27.8,
-    "pre": -12.5,
+    "pre": -16.4,
     "rng": false
    },
    "lf": {
@@ -23529,10 +23539,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     258.27
-    ],
     [
      "26.06",
      271.63
@@ -24028,17 +24034,21 @@
     [
      "21.12",
      281.44
+    ],
+    [
+     "23.12",
+     282.13
     ]
    ]
   },
   "BE": {
-   "price": 210.72,
-   "chg": -1.01,
+   "price": 209.57,
+   "chg": -0.55,
    "hi52": 345.85,
    "lo52": 86.89,
-   "sma50": 200.1704,
-   "sma200": 227.6416,
-   "asOf": "2026-12-21",
+   "sma50": 199.1162,
+   "sma200": 227.9328,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-03",
    "action": {
@@ -24049,9 +24059,9 @@
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 55.6,
-    "p20": 47.99,
-    "dd": -39.07,
+    "rsi": 55.1,
+    "p20": 24.63,
+    "dd": -39.4,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -24092,10 +24102,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 8729900,
-    "avg": 16572222,
-    "rvol": 0.53,
-    "rvol5": 0.66
+    "v": 1600376,
+    "avg": 16577354,
+    "rvol": 0.1,
+    "rvol5": 0.59
    },
    "mm": {
     "c": [
@@ -24110,26 +24120,26 @@
     ],
     "n": 5,
     "of": 8,
-    "s50": 200.1704,
-    "s150": 236.1579,
-    "s200": 227.6416,
-    "s200m": 223.8614,
+    "s50": 199.1162,
+    "s150": 235.8128,
+    "s200": 227.9328,
+    "s200m": 223.8903,
     "hi": 345.85,
     "lo": 86.89,
-    "rs": 25.9,
-    "spxRs": 1.8,
-    "rsRank": 82
+    "rs": 19.2,
+    "spxRs": 2.0,
+    "rsRank": 79
    },
    "wyk": {
     "ph": "Übergang – kein eindeutiger Trend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 0.86,
+    "ud": 0.8,
     "bh": 228.08,
     "bl": 142.39,
     "w": 60.2,
-    "pre": -24.7,
+    "pre": -25.9,
     "rng": false
    },
    "lf": {
@@ -24145,10 +24155,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     309.18
-    ],
     [
      "26.06",
      252.02
@@ -24644,30 +24650,34 @@
     [
      "21.12",
      210.72
+    ],
+    [
+     "23.12",
+     209.57
     ]
    ]
   },
   "IONQ": {
-   "price": 36.23,
-   "chg": -1.33,
+   "price": 31.83,
+   "chg": -12.14,
    "hi52": 72.07,
    "lo52": 20.72,
-   "sma50": 30.0436,
-   "sma200": 40.3836,
-   "asOf": "2026-12-21",
+   "sma50": 29.9548,
+   "sma200": 40.3634,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-23",
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 50 % unter 52W-Hoch"
+     "Abwärtstrend, 56 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 62.9,
-    "p20": 74.86,
-    "dd": -49.73,
+    "rsi": 52.3,
+    "p20": 36.38,
+    "dd": -55.83,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -24708,10 +24718,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 25978500,
-    "avg": 27179474,
-    "rvol": 0.96,
-    "rvol5": 1.04
+    "v": 4034821,
+    "avg": 27433928,
+    "rvol": 0.15,
+    "rvol5": 0.89
    },
    "mm": {
     "c": [
@@ -24726,26 +24736,26 @@
     ],
     "n": 3,
     "of": 8,
-    "s50": 30.0436,
-    "s150": 40.7599,
-    "s200": 40.3836,
-    "s200m": 40.9603,
+    "s50": 29.9548,
+    "s150": 40.6491,
+    "s200": 40.3634,
+    "s200m": 40.9118,
     "hi": 72.07,
     "lo": 20.72,
-    "rs": -14.4,
-    "spxRs": 1.8,
-    "rsRank": 40
+    "rs": -25.6,
+    "spxRs": 2.0,
+    "rsRank": 32
    },
    "wyk": {
     "ph": "Übergang – kein eindeutiger Trend",
-    "ev": "Ausbruch über die Spanne mit hohem Volumen (Sign of Strength)",
-    "sc": 2,
+    "ev": "Upthrust: kurz über die Spanne gestiegen und zurückgefallen",
+    "sc": -1,
     "conf": "niedrig",
-    "ud": 0.91,
+    "ud": 0.93,
     "bh": 35.34,
     "bl": 20.72,
     "w": 70.6,
-    "pre": -37.4,
+    "pre": -32.6,
     "rng": false
    },
    "lf": {
@@ -24754,10 +24764,6 @@
     "start": "2025-12-29"
    },
    "hist": [
-    [
-     "25.06",
-     50.56
-    ],
     [
      "26.06",
      49.31
@@ -25253,35 +25259,41 @@
     [
      "21.12",
      36.23
+    ],
+    [
+     "23.12",
+     31.83
     ]
    ]
   },
   "GLXY": {
-   "price": 10.41,
-   "chg": -4.32,
+   "price": 9.605,
+   "chg": -7.73,
    "hi52": 34.31,
    "lo52": 8.79,
-   "sma50": 13.6058,
-   "sma200": 22.0413,
-   "asOf": "2026-12-21",
+   "sma50": 13.4005,
+   "sma200": 21.9818,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": null,
    "action": {
-    "lvl": "warn",
-    "label": "⚠️ Warnung: absichern",
+    "lvl": "danger",
+    "label": "🚨 Dringend: Verkauf / Stop prüfen",
     "why": [
-     "Abwärtstrend, 70 % unter 52W-Hoch",
+     "Kurssturz -7,7 % unter SMA 50",
      "Dazu: hoch bewertet"
     ],
-    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
+    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
     "stop": null,
-    "rsi": 43.6,
-    "p20": -7.22,
-    "dd": -69.66,
+    "rsi": 39.9,
+    "p20": -23.47,
+    "dd": -72.01,
     "trend": "ab",
-    "ev": [],
-    "prevLvl": "danger",
-    "new": false
+    "ev": [
+     "crash"
+    ],
+    "prevLvl": "warn",
+    "new": true
    },
    "val": {
     "fund": {
@@ -25318,10 +25330,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 7595200,
-    "avg": 9447736,
-    "rvol": 0.8,
-    "rvol5": 1.07
+    "v": 658373,
+    "avg": 9522572,
+    "rvol": 0.07,
+    "rvol5": 0.91
    },
    "mm": {
     "c": [
@@ -25336,26 +25348,26 @@
     ],
     "n": 0,
     "of": 8,
-    "s50": 13.6058,
-    "s150": 21.3467,
-    "s200": 22.0413,
-    "s200m": 23.133,
+    "s50": 13.4005,
+    "s150": 21.227,
+    "s200": 21.9818,
+    "s200m": 23.1049,
     "hi": 34.31,
     "lo": 8.79,
-    "rs": -59.2,
-    "spxRs": 1.8,
-    "rsRank": 7
+    "rs": -61.4,
+    "spxRs": 2.0,
+    "rsRank": 5
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
-    "ev": "Spring: kurz unter die Spanne gefallen und zurückgekehrt – bei wenig Volumen (gutes Zeichen)",
-    "sc": 0,
-    "conf": "niedrig",
-    "ud": 0.8,
+    "ev": null,
+    "sc": -2,
+    "conf": "mittel",
+    "ud": 0.77,
     "bh": 19.09,
-    "bl": 8.92,
-    "w": 114.0,
-    "pre": -36.2,
+    "bl": 8.79,
+    "w": 117.2,
+    "pre": -32.4,
     "rng": false
    },
    "lf": {
@@ -25371,10 +25383,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     28.26
-    ],
     [
      "26.06",
      29.26
@@ -25870,31 +25878,35 @@
     [
      "21.12",
      10.41
+    ],
+    [
+     "23.12",
+     9.605
     ]
    ]
   },
   "DOCN": {
-   "price": 83.59,
-   "chg": -3.81,
+   "price": 82.06,
+   "chg": -1.83,
    "hi52": 181.29,
-   "lo52": 47.52,
-   "sma50": 86.984,
-   "sma200": 115.1355,
-   "asOf": "2026-12-21",
+   "lo52": 48.12,
+   "sma50": 85.997,
+   "sma200": 115.2582,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-22",
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 54 % unter 52W-Hoch",
+     "Abwärtstrend, 55 % unter 52W-Hoch",
      "Dazu: hoch bewertet"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 51.9,
-    "p20": 25.21,
-    "dd": -53.89,
+    "rsi": 50.2,
+    "p20": 3.9,
+    "dd": -54.74,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -25935,10 +25947,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 2204300,
-    "avg": 3208662,
-    "rvol": 0.69,
-    "rvol5": 0.91
+    "v": 57347,
+    "avg": 3216152,
+    "rvol": 0.02,
+    "rvol5": 0.76
    },
    "mm": {
     "c": [
@@ -25953,26 +25965,26 @@
     ],
     "n": 3,
     "of": 8,
-    "s50": 86.984,
-    "s150": 120.4713,
-    "s200": 115.1355,
-    "s200m": 113.3242,
+    "s50": 85.997,
+    "s150": 120.0183,
+    "s200": 115.2582,
+    "s200m": 113.3697,
     "hi": 181.29,
-    "lo": 47.52,
-    "rs": -10.6,
-    "spxRs": 1.8,
-    "rsRank": 45
+    "lo": 48.12,
+    "rs": -11.8,
+    "spxRs": 2.0,
+    "rsRank": 44
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "niedrig",
-    "ud": 1.32,
+    "ud": 1.28,
     "bh": 106.39,
     "bl": 66.76,
     "w": 59.4,
-    "pre": -23.5,
+    "pre": -19.0,
     "rng": false
    },
    "lf": {
@@ -25988,10 +26000,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     145.34
-    ],
     [
      "26.06",
      139.28
@@ -26487,31 +26495,35 @@
     [
      "21.12",
      83.59
+    ],
+    [
+     "23.12",
+     82.06
     ]
    ]
   },
   "RKLB": {
-   "price": 61.12,
-   "chg": 1.99,
+   "price": 57.5101,
+   "chg": -5.91,
    "hi52": 150.23,
    "lo52": 45.42,
-   "sma50": 55.6196,
-   "sma200": 76.1566,
-   "asOf": "2026-12-21",
+   "sma50": 55.4556,
+   "sma200": 76.0868,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-24",
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 59 % unter 52W-Hoch",
+     "Abwärtstrend, 62 % unter 52W-Hoch",
      "Dazu: hoch bewertet"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 57.5,
-    "p20": 34.57,
-    "dd": -59.32,
+    "rsi": 51.4,
+    "p20": 15.88,
+    "dd": -61.72,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -26552,10 +26564,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 28387000,
-    "avg": 18423842,
-    "rvol": 1.54,
-    "rvol5": 1.51
+    "v": 2929549,
+    "avg": 18692890,
+    "rvol": 0.16,
+    "rvol5": 1.32
    },
    "mm": {
     "c": [
@@ -26564,32 +26576,32 @@
      false,
      false,
      true,
-     true,
+     false,
      false,
      false
     ],
-    "n": 2,
+    "n": 1,
     "of": 8,
-    "s50": 55.6196,
-    "s150": 74.7199,
-    "s200": 76.1566,
-    "s200m": 77.8208,
+    "s50": 55.4556,
+    "s150": 74.2545,
+    "s200": 76.0868,
+    "s200m": 77.7163,
     "hi": 150.23,
     "lo": 45.42,
-    "rs": -14.8,
-    "spxRs": 1.8,
-    "rsRank": 39
+    "rs": -20.1,
+    "spxRs": 2.0,
+    "rsRank": 37
    },
    "wyk": {
     "ph": "Übergang – kein eindeutiger Trend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 1.4,
+    "ud": 1.34,
     "bh": 66.15,
     "bl": 45.42,
     "w": 45.6,
-    "pre": -46.4,
+    "pre": -37.4,
     "rng": false
    },
    "lf": {
@@ -26605,10 +26617,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     80.69
-    ],
     [
      "26.06",
      84.54
@@ -27104,30 +27112,34 @@
     [
      "21.12",
      61.12
+    ],
+    [
+     "23.12",
+     57.5101
     ]
    ]
   },
   "CRWV": {
-   "price": 54.86,
-   "chg": -1.17,
+   "price": 53.53,
+   "chg": -2.42,
    "hi52": 137.98,
    "lo52": 39.51,
-   "sma50": 52.594,
-   "sma200": 83.7854,
-   "asOf": "2026-12-21",
+   "sma50": 52.0594,
+   "sma200": 83.681,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-26",
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 60 % unter 52W-Hoch"
+     "Abwärtstrend, 61 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 56.6,
-    "p20": 38.85,
-    "dd": -60.24,
+    "rsi": 54.8,
+    "p20": 10.76,
+    "dd": -61.2,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -27168,10 +27180,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 36059100,
-    "avg": 66729198,
-    "rvol": 0.54,
-    "rvol5": 0.96
+    "v": 5651885,
+    "avg": 67050152,
+    "rvol": 0.08,
+    "rvol5": 0.82
    },
    "mm": {
     "c": [
@@ -27186,26 +27198,26 @@
     ],
     "n": 2,
     "of": 8,
-    "s50": 52.594,
-    "s150": 78.4447,
-    "s200": 83.7854,
-    "s200m": 88.1765,
+    "s50": 52.0594,
+    "s150": 78.1361,
+    "s200": 83.681,
+    "s200m": 88.0008,
     "hi": 137.98,
     "lo": 39.51,
-    "rs": -34.7,
-    "spxRs": 1.8,
-    "rsRank": 15
+    "rs": -39.0,
+    "spxRs": 2.0,
+    "rsRank": 13
    },
    "wyk": {
     "ph": "Übergang – kein eindeutiger Trend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 0.93,
+    "ud": 0.87,
     "bh": 63.93,
     "bl": 39.51,
     "w": 61.8,
-    "pre": -32.5,
+    "pre": -31.1,
     "rng": false
    },
    "lf": {
@@ -27214,10 +27226,6 @@
     "start": "2026-04-01"
    },
    "hist": [
-    [
-     "25.06",
-     98.76
-    ],
     [
      "26.06",
      96.58
@@ -27713,36 +27721,38 @@
     [
      "21.12",
      54.86
+    ],
+    [
+     "23.12",
+     53.53
     ]
    ]
   },
   "APLD": {
-   "price": 11.38,
-   "chg": -7.25,
+   "price": 10.76,
+   "chg": -5.45,
    "hi52": 49.65,
    "lo52": 10.34,
-   "sma50": 15.6971,
-   "sma200": 27.9614,
-   "asOf": "2026-12-21",
+   "sma50": 15.4473,
+   "sma200": 27.88,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-01-05",
    "action": {
-    "lvl": "danger",
-    "label": "🚨 Dringend: Verkauf / Stop prüfen",
+    "lvl": "warn",
+    "label": "⚠️ Warnung: absichern",
     "why": [
-     "Kurssturz -7,3 % unter SMA 50"
+     "Abwärtstrend, 78 % unter 52W-Hoch"
     ],
-    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 40.5,
-    "p20": -0.96,
-    "dd": -77.08,
+    "rsi": 38.3,
+    "p20": -22.14,
+    "dd": -78.33,
     "trend": "ab",
-    "ev": [
-     "crash"
-    ],
-    "prevLvl": "warn",
-    "new": true
+    "ev": [],
+    "prevLvl": "danger",
+    "new": false
    },
    "val": {
     "fund": {
@@ -27779,10 +27789,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 30263200,
-    "avg": 28262918,
-    "rvol": 1.07,
-    "rvol5": 0.98
+    "v": 3246234,
+    "avg": 28394168,
+    "rvol": 0.11,
+    "rvol5": 0.87
    },
    "mm": {
     "c": [
@@ -27797,14 +27807,14 @@
     ],
     "n": 0,
     "of": 8,
-    "s50": 15.6971,
-    "s150": 26.7673,
-    "s200": 27.9614,
-    "s200m": 29.8989,
+    "s50": 15.4473,
+    "s150": 26.5949,
+    "s200": 27.88,
+    "s200m": 29.8171,
     "hi": 49.65,
     "lo": 10.34,
-    "rs": -61.2,
-    "spxRs": 1.8,
+    "rs": -63.3,
+    "spxRs": 2.0,
     "rsRank": 2
    },
    "wyk": {
@@ -27812,11 +27822,11 @@
     "ev": null,
     "sc": -2,
     "conf": "niedrig",
-    "ud": 0.89,
+    "ud": 0.92,
     "bh": 20.39,
     "bl": 10.34,
     "w": 97.2,
-    "pre": -46.1,
+    "pre": -41.8,
     "rng": false
    },
    "lf": {
@@ -27832,10 +27842,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     40.95
-    ],
     [
      "26.06",
      39.16
@@ -28331,34 +28337,40 @@
     [
      "21.12",
      11.38
+    ],
+    [
+     "23.12",
+     10.76
     ]
    ]
   },
   "AMAT": {
-   "price": 317.75,
-   "chg": -3.2,
+   "price": 294.96,
+   "chg": -7.17,
    "hi52": 723.0,
-   "lo52": 256.41,
-   "sma50": 360.0722,
-   "sma200": 443.5416,
-   "asOf": "2026-12-21",
+   "lo52": 256.99,
+   "sma50": 356.0208,
+   "sma200": 443.3217,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-10",
    "action": {
-    "lvl": "warn",
-    "label": "⚠️ Warnung: absichern",
+    "lvl": "danger",
+    "label": "🚨 Dringend: Verkauf / Stop prüfen",
     "why": [
-     "Abwärtstrend, 56 % unter 52W-Hoch"
+     "Kurssturz -7,2 % unter SMA 50"
     ],
-    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
+    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
     "stop": null,
-    "rsi": 46.1,
-    "p20": 5.0,
-    "dd": -56.05,
+    "rsi": 41.0,
+    "p20": -14.97,
+    "dd": -59.2,
     "trend": "ab",
-    "ev": [],
+    "ev": [
+     "crash"
+    ],
     "prevLvl": "warn",
-    "new": false
+    "new": true
    },
    "val": {
     "fund": {
@@ -28395,10 +28407,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 6949700,
-    "avg": 8265168,
-    "rvol": 0.84,
-    "rvol5": 1.09
+    "v": 834388,
+    "avg": 8337380,
+    "rvol": 0.1,
+    "rvol5": 0.96
    },
    "mm": {
     "c": [
@@ -28413,26 +28425,26 @@
     ],
     "n": 1,
     "of": 8,
-    "s50": 360.0722,
-    "s150": 463.8615,
-    "s200": 443.5416,
-    "s200m": 447.1581,
+    "s50": 356.0208,
+    "s150": 463.1152,
+    "s200": 443.3217,
+    "s200m": 447.1513,
     "hi": 723.0,
-    "lo": 256.41,
-    "rs": -19.6,
-    "spxRs": 1.8,
-    "rsRank": 35
+    "lo": 256.99,
+    "rs": -26.3,
+    "spxRs": 2.0,
+    "rsRank": 30
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
-    "ev": "Spring: kurz unter die Spanne gefallen und zurückgekehrt – bei wenig Volumen (gutes Zeichen)",
-    "sc": 0,
+    "ev": null,
+    "sc": -2,
     "conf": "niedrig",
-    "ud": 0.96,
+    "ud": 0.92,
     "bh": 421.66,
-    "bl": 296.9,
-    "w": 42.0,
-    "pre": -35.7,
+    "bl": 290.13,
+    "w": 45.3,
+    "pre": -33.2,
     "rng": false
    },
    "lf": {
@@ -28448,10 +28460,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     668.0
-    ],
     [
      "26.06",
      626.84
@@ -28947,35 +28955,37 @@
     [
      "21.12",
      317.75
+    ],
+    [
+     "23.12",
+     294.96
     ]
    ]
   },
   "ULTA": {
-   "price": 611.43,
-   "chg": -3.77,
+   "price": 614.35,
+   "chg": 0.48,
    "hi52": 706.82,
    "lo52": 450.75,
-   "sma50": 632.9308,
-   "sma200": 547.417,
-   "asOf": "2026-12-21",
+   "sma50": 633.8684,
+   "sma200": 547.2777,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": null,
    "action": {
-    "lvl": "warn",
-    "label": "⚠️ Warnung: absichern",
+    "lvl": "hold",
+    "label": "➖ Keine Aktion",
     "why": [
-     "Schluss unter SMA 50 – kurzfristiger Trend gebrochen"
+     "Aufwärtstrend intakt"
     ],
-    "idea": "Stop nachziehen, nächste Unterstützung SMA 200 (547,42)",
+    "idea": "Halten bzw. abwarten",
     "stop": null,
-    "rsi": 43.5,
-    "p20": -0.7,
-    "dd": -13.5,
+    "rsi": 44.4,
+    "p20": -1.71,
+    "dd": -13.08,
     "trend": "auf",
-    "ev": [
-     "br50"
-    ],
-    "prevLvl": "hold",
+    "ev": [],
+    "prevLvl": "warn",
     "new": true
    },
    "val": {
@@ -29013,10 +29023,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 826600,
-    "avg": 556522,
-    "rvol": 1.49,
-    "rvol5": 1.51
+    "v": 37724,
+    "avg": 565372,
+    "rvol": 0.07,
+    "rvol5": 1.15
    },
    "mm": {
     "c": [
@@ -29031,26 +29041,26 @@
     ],
     "n": 6,
     "of": 8,
-    "s50": 632.9308,
-    "s150": 550.5679,
-    "s200": 547.417,
-    "s200m": 551.8761,
+    "s50": 633.8684,
+    "s150": 551.4531,
+    "s200": 547.2777,
+    "s200m": 551.5652,
     "hi": 706.82,
     "lo": 450.75,
-    "rs": 15.1,
-    "spxRs": 1.8,
-    "rsRank": 72
+    "rs": 15.2,
+    "spxRs": 2.0,
+    "rsRank": 74
    },
    "wyk": {
-    "ph": "Seitwärts nach Anstieg – Richtung offen",
-    "ev": "Bruch unter die Spanne mit hohem Volumen (Sign of Weakness)",
+    "ph": "Distribution möglich – Topbildung, Angebot überwiegt",
+    "ev": null,
     "sc": -2,
-    "conf": "niedrig",
-    "ud": 0.88,
+    "conf": "mittel",
+    "ud": 0.84,
     "bh": 673.89,
-    "bl": 615.74,
-    "w": 9.4,
-    "pre": 35.5,
+    "bl": 599.2,
+    "w": 12.5,
+    "pre": 38.5,
     "rng": true
    },
    "lf": {
@@ -29066,10 +29076,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     485.52
-    ],
     [
      "26.06",
      488.45
@@ -29565,36 +29571,38 @@
     [
      "21.12",
      611.43
+    ],
+    [
+     "23.12",
+     614.35
     ]
    ]
   },
   "MARA": {
-   "price": 4.57,
-   "chg": -9.33,
+   "price": 4.6101,
+   "chg": 0.88,
    "hi52": 14.85,
    "lo52": 4.31,
-   "sma50": 6.3514,
-   "sma200": 10.2551,
-   "asOf": "2026-12-21",
+   "sma50": 6.2548,
+   "sma200": 10.2349,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-24",
    "action": {
-    "lvl": "danger",
-    "label": "🚨 Dringend: Verkauf / Stop prüfen",
+    "lvl": "warn",
+    "label": "⚠️ Warnung: absichern",
     "why": [
-     "Kurssturz -9,3 % unter SMA 50"
+     "Abwärtstrend, 69 % unter 52W-Hoch"
     ],
-    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 39.7,
-    "p20": -10.22,
-    "dd": -69.23,
+    "rsi": 40.2,
+    "p20": -17.38,
+    "dd": -68.96,
     "trend": "ab",
-    "ev": [
-     "crash"
-    ],
-    "prevLvl": "warn",
-    "new": true
+    "ev": [],
+    "prevLvl": "danger",
+    "new": false
    },
    "val": {
     "fund": {
@@ -29631,10 +29639,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 35663900,
-    "avg": 38201416,
-    "rvol": 0.93,
-    "rvol5": 0.86
+    "v": 4500296,
+    "avg": 38211044,
+    "rvol": 0.12,
+    "rvol5": 0.74
    },
    "mm": {
     "c": [
@@ -29649,26 +29657,26 @@
     ],
     "n": 0,
     "of": 8,
-    "s50": 6.3514,
-    "s150": 10.2161,
-    "s200": 10.2551,
-    "s200m": 10.5653,
+    "s50": 6.2548,
+    "s150": 10.1639,
+    "s200": 10.2349,
+    "s200m": 10.5571,
     "hi": 14.85,
     "lo": 4.31,
-    "rs": -60.7,
-    "spxRs": 1.8,
-    "rsRank": 5
+    "rs": -59.4,
+    "spxRs": 2.0,
+    "rsRank": 7
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
-    "ev": "Spring: kurz unter die Spanne gefallen und zurückgekehrt – bei wenig Volumen (gutes Zeichen)",
-    "sc": 0,
+    "ev": null,
+    "sc": -2,
     "conf": "niedrig",
-    "ud": 0.85,
+    "ud": 0.89,
     "bh": 7.66,
-    "bl": 4.38,
-    "w": 74.9,
-    "pre": -44.8,
+    "bl": 4.31,
+    "w": 77.7,
+    "pre": -45.3,
     "rng": false
    },
    "lf": {
@@ -29677,10 +29685,6 @@
     "start": "2025-12-29"
    },
    "hist": [
-    [
-     "25.06",
-     13.88
-    ],
     [
      "26.06",
      14.54
@@ -30176,36 +30180,38 @@
     [
      "21.12",
      4.57
+    ],
+    [
+     "23.12",
+     4.6101
     ]
    ]
   },
   "CLSK": {
-   "price": 5.11,
-   "chg": -7.09,
+   "price": 4.86,
+   "chg": -4.89,
    "hi52": 18.81,
    "lo52": 4.25,
-   "sma50": 6.5563,
-   "sma200": 11.4289,
-   "asOf": "2026-12-21",
+   "sma50": 6.4475,
+   "sma200": 11.4051,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-03",
    "action": {
-    "lvl": "danger",
-    "label": "🚨 Dringend: Verkauf / Stop prüfen",
+    "lvl": "warn",
+    "label": "⚠️ Warnung: absichern",
     "why": [
-     "Kurssturz -7,1 % unter SMA 50"
+     "Abwärtstrend, 74 % unter 52W-Hoch"
     ],
-    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
+    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 45.2,
-    "p20": 4.5,
-    "dd": -72.83,
+    "rsi": 42.9,
+    "p20": -12.12,
+    "dd": -74.16,
     "trend": "ab",
-    "ev": [
-     "crash"
-    ],
-    "prevLvl": "warn",
-    "new": true
+    "ev": [],
+    "prevLvl": "danger",
+    "new": false
    },
    "val": {
     "fund": {
@@ -30242,10 +30248,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 12539800,
-    "avg": 20101268,
-    "rvol": 0.62,
-    "rvol5": 0.9
+    "v": 1997815,
+    "avg": 20145142,
+    "rvol": 0.1,
+    "rvol5": 0.75
    },
    "mm": {
     "c": [
@@ -30260,26 +30266,26 @@
     ],
     "n": 1,
     "of": 8,
-    "s50": 6.5563,
-    "s150": 11.5351,
-    "s200": 11.4289,
-    "s200m": 11.9321,
+    "s50": 6.4475,
+    "s150": 11.4696,
+    "s200": 11.4051,
+    "s200m": 11.9152,
     "hi": 18.81,
     "lo": 4.25,
-    "rs": -61.2,
-    "spxRs": 1.8,
-    "rsRank": 2
+    "rs": -62.3,
+    "spxRs": 2.0,
+    "rsRank": 3
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.72,
+    "ud": 0.74,
     "bh": 8.58,
     "bl": 4.25,
     "w": 101.9,
-    "pre": -38.4,
+    "pre": -39.4,
     "rng": false
    },
    "lf": {
@@ -30288,10 +30294,6 @@
     "start": "2025-12-29"
    },
    "hist": [
-    [
-     "25.06",
-     15.87
-    ],
     [
      "26.06",
      16.33
@@ -30787,30 +30789,34 @@
     [
      "21.12",
      5.11
+    ],
+    [
+     "23.12",
+     4.86
     ]
    ]
   },
   "RIOT": {
-   "price": 17.55,
-   "chg": -4.57,
+   "price": 17.33,
+   "chg": -1.25,
    "hi52": 28.69,
    "lo52": 11.83,
-   "sma50": 16.3386,
-   "sma200": 19.6467,
-   "asOf": "2026-12-21",
+   "sma50": 16.3558,
+   "sma200": 19.6598,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-03-01",
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 39 % unter 52W-Hoch"
+     "Abwärtstrend, 40 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 50.5,
-    "p20": 8.13,
-    "dd": -38.83,
+    "rsi": 49.4,
+    "p20": 1.05,
+    "dd": -39.6,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -30851,10 +30857,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 11848100,
-    "avg": 22283070,
-    "rvol": 0.53,
-    "rvol5": 0.56
+    "v": 1060981,
+    "avg": 22275092,
+    "rvol": 0.05,
+    "rvol5": 0.47
    },
    "mm": {
     "c": [
@@ -30869,26 +30875,26 @@
     ],
     "n": 4,
     "of": 8,
-    "s50": 16.3386,
-    "s150": 20.4417,
-    "s200": 19.6467,
-    "s200m": 19.3977,
+    "s50": 16.3558,
+    "s150": 20.4063,
+    "s200": 19.6598,
+    "s200m": 19.4185,
     "hi": 28.69,
     "lo": 11.83,
-    "rs": -8.9,
-    "spxRs": 1.8,
-    "rsRank": 47
+    "rs": -11.2,
+    "spxRs": 2.0,
+    "rsRank": 45
    },
    "wyk": {
     "ph": "Übergang – kein eindeutiger Trend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 1.3,
+    "ud": 1.25,
     "bh": 20.71,
     "bl": 11.84,
     "w": 74.9,
-    "pre": -43.1,
+    "pre": -40.7,
     "rng": false
    },
    "lf": {
@@ -30904,10 +30910,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     27.76
-    ],
     [
      "26.06",
      28.57
@@ -31403,30 +31405,34 @@
     [
      "21.12",
      17.55
+    ],
+    [
+     "23.12",
+     17.33
     ]
    ]
   },
   "HIVE": {
-   "price": 1.49,
-   "chg": -5.7,
+   "price": 1.555,
+   "chg": 4.36,
    "hi52": 4.9,
    "lo52": 1.16,
-   "sma50": 1.658,
-   "sma200": 2.6525,
-   "asOf": "2026-12-21",
+   "sma50": 1.6411,
+   "sma200": 2.65,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": null,
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 70 % unter 52W-Hoch"
+     "Abwärtstrend, 68 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 50.1,
-    "p20": 28.45,
-    "dd": -69.59,
+    "rsi": 52.8,
+    "p20": 16.04,
+    "dd": -68.27,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -31467,10 +31473,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 11365500,
-    "avg": 11615812,
-    "rvol": 0.98,
-    "rvol5": 1.19
+    "v": 602784,
+    "avg": 11688592,
+    "rvol": 0.05,
+    "rvol5": 0.95
    },
    "mm": {
     "c": [
@@ -31479,32 +31485,32 @@
      false,
      false,
      false,
-     false,
+     true,
      false,
      false
     ],
-    "n": 1,
+    "n": 2,
     "of": 8,
-    "s50": 1.658,
-    "s150": 2.7582,
-    "s200": 2.6525,
-    "s200m": 2.7385,
+    "s50": 1.6411,
+    "s150": 2.7462,
+    "s200": 2.65,
+    "s200m": 2.7342,
     "hi": 4.9,
     "lo": 1.16,
-    "rs": -51.4,
-    "spxRs": 1.8,
-    "rsRank": 8
+    "rs": -47.9,
+    "spxRs": 2.0,
+    "rsRank": 10
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.78,
+    "ud": 0.81,
     "bh": 2.12,
     "bl": 1.16,
     "w": 82.8,
-    "pre": -41.4,
+    "pre": -40.2,
     "rng": false
    },
    "lf": {
@@ -31520,10 +31526,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     3.79
-    ],
     [
      "26.06",
      4.03
@@ -32019,30 +32021,34 @@
     [
      "21.12",
      1.49
+    ],
+    [
+     "23.12",
+     1.555
     ]
    ]
   },
   "CORZ": {
-   "price": 11.32,
-   "chg": -5.35,
+   "price": 10.985,
+   "chg": -2.96,
    "hi52": 29.16,
    "lo52": 10.26,
-   "sma50": 12.7545,
-   "sma200": 18.7142,
-   "asOf": "2026-12-21",
+   "sma50": 12.6738,
+   "sma200": 18.6933,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-03-01",
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 61 % unter 52W-Hoch"
+     "Abwärtstrend, 62 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 46.1,
-    "p20": -0.09,
-    "dd": -61.18,
+    "rsi": 44.2,
+    "p20": -11.12,
+    "dd": -62.33,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -32083,10 +32089,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 13870200,
-    "avg": 17072494,
-    "rvol": 0.81,
-    "rvol5": 1.13
+    "v": 843196,
+    "avg": 17210368,
+    "rvol": 0.05,
+    "rvol5": 0.89
    },
    "mm": {
     "c": [
@@ -32101,14 +32107,14 @@
     ],
     "n": 0,
     "of": 8,
-    "s50": 12.7545,
-    "s150": 18.641,
-    "s200": 18.7142,
-    "s200m": 19.2989,
+    "s50": 12.6738,
+    "s150": 18.5614,
+    "s200": 18.6933,
+    "s200m": 19.2815,
     "hi": 29.16,
     "lo": 10.26,
-    "rs": -38.9,
-    "spxRs": 1.8,
+    "rs": -40.7,
+    "spxRs": 2.0,
     "rsRank": 12
    },
    "wyk": {
@@ -32116,11 +32122,11 @@
     "ev": null,
     "sc": -2,
     "conf": "niedrig",
-    "ud": 1.05,
+    "ud": 1.01,
     "bh": 15.0,
     "bl": 10.26,
     "w": 46.2,
-    "pre": -37.0,
+    "pre": -37.4,
     "rng": false
    },
    "lf": {
@@ -32136,10 +32142,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     27.27
-    ],
     [
      "26.06",
      27.2
@@ -32635,17 +32637,21 @@
     [
      "21.12",
      11.32
+    ],
+    [
+     "23.12",
+     10.985
     ]
    ]
   },
   "ECHO": {
-   "price": 102.12,
-   "chg": 0.08,
+   "price": 102.03,
+   "chg": -0.09,
    "hi52": 141.8,
    "lo52": 83.89,
-   "sma50": 93.7766,
-   "sma200": 103.2377,
-   "asOf": "2026-12-21",
+   "sma50": 93.9152,
+   "sma200": 103.1982,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-03-01",
    "action": {
@@ -32656,9 +32662,9 @@
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 63.0,
-    "p20": 21.2,
-    "dd": -27.98,
+    "rsi": 62.8,
+    "p20": 15.61,
+    "dd": -28.05,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -32699,10 +32705,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 3687200,
-    "avg": 4190768,
-    "rvol": 0.88,
-    "rvol5": 1.22
+    "v": 185720,
+    "avg": 4146576,
+    "rvol": 0.04,
+    "rvol5": 1.11
    },
    "mm": {
     "c": [
@@ -32713,30 +32719,30 @@
      true,
      false,
      false,
-     false
+     true
     ],
-    "n": 1,
+    "n": 2,
     "of": 8,
-    "s50": 93.7766,
-    "s150": 97.2075,
-    "s200": 103.2377,
-    "s200m": 105.1932,
+    "s50": 93.9152,
+    "s150": 96.9776,
+    "s200": 103.1982,
+    "s200m": 105.0794,
     "hi": 141.8,
     "lo": 83.89,
-    "rs": 1.0,
-    "spxRs": 1.8,
-    "rsRank": 57
+    "rs": 2.5,
+    "spxRs": 2.0,
+    "rsRank": 62
    },
    "wyk": {
     "ph": "Übergang – kein eindeutiger Trend",
     "ev": null,
     "sc": 0,
     "conf": "niedrig",
-    "ud": 1.59,
+    "ud": 1.55,
     "bh": 104.16,
     "bl": 84.26,
     "w": 23.6,
-    "pre": -12.1,
+    "pre": -8.0,
     "rng": false
    },
    "lf": {
@@ -32752,10 +32758,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     97.19
-    ],
     [
      "26.06",
      97.3
@@ -33251,17 +33253,21 @@
     [
      "21.12",
      102.12
+    ],
+    [
+     "23.12",
+     102.03
     ]
    ]
   },
   "BABA": {
-   "price": 84.72,
-   "chg": 1.29,
+   "price": 84.69,
+   "chg": -0.04,
    "hi52": 177.18,
    "lo52": 81.08,
-   "sma50": 94.9008,
-   "sma200": 114.3675,
-   "asOf": "2026-12-21",
+   "sma50": 94.379,
+   "sma200": 114.1277,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-03-17",
    "action": {
@@ -33273,8 +33279,8 @@
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
     "rsi": 40.7,
-    "p20": 4.49,
-    "dd": -52.18,
+    "p20": -1.57,
+    "dd": -52.2,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -33315,10 +33321,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 10205800,
-    "avg": 10537316,
-    "rvol": 0.97,
-    "rvol5": 0.93
+    "v": 1825722,
+    "avg": 10494420,
+    "rvol": 0.17,
+    "rvol5": 0.75
    },
    "mm": {
     "c": [
@@ -33333,26 +33339,26 @@
     ],
     "n": 0,
     "of": 8,
-    "s50": 94.9008,
-    "s150": 108.5093,
-    "s200": 114.3675,
-    "s200m": 121.2146,
+    "s50": 94.379,
+    "s150": 108.1696,
+    "s200": 114.1277,
+    "s200m": 120.8312,
     "hi": 177.18,
     "lo": 81.08,
-    "rs": -29.4,
-    "spxRs": 1.8,
-    "rsRank": 22
+    "rs": -27.6,
+    "spxRs": 2.0,
+    "rsRank": 27
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.82,
+    "ud": 0.78,
     "bh": 109.45,
     "bl": 81.08,
     "w": 35.0,
-    "pre": 4.3,
+    "pre": 2.4,
     "rng": false
    },
    "lf": {
@@ -33368,10 +33374,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     95.07
-    ],
     [
      "26.06",
      94.81
@@ -33867,41 +33869,48 @@
     [
      "21.12",
      84.72
+    ],
+    [
+     "23.12",
+     84.69
     ]
    ]
   },
   "HYNIX": {
-   "price": 1177000.0,
-   "chg": -0.42,
+   "price": 1182000.0,
+   "chg": -5.21,
    "hi52": 2919000.0,
    "lo52": 530000.0,
-   "sma50": 1236940.0,
-   "sma200": 1562355.0,
-   "asOf": "2026-12-23",
+   "sma50": 1241780.0,
+   "sma200": 1560715.0,
+   "asOf": "2026-12-22",
    "currency": "KRW",
    "earn": null,
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
+     "Schluss unter SMA 50 – kurzfristiger Trend gebrochen",
      "Abwärtstrend, 60 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 46.1,
-    "p20": 14.27,
-    "dd": -59.68,
+    "rsi": 46.4,
+    "p20": 2.07,
+    "dd": -59.51,
     "trend": "ab",
-    "ev": [],
+    "ev": [
+     "br50"
+    ],
     "prevLvl": "warn",
     "new": false
    },
    "val": null,
    "vol": {
-    "v": 1901524,
-    "avg": 3742902,
-    "rvol": 0.51,
-    "rvol5": 0.67
+    "v": 1764513,
+    "avg": 3816727,
+    "rvol": 0.46,
+    "rvol5": 0.75
    },
    "mm": {
     "c": [
@@ -33916,26 +33925,26 @@
     ],
     "n": 3,
     "of": 8,
-    "s50": 1236940.0,
-    "s150": 1696220.0,
-    "s200": 1562355.0,
-    "s200m": 1532005.0,
+    "s50": 1241780.0,
+    "s150": 1700500.0,
+    "s200": 1560715.0,
+    "s200m": 1530420.0,
     "hi": 2919000.0,
     "lo": 530000.0,
-    "rs": -1.8,
-    "spxRs": 1.8,
-    "rsRank": 54
+    "rs": -3.3,
+    "spxRs": 2.0,
+    "rsRank": 55
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "niedrig",
-    "ud": 1.08,
+    "ud": 1.17,
     "bh": 1526000.0,
     "bl": 1030000.0,
     "w": 48.2,
-    "pre": -40.4,
+    "pre": -43.9,
     "rng": false
    },
    "lf": {
@@ -33951,6 +33960,10 @@
     }
    },
    "hist": [
+    [
+     "23.06",
+     2555000.0
+    ],
     [
      "24.06",
      2621000.0
@@ -34446,34 +34459,30 @@
     [
      "22.12",
      1182000.0
-    ],
-    [
-     "23.12",
-     1177000.0
     ]
    ]
   },
   "LNVGY": {
-   "price": 48.69,
-   "chg": -0.33,
+   "price": 45.91,
+   "chg": -5.71,
    "hi52": 95.82,
    "lo52": 22.31,
-   "sma50": 52.2174,
-   "sma200": 54.6091,
-   "asOf": "2026-12-21",
+   "sma50": 51.4978,
+   "sma200": 54.7203,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": null,
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 49 % unter 52W-Hoch"
+     "Abwärtstrend, 52 % unter 52W-Hoch"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 50.5,
-    "p20": 22.34,
-    "dd": -49.19,
+    "rsi": 45.2,
+    "p20": -7.9,
+    "dd": -52.09,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -34514,10 +34523,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 91600,
-    "avg": 169352,
-    "rvol": 0.54,
-    "rvol5": 0.7
+    "v": 2200,
+    "avg": 169714,
+    "rvol": 0.01,
+    "rvol5": 0.57
    },
    "mm": {
     "c": [
@@ -34532,26 +34541,26 @@
     ],
     "n": 4,
     "of": 8,
-    "s50": 52.2174,
-    "s150": 63.6733,
-    "s200": 54.6091,
-    "s200m": 52.2292,
+    "s50": 51.4978,
+    "s150": 63.7632,
+    "s200": 54.7203,
+    "s200m": 52.3101,
     "hi": 95.82,
     "lo": 22.31,
-    "rs": 19.9,
-    "spxRs": 1.8,
-    "rsRank": 77
+    "rs": 12.9,
+    "spxRs": 2.0,
+    "rsRank": 72
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.76,
+    "ud": 0.8,
     "bh": 61.01,
     "bl": 39.8,
     "w": 53.3,
-    "pre": -0.6,
+    "pre": 9.9,
     "rng": false
    },
    "lf": {
@@ -34567,10 +34576,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     60.5
-    ],
     [
      "26.06",
      60.47
@@ -35066,12 +35071,16 @@
     [
      "21.12",
      48.69
+    ],
+    [
+     "23.12",
+     45.91
     ]
    ]
   },
   "EZJ": {
-   "price": 6.96,
-   "chg": 0.0,
+   "price": 6.961,
+   "chg": 0.01,
    "hi52": 7.0,
    "lo52": 3.397,
    "sma50": 6.8866,
@@ -35088,9 +35097,9 @@
     ],
     "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,89 (-1,1 %)",
     "stop": 6.8866,
-    "rsi": 59.1,
-    "p20": 1.02,
-    "dd": -0.57,
+    "rsi": 59.3,
+    "p20": 1.03,
+    "dd": -0.56,
     "trend": "auf",
     "ev": [
      "high"
@@ -35125,10 +35134,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 338531,
+    "v": 454701,
     "avg": 3188807,
-    "rvol": 0.11,
-    "rvol5": 0.79
+    "rvol": 0.14,
+    "rvol5": 0.8
    },
    "mm": {
     "c": [
@@ -35150,7 +35159,7 @@
     "hi": 7.0,
     "lo": 3.397,
     "rs": 31.6,
-    "spxRs": 1.8,
+    "spxRs": 2.0,
     "rsRank": 84
    },
    "wyk": {
@@ -35158,7 +35167,7 @@
     "ev": null,
     "sc": 1,
     "conf": "mittel",
-    "ud": 1.29,
+    "ud": 1.3,
     "bh": 7.0,
     "bl": 6.79,
     "w": 3.1,
@@ -35681,18 +35690,18 @@
     ],
     [
      "23.12",
-     6.96
+     6.961
     ]
    ]
   },
   "KTOS": {
-   "price": 34.78,
-   "chg": 3.85,
+   "price": 34.93,
+   "chg": 0.43,
    "hi52": 130.72,
    "lo52": 26.89,
-   "sma50": 34.9344,
-   "sma200": 52.4277,
-   "asOf": "2026-12-21",
+   "sma50": 34.8006,
+   "sma200": 52.14,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-22",
    "action": {
@@ -35704,9 +35713,9 @@
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 57.4,
-    "p20": 29.34,
-    "dd": -73.39,
+    "rsi": 57.9,
+    "p20": 22.56,
+    "dd": -73.28,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -35747,10 +35756,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 4128500,
-    "avg": 4432514,
-    "rvol": 0.93,
-    "rvol5": 0.97
+    "v": 305744,
+    "avg": 4431286,
+    "rvol": 0.07,
+    "rvol5": 0.81
    },
    "mm": {
     "c": [
@@ -35758,33 +35767,33 @@
      false,
      false,
      false,
-     false,
+     true,
      false,
      false,
      false
     ],
-    "n": 0,
+    "n": 1,
     "of": 8,
-    "s50": 34.9344,
-    "s150": 46.1856,
-    "s200": 52.4277,
-    "s200m": 58.7519,
+    "s50": 34.8006,
+    "s150": 46.062,
+    "s200": 52.14,
+    "s200m": 58.4601,
     "hi": 130.72,
     "lo": 26.89,
-    "rs": -38.6,
-    "spxRs": 1.8,
-    "rsRank": 13
+    "rs": -36.9,
+    "spxRs": 2.0,
+    "rsRank": 18
    },
    "wyk": {
-    "ph": "Markdown – Abwärtsphase",
+    "ph": "Übergang – kein eindeutiger Trend",
     "ev": null,
-    "sc": -2,
+    "sc": 0,
     "conf": "niedrig",
-    "ud": 0.94,
+    "ud": 0.91,
     "bh": 43.59,
     "bl": 26.89,
     "w": 62.1,
-    "pre": -27.0,
+    "pre": -22.8,
     "rng": false
    },
    "lf": {
@@ -35800,10 +35809,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     46.32
-    ],
     [
      "26.06",
      47.21
@@ -36299,31 +36304,35 @@
     [
      "21.12",
      34.78
+    ],
+    [
+     "23.12",
+     34.93
     ]
    ]
   },
   "NBIS": {
-   "price": 99.37,
-   "chg": -6.4,
+   "price": 93.7,
+   "chg": -5.71,
    "hi52": 286.69,
    "lo52": 73.87,
-   "sma50": 127.7418,
-   "sma200": 179.7053,
-   "asOf": "2026-12-21",
+   "sma50": 125.4146,
+   "sma200": 179.6991,
+   "asOf": "2026-12-23",
    "currency": "USD",
    "earn": "2027-02-10",
    "action": {
     "lvl": "warn",
     "label": "⚠️ Warnung: absichern",
     "why": [
-     "Abwärtstrend, 65 % unter 52W-Hoch",
+     "Abwärtstrend, 67 % unter 52W-Hoch",
      "Dazu: hoch bewertet"
     ],
     "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
     "stop": null,
-    "rsi": 46.4,
-    "p20": 22.21,
-    "dd": -65.34,
+    "rsi": 43.8,
+    "p20": -4.19,
+    "dd": -67.32,
     "trend": "ab",
     "ev": [],
     "prevLvl": "warn",
@@ -36364,10 +36373,10 @@
     "asOf": "2026-12-23"
    },
    "vol": {
-    "v": 18856000,
-    "avg": 27835402,
-    "rvol": 0.68,
-    "rvol5": 0.78
+    "v": 2210033,
+    "avg": 28021294,
+    "rvol": 0.08,
+    "rvol5": 0.67
    },
    "mm": {
     "c": [
@@ -36376,32 +36385,32 @@
      false,
      false,
      false,
-     true,
+     false,
      false,
      false
     ],
-    "n": 2,
+    "n": 1,
     "of": 8,
-    "s50": 127.7418,
-    "s150": 191.9996,
-    "s200": 179.7053,
-    "s200m": 179.7103,
+    "s50": 125.4146,
+    "s150": 191.3061,
+    "s200": 179.6991,
+    "s200m": 179.7475,
     "hi": 286.69,
     "lo": 73.87,
-    "rs": -33.1,
-    "spxRs": 1.8,
-    "rsRank": 18
+    "rs": -39.0,
+    "spxRs": 2.0,
+    "rsRank": 13
    },
    "wyk": {
     "ph": "Markdown – Abwärtsphase",
     "ev": null,
     "sc": -2,
     "conf": "mittel",
-    "ud": 0.69,
+    "ud": 0.72,
     "bh": 182.34,
     "bl": 81.31,
     "w": 124.3,
-    "pre": -28.9,
+    "pre": -20.0,
     "rng": false
    },
    "lf": {
@@ -36417,10 +36426,6 @@
     }
    },
    "hist": [
-    [
-     "25.06",
-     256.63
-    ],
     [
      "26.06",
      240.3
@@ -36916,6 +36921,10 @@
     [
      "21.12",
      99.37
+    ],
+    [
+     "23.12",
+     93.7
     ]
    ]
   }
