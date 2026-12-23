@@ -150,9 +150,9 @@
   "risiken": "Der Gewinn je Aktie ging im Quartal um knapp 20 % zurück und der Gewinn der SEC-Zahlen sank um 16,5 %. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,47 spürbar, und die Bewertung lässt wenig Spielraum bei Enttäuschungen."
  },
  "ALAB": {
-  "asOf": "2026-12-23T15:06+00:00",
+  "asOf": "2026-12-23T22:36+00:00",
   "basis": "2026-12-23",
-  "bilanz": "Netto-Cash, hohe Marge, keine Schulden",
+  "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
@@ -160,19 +160,19 @@
     "typ": "ok"
    },
    {
-    "text": "Kurs unter 50-Tage-Linie, Trend gebrochen",
-    "typ": "bad"
+    "text": "Abwärtstrend, Kurs 56 % unter Hoch",
+    "typ": "warn"
    },
    {
-    "text": "Put/Call 1,26, Anleger eher vorsichtig",
-    "typ": "warn"
+    "text": "Beta 3,98, sehr starke Kursschwankungen",
+    "typ": "bad"
    }
   ],
-  "fazit": "Astera Labs notiert bei 207,57 USD und liegt damit 7,5 % unter der 50-Tage-Linie, der Trend ist klar gebrochen (Signal: Verkauf/Stop prüfen). Die Aktie ist mit KGV 85 und PEG 2,9 ambitioniert bewertet, das Umsatzwachstum von 115 % deckt dies nur teilweise. Analysten sehen im Schnitt 326 USD Kursziel (57 % Potenzial) bei 22 Kaufempfehlungen und 9 Halteempfehlungen. Aktuelles Thema sind neue Chip-Exportbeschränkungen, die die Aktie am 22.12. um 7 % drückten. Insider verkauften in den letzten 90 Tagen für 92 Mio. USD, ohne Käufe.",
-  "lvl": "danger",
+  "fazit": "Astera Labs notiert bei 211,97 USD und liegt 56 % unter dem 52-Wochen-Hoch, der Trend ist laut Scanner abwärts gerichtet. Die Bewertung gilt als ambitioniert: PEG 2,9 und KUV 25,2, gedeckt nur durch sehr hohes Umsatzwachstum von 115 %. Analysten sehen im Schnitt 326 USD Kursziel, was rund 54 % Aufwärtspotenzial bedeutet, bei 24 Analysten mit überwiegend Kaufempfehlungen. Aktuelles Thema sind Chip-Exportbeschränkungen, die am 22.12. den Kurs um 7 % drückten.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Kurs ist 57 % vom 52-Wochen-Hoch entfernt und die Aktie schwankt stark (Beta 3,98). Neue Exportregeln für Chips könnten das Geschäft mit KI-Infrastruktur zusätzlich belasten."
+  "risiken": "Neue US-Exportbeschränkungen für Chips können das Geschäft belasten, zudem ist die Aktie mit Beta 3,98 sehr schwankungsanfällig. Insider haben in den letzten 90 Tagen Aktien für 92 Mio. USD verkauft, ohne Käufe."
  },
  "ALV": {
   "asOf": "2026-12-21T09:05+00:00",
@@ -1100,9 +1100,9 @@
   "risiken": "Der letzte Quartalsgewinn je Aktie lag 17,6 % unter Erwartung und der Gewinn schrumpfte deutlich. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,86 hoch."
  },
  "FOXA": {
-  "asOf": "2026-12-23T03:05+00:00",
-  "basis": "2026-12-21",
-  "bilanz": "Solide Liquidität, moderate Verschuldung, Nettomarge 11 %",
+  "asOf": "2026-12-23T22:36+00:00",
+  "basis": "2026-12-23",
+  "bilanz": "Solide Liquidität, moderate Verschuldung",
   "bilanzKlasse": "g",
   "chips": [
    {
@@ -1110,19 +1110,19 @@
     "typ": "ok"
    },
    {
-    "text": "Bewertung hoch, PEG 3,1",
-    "typ": "warn"
+    "text": "PEG 3,1, Bewertung deutlich überhöht",
+    "typ": "bad"
    },
    {
-    "text": "Keine Verkaufsempfehlungen unter Analysten",
-    "typ": "ok"
+    "text": "Put/Call-Verhältnis 3,46, vorsichtige Anleger",
+    "typ": "warn"
    }
   ],
-  "fazit": "Die Fox-Aktie liegt nahe am 52-Wochen-Hoch und zeigt einen Aufwärtstrend mit Kurs über SMA 50 und 200, das Signal lautet jedoch nur 'Auf dem Radar'. Bewertet ist sie als teuer, das KGV liegt bei 19,2 und der PEG bei 3,1, da das Gewinnwachstum mit 6 % gering ausfällt. Die Analysten sehen im Schnitt 13 % Potenzial bei einem Kursziel von 81,14 USD, und die letzten Quartalszahlen übertrafen die Erwartungen deutlich. Aktuelles Thema aus den News ist die Goldman-Hochstufung auf Kaufen wegen des Roku-Deals.",
-  "lvl": "watch",
+  "fazit": "Fox steht mit 72,78 USD knapp 4,4 % unter dem 52-Wochen-Hoch in einem Aufwärtstrend, der Scanner sieht eine Einstiegsprüfung, warnt aber vor hoher Bewertung. Mit einem KGV von 19,2 und einem PEG von 3,1 ist die Aktie teuer, das Gewinnwachstum liegt nur bei 6 %. Analysten sehen im Schnitt 11,9 % Potenzial bis 81,48 USD, und die Quartalszahlen wurden mit 18,9 % Gewinnübertreffung deutlich geschlagen. Das wichtigste Thema ist der Roku-Kauf für 22 Mrd. USD, nach dem die Aktie trotz starker WM-Übertragungen nachgab.",
+  "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist hoch, sodass ein Rückschlag wahrscheinlicher ist, und das Gewinnwachstum bleibt mit 6 % schwach. Zudem drohen laut Schlagzeilen höhere TV-Kosten durch das College-Sport-Gesetz."
+  "risiken": "Die Bewertung ist hoch, das Gewinnwachstum im Verhältnis dazu gering, und der Roku-Kauf belastet den Kurs. Das Put/Call-Verhältnis von 3,46 deutet auf eine vorsichtige Optionsstimmung hin."
  },
  "FROG": {
   "asOf": "2026-12-21T09:05+00:00",
@@ -1198,6 +1198,31 @@
   "model": "claude-haiku-5-5",
   "period": null,
   "risiken": "Das Marktumfeld ist gemischt: Der S&P 500 und der Nasdaq 100 liegen leicht unter ihren 200-Tage-Linien, und die Rendite zehnjähriger US-Staatsanleihen liegt bei 5,01 %."
+ },
+ "GE": {
+  "asOf": "2026-12-23T22:36+00:00",
+  "basis": "2026-12-23",
+  "bilanz": "Gute Margen, hohe Verschuldung",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Letzte 4 Quartale über Erwartung",
+    "typ": "ok"
+   },
+   {
+    "text": "Ambitionierte Bewertung, KGV 40",
+    "typ": "warn"
+   },
+   {
+    "text": "Liquiditätsgrad knapp unter 1",
+    "typ": "warn"
+   }
+  ],
+  "fazit": "GE Aerospace notiert bei 356,07 USD, 6,6 % unter dem 52-Wochen-Hoch, und liegt laut Regel im Bereich Auf dem Radar ohne klares Trendsignal. Die Aktie gilt als ambitioniert bewertet (KGV 40, PEG 1,9). Die 22 Analysten sehen im Schnitt ein Kursziel von 377,68 USD, rund 6 % über dem Kurs, bei 13 Kaufempfehlungen mit starkem Kauf und 4 Halten. Im Fokus stehen die Quartalszahlen mit 8,9 % über den Erwartungen sowie Berichte über eine mögliche Überbewertung.",
+  "lvl": "watch",
+  "model": "claude-haiku-5-5",
+  "period": "2026-09-30",
+  "risiken": "Die Bewertung ist hoch, und das Kurs-Gewinn-Verhältnis verlangt weiteres Wachstum. Die Verschuldung liegt bei 1,1 zum Eigenkapital, die Liquidität ist mit 0,98 knapp, und die Analysten-Spanne reicht bis 245 USD."
  },
  "GEHC": {
   "asOf": "2026-12-08T07:35+00:00",
@@ -1525,29 +1550,29 @@
   "risiken": "Die Free-Cashflow-Marge liegt bei -181 %, und die Aktienanzahl ist zum Vorjahr um 22 % gestiegen. Mit einem Beta von 3,47 reagiert der Kurs stark auf Marktschwankungen."
  },
  "IREN": {
-  "asOf": "2026-12-23T15:06+00:00",
+  "asOf": "2026-12-23T22:36+00:00",
   "basis": "2026-12-23",
-  "bilanz": "Netto-Cash, aber hohe Verluste",
-  "bilanzKlasse": "a",
+  "bilanz": "hohe Verschuldung, Verluste",
+  "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Kurs 8,4 % unter SMA 50",
+    "text": "Gewinn im Quartal stark negativ, Nettomarge -194 %",
     "typ": "bad"
    },
    {
-    "text": "Leerverkaufsquote über 31 % des Streubesitzes",
+    "text": "Leerverkaufsquote bei 31,7 % des Streubesitzes",
     "typ": "warn"
    },
    {
-    "text": "Analysten mehrheitlich kaufend, Kursziel 48 USD",
+    "text": "Bruttomarge bei 73 %, Liquiditätsgrad 1,6",
     "typ": "ok"
    }
   ],
-  "fazit": "Die Aktie notiert deutlich unter ihrer 50-Tage-Linie mit schwachem RSI und gilt laut Trend-Signal als Warnfall, das Volumen ist dabei sehr gering. Bewertet wird sie als ambitioniert mit einem Kurs-Umsatz-Verhältnis von 8,2, und die letzten Zahlen blieben knapp unter den Erwartungen. Analysten sehen im Schnitt ein Kursziel von 48,15 USD, und die Leerverkaufsquote liegt mit 31,7 % des Streubesitzes sehr hoch. Das wichtigste Thema sind Berichte über ein Chipgesetz, das die GPU-Vermietung ins Visier nimmt.",
-  "lvl": "danger",
+  "fazit": "IREN notiert bei 12,65 USD, rund 81 % unter dem 52-Wochen-Hoch, und befindet sich im Abwärtstrend mit RSI 39,6. Das KUV von 8,2 gilt als ambitioniert, das Quartal lag leicht unter den Erwartungen und verfehlte den Gewinn je Aktie knapp. Analysten sehen ein Kursziel von im Schnitt 48,15 USD, die Spanne reicht aber von 20 bis 80 USD. Aktuell dominieren Schlagzeilen über ein mögliches Chipgesetz, das die GPU-Vermietung ins Visier nimmt, und der Kursrückgang um 6,3 % am Schlusstag.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Umsatz ging im letzten Quartal laut SEC-Zahlen um 5 % zurück, und der Nettoverlust betrug 168 % gegenüber dem Vorjahr. Das Beta von 4,56 zeigt stark überdurchschnittliche Kursschwankungen."
+  "risiken": "Das Chipgesetz könnte das GPU-Vermietungsgeschäft direkt belasten, zudem ist das Umsatzwachstum zuletzt negativ. Die Nettomarge liegt bei minus 194 % und der Gewinn schrumpft deutlich."
  },
  "KEYS": {
   "asOf": "2026-12-21T22:36+00:00",
@@ -1800,17 +1825,17 @@
   "risiken": "Die Bewertung ist sehr hoch und die Nettomarge liegt bei -110,46 %, bei Rückschlägen droht daher erhebliches Abwärtspotenzial. Die Kurszielspanne reicht von 45 bis 270 USD, und eine Leerverkaufsquote von 9,01 % zeigt eine spürbare Wettposition gegen die Aktie."
  },
  "MRVL": {
-  "asOf": "2026-12-23T15:06+00:00",
+  "asOf": "2026-12-23T22:36+00:00",
   "basis": "2026-12-23",
-  "bilanz": "Solide Liquidität, moderate Verschuldung",
+  "bilanz": "Netto-Cash-Position, gute Liquidität",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Kurs unter 50-Tage-Linie, Trend negativ",
+    "text": "Abwärtstrend, 48 % unter 52-Wochen-Hoch",
     "typ": "bad"
    },
    {
-    "text": "KGV 107 bei Gewinnrückgang von 45 %",
+    "text": "KGV 107 bei schrumpfendem Gewinn",
     "typ": "warn"
    },
    {
@@ -1818,11 +1843,11 @@
     "typ": "ok"
    }
   ],
-  "fazit": "Marvell notiert mit 160,93 USD rund 49 % unter dem 52-Wochen-Hoch und liegt 8 % unter der 50-Tage-Linie; das Signal ist klar negativ. Die Bewertung wirkt teuer: KGV von 107 bei sinkendem Gewinn, während das erwartete KGV bei 18 liegt. Analysten sehen im Schnitt 254,86 USD Kursziel (58 % Potenzial) bei überwiegend Kaufempfehlungen. Aktuelles Thema sind China-Exportrisiken und Chipwerte-Schwäche; die Quartalszahlen verfehlten die Erwartung knapp.",
-  "lvl": "danger",
+  "fazit": "Marvell notiert bei 164,58 USD, rund 48 % unter dem 52-Wochen-Hoch, im Abwärtstrend mit Warnsignal zum Absichern. Die Bewertung ist mit einem KGV von 107 bei schrumpfendem Gewinn hoch, und das letzte Quartal lag knapp unter den Erwartungen. Analysten sehen im Schnitt 254,86 USD Kursziel bei 38 Einschätzungen, die meisten lauten Kaufen. Das wichtigste Thema in den News ist ein möglicher China-Risikofaktor rund um einen MRVL-LITE-Deal.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Größte Risiken sind Exportbeschränkungen und China-Geschäft sowie der Gewinnrückgang bei hoher Bewertung. Der Kurs reagiert mit hohem Beta von 2,3 stark auf Marktschwankungen."
+  "risiken": "Der Gewinn je Aktie fiel im Quartal um rund 66 % zum Vorjahr, während die Bewertung hoch bleibt. Der Kurs ist stark schwankungsanfällig mit Beta 2,3, und der China-Bezug des Deals kann zusätzlichen Druck erzeugen."
  },
  "MU": {
   "asOf": "2026-12-23T15:06+00:00",
@@ -2100,13 +2125,13 @@
   "risiken": "Die Bewertung ist sehr hoch, sodass Rückschläge bei enttäuschenden Zahlen deutlich ausfallen könnten. Der Gewinn ist laut Fakten um 61 % gesunken und die Liquidität ist mit einem Liquiditätsgrad von 0,66 angespannt."
  },
  "PLTR": {
-  "asOf": "2026-12-18T22:43+00:00",
-  "basis": "2026-12-18",
-  "bilanz": "Keine Schulden, sehr profitabel",
+  "asOf": "2026-12-23T22:36+00:00",
+  "basis": "2026-12-23",
+  "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Letzte vier Quartale über Erwartung",
+    "text": "Letzte Quartalszahlen über Erwartung, 4 von 4 übertroffen",
     "typ": "ok"
    },
    {
@@ -2114,15 +2139,15 @@
     "typ": "warn"
    },
    {
-    "text": "Bruttomarge 84,7 %, Nettomarge 50,3 %",
-    "typ": "ok"
+    "text": "Insider-Verkäufe deutlich über Käufen",
+    "typ": "bad"
    }
   ],
-  "fazit": "Palantir notiert mit 204,26 USD nahe dem 52-Wochen-Hoch (2,3 % darunter) in einem Aufwärtstrend, das Scanner-Signal lautet Einstieg prüfen. Die Bewertung ist ambitioniert: KGV ttm 127,9 und PEG 2,7, das Kurs-Umsatz-Verhältnis von 64,4 wird nur durch 87 % Umsatzwachstum gedeckt. Die 31 Analysten sehen im Schnitt 222,58 USD Kursziel (ca. 9 % Potenzial), 32 von 42 Empfehlungen sind Kauf. Aktuelles Thema sind Berichte über ein sich verlangsamendes Vertragswachstum.",
+  "fazit": "Palantir notiert mit 207,83 USD nahe dem 52-Wochen-Hoch von 209,05 USD (0,6 % darunter) in einem Aufwärtstrend, das Signal lautet Einstieg prüfen. Bewertet ist die Aktie ambitioniert: KGV ttm 136, KUV 68,4 und PEG 2,7, getragen von Umsatzwachstum von 87 %. Analysten sehen im Schnitt ein Kursziel von 224,84 USD, rund 8 % über dem Kurs, bei 33 Analysten mit überwiegend Kauf-Empfehlungen. Das wichtigste Thema sind die Schlagzeilen zu JPMorgan-Einschätzung und Cathie Woods Verkäufen.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist sehr hoch (KUV 64,4, PEG 2,7), sodass Enttäuschungen beim Wachstum stark ins Gewicht fallen. Das Beta von 1,55 bedeutet überdurchschnittliche Kursschwankungen."
+  "risiken": "Die hohe Bewertung lässt wenig Spielraum, falls Wachstum oder Quartalszahlen enttäuschen. Insider verkauften in den letzten 90 Tagen deutlich mehr als sie kauften, zudem ist das Beta mit 1,59 erhöht."
  },
  "PTC": {
   "asOf": "2026-12-22T09:34+00:00",
@@ -2598,6 +2623,31 @@
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
   "risiken": "Die Strafe wegen Überberechnung bei Medicare-Advantage-Patienten und die schwache Marge (Nettomarge 3,5 %) belasten. Die Umsätze stagnieren zum Vorjahr, und drei US-Abgeordnete haben in den letzten 90 Tagen verkauft."
+ },
+ "VRSK": {
+  "asOf": "2026-12-23T22:36+00:00",
+  "basis": "2026-12-23",
+  "bilanz": "hohe Verschuldung, aber sehr profitabel",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Nettomarge 27,7 %, Bruttomarge 70,2 %",
+    "typ": "ok"
+   },
+   {
+    "text": "KGV ttm 33,1, PEG 2,7 hoch",
+    "typ": "warn"
+   },
+   {
+    "text": "Insider verkauften 4,73 Mio. USD, keine Käufe",
+    "typ": "bad"
+   }
+  ],
+  "fazit": "Verisk Analytics notiert bei 212,48 USD, rund 5,5 % unter dem 52-Wochen-Hoch, und liegt über SMA 50 und SMA 200 im Aufwärtstrend. Bewertet ist die Aktie ambitioniert: KGV ttm 33,1, PEG 2,7 und KUV 9,2. Analysten sehen im Schnitt 235,64 USD Kursziel, rund 10,9 % Aufschlag, bei 15 Kaufempfehlungen und 11 Halten. Das wichtigste Thema aus den News sind Umsatz- und Gewinnzahlen knapp unter Erwartung sowie Insider-Verkäufe über 4,73 Mio. USD.",
+  "lvl": "watch",
+  "model": "claude-haiku-5-5",
+  "period": "2026-09-30",
+  "risiken": "Die Bewertung ist hoch, während Umsatzwachstum mit 4,9 % moderat ausfällt und das letzte Quartal knapp unter den Erwartungen lag. Die Verschuldung im Verhältnis zum Eigenkapital liegt bei 15,33."
  },
  "XEL": {
   "asOf": "2026-12-15T17:00+00:00",
