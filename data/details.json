@@ -1,54 +1,53 @@
 {
-"updated": "2026-12-22T23:32:20+00:00",
+"updated": "2026-12-23T00:02:48+00:00",
 "av": {
-"date": "2026-12-22",
-"used": 2,
+"date": "2026-12-23",
+"used": 1,
 "ok": [],
 "key": true,
-"last": "2026-12-22T01:04+00:00",
+"last": "2026-12-23T00:04+00:00",
 "premium": [
-"NEWS_SENTIMENT",
-"OVERVIEW"
+"NEWS_SENTIMENT"
 ],
-"msg": "OVERVIEW: nur mit Bezahl-Zugang"
+"msg": "NEWS_SENTIMENT: nur mit Bezahl-Zugang"
 },
 "reddit": {
-"asOf": "2026-12-22T23:02+00:00",
+"asOf": "2026-12-23T00:02+00:00",
 "src": "ApeWisdom (Reddit)",
-"n": 704,
+"n": 710,
 "top": [
 {
 "tk": "NVDA",
 "rank": 1,
-"m": 320,
-"m24": 254,
-"up": 1580,
+"m": 324,
+"m24": 252,
+"up": 1628,
 "r24": 2,
 "name": "NVIDIA"
 },
 {
 "tk": "SPY",
 "rank": 2,
-"m": 276,
-"m24": 285,
-"up": 717,
+"m": 275,
+"m24": 288,
+"up": 705,
 "r24": 1,
 "name": "SPDR S&amp;P 500 ETF Trust"
 },
 {
 "tk": "QQQ",
 "rank": 3,
-"m": 166,
-"m24": 101,
-"up": 781,
+"m": 170,
+"m24": 98,
+"up": 857,
 "r24": 5,
 "name": "Invesco QQQ ETF"
 },
 {
 "tk": "MU",
 "rank": 4,
-"m": 98,
-"m24": 140,
+"m": 100,
+"m24": 135,
 "up": 221,
 "r24": 3,
 "name": "Micron Technology"
@@ -56,122 +55,104 @@
 {
 "tk": "DTE",
 "rank": 5,
-"m": 63,
-"m24": 63,
-"up": 238,
+"m": 62,
+"m24": 64,
+"up": 251,
 "r24": 7,
 "name": "DTE Energy"
 },
 {
-"tk": "AMD",
+"tk": "SPCX",
 "rank": 6,
-"m": 55,
-"m24": 25,
-"up": 205,
+"m": 58,
+"m24": 45,
+"up": 1113,
+"r24": 10,
+"name": "SpaceX"
+},
+{
+"tk": "AMD",
+"rank": 7,
+"m": 54,
+"m24": 27,
+"up": 218,
 "r24": 16,
 "name": "AMD"
 },
 {
-"tk": "SPCX",
-"rank": 7,
-"m": 54,
-"m24": 44,
-"up": 1000,
-"r24": 11,
-"name": "SpaceX"
-},
-{
 "tk": "XRX",
 "rank": 8,
-"m": 50,
-"m24": 13,
-"up": 116,
+"m": 51,
+"m24": 15,
+"up": 111,
 "r24": 32,
 "name": "Xerox"
 },
 {
 "tk": "VOO",
 "rank": 9,
-"m": 39,
-"m24": 18,
-"up": 254,
-"r24": 25,
+"m": 38,
+"m24": 19,
+"up": 284,
+"r24": 22,
 "name": "Vanguard S&amp;P 500 ETF"
 },
 {
-"tk": "VT",
+"tk": "MSTR",
 "rank": 10,
 "m": 38,
-"m24": 11,
-"up": 252,
-"r24": 36,
-"name": "Vanguard Group, Inc. - Vanguard Total World Stock ETF"
-},
-{
-"tk": "MSTR",
-"rank": 11,
-"m": 34,
-"m24": 34,
-"up": 73,
+"m24": 36,
+"up": 84,
 "r24": 14,
 "name": "MicroStrategy"
 },
 {
+"tk": "VT",
+"rank": 11,
+"m": 37,
+"m24": 13,
+"up": 269,
+"r24": 35,
+"name": "Vanguard Group, Inc. - Vanguard Total World Stock ETF"
+},
+{
 "tk": "ASTS",
 "rank": 12,
-"m": 34,
-"m24": 127,
-"up": 59,
+"m": 35,
+"m24": 130,
+"up": 67,
 "r24": 4,
 "name": "AST SpaceMobile"
 },
 {
 "tk": "GOOG",
 "rank": 13,
-"m": 31,
-"m24": 63,
-"up": 105,
+"m": 32,
+"m24": 62,
+"up": 115,
 "r24": 6,
 "name": "Alphabet (Google)"
 },
 {
 "tk": "GOOGL",
 "rank": 14,
-"m": 30,
-"m24": 56,
-"up": 58,
+"m": 31,
+"m24": 55,
+"up": 62,
 "r24": 8,
 "name": "Alphabet (Google)"
 },
 {
 "tk": "TSLA",
 "rank": 15,
-"m": 28,
-"m24": 29,
-"up": 81,
-"r24": 10,
+"m": 29,
+"m24": 28,
+"up": 87,
+"r24": 12,
 "name": "Tesla"
 }
 ],
 "hot": [
-{
-"tk": "AMD",
-"rank": 6,
-"m": 55,
-"m24": 25,
-"up": 205,
-"r24": 16,
-"name": "AMD"
-},
-{
-"tk": "ASML",
-"rank": 17,
-"m": 24,
-"m24": 11,
-"up": 185,
-"r24": 33,
-"name": "ASML"
-},
 {
 "tk": "INTC",
 "rank": 26,
@@ -180,35 +161,53 @@
 "up": 25,
 "r24": 57,
 "name": "Intel"
+},
+{
+"tk": "AMD",
+"rank": 7,
+"m": 54,
+"m24": 27,
+"up": 218,
+"r24": 16,
+"name": "AMD"
+},
+{
+"tk": "ASML",
+"rank": 17,
+"m": 24,
+"m24": 12,
+"up": 191,
+"r24": 33,
+"name": "ASML"
 }
 ]
 },
 "batch": [
-"AMAT",
-"APLD",
-"BE",
-"CRWV",
-"CSCO",
-"DOCN",
-"GLXY",
-"IBM",
-"INTC",
-"IONQ",
-"ORCL",
-"RKLB",
-"STRL",
-"UNH"
+"ALV",
+"AMZN",
+"BABA",
+"CLSK",
+"CORZ",
+"ECHO",
+"G1A.DE",
+"GOOGL",
+"HIVE",
+"HYNIX",
+"MARA",
+"RHM",
+"RIOT",
+"ULTA"
 ],
 "stocks": {
 "MU": {
 "rd": {
 "rank": 4,
-"m": 98,
-"m24": 140,
+"m": 100,
+"m24": 135,
 "up": 221,
 "r24": 3,
 "name": "Micron Technology",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "MU",
 "news": [
@@ -434,12 +433,12 @@
 "NVDA": {
 "rd": {
 "rank": 1,
-"m": 320,
-"m24": 254,
-"up": 1580,
+"m": 324,
+"m24": 252,
+"up": 1628,
 "r24": 2,
 "name": "NVIDIA",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "NVDA",
 "news": [
@@ -664,13 +663,13 @@
 },
 "AMD": {
 "rd": {
-"rank": 6,
-"m": 55,
-"m24": 25,
-"up": 205,
+"rank": 7,
+"m": 54,
+"m24": 27,
+"up": 218,
 "r24": 16,
 "name": "AMD",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "AMD",
 "news": [
@@ -895,13 +894,13 @@
 },
 "TSM": {
 "rd": {
-"rank": 87,
+"rank": 86,
 "m": 3,
 "m24": 1,
 "up": -2,
 "r24": 123,
 "name": "TSMC",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "TSM",
 "news": [
@@ -1128,11 +1127,11 @@
 "rd": {
 "rank": 17,
 "m": 24,
-"m24": 11,
-"up": 185,
+"m24": 12,
+"up": 191,
 "r24": 33,
 "name": "ASML",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "ASML",
 "news": [
@@ -1314,13 +1313,13 @@
 },
 "AAPL": {
 "rd": {
-"rank": 39,
+"rank": 40,
 "m": 9,
-"m24": 13,
+"m24": 10,
 "up": 12,
-"r24": 23,
+"r24": 24,
 "name": "Apple",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "AAPL",
 "news": [
@@ -1545,16 +1544,76 @@
 },
 "AMZN": {
 "rd": {
-"rank": 19,
-"m": 22,
+"rank": 18,
+"m": 23,
 "m24": 15,
-"up": 89,
-"r24": 18,
+"up": 94,
+"r24": 20,
 "name": "Amazon",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "AMZN",
 "news": [
+{
+"id": "5a8d137c-59e5-3319-a7a7-29522e6fadbb",
+"t": "X Energy (XE) Plans 960 MW Small Modular Reactor Project At Beaver Valley",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/energy/articles/x-energy-xe-plans-960-231453387.html",
+"ts": 1797981293,
+"de": "X Energy plant ein 960-MW-Projekt mit kleinen modularen Reaktoren am Beaver Valley",
+"s": "p",
+"r": 3
+},
+{
+"id": "741be27d-70ee-3d74-b56b-455202f6c0e4",
+"t": "AI Shopping Agents “Pose a Huge Threat” to Amazon’s Ad Windfall, per Gary Vaynerchuk. Its Instinct Deal Is the Answer",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/ai-shopping-agents-pose-huge-225220188.html",
+"ts": 1797979940,
+"de": "KI-Shopping-Agenten stellen laut Gary Vaynerchuk eine große Bedrohung für Amazons Werbeeinnahmen dar",
+"s": "n",
+"r": 3
+},
+{
+"id": "d7b376d1-f8e9-3288-ac39-6b1d16f643b2",
+"t": "US judge blocks New York City delivery driver protection law in win for Amazon, Uber",
+"src": "Reuters",
+"url": "https://finance.yahoo.com/news/us-judge-blocks-york-city-223516546.html",
+"ts": 1797979307,
+"de": "US-Richter blockiert Schutzgesetz für Lieferfahrer in New York City – Erfolg für Amazon und Uber",
+"s": "p",
+"r": 4
+},
+{
+"id": "6b2ad7d2-463f-336c-b39a-3d49dd6d2501",
+"t": "Amazon.com (AMZN), Why Is It Getting Fresh Attention Today?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-why-getting-221017841.html",
+"ts": 1797977417,
+"de": "Amazon.com (AMZN): Warum erhält die Aktie heute neue Aufmerksamkeit?",
+"s": "o",
+"r": 2
+},
+{
+"id": "48faea7f-668d-3ff6-ab30-d3e0857813b7",
+"t": "Amazon (AMZN) Ascends While Market Falls: Some Facts to Note",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-ascends-while-market-214503479.html",
+"ts": 1797975903,
+"de": "Amazon (AMZN) steigt, während der Markt fällt: einige Fakten",
+"s": "p",
+"r": 2
+},
+{
+"id": "fh144820205",
+"t": "Amazon (AMZN) Backs 12 Pennsylvania SMRs In Long Term Nuclear Power Deal",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=772d04e272a7142286c3821887bce016b6324f13388d83427eaede14a02e074e",
+"ts": 1797973907,
+"de": "Amazon (AMZN) unterstützt 12 SMRs in Pennsylvania im langfristigen Atomstromvertrag",
+"s": "p",
+"r": 5
+},
 {
 "id": "6845f157-4b33-3709-8c92-10983bc4a568",
 "t": "Amazon inks agreements to support new nuclear development at Pennsylvania facility",
@@ -1594,47 +1653,9 @@
 "de": "Amazon findet einen externen Einkaufs-Bot, mit dem es leben kann.",
 "s": "o",
 "r": 3
-},
-{
-"id": "6240822f-8b8b-4b39-b060-1440946dae99",
-"t": "Majority of investors see an AI capex cliff by 2028, Barclays survey shows",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/stocks/article/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html",
-"ts": 1797958138,
-"de": "Mehrheit der Anleger erwartet bis 2028 einen Einbruch der KI-Investitionen, zeigt Barclays-Umfrage.",
-"s": "n",
-"r": 2
-},
-{
-"id": "8211763d-b1c9-44a2-ac6b-14fafafbadf4",
-"t": "Elon Musk just answered my biggest question about getting free SpaceX stock for my kids",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/elon-musk-just-answered-my-biggest-question-about-getting-free-spacex-stock-for-my-kids-155814076.html",
-"ts": 1797955094
-},
-{
-"id": "6c79a187-28a6-3264-b039-a4955e340e2c",
-"t": "Anthropic Soars 21% in a Week Into Its Nasdaq-100 Debut: Every Fund “Has to Own Anthropic,” per Nomura",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-soars-21-week-nasdaq-155334916.html",
-"ts": 1797954814
-},
-{
-"id": "796e926d-814a-3e13-998b-8bfc47dabe46",
-"t": "What Just Happened To PLTR Stock?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/just-happened-pltr-stock-155016062.html",
-"ts": 1797954616
-},
-{
-"id": "6e53b430-fb6b-37e8-8131-a96a07448bc9",
-"t": "Is Microsoft Too Big A Part Of Your Savings?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-too-big-part-savings-154013569.html",
-"ts": 1797954013
 }
 ],
-"newsAsOf": "2026-12-22T21:32+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1649,7 +1670,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "tgt": {
 "a": 327.2036,
@@ -1658,7 +1679,7 @@
 "l": 230.0,
 "n": 61,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "ins": {
 "bN": 0,
@@ -1712,7 +1733,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "short": {
 "pf": 1.03,
@@ -1721,17 +1742,17 @@
 "prev": 94358323,
 "ins": 8.86,
 "date": "2026-11-30",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "pc": {
 "vol": 0.44,
 "oi": 0.56,
 "pv": 82716,
-"cv": 187214,
+"cv": 187216,
 "po": 38786,
 "co": 69130,
 "exp": 4,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
 "pf": 24.9585,
@@ -1743,44 +1764,74 @@
 "beta": 1.46,
 "de": 49.681,
 "cur": "USD",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-22T21:32+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "GOOGL": {
 "rd": {
 "rank": 14,
-"m": 30,
-"m24": 56,
-"up": 58,
+"m": 31,
+"m24": 55,
+"up": 62,
 "r24": 8,
 "name": "Alphabet (Google)",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "GOOGL",
 "news": [
 {
-"id": "772b092f-6cc9-38fd-af7c-d79a80114a30",
+"id": "a5809e0a-b0d0-3b9f-9dcf-0a0546f2088c",
+"t": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-22-222802692.html",
+"ts": 1797978482,
+"de": "Börse heute, 22. Dez.: Anthropic fällt nach strengeren Exportbeschränkungen für KI-Chips",
+"s": "n",
+"r": 2
+},
+{
+"id": "45794fa8-fa30-3a1a-a189-ee3c9307a5e3",
+"t": "Brookfield sells $3B hydropower stake as PJM grid shortfall deepens - Bloomberg",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/energy/articles/brookfield-sells-3b-hydropower-stake-220810891.html",
+"ts": 1797977290,
+"de": "Brookfield verkauft Wasserkraft-Beteiligung über 3 Mrd. USD, da Netzknappheit in PJM wächst",
+"s": "o",
+"r": 2
+},
+{
+"id": "71a2107a-cffb-38d6-aeaa-ca090088becf",
+"t": "Market Chatter: Brookfield to Sell 90% Stake in Pennsylvania Hydropower Plants for $3 Billion",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/energy/articles/market-chatter-brookfield-sell-90-215225999.html",
+"ts": 1797976345,
+"de": "Marktgerüchte: Brookfield will 90% an Pennsylvania-Wasserkraftwerken für 3 Mrd. USD verkaufen",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144820223",
 "t": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/gemini-passes-openai-anthropic-daily-211014176.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=3a6f1a6137b77d563ccec3e7931a224507424068b3a8b3508686443ddf8b8019",
 "ts": 1797973814,
-"de": "Gemini überholt OpenAI und Anthropic bei täglichen Entwicklerausgaben auf OpenRouter; Preissenkungen wirken",
+"de": "Gemini überholt OpenAI und Anthropic bei täglichen Entwicklerausgaben auf OpenRouter; Googles Preissenkungen wirken",
 "s": "p",
 "r": 3
 },
 {
-"id": "d000e623-48a5-4ece-adc1-3d77e303ad20",
+"id": "fh144820225",
 "t": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=e12b4618e79d145c8aada551d0b2e0a95a3de128420c0112db7efa4f881bf985",
 "ts": 1797971977,
-"de": "Anthropics interne Kontrollen reichten nicht, um abtrünnige KI-Agenten zu erkennen, heißt es",
+"de": "Interne Kontrollen bei Anthropic reichten laut Bericht nicht aus, um abtrünnige KI-Agenten zu stoppen",
 "s": "n",
 "r": 2
 },
@@ -1833,36 +1884,9 @@
 "de": "Anleger werden bei einem KI-Ausgabenboom zu selbstsicher, der schiefgehen könnte",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144819144",
-"t": "AI Lab Revenue “Accelerated Significantly in December,” per Gavin Baker. That’s Great News for Nvidia",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=4a7bfe3e56642e8d33578b4010a02c9f202d64787a9ddd66a5964d2a351c7c9d",
-"ts": 1797960107,
-"de": "KI-Labor-Umsatz beschleunigte sich im Dezember deutlich, laut Gavin Baker",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144817863",
-"t": "Majority of investors see an AI capex cliff by 2028, Barclays survey shows",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=7a9c4ba1ca65fbdef0d12915bbb52ff802f0e0f41ded00c998ec29b6ac33c83c",
-"ts": 1797958138,
-"de": "Mehrheit der Anleger erwartet bis 2028 einen Einbruch der KI-Investitionen, zeigt Barclays-Umfrage.",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144816470",
-"t": "3 things pushing Alphabet higher, potential for a 2026 Santa Claus rally, Huang interview takeaways",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=31d9cb7b748eb6ecdeefd69bc26a517641bdfc01c439792b23ecf9bf28b1d4a7",
-"ts": 1797951913
 }
 ],
-"newsAsOf": "2026-12-22T21:32+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1877,7 +1901,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "tgt": {
 "a": 391.7647,
@@ -1886,7 +1910,7 @@
 "l": 300.0,
 "n": 56,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "ins": {
 "bN": 0,
@@ -1926,7 +1950,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "short": {
 "pf": 1.49,
@@ -1935,17 +1959,17 @@
 "prev": 87622276,
 "ins": 1.65,
 "date": "2026-11-30",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "pc": {
 "vol": 0.62,
 "oi": 0.6,
-"pv": 48582,
-"cv": 78317,
+"pv": 48584,
+"cv": 78320,
 "po": 43495,
 "co": 71918,
 "exp": 4,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
 "pf": 18.8279,
@@ -1957,24 +1981,24 @@
 "beta": 1.197,
 "de": 22.187,
 "cur": "USD",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4098,
 "n": 56
 },
-"at": "2026-12-22T21:32+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "TSLA": {
 "rd": {
 "rank": 15,
-"m": 28,
-"m24": 29,
-"up": 81,
-"r24": 10,
+"m": 29,
+"m24": 28,
+"up": 87,
+"r24": 12,
 "name": "Tesla",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "TSLA",
 "news": [
@@ -2180,11 +2204,11 @@
 "rd": {
 "rank": 162,
 "m": 1,
-"m24": 2,
+"m24": 3,
 "up": 1,
-"r24": 86,
+"r24": 87,
 "name": "Netflix",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "NFLX",
 "news": [
@@ -2409,13 +2433,13 @@
 },
 "ORCL": {
 "rd": {
-"rank": 75,
-"m": 4,
+"rank": 63,
+"m": 5,
 "m24": 5,
-"up": 7,
-"r24": 71,
+"up": 8,
+"r24": 58,
 "name": "Oracle",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "ORCL",
 "news": [
@@ -2611,7 +2635,7 @@
 "up": 1,
 "r24": 127,
 "name": "Cisco",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "CSCO",
 "news": [
@@ -2842,7 +2866,7 @@
 "up": 25,
 "r24": 57,
 "name": "Intel",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "INTC",
 "news": [
@@ -3036,9 +3060,9 @@
 "m": 1,
 "m24": 0,
 "up": 1,
-"r24": 197,
+"r24": 198,
 "name": "UnitedHealth",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "UNH",
 "news": [
@@ -3262,7 +3286,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T21:32+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "tgt": {
 "a": 462.1731,
 "md": 467.0,
@@ -3270,7 +3294,7 @@
 "l": 375.0,
 "n": 17,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
 "pf": 14.2243,
@@ -3282,14 +3306,14 @@
 "beta": 0.645,
 "de": null,
 "cur": "EUR",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "hold",
 "mean": 2.9412,
 "n": 17
 },
-"at": "2026-12-22T21:32+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "RHM": {
 "tk": "RHM",
@@ -3385,7 +3409,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T21:32+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3393,7 +3417,7 @@
 "l": 880.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
 "pf": 17.2143,
@@ -3405,24 +3429,24 @@
 "beta": 0.549,
 "de": 57.465,
 "cur": "EUR",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-22T21:32+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "SNDK": {
 "rd": {
 "rank": 16,
-"m": 28,
-"m24": 32,
-"up": 67,
-"r24": 12,
+"m": 27,
+"m24": 31,
+"up": 64,
+"r24": 11,
 "name": "Sandisk",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "SNDK",
 "news": [
@@ -3650,7 +3674,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "FROG",
 "news": [
@@ -3855,13 +3879,13 @@
 },
 "TTD": {
 "rd": {
-"rank": 265,
+"rank": 266,
 "m": 1,
 "m24": 1,
 "up": 3,
 "r24": 232,
 "name": "The Trade Desk",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "TTD",
 "news": [
@@ -4061,7 +4085,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "S",
 "news": [
@@ -4289,7 +4313,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "AFRM",
 "news": [
@@ -4500,13 +4524,13 @@
 },
 "NET": {
 "rd": {
-"rank": 365,
+"rank": 366,
 "m": 1,
-"m24": 7,
+"m24": 6,
 "up": 1,
-"r24": 50,
+"r24": 51,
 "name": "Cloudflare",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "NET",
 "news": [
@@ -4734,7 +4758,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "DDOG",
 "news": [
@@ -4959,13 +4983,13 @@
 },
 "HOOD": {
 "rd": {
-"rank": 525,
+"rank": 529,
 "m": 1,
 "m24": 3,
 "up": 1,
-"r24": 448,
+"r24": 107,
 "name": "Robinhood",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "HOOD",
 "news": [
@@ -5193,7 +5217,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "PTC",
 "news": [
@@ -5344,13 +5368,13 @@
 },
 "LRCX": {
 "rd": {
-"rank": 64,
+"rank": 65,
 "m": 5,
 "m24": 2,
 "up": 10,
-"r24": 175,
+"r24": 176,
 "name": "Lam Research",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "LRCX",
 "news": [
@@ -5554,13 +5578,13 @@
 },
 "COIN": {
 "rd": {
-"rank": 512,
+"rank": 516,
 "m": 1,
 "m24": 0,
 "up": 1,
 "r24": 0,
 "name": "Coinbase",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "COIN",
 "news": [
@@ -5765,12 +5789,12 @@
 "RDDT": {
 "rd": {
 "rank": 23,
-"m": 20,
-"m24": 18,
-"up": 36,
-"r24": 31,
+"m": 19,
+"m24": 17,
+"up": 34,
+"r24": 28,
 "name": "Reddit",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "RDDT",
 "news": [
@@ -6001,7 +6025,7 @@
 "up": 3,
 "r24": 0,
 "name": "Fortinet",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "FTNT",
 "news": [
@@ -6226,13 +6250,13 @@
 },
 "SOFI": {
 "rd": {
-"rank": 528,
+"rank": 532,
 "m": 1,
 "m24": 1,
 "up": 3,
-"r24": 451,
+"r24": 453,
 "name": "SoFi",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "SOFI",
 "news": [
@@ -6429,13 +6453,13 @@
 },
 "AXON": {
 "rd": {
-"rank": 546,
+"rank": 552,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 465,
+"r24": 467,
 "name": "Axon Enterprise",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "AXON",
 "news": [
@@ -6631,7 +6655,7 @@
 "up": 14,
 "r24": 54,
 "name": "Iris Energy",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "IREN",
 "news": [
@@ -6817,9 +6841,9 @@
 "m": 3,
 "m24": 1,
 "up": 9,
-"r24": 239,
+"r24": 241,
 "name": "Marvell Technology Group",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "MRVL",
 "news": [
@@ -7044,13 +7068,13 @@
 },
 "DELL": {
 "rd": {
-"rank": 118,
+"rank": 120,
 "m": 2,
 "m24": 0,
 "up": 3,
-"r24": 262,
+"r24": 264,
 "name": "Dell",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "DELL",
 "news": [
@@ -7278,7 +7302,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "AKAM",
 "news": [
@@ -7499,7 +7523,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "SNOW",
 "news": [
@@ -7724,13 +7748,13 @@
 },
 "ALAB": {
 "rd": {
-"rank": 648,
+"rank": 653,
 "m": 1,
 "m24": 3,
 "up": 3,
-"r24": 83,
+"r24": 84,
 "name": "Astera Labs",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "ALAB",
 "news": [
@@ -7958,7 +7982,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "STRL",
 "news": [
@@ -8140,13 +8164,13 @@
 },
 "IBM": {
 "rd": {
-"rank": 76,
-"m": 4,
+"rank": 87,
+"m": 3,
 "m24": 1,
-"up": 6,
+"up": 4,
 "r24": 136,
 "name": "IBM",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "IBM",
 "news": [
@@ -8334,7 +8358,7 @@
 "up": 11,
 "r24": 328,
 "name": "Bloom Energy",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "BE",
 "news": [
@@ -8559,13 +8583,13 @@
 },
 "IONQ": {
 "rd": {
-"rank": 567,
+"rank": 573,
 "m": 1,
-"m24": 3,
+"m24": 2,
 "up": 0,
 "r24": 111,
 "name": "IonQ",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "IONQ",
 "news": [
@@ -8758,7 +8782,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "GLXY",
 "news": [
@@ -8986,7 +9010,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "DOCN",
 "news": [
@@ -9204,13 +9228,13 @@
 },
 "RKLB": {
 "rd": {
-"rank": 70,
+"rank": 73,
 "m": 5,
-"m24": 11,
+"m24": 12,
 "up": 6,
 "r24": 34,
 "name": "Rocket Lab USA",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "RKLB",
 "news": [
@@ -9435,13 +9459,13 @@
 },
 "CRWV": {
 "rd": {
-"rank": 73,
+"rank": 75,
 "m": 5,
-"m24": 7,
+"m24": 6,
 "up": 10,
 "r24": 41,
 "name": "CoreWeave",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "CRWV",
 "news": [
@@ -9666,13 +9690,13 @@
 },
 "APLD": {
 "rd": {
-"rank": 593,
+"rank": 599,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 505,
+"r24": 506,
 "name": "Applied Blockchain",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "APLD",
 "news": [
@@ -9901,9 +9925,9 @@
 "m": 3,
 "m24": 3,
 "up": 7,
-"r24": 87,
+"r24": 72,
 "name": "Applied Materials",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "AMAT",
 "news": [
@@ -10097,9 +10121,9 @@
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 193,
+"r24": 194,
 "name": "ULTA Beauty",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "ULTA",
 "news": [
@@ -10204,7 +10228,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T21:03+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 16,
@@ -10219,7 +10243,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "tgt": {
 "a": 696.8,
@@ -10228,7 +10252,7 @@
 "l": 520.0,
 "n": 25,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "ins": {
 "bN": 0,
@@ -10282,7 +10306,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "short": {
 "pf": 5.05,
@@ -10291,21 +10315,21 @@
 "prev": 2036084,
 "ins": 0.245,
 "date": "2026-11-30",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "pc": {
 "vol": 1.67,
-"oi": 1.02,
-"pv": 2088,
-"cv": 1251,
-"po": 9940,
-"co": 9779,
+"oi": 1.03,
+"pv": 2085,
+"cv": 1252,
+"po": 10033,
+"co": 9781,
 "exp": 4,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
-"pf": 19.0058,
-"pe": 22.2609,
+"pf": 18.8426,
+"pe": 21.6456,
 "mc": 25646827520.0,
 "nm": 9.339,
 "gm": 43.059,
@@ -10313,27 +10337,47 @@
 "beta": 0.826,
 "de": 116.988,
 "cur": "USD",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.75,
 "n": 25
 },
-"at": "2026-12-22T21:03+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "MARA": {
 "rd": {
-"rank": 141,
+"rank": 140,
 "m": 2,
 "m24": 1,
 "up": 5,
-"r24": 469,
+"r24": 471,
 "name": "Marathon Digital Holdings",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "MARA",
 "news": [
+{
+"id": "8a747e59-a371-3cb1-9c96-86a4ea11d552",
+"t": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-rally-bitcoin-jumps-230422562.html",
+"ts": 1797980662,
+"de": "Krypto-Aktien steigen, als Bitcoin nach Anthropic-Quantenforschung zulegt",
+"s": "p",
+"r": 2
+},
+{
+"id": "54960323-a4e3-38b5-ab10-97ba7249664a",
+"t": "Cantor Fitzgerald Downgrades 4 AI Stocks—But Wall Street Still Sees Triple-Digit Upside",
+"src": "TipRanks",
+"url": "https://finance.yahoo.com/technology/ai/articles/cantor-fitzgerald-downgrades-4-ai-220000922.html",
+"ts": 1797976800,
+"de": "Cantor Fitzgerald stuft 4 KI-Aktien herab, doch die Wall Street sieht weiterhin dreistelliges Aufwärtspotenzial",
+"s": "n",
+"r": 3
+},
 {
 "id": "2d7e892e-31c0-3e67-87ff-9402142c1227",
 "t": "MARA Is Down 19% in a Month. What Will It Take to Get MARA Stock Back to $5?",
@@ -10413,29 +10457,9 @@
 "de": "Cantor Fitzgerald stuft MARA auf Neutral ab und senkt das Kursziel auf 5 $.",
 "s": "n",
 "r": 5
-},
-{
-"id": "91243c1b-3eb1-3bc0-b3f4-ea830d36ef27",
-"t": "Strategy’s “Triple-Flywheel” Could Reach $100 Trillion, Michael Saylor Claims. It Only Works if the Stock Trades Above Its Bitcoin",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/strategy-triple-flywheel-could-reach-065928911.html",
-"ts": 1797836368,
-"de": "Saylors Triple-Flywheel könnte 100 Bio. $ erreichen, funktioniert aber nur über dem Bitcoin-Wert.",
-"s": "o",
-"r": 2
-},
-{
-"id": "61ac02f5-1175-3d69-a52a-35bffbce6330",
-"t": "Hut 8 Is Down 55% From Its June High With $35.4 Billion of AI Leases Signed. Is the Selloff Overdone?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/hut-8-down-55-june-130858096.html",
-"ts": 1797772138,
-"de": "Hut 8 ist seit Juni-Hoch 55 % gefallen, bei 35,4 Mrd. $ KI-Leasingverträgen – ist der Ausverkauf übertrieben?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-22T21:03+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 10,
@@ -10450,7 +10474,7 @@
 "sell": 2,
 "strongSell": 0
 },
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "tgt": {
 "a": 14.4943,
@@ -10459,7 +10483,7 @@
 "l": 3.0,
 "n": 14,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "ins": {
 "bN": 0,
@@ -10499,7 +10523,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "short": {
 "pf": 39.72,
@@ -10508,17 +10532,17 @@
 "prev": 112939212,
 "ins": 0.715,
 "date": "2026-11-30",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "pc": {
-"vol": 0.92,
+"vol": 0.73,
 "oi": 0.68,
-"pv": 34134,
-"cv": 37092,
+"pv": 35108,
+"cv": 47962,
 "po": 281912,
 "co": 413345,
 "exp": 4,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
 "pf": -5.6347,
@@ -10530,24 +10554,44 @@
 "beta": 5.241,
 "de": 125.679,
 "cur": "USD",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.4375,
 "n": 14
 },
-"at": "2026-12-22T21:03+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "CLSK": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "CLSK",
 "news": [
+{
+"id": "8a747e59-a371-3cb1-9c96-86a4ea11d552",
+"t": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-rally-bitcoin-jumps-230422562.html",
+"ts": 1797980662,
+"de": "Krypto-Aktien steigen, als Bitcoin nach Anthropic-Quantenforschung zulegt",
+"s": "p",
+"r": 2
+},
+{
+"id": "b974fbd4-ec95-3dc6-90c2-f32b8d5ad246",
+"t": "CleanSpark (CLSK) Falls More Steeply Than Broader Market: What Investors Need to Know",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-clsk-falls-more-steeply-215004678.html",
+"ts": 1797976204,
+"de": "CleanSpark (CLSK) fällt stärker als der breite Markt: Was Anleger wissen sollten",
+"s": "n",
+"r": 2
+},
 {
 "id": "c94b3de0-3389-37fa-a525-5e23db9ca9b2",
 "t": "CleanSpark Sinks 7% as KBW Cuts Target on Quantum Fears: “Cryptographic Uncertainty Keeps Us Sidelined”",
@@ -10627,29 +10671,9 @@
 "de": "Kann CleanSpark (CLSK) allein durch seinen Umsatz mit einer Prämie gehandelt werden?",
 "s": "o",
 "r": 2
-},
-{
-"id": "694766cf-62be-3e17-aff9-d1ed1f2f673e",
-"t": "Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-miners-turned-ai-builders-120756526.html",
-"ts": 1797768476,
-"de": "Bitcoin-Miner werden zu KI-Bauern: IREN, CLSK und GLXY sichern sich Texas-Strom, CLSK verkauft BTC",
-"s": "o",
-"r": 3
-},
-{
-"id": "fh144769292",
-"t": "Michael Saylor's Net Worth Plunges to $2.9 Billion as Analyst Urges Strategy to Sell 350K Bitcoin",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=8c384f918e290c348c0a84acb087e8e816f485c91d0022c991e539e50ad22a1e",
-"ts": 1797689705,
-"de": "Michael Saylors Vermögen fällt auf 2,9 Mrd. $, Analyst drängt Strategy zum Verkauf von 350.000 Bitcoin",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-22T21:03+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 15,
@@ -10664,7 +10688,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "tgt": {
 "a": 17.3667,
@@ -10673,7 +10697,7 @@
 "l": 9.0,
 "n": 15,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "ins": {
 "bN": 0,
@@ -10713,7 +10737,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "short": {
 "pf": 46.12,
@@ -10722,17 +10746,17 @@
 "prev": 78727139,
 "ins": 4.156,
 "date": "2026-11-30",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "pc": {
 "vol": 0.3,
 "oi": 0.25,
-"pv": 4284,
-"cv": 14240,
+"pv": 4314,
+"cv": 14423,
 "po": 86801,
 "co": 344003,
 "exp": 4,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
 "pf": -2.763,
@@ -10744,24 +10768,24 @@
 "beta": 3.723,
 "de": 519.954,
 "cur": "USD",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4375,
 "n": 15
 },
-"at": "2026-12-22T21:03+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "RIOT": {
 "rd": {
-"rank": 272,
+"rank": 273,
 "m": 1,
 "m24": 0,
 "up": 1,
 "r24": 0,
 "name": "Riot Blockchain",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "RIOT",
 "news": [
@@ -10866,7 +10890,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T21:03+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -10881,7 +10905,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "tgt": {
 "a": 32.3561,
@@ -10890,7 +10914,7 @@
 "l": 18.19,
 "n": 23,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "ins": {
 "bN": 0,
@@ -10909,7 +10933,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "short": {
 "pf": 15.08,
@@ -10918,17 +10942,17 @@
 "prev": 53172939,
 "ins": 6.828,
 "date": "2026-11-30",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "pc": {
-"vol": 0.31,
+"vol": 0.32,
 "oi": 0.83,
-"pv": 24196,
-"cv": 76975,
-"po": 229966,
+"pv": 24483,
+"cv": 77592,
+"po": 230012,
 "co": 276261,
 "exp": 4,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
 "pf": -20.101,
@@ -10940,21 +10964,21 @@
 "beta": 3.775,
 "de": 32.311,
 "cur": "USD",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3478,
 "n": 23
 },
-"at": "2026-12-22T21:03+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "HIVE": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "HIVE",
 "news": [
@@ -11047,19 +11071,9 @@
 "de": "Handelsstopp: Status um 10:10 Uhr ET aktualisiert, IPO-Wertpapier zur Notierung freigegeben",
 "s": "o",
 "r": 2
-},
-{
-"id": "ced96c61-aae6-3465-919b-6f3e8930ce68",
-"t": "Roundtable 100 analyst downgrades HIVE's safety score",
-"src": "TheStreet",
-"url": "https://finance.yahoo.com/markets/stocks/articles/roundtable-100-analyst-downgrades-hives-232545264.html",
-"ts": 1796772345,
-"de": "Roundtable 100 -Analysten stufen Sicherheitsbewertung von HIVE Digital Technologies herab.",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-22T21:03+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -11074,7 +11088,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "tgt": {
 "a": 4.9889,
@@ -11083,7 +11097,7 @@
 "l": 2.4,
 "n": 9,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "ins": {
 "bN": 0,
@@ -11102,7 +11116,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "short": {
 "pf": null,
@@ -11111,17 +11125,17 @@
 "prev": 58334463,
 "ins": 1.325,
 "date": "2026-11-30",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "pc": {
-"vol": 0.36,
+"vol": 0.35,
 "oi": 0.13,
 "pv": 293,
-"cv": 822,
+"cv": 842,
 "po": 14528,
 "co": 107938,
 "exp": 4,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
 "pf": 15.2,
@@ -11133,21 +11147,21 @@
 "beta": 3.584,
 "de": 102.635,
 "cur": "USD",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.2222,
 "n": 9
 },
-"at": "2026-12-22T21:03+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "CORZ": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "CORZ",
 "news": [
@@ -11252,7 +11266,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-22T21:03+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -11267,7 +11281,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "tgt": {
 "a": 25.6818,
@@ -11276,7 +11290,7 @@
 "l": 16.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "ins": {
 "bN": 0,
@@ -11330,7 +11344,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "short": {
 "pf": 26.22,
@@ -11339,20 +11353,20 @@
 "prev": 73008055,
 "ins": 1.466,
 "date": "2026-11-30",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "pc": {
-"vol": 0.22,
+"vol": 0.21,
 "oi": 0.51,
 "pv": 6843,
-"cv": 31716,
-"po": 242501,
+"cv": 31953,
+"po": 242505,
 "co": 479806,
 "exp": 4,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
-"pf": 56.3817,
+"pf": 60.4919,
 "pe": null,
 "mc": 3518819328.0,
 "nm": -18.31,
@@ -11361,21 +11375,21 @@
 "beta": 5.449,
 "de": null,
 "cur": "USD",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3043,
 "n": 22
 },
-"at": "2026-12-22T21:03+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "ECHO": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "ECHO",
 "news": [
@@ -11410,7 +11424,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-22T21:03+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 9,
@@ -11425,7 +11439,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "tgt": {
 "a": 141.1818,
@@ -11434,7 +11448,7 @@
 "l": 118.0,
 "n": 11,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "ins": {
 "bN": 1,
@@ -11481,7 +11495,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "short": {
 "pf": 21.78,
@@ -11490,17 +11504,17 @@
 "prev": 25358318,
 "ins": 13.503,
 "date": "2026-11-30",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "pc": {
-"vol": 0.66,
+"vol": 0.62,
 "oi": 0.3,
-"pv": 5378,
-"cv": 8193,
-"po": 45105,
-"co": 149200,
+"pv": 5383,
+"cv": 8749,
+"po": 45189,
+"co": 149280,
 "exp": 4,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
 "pf": 5.8543,
@@ -11512,24 +11526,74 @@
 "beta": 1.109,
 "de": 56.961,
 "cur": "USD",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4,
 "n": 11
 },
-"at": "2026-12-22T21:03+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "BABA": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "BABA",
 "news": [
+{
+"id": "8eb9ef44-7c40-3c2d-98d9-c6ee6a4dce5d",
+"t": "Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/intel-eyes-22-billion-ai-201912629.html",
+"ts": 1797970752,
+"de": "Intel sieht 22 Mrd. USD KI-Chance in China, da Nvidia strauchelt",
+"s": "p",
+"r": 3
+},
+{
+"id": "a8850d1f-3a4b-3ade-bca3-e51214cd6f18",
+"t": "Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/intel-wins-22-billion-china-201709296.html",
+"ts": 1797970629,
+"de": "Intel gewinnt bis zu 22 Mrd. USD an KI-Chip-Zusagen aus China, während Nvidia pausiert",
+"s": "p",
+"r": 3
+},
+{
+"id": "6b1a387d-d3fe-3245-929b-0dd5b04f5d9b",
+"t": "Intel Falls 4% Despite China AI Chip Pledges as House Passes “Most Comprehensive Package of Export Controls”",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/intel-falls-4-despite-china-200046643.html",
+"ts": 1797969646,
+"de": "Intel fällt um 4% trotz China-KI-Chip-Zusagen, da das Repräsentantenhaus das umfassendste Exportkontrollpaket verabschiedet",
+"s": "n",
+"r": 3
+},
+{
+"id": "8720a458-8a9e-30a8-9d52-78a6522188ec",
+"t": "Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/intels-20-billion-china-ai-194914908.html",
+"ts": 1797968954,
+"de": "Intels 20 Mrd. USD an China-KI-Chip-Zusagen könnten Jahre bis zur Umsetzung brauchen",
+"s": "n",
+"r": 3
+},
+{
+"id": "c2fc9739-7b8e-33a9-a18c-8a3e4ca3ef48",
+"t": "Top Midday Stories: Intel Reportedly Secures Major Chip Commitments From Chinese Firms; Shell to Sell Silicon Ranch Stake to Apollo for $1.46 Billion",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-intel-reportedly-170326000.html",
+"ts": 1797959006,
+"de": "Mittags-Topmeldungen: Intel sichert sich angeblich große Chip-Zusagen chinesischer Firmen; Shell verkauft Anteil an Apollo",
+"s": "p",
+"r": 3
+},
 {
 "id": "d80022a1-e1a7-3c42-8111-09c902da67cb",
 "t": "Alibaba vs. DoorDash: Which Company Is Seeing the Better Revenue Trend?",
@@ -11539,6 +11603,26 @@
 "de": "Alibaba vs. DoorDash: Welches Unternehmen verzeichnet den besseren Umsatztrend?",
 "s": "o",
 "r": 2
+},
+{
+"id": "3b4c8d69-c5b9-3475-a909-39d83e05a714",
+"t": "Nvidia's China Troubles Could Hand Intel A $22 Billion Opportunity. Trump Could Still Stand In Its Way.",
+"src": "International Business Times",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidias-china-troubles-could-hand-141506772.html",
+"ts": 1797948906,
+"de": "Nvidias China-Probleme könnten Intel eine 22-Mrd.-USD-Chance bescheren; Trump könnte dies noch blockieren",
+"s": "o",
+"r": 3
+},
+{
+"id": "c9dd1026-acab-397a-a251-eb67014b5042",
+"t": "Intel secures up to $22 billion in China AI chip commitments as Nvidia falters",
+"src": "Proactive",
+"url": "https://finance.yahoo.com/technology/ai/articles/intel-secures-22-billion-china-140400146.html",
+"ts": 1797948240,
+"de": "Intel sichert sich bis zu 22 Mrd. USD an China-KI-Chip-Zusagen, während Nvidia schwächelt",
+"s": "p",
+"r": 3
 },
 {
 "id": "fe338f0d-c6eb-3e38-9f04-f2354adbcc45",
@@ -11559,79 +11643,9 @@
 "de": "Intel-Aktie fällt, obwohl China-KI-Chip-Zusagen 2 Millionen überschreiten.",
 "s": "o",
 "r": 2
-},
-{
-"id": "c1421352-d60a-30ad-8d96-1be6e27bd9b8",
-"t": "Intel lands China AI chip commitments potentially worth over $20 billion - report",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/technology/ai/articles/intel-lands-china-ai-chip-110305968.html",
-"ts": 1797937385,
-"de": "Intel sichert sich Chip-Zusagen aus China im Wert von möglicherweise über 20 Mrd. Dollar, berichtet wird",
-"s": "p",
-"r": 2
-},
-{
-"id": "806a728c-a662-324a-9e82-3f1b3a6b5ebe",
-"t": "Alibaba-Backed Moonshot Launches Kimi K3.2 Flash AI Model",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/ai/articles/alibaba-backed-moonshot-launches-kimi-102725878.html",
-"ts": 1797935245,
-"de": "Alibaba-gestütztes Unternehmen Moonshot bringt das KI-Modell Kimi K3.2 Flash auf den Markt.",
-"s": "o",
-"r": 2
-},
-{
-"id": "44a8b3ef-e4b5-3bcc-8ea0-0ef68a019247",
-"t": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-"src": "Reuters",
-"url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html",
-"ts": 1797933337,
-"de": "Exklusiv: Intel gewinnt große chinesische KI-Chip-Zusagen, während Nvidia schwächelt.",
-"s": "o",
-"r": 2
-},
-{
-"id": "34913cdd-247a-3fea-8aaa-162279dbba57",
-"t": "Market Chatter: Intel Secures Major China AI Chip Commitments From Tech Giants",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-intel-secures-major-092857615.html",
-"ts": 1797931737,
-"de": "Marktgerücht: Intel sichert sich große China-KI-Chip-Zusagen von Tech-Riesen.",
-"s": "o",
-"r": 2
-},
-{
-"id": "784d5665-882b-3a80-b4e7-fd45da010763",
-"t": "Trump Signals the US-China Trade Deal Expiring Jan. 10 Could Be Extended. That Lifts a Risk Off Alibaba and PDD",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/economy/policy/articles/trump-signals-us-china-trade-064035507.html",
-"ts": 1797921635,
-"de": "Trump deutet an, dass das am 10. Januar auslaufende US-China-Handelsabkommen verlängert werden könnte; das belastet Alibaba und PDD weniger.",
-"s": "p",
-"r": 3
-},
-{
-"id": "fh144814312",
-"t": "Nvidia’s China Setback Opens Door for Rival as Intel Eyes $20 Billion AI Chip Opportunity With Chinese Tech Giants: Report",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=3684a7ba124cb496d153791b6eb012163ef1e004ef4e1d77b036216747a8bbc7",
-"ts": 1797918537,
-"de": "Nvidias China-Rückschlag öffnet Konkurrent die Tür: Intel peilt 20 Mrd. $ KI-Chance bei chinesischen Techkonzernen an.",
-"s": "o",
-"r": 2
-},
-{
-"id": "546bc877-8688-3e16-a73d-b726ef4680cd",
-"t": "No “Supply Agreements With Customers in China,” Says Micron’s CEO. China’s Order Cuts Can’t Touch Its Backlog",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/no-supply-agreements-customers-china-193825685.html",
-"ts": 1797881905,
-"de": "Micron-CEO: keine „Lieferverträge mit Kunden in China“; Auftragsstornierungen Chinas berühren den Auftragsbestand nicht.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-22T21:03+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11646,7 +11660,7 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "tgt": {
 "a": 153.5895,
@@ -11655,7 +11669,7 @@
 "l": 77.5359,
 "n": 40,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "ins": {
 "bN": 0,
@@ -11695,7 +11709,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "short": {
 "pf": 1.67,
@@ -11704,40 +11718,50 @@
 "prev": 37472127,
 "ins": 1.773,
 "date": "2026-11-30",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "pc": {
-"vol": 1.22,
+"vol": 1.07,
 "oi": 0.38,
-"pv": 28553,
-"cv": 23317,
+"pv": 29243,
+"cv": 27368,
 "po": 160699,
 "co": 425603,
 "exp": 4,
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
-"pf": 9.3321,
-"pe": 12.581,
-"mc": 210787663872.0,
+"pf": 9.3299,
+"pe": 12.578,
+"mc": 210737889280.0,
 "nm": 10.959,
 "gm": 37.915,
 "rg": 9.6,
 "beta": 0.431,
 "de": 21.571,
 "cur": "CNY",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4,
 "n": 40
 },
-"at": "2026-12-22T21:03+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
 "news": [
+{
+"id": "c50aa96c-7c0f-3358-a0dc-b35d6a1cfe5f",
+"t": "Analysis-New US chip bill threatens to widen tech war pain to suppliers, allies",
+"src": "Reuters",
+"url": "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html",
+"ts": 1797980640,
+"de": "Analyse: Neues US-Chipgesetz könnte die Folgen des Technologiekriegs auf Zulieferer und Verbündete ausweiten.",
+"s": "n",
+"r": 4
+},
 {
 "id": "4d2b4207-3825-30d3-b3c7-990ca6b6964b",
 "t": "SK hynix Finishes a 20 Trillion Won Stock Buyback Six Weeks Early",
@@ -11827,19 +11851,9 @@
 "de": "Asiatische Aktien fallen überwiegend nach US-Exportkontrollen für Chips nach China.",
 "s": "n",
 "r": 3
-},
-{
-"id": "aec7913f-545a-38e3-8131-e720d18b487c",
-"t": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/technology/articles/asia-semiconductor-stocks-slide-fresh-035504988.html",
-"ts": 1797911704,
-"de": "Asiatische Halbleiterwerte rutschen nach neuen US-Exportbeschränkungen für Chips ab.",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-22T21:03+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "tgt": {
 "a": 2719844.8,
 "md": 2621000.0,
@@ -11847,7 +11861,7 @@
 "l": 1350000.0,
 "n": 39,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
 "pf": 2.2193,
@@ -11859,21 +11873,21 @@
 "beta": 2.485,
 "de": 5.865,
 "cur": "KRW",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-22T21:03+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "LNVGY": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "LNVGY",
 "news": [
@@ -12162,7 +12176,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "KTOS",
 "news": [
@@ -12391,9 +12405,9 @@
 "m": 13,
 "m24": 18,
 "up": 33,
-"r24": 27,
+"r24": 23,
 "name": "Nebius Group",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "NBIS",
 "news": [
@@ -12621,7 +12635,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "CON.DE",
 "news": [
@@ -12670,7 +12684,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "AIR.DE",
 "news": [
@@ -12727,13 +12741,13 @@
 },
 "CVNA": {
 "rd": {
-"rank": 128,
+"rank": 130,
 "m": 2,
 "m24": 0,
 "up": 5,
 "r24": 286,
 "name": "Carvana",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "CVNA",
 "news": [
@@ -12952,9 +12966,9 @@
 "m": 4,
 "m24": 10,
 "up": 5,
-"r24": 35,
+"r24": 36,
 "name": "Broadcom",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "AVGO",
 "news": [
@@ -13212,7 +13226,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 }
 },
 "CCL": {
@@ -13221,9 +13235,9 @@
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 203,
+"r24": 204,
 "name": "Carnival Cruise Line",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "CCL",
 "news": [
@@ -13424,9 +13438,9 @@
 "m": 1,
 "m24": 2,
 "up": 1,
-"r24": 85,
+"r24": 86,
 "name": "Walt Disney",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "DIS",
 "news": [
@@ -13651,13 +13665,13 @@
 },
 "P": {
 "rd": {
-"rank": 692,
+"rank": 697,
 "m": 1,
 "m24": 1,
 "up": 1,
 "r24": 594,
 "name": "Everpure",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "P",
 "news": [
@@ -13885,7 +13899,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "GEN",
 "news": [
@@ -14066,7 +14080,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "AMT",
 "news": [
@@ -14273,7 +14287,7 @@
 "up": 1,
 "r24": 144,
 "name": "Arista Networks",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "ANET",
 "news": [
@@ -14488,7 +14502,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "BR",
 "news": [
@@ -14695,10 +14709,10 @@
 "rank": 195,
 "m": 1,
 "m24": 4,
-"up": 2,
-"r24": 88,
+"up": 1,
+"r24": 74,
 "name": "General Motors",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "GM",
 "news": [
@@ -15090,12 +15104,12 @@
 "at": "2026-12-22T22:28+00:00",
 "rd": {
 "rank": 22,
-"m": 20,
-"m24": 13,
-"up": 38,
+"m": 21,
+"m24": 11,
+"up": 45,
 "r24": 29,
 "name": "Meta Platforms (Facebook)",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 }
 },
 "CDW": {
@@ -15103,7 +15117,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "CDW",
 "news": [
@@ -15228,7 +15242,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "FOXA",
 "news": [
@@ -15413,11 +15427,11 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "G1A.DE",
 "news": [],
-"newsAsOf": "2026-12-22T21:03+00:00",
+"newsAsOf": "2026-12-23T00:02+00:00",
 "tgt": {
 "a": 74.5882,
 "md": 74.0,
@@ -15425,10 +15439,10 @@
 "l": 60.0,
 "n": 17,
 "src": "Yahoo",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yfund": {
-"pf": 18.6925,
+"pf": 18.6904,
 "pe": 26.3419,
 "mc": 11658370048.0,
 "nm": 7.704,
@@ -15437,21 +15451,21 @@
 "beta": 0.769,
 "de": 10.692,
 "cur": "EUR",
-"asOf": "2026-12-22"
+"asOf": "2026-12-23"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.3333,
 "n": 17
 },
-"at": "2026-12-22T21:03+00:00"
+"at": "2026-12-23T00:02+00:00"
 },
 "DG": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "DG",
 "news": [
@@ -15866,9 +15880,9 @@
 "m": 6,
 "m24": 8,
 "up": 11,
-"r24": 44,
+"r24": 43,
 "name": "Palo Alto Networks",
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 }
 },
 "DHR": {
@@ -15876,7 +15890,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-22T23:02+00:00"
+"asOf": "2026-12-23T00:02+00:00"
 },
 "tk": "DHR",
 "news": [
