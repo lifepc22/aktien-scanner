@@ -1,15 +1,16 @@
 {
-"updated": "2026-12-24T00:32:36+00:00",
+"updated": "2026-12-24T01:02:32+00:00",
 "av": {
 "date": "2026-12-24",
-"used": 1,
+"used": 2,
 "ok": [],
 "key": true,
-"last": "2026-12-24T00:03+00:00",
+"last": "2026-12-24T01:04+00:00",
 "premium": [
-"NEWS_SENTIMENT"
+"NEWS_SENTIMENT",
+"OVERVIEW"
 ],
-"msg": "NEWS_SENTIMENT: nur mit Bezahl-Zugang"
+"msg": "OVERVIEW: nur mit Bezahl-Zugang"
 },
 "reddit": {
 "asOf": "2026-12-24T00:32+00:00",
@@ -165,20 +166,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"ASML",
-"BABA",
-"CLSK",
-"CORZ",
-"ECHO",
-"FROG",
-"HIVE",
-"HYNIX",
-"MPWR",
-"RIOT",
-"S",
-"SNDK",
-"TTD"
+"AFRM",
+"AIR.DE",
+"AVGO",
+"COIN",
+"CON.DE",
+"DDOG",
+"EZJ",
+"HOOD",
+"KTOS",
+"LNVGY",
+"LRCX",
+"NBIS",
+"NET",
+"PTC"
 ],
 "stocks": {
 "MU": {
@@ -4310,6 +4311,16 @@
 "tk": "AFRM",
 "news": [
 {
+"id": "a5c3d1a7-1b48-3fe6-a31c-df656a6cd473",
+"t": "Sezzle Targets More Than 30% EPS Growth in 2027: Can It Deliver?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/sezzle-targets-more-30-eps-135400979.html",
+"ts": 1798034040,
+"de": "Sezzle strebt für 2027 über 30 % EPS-Wachstum an: Kann es das schaffen?",
+"s": "o",
+"r": 2
+},
+{
 "id": "f82b4094-39d3-33bd-aad7-e3156911460c",
 "t": "Affirm Just Gained 23% in a Month. Its CEO Says “We Are Not Seeing Weakening.” Take Profits, or Buy More?",
 "src": "TIKR",
@@ -4398,19 +4409,9 @@
 "de": "Ändert die FDIC-Banklizenz die Investmentthese für Affirm-Aktie?",
 "s": "o",
 "r": 3
-},
-{
-"id": "2c0f41b0-bb64-39b0-abe7-087e6656cc6b",
-"t": "Affirm Holdings (AFRM) Improves AI Underwriting, Is The Stock Still Cheap?",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/affirm-holdings-afrm-improves-ai-042215675.html",
-"ts": 1797481335,
-"de": "Affirm verbessert KI-Underwriting; ist die Aktie noch günstig?",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-23T22:02+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4425,7 +4426,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "tgt": {
 "a": 95.8376,
@@ -4434,16 +4435,23 @@
 "l": 66.0,
 "n": 33,
 "src": "Yahoo",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 4,
+"sN": 5,
 "sP": 2,
-"sV": 5611721,
+"sV": 5999451,
 "last": [
+{
+"n": "O'Hare Robert",
+"d": "2026-12-18",
+"c": "S",
+"sh": -5539,
+"p": 70
+},
 {
 "n": "Watson Noel Bertram",
 "d": "2026-12-15",
@@ -4474,7 +4482,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "short": {
 "pf": 5.83,
@@ -4483,21 +4491,21 @@
 "prev": 17506211,
 "ins": 4.471,
 "date": "2026-11-30",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "pc": {
 "vol": 0.81,
 "oi": 1.03,
-"pv": 3334,
+"pv": 3339,
 "cv": 4123,
 "po": 43250,
 "co": 42027,
 "exp": 4,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yfund": {
 "pf": 14.1288,
-"pe": 11.9567,
+"pe": 11.9983,
 "mc": 23388571648.0,
 "nm": 43.862,
 "gm": 48.952,
@@ -4505,14 +4513,14 @@
 "beta": 3.718,
 "de": 181.69,
 "cur": "USD",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4286,
 "n": 33
 },
-"at": "2026-12-23T22:02+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "NET": {
 "rd": {
@@ -4535,6 +4543,16 @@
 "de": "Cloudflare-Aktie könnte nach Rekord-KI-Deal überbewertet sein",
 "s": "o",
 "r": 3
+},
+{
+"id": "36fe73be-a269-37d2-84fc-1cf08416afcc",
+"t": "Cloudflare Publishes Sixth Annual Impact Report",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-publishes-sixth-annual-impact-140000300.html",
+"ts": 1798034400,
+"de": "Cloudflare veröffentlicht seinen sechsten jährlichen Impact-Bericht.",
+"s": "o",
+"r": 2
 },
 {
 "id": "bd3998df-c044-3113-98e5-d8649ad48e64",
@@ -4577,6 +4595,16 @@
 "r": 2
 },
 {
+"id": "84685142-cd5b-3e30-9b4c-0b81dbe977fe",
+"t": "Post-Quantum Cryptography Gains Urgency: 3 Stocks Poised to Benefit",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/technology/ai/articles/post-quantum-cryptography-gains-urgency-190000270.html",
+"ts": 1797966000,
+"de": "Post-Quanten-Kryptografie gewinnt an Dringlichkeit: drei Aktien könnten profitieren.",
+"s": "o",
+"r": 2
+},
+{
 "id": "143686e0-328d-3e0c-9132-5565f4eaf751",
 "t": "Encryption Upgrades Now Run on “AI Timelines,” Not Quantum, Warns a Palo Alto Executive. That Pulls Demand Forward",
 "src": "TIKR",
@@ -4605,29 +4633,9 @@
 "de": "Cloudflare steigt 21% in einer Woche nach 8,6-Mrd.-$-KI-Deal; CEO warnt vor „Y2K jeden Tag“.",
 "s": "p",
 "r": 5
-},
-{
-"id": "af2cfd65-c95c-3cdd-8ddc-04654660a6e1",
-"t": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-soars-6-microsoft-ceo-215035945.html",
-"ts": 1797889835,
-"de": "Cloudflare steigt 6 %, nachdem Microsoft-CEO KI-Cyberkosten als „dauerhafte Steuer“ bezeichnet",
-"s": "p",
-"r": 2
-},
-{
-"id": "d5d12dc2-f1e2-3fc2-a723-1ef75bf1a8c9",
-"t": "Why Cloudflare’s Huge Compute Deal Does Not Make NET Stock Attractive",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/markets/stocks/articles/why-cloudflare-huge-compute-deal-205647985.html",
-"ts": 1797886607,
-"de": "Warum Cloudflares großer Rechenzentrumsdeal die NET-Aktie nicht attraktiv macht",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-23T22:02+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 20,
@@ -4642,7 +4650,7 @@
 "sell": 1,
 "strongSell": 2
 },
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "tgt": {
 "a": 379.3088,
@@ -4651,7 +4659,7 @@
 "l": 203.0,
 "n": 34,
 "src": "Yahoo",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "ins": {
 "bN": 0,
@@ -4705,7 +4713,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "short": {
 "pf": 3.49,
@@ -4714,7 +4722,7 @@
 "prev": 7960707,
 "ins": 0.617,
 "date": "2026-11-30",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "pc": {
 "vol": 1.39,
@@ -4724,10 +4732,10 @@
 "po": 52376,
 "co": 52413,
 "exp": 4,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yfund": {
-"pf": 211.5341,
+"pf": 203.6688,
 "pe": null,
 "mc": 141697548288.0,
 "nm": -8.747,
@@ -4736,14 +4744,14 @@
 "beta": 1.295,
 "de": 321.372,
 "cur": "USD",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.7778,
 "n": 34
 },
-"at": "2026-12-23T22:02+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "DDOG": {
 "rd": {
@@ -4754,6 +4762,16 @@
 },
 "tk": "DDOG",
 "news": [
+{
+"id": "b834192a-ccb5-325f-935b-52860b40a6bd",
+"t": "Is Datadog (DDOG) Still Cheap As It Joins The Russell Top 200?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-still-cheap-joins-221016037.html",
+"ts": 1798063816,
+"de": "Ist Datadog (DDOG) noch günstig, da es in den Russell Top 200 aufgenommen wird?",
+"s": "o",
+"r": 2
+},
 {
 "id": "81351bd3-96d4-3887-b807-3a1b110b24ae",
 "t": "Datadog Just Gained 25% in a Month: Take Profits, or Buy More?",
@@ -4843,19 +4861,9 @@
 "de": "Datadog liegt noch 31% unter dem Hoch: Warum Mizuho 37% Kurspotenzial sieht.",
 "s": "p",
 "r": 4
-},
-{
-"id": "5d03cf43-c5af-39d8-89e9-4382d92405e2",
-"t": "Oracle, ServiceNow and Snowflake Among Mizuho's Top Software Stock Picks for 2027",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/technology/articles/oracle-servicenow-snowflake-among-mizuhos-164353466.html",
-"ts": 1797525833,
-"de": "Oracle, ServiceNow und Snowflake gehören zu Mizuhos Top-Software-Favoriten für 2027",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-23T22:02+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "rec": {
 "strongBuy": 16,
 "buy": 36,
@@ -4870,7 +4878,7 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "tgt": {
 "a": 267.5073,
@@ -4879,7 +4887,7 @@
 "l": 168.75,
 "n": 48,
 "src": "Yahoo",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "ins": {
 "bN": 0,
@@ -4933,7 +4941,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "short": {
 "pf": 3.99,
@@ -4942,7 +4950,7 @@
 "prev": 10653863,
 "ins": 0.535,
 "date": "2026-11-30",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "pc": {
 "vol": 2.12,
@@ -4952,7 +4960,7 @@
 "po": 49037,
 "co": 44457,
 "exp": 4,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yfund": {
 "pf": 61.038,
@@ -4964,14 +4972,14 @@
 "beta": 1.587,
 "de": 27.72,
 "cur": "USD",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4082,
 "n": 48
 },
-"at": "2026-12-23T22:02+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "HOOD": {
 "rd": {
@@ -4985,6 +4993,16 @@
 },
 "tk": "HOOD",
 "news": [
+{
+"id": "2231bc32-bb76-4631-bb99-a38c82d998e8",
+"t": "Robinhood just handed CEO Vlad Tenev an improbable Elon Musk-style pay package",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/robinhood-just-handed-ceo-vlad-tenev-an-improbable-elon-musk-style-pay-package-223533104.html",
+"ts": 1798065333,
+"de": "Robinhood gewährt CEO Vlad Tenev ein außergewöhnliches, an Elon Musk erinnerndes Vergütungspaket.",
+"s": "o",
+"r": 3
+},
 {
 "id": "805f81ed-2dc1-390f-bdef-1bd5bd5a484e",
 "t": "Charles Schwab’s Record Inflows Tell a Different Story Than Its Stock Price",
@@ -5066,27 +5084,17 @@
 "r": 2
 },
 {
-"id": "8a747e59-a371-3cb1-9c96-86a4ea11d552",
+"id": "fh144821349",
 "t": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-rally-bitcoin-jumps-230422562.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=1c328c6ee8d62fbe098aef1c294c0bfa46e28fe4eafb5926d27452f608151420",
 "ts": 1797980662,
-"de": "Krypto-Aktien steigen, da Bitcoin nach Anthropic-Quantenforschung zulegt",
+"de": "Krypto-Aktien steigen, Bitcoin legt nach Anthropic-Quantenforschung zu.",
 "s": "p",
 "r": 2
-},
-{
-"id": "fh139938049",
-"t": "Digital Currency X Technology shares are trading higher after the company announced it regained Nadaq compliance.",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=64e6abd5ad63ba917371f56f405fd676e0028673dc1eae8c3d93e29ddd8f3b86",
-"ts": 1797963401,
-"de": "Digital Currency X Technology steigt nach Wiedererlangung der Nasdaq-Konformität",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-23T22:02+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 23,
@@ -5101,7 +5109,7 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "tgt": {
 "a": 115.9084,
@@ -5110,7 +5118,7 @@
 "l": 59.0,
 "n": 32,
 "src": "Yahoo",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "ins": {
 "bN": 3,
@@ -5164,7 +5172,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "short": {
 "pf": 5.2,
@@ -5173,7 +5181,7 @@
 "prev": 35247620,
 "ins": 0.742,
 "date": "2026-11-30",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "pc": {
 "vol": 0.74,
@@ -5183,7 +5191,7 @@
 "po": 218438,
 "co": 363908,
 "exp": 4,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yfund": {
 "pf": 23.4223,
@@ -5195,14 +5203,14 @@
 "beta": 2.571,
 "de": 223.775,
 "cur": "USD",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.6471,
 "n": 32
 },
-"at": "2026-12-23T22:02+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "PTC": {
 "rd": {
@@ -5274,7 +5282,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-23T22:02+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 3,
@@ -5289,7 +5297,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "tgt": {
 "a": 201.7143,
@@ -5298,7 +5306,7 @@
 "l": 170.0,
 "n": 14,
 "src": "Yahoo",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "ins": {
 "bN": 0,
@@ -5338,7 +5346,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "short": {
 "pf": 4.09,
@@ -5347,7 +5355,7 @@
 "prev": 3977583,
 "ins": 0.448,
 "date": "2026-11-30",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "pc": {
 "vol": null,
@@ -5357,7 +5365,7 @@
 "po": 2774,
 "co": 14114,
 "exp": 1,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yfund": {
 "pf": 19.6369,
@@ -5369,14 +5377,14 @@
 "beta": 0.901,
 "de": 52.659,
 "cur": "USD",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "hold",
 "mean": 3.0,
 "n": 14
 },
-"at": "2026-12-23T22:02+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "LRCX": {
 "rd": {
@@ -5471,13 +5479,13 @@
 "r": 2
 },
 {
-"id": "a4c98f99-40e6-3037-b68b-ccd02ea61025",
+"id": "fh144846885",
 "t": "Congress Sends the Match Act to Trump by a Veto-Proof Margin. That’s Bad News for ASML’s China Sales",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/congress-sends-match-act-trump-133801261.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=3505c2110699236618436a2f08a0b1ebe0110b60b001fb9323247ba696336eb1",
 "ts": 1798033081,
-"de": "Kongress schickt den MATCH Act mit veto-sicherer Mehrheit an Trump, was für ASMLs China-Umsätze schlecht ist.",
-"s": "p",
+"de": "Kongress schickt den Match Act mit veto-sicherer Mehrheit an Trump, schlecht für ASML-China-Geschäft.",
+"s": "n",
 "r": 3
 },
 {
@@ -5491,7 +5499,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-23T22:33+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 25,
@@ -5506,7 +5514,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "tgt": {
 "a": 327.2333,
@@ -5515,7 +5523,7 @@
 "l": 204.0,
 "n": 30,
 "src": "Yahoo",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "ins": {
 "bN": 0,
@@ -5548,7 +5556,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "short": {
 "pf": 2.58,
@@ -5557,7 +5565,7 @@
 "prev": 27501835,
 "ins": 0.367,
 "date": "2026-11-30",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "pc": {
 "vol": 2.99,
@@ -5567,7 +5575,7 @@
 "po": 87930,
 "co": 131620,
 "exp": 4,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yfund": {
 "pf": 14.7714,
@@ -5579,14 +5587,14 @@
 "beta": 2.052,
 "de": 26.857,
 "cur": "USD",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3823,
 "n": 30
 },
-"at": "2026-12-23T22:33+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "COIN": {
 "rd": {
@@ -5701,7 +5709,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-23T22:33+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -5716,7 +5724,7 @@
 "sell": 1,
 "strongSell": 1
 },
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "tgt": {
 "a": 172.3617,
@@ -5725,7 +5733,7 @@
 "l": 85.0,
 "n": 35,
 "src": "Yahoo",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "ins": {
 "bN": 0,
@@ -5758,7 +5766,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "short": {
 "pf": 12.67,
@@ -5767,7 +5775,7 @@
 "prev": 22834387,
 "ins": 1.334,
 "date": "2026-11-30",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "pc": {
 "vol": 0.79,
@@ -5777,7 +5785,7 @@
 "po": 120651,
 "co": 249555,
 "exp": 4,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yfund": {
 "pf": 39.4403,
@@ -5789,14 +5797,14 @@
 "beta": 3.407,
 "de": 49.395,
 "cur": "USD",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.8205,
 "n": 35
 },
-"at": "2026-12-23T22:33+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "RDDT": {
 "rd": {
@@ -12010,7 +12018,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-23T22:02+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -12025,7 +12033,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "tgt": {
 "a": 64.0,
@@ -12034,7 +12042,7 @@
 "l": 64.0,
 "n": 1,
 "src": "Yahoo",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "ins": {
 "bN": 0,
@@ -12045,7 +12053,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yfund": {
 "pf": 6.575,
@@ -12057,18 +12065,58 @@
 "beta": 1.137,
 "de": 84.502,
 "cur": "USD",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": 1
 },
-"at": "2026-12-23T22:02+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
 "news": [
+{
+"id": "205da5bb-f645-3456-8678-3dfcec882c6d",
+"t": "Form 8.3",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/options/articles/form-8-3-152500236.html",
+"ts": 1798039500,
+"de": "Formular 8.3 zur Offenlegung von Positionen bei easyJet.",
+"s": "o",
+"r": 2
+},
+{
+"id": "561482f4-a57e-3bcd-88ae-67ab1f036920",
+"t": "Form 8.3",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/options/articles/form-8-3-152500603.html",
+"ts": 1797953100,
+"de": "Formular 8.3 zur Offenlegung von Positionen bei easyJet.",
+"s": "o",
+"r": 2
+},
+{
+"id": "8979dbbf-dfa2-3896-b033-ae8b9cd993c8",
+"t": "Form 8.3 easyJet Plc",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/stocks/articles/form-8-3-easyjet-plc-091300784.html",
+"ts": 1797930780,
+"de": "Formular 8.3 zur Offenlegung von Positionen bei easyJet Plc.",
+"s": "o",
+"r": 2
+},
+{
+"id": "83f10021-ca61-3d74-a06e-b2ab7841986e",
+"t": "Form 8.3",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/options/articles/form-8-3-152500427.html",
+"ts": 1797866700,
+"de": "Formular 8.3 zur Offenlegung von Positionen bei easyJet.",
+"s": "o",
+"r": 2
+},
 {
 "id": "95fd8eda-69df-30c2-b0fc-252a612c4613",
 "t": "Form 8.3 easyJet plc",
@@ -12128,29 +12176,9 @@
 "de": "Formular 8.3 easyJet plc",
 "s": "o",
 "r": 2
-},
-{
-"id": "16e419c1-f71b-3063-90cf-3a75faaa471a",
-"t": "UK uranium investor targeted in £1.5bn foreign takeover bid",
-"src": "The Telegraph",
-"url": "https://finance.yahoo.com/markets/stocks/articles/uk-uranium-investor-targeted-1-101324322.html",
-"ts": 1797588804,
-"de": "Britischer Uran-Investor wird mit 1,5-Milliarden-Pfund-Übernahmeangebot aus dem Ausland ins Visier genommen.",
-"s": "o",
-"r": 4
-},
-{
-"id": "c3db6b5d-7d25-31a1-b9de-76e1765462da",
-"t": "Form 8.3 easyJet Plc",
-"src": "Business Wire",
-"url": "https://finance.yahoo.com/markets/stocks/articles/form-8-3-easyjet-plc-091600874.html",
-"ts": 1797585360,
-"de": "Formular 8.3 zu easyJet Plc: Meldung von Wertpapiergeschäften im Zusammenhang mit einem Übernahmeangebot.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-23T22:02+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "tgt": {
 "a": 6.7571,
 "md": 7.15,
@@ -12158,7 +12186,7 @@
 "l": 4.5,
 "n": 14,
 "src": "Yahoo",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yfund": {
 "pf": 12.5733,
@@ -12170,14 +12198,14 @@
 "beta": 1.599,
 "de": 72.151,
 "cur": "GBP",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "hold",
 "mean": 2.9286,
 "n": 14
 },
-"at": "2026-12-23T22:02+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "KTOS": {
 "rd": {
@@ -12292,7 +12320,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-23T22:02+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12307,7 +12335,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "tgt": {
 "a": 70.88,
@@ -12316,7 +12344,7 @@
 "l": 45.0,
 "n": 25,
 "src": "Yahoo",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "ins": {
 "bN": 1,
@@ -12370,7 +12398,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "short": {
 "pf": 6.13,
@@ -12379,17 +12407,17 @@
 "prev": 10699458,
 "ins": 1.279,
 "date": "2026-11-30",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "pc": {
 "vol": 0.4,
 "oi": 0.25,
-"pv": 1198,
+"pv": 1205,
 "cv": 3004,
-"po": 9804,
+"po": 9823,
 "co": 39628,
 "exp": 4,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yfund": {
 "pf": 30.4424,
@@ -12401,14 +12429,14 @@
 "beta": 1.243,
 "de": 7.128,
 "cur": "USD",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.32,
 "n": 25
 },
-"at": "2026-12-23T22:02+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "NBIS": {
 "rd": {
@@ -12523,7 +12551,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-23T22:02+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12538,7 +12566,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "tgt": {
 "a": 218.2727,
@@ -12547,7 +12575,7 @@
 "l": 84.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "ins": {
 "bN": 11,
@@ -12601,7 +12629,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "short": {
 "pf": 21.62,
@@ -12610,7 +12638,7 @@
 "prev": 50936747,
 "ins": 3.127,
 "date": "2026-11-30",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "pc": {
 "vol": 0.81,
@@ -12620,10 +12648,10 @@
 "po": 289798,
 "co": 349110,
 "exp": 4,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yfund": {
-"pf": -32.7938,
+"pf": -32.6611,
 "pe": null,
 "mc": 27916527616.0,
 "nm": 5.685,
@@ -12632,14 +12660,14 @@
 "beta": 1.659,
 "de": 130.875,
 "cur": "USD",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.9167,
 "n": 22
 },
-"at": "2026-12-23T22:02+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "AIR.DE": {
 "rd": {
@@ -12711,7 +12739,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-23T22:33+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "yfund": {
 "pf": 43.9248,
 "pe": 26.9744,
@@ -12722,14 +12750,14 @@
 "beta": 0.853,
 "de": 51.538,
 "cur": "EUR",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": null
 },
-"at": "2026-12-23T22:33+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "CON.DE": {
 "rd": {
@@ -12751,7 +12779,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-23T22:33+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "tgt": {
 "a": 81.6667,
 "md": 81.0,
@@ -12759,7 +12787,7 @@
 "l": 74.0,
 "n": 12,
 "src": "Yahoo",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yfund": {
 "pf": 11.6299,
@@ -12771,14 +12799,14 @@
 "beta": 1.241,
 "de": 141.733,
 "cur": "EUR",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.6923,
 "n": 12
 },
-"at": "2026-12-23T22:33+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "VRSK": {
 "tk": "VRSK",
@@ -13262,6 +13290,16 @@
 "r": 2
 },
 {
+"id": "fh144851368",
+"t": "What Is Driving Cerebras Stock?",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=4cb5c7bbed434e14e2f993c87863a0e38d101597908065b1222f54242e245a52",
+"ts": 1798051208,
+"de": "Broadcom (AVGO): Was treibt die Cerebras-Aktie an?",
+"s": "o",
+"r": 2
+},
+{
 "id": "ac15d384-d7a0-3156-98df-6053ad56d67e",
 "t": "Hold Broadcom Near $391: Hock Tan’s $63B Financing Push — Trim Over $415, Reload at $345",
 "src": "24/7 Wall St.",
@@ -13310,19 +13348,9 @@
 "de": "Broadcom-Aktie gibt nach, da ein Patentstreit mit der University of Virginia ausbricht.",
 "s": "n",
 "r": 4
-},
-{
-"id": "bedd7fd4-5176-3b78-836a-15691b141b2b",
-"t": "Are Semiconductor ETFs at Risk as US Congress Curbs AI Chip Exports?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/technology/ai/articles/semiconductor-etfs-risk-us-congress-130000243.html",
-"ts": 1798030800,
-"de": "Sind Halbleiter-ETFs gefährdet, da der US-Kongress KI-Chip-Exporte einschränkt?",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-23T22:02+00:00",
+"newsAsOf": "2026-12-24T01:02+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 36,
@@ -13337,7 +13365,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "tgt": {
 "a": 502.0651,
@@ -13346,7 +13374,7 @@
 "l": 350.0,
 "n": 47,
 "src": "Yahoo",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "ins": {
 "bN": 0,
@@ -13400,7 +13428,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "short": {
 "pf": 1.29,
@@ -13409,17 +13437,17 @@
 "prev": 51943604,
 "ins": 1.955,
 "date": "2026-11-30",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "pc": {
-"vol": 0.38,
-"oi": 0.99,
-"pv": 57935,
-"cv": 152739,
-"po": 48724,
-"co": 49083,
+"vol": 0.33,
+"oi": 0.75,
+"pv": 24388,
+"cv": 74618,
+"po": 61758,
+"co": 82246,
 "exp": 4,
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yfund": {
 "pf": 12.972,
@@ -13431,14 +13459,14 @@
 "beta": 1.503,
 "de": 51.901,
 "cur": "USD",
-"asOf": "2026-12-23"
+"asOf": "2026-12-24"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.2745,
 "n": 47
 },
-"at": "2026-12-23T22:02+00:00"
+"at": "2026-12-24T01:02+00:00"
 },
 "DIS": {
 "rd": {
