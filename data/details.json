@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T11:03:02+00:00",
+"updated": "2026-12-24T11:32:33+00:00",
 "av": {
 "date": "2026-12-24",
 "used": 2,
@@ -175,20 +175,20 @@
 ]
 },
 "batch": [
-"ALV",
-"ANET",
-"AXON",
-"BR",
-"CCL",
-"FOXA",
-"FROG",
-"FTNT",
-"GEN",
-"RDDT",
-"RHM",
-"SNDK",
-"SOFI",
-"TTD"
+"AFRM",
+"AKAM",
+"ALAB",
+"AMZN",
+"BE",
+"DELL",
+"GOOGL",
+"IBM",
+"IONQ",
+"IREN",
+"MRVL",
+"S",
+"SNOW",
+"STRL"
 ],
 "stocks": {
 "MU": {
@@ -1547,6 +1547,26 @@
 "tk": "AMZN",
 "news": [
 {
+"id": "fdb01125-74da-3d0a-9a0e-60870d7465ae",
+"t": "Market Chatter: Amazon Declines to Release $45 Million Film About OpenAI Following Growing Business Ties",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-declines-release-100248606.html",
+"ts": 1798106568,
+"de": "Amazon verzichtet laut Gerüchten auf einen 45-Millionen-Dollar-Film über OpenAI wegen wachsender Geschäftsbeziehungen.",
+"s": "o",
+"r": 2
+},
+{
+"id": "a3ce8170-4260-3e5c-8c8d-2212c72c4359",
+"t": "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/p-500-8-000-early-091750833.html",
+"ts": 1798103870,
+"de": "S&P 500 bei 8.000 Anfang 2027? Fondsmanager nennt NVDA, AVGO und AMZN unter Top-Picks.",
+"s": "p",
+"r": 2
+},
+{
 "id": "53e6a61d-f6e9-32b0-8ac9-031d10b572ea",
 "t": "Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization",
 "src": "GlobeNewswire",
@@ -1625,29 +1645,9 @@
 "de": "Bank of America kürt Top-Online-Händler für das Weihnachtsgeschäft.",
 "s": "p",
 "r": 2
-},
-{
-"id": "fh144850312",
-"t": "Two lawmakers — one Republican and one Democrat — disclose purchases of Anthropic stock",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=86e1fc1113c98b1779e3feae05caad7d2332bdd358be1a5bf32957eaa91a911d",
-"ts": 1798046024,
-"de": "Zwei Abgeordnete, ein Republikaner und ein Demokrat, legen Käufe von Anthropic-Aktien offen.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144848962",
-"t": "NYC Mayor Mamdani takes on Big Tech, battling both Waymo and Amazon",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=a657e96c340e64ae4c627c81795af4f0ece12c5a0ad247ffc01822a180616729",
-"ts": 1798040137,
-"de": "NYC-Bürgermeister Mamdani geht gegen Big Tech vor und kämpft gegen Waymo und Amazon.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-24T09:02+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1748,7 +1748,7 @@
 },
 "yfund": {
 "pf": 24.996,
-"pe": 22.0889,
+"pe": 22.1247,
 "mc": 2954581770240.0,
 "nm": 16.901,
 "gm": 51.374,
@@ -1763,7 +1763,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-24T09:02+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1778,14 +1778,54 @@
 "tk": "GOOGL",
 "news": [
 {
-"id": "79987be0-30a6-3680-8ef6-a35584015adc",
-"t": "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/1-number-tells-alphabets-stock-064902100.html",
-"ts": 1798094942,
-"de": "Eine Kennzahl zeigt: Alphabet-Aktie war noch nie so günstig, doch es gibt einen Haken",
+"id": "2c1f6e2f-d11e-31ed-a4ac-c9f203d105e1",
+"t": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth",
+"src": "Proactive",
+"url": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-maintains-outperform-rating-103000073.html",
+"ts": 1798108200,
+"de": "Yorkville Ives bestätigt 'Outperform' für Alphabet mit 400 Dollar Kursziel wegen Cloud und TPUs.",
+"s": "p",
+"r": 5
+},
+{
+"id": "8d5d5173-606a-3dce-8b4f-d5362e8b38a8",
+"t": "Update: Waymo Faces Possible $2.5 Million California Fine Over Unaccompanied Minor Riders",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/articles/waymo-faces-possible-2-5-101002608.html",
+"ts": 1798107002,
+"de": "Waymo droht mögliche Strafe von 2,5 Mio. Dollar in Kalifornien wegen unbegleiteter Minderjähriger.",
+"s": "n",
+"r": 4
+},
+{
+"id": "fh144861400",
+"t": "Anthropic’s Claude Opus 5.6 Takes First Place on the DualEntry Accounting AI Benchmark, Overtaking Google’s Gemini Models",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=338408b0afc0c732ea1f73a62d780b6a958a9a2357f45f5de54c3ae9da207d1b",
+"ts": 1798103460,
+"de": "Anthropic Claude Opus 5.6 übertrifft Googles Gemini-Modelle im DualEntry-Buchhaltungs-KI-Benchmark.",
 "s": "o",
 "r": 2
+},
+{
+"id": "fh144860840",
+"t": "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=9852256a2a8d6e4dd7af0d7dd0f0dc06ccf7a7dff3cda8288848cf1fd434a2be",
+"ts": 1798094942,
+"de": "Eine Kennzahl zeigt: Alphabet-Aktie war noch nie so günstig. Doch es gibt einen Haken.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144861224",
+"t": "Alphabet: Buy The Pullback Despite The $1 Trillion Elephant (Rating Upgrade)",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=1981c7ad88e4d7bd6ef1271bb98c9980a9a317b385c7ce6287afe8f595b14788",
+"ts": 1798084904,
+"de": "Alphabet: Nach dem Rücksetzer kaufen trotz der 1-Billion-Dollar-Belastung (Hochstufung).",
+"s": "p",
+"r": 4
 },
 {
 "id": "fh144858532",
@@ -1836,49 +1876,9 @@
 "de": "Reddit (RDDT)-Aktie erhält Fair-Value-Abschlag, da Analysten Such- und Werberisiken abwägen",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144851353",
-"t": "Google Tackles a Hidden Threat to Its AI Ambitions",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=a250a2b24ac227f33b1f652667cca6c4478c82b7968b30b96078d85e838eeb75",
-"ts": 1798053064,
-"de": "Google geht eine verborgene Bedrohung für seine KI-Ambitionen an",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144851372",
-"t": "California Deals Alphabet's Waymo an Unexpected Blow",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=d0b76135863dcf754ce082e8d4d70e3ef9abb98b6949926b172ae1a9b1d6dd30",
-"ts": 1798052149,
-"de": "Kalifornien versetzt Alphabets Waymo einen unerwarteten Schlag",
-"s": "n",
-"r": 4
-},
-{
-"id": "fh144851324",
-"t": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=31c6a7ec9df4526549ff6f22ffda8c9d2f341e5be6dd3bf02116bd065a4a49f0",
-"ts": 1798051191,
-"de": "ASML soll Kongress lobbyieren, um MATCH-Act-Durchsetzung nach Chipgesetz abzuschwächen.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144851376",
-"t": "Why Alphabet And Meta’s Cash Matters In AI Spending",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=61348e56cd5da701472e298da60c19cbafc8de9b9aaa7cb139ba306c4daa9ec1",
-"ts": 1798050849,
-"de": "Warum die Barmittel von Alphabet und Meta bei KI-Ausgaben wichtig sind.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-24T09:02+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1964,8 +1964,8 @@
 "asOf": "2026-12-24"
 },
 "yfund": {
-"pf": 18.7128,
-"pe": 15.1291,
+"pf": 18.7955,
+"pe": 14.9726,
 "mc": 3558129532928.0,
 "nm": 50.031,
 "gm": 60.857,
@@ -1980,7 +1980,7 @@
 "mean": 1.4098,
 "n": 56
 },
-"at": "2026-12-24T09:02+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "TSLA": {
 "rd": {
@@ -4189,7 +4189,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-24T09:02+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4289,7 +4289,7 @@
 "asOf": "2026-12-24"
 },
 "yfund": {
-"pf": 71.0059,
+"pf": 74.4614,
 "pe": null,
 "mc": 11906178048.0,
 "nm": -27.766,
@@ -4305,7 +4305,7 @@
 "mean": 2.0588,
 "n": 30
 },
-"at": "2026-12-24T09:02+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "AFRM": {
 "rd": {
@@ -4417,7 +4417,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-24T09:02+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4502,7 +4502,7 @@
 "pc": {
 "vol": 0.77,
 "oi": 1.03,
-"pv": 3339,
+"pv": 3334,
 "cv": 4319,
 "po": 43250,
 "co": 42027,
@@ -4511,7 +4511,7 @@
 },
 "yfund": {
 "pf": 14.1288,
-"pe": 11.9983,
+"pe": 11.9567,
 "mc": 23388571648.0,
 "nm": 43.862,
 "gm": 48.952,
@@ -4526,7 +4526,7 @@
 "mean": 1.4286,
 "n": 33
 },
-"at": "2026-12-24T09:02+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "NET": {
 "rd": {
@@ -6793,7 +6793,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-24T08:32+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 15,
@@ -6866,7 +6866,7 @@
 "mean": 1.5454,
 "n": 21
 },
-"at": "2026-12-24T08:32+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "MRVL": {
 "rd": {
@@ -6880,6 +6880,16 @@
 },
 "tk": "MRVL",
 "news": [
+{
+"id": "9ee54993-d527-3d07-aef6-8151f58e2879",
+"t": "Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-next-big-catalyst-arrived-092601825.html",
+"ts": 1798104361,
+"de": "Nvidias nächster großer Katalysator ist da; die Aktie sei ein No-Brainer-Kauf.",
+"s": "p",
+"r": 2
+},
 {
 "id": "6313da9c-b95b-3206-be21-694d063fdfe2",
 "t": "Why Did Marvell Stock Fall On Tuesday?",
@@ -6951,6 +6961,16 @@
 "r": 2
 },
 {
+"id": "fh144846922",
+"t": "Coherent Is Up 34% in a Year, and Its CEO Expects Revenue Growth to “Exceed 60%.” Time to Buy?",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=51ee177a232fa47af2aaa39e906f1b44382b313666b0faea9c133371754939ca",
+"ts": 1798031159,
+"de": "Coherent steigt in einem Jahr um 34%; CEO erwartet Umsatzwachstum über 60%. Zeit zum Kauf?",
+"s": "p",
+"r": 2
+},
+{
 "id": "fh144845891",
 "t": "AI chip stocks shed up to half their value since October, study shows",
 "src": "Yahoo",
@@ -6959,29 +6979,9 @@
 "de": "KI-Chipaktien haben seit Oktober laut Studie bis zur Hälfte ihres Wertes verloren.",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144848222",
-"t": "Broadcom: Forget Nvidia (Rating Upgrade)",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=e96f96ed38153fe30f6b6df8f95c7c511d55bcf0c97643c5b3fe419199effbc2",
-"ts": 1798018470,
-"de": "Broadcom: Nvidia vergessen (Ratinghochstufung).",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144838911",
-"t": "Stock Market Today: Chip Stocks Sink on the China Export Bill and an Nvidia (NVDA) Downgrade, While Most of Wall Street Rises",
-"src": "ChartMill",
-"url": "https://finnhub.io/api/news?id=db5ca95766ffb6dd627739353f31b71530b8140786fbc8b8b26e7a330c2f6914",
-"ts": 1797987068,
-"de": "Marktbericht: Chipaktien fallen wegen des China-Exportgesetzes und einer Nvidia-Abstufung.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-24T08:32+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 33,
@@ -7097,7 +7097,7 @@
 "mean": 1.4048,
 "n": 38
 },
-"at": "2026-12-24T08:32+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "DELL": {
 "rd": {
@@ -7128,6 +7128,16 @@
 "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-rises-4-trump-201524856.html",
 "ts": 1798056924,
 "de": "Super Micro steigt 4%, nachdem Trump ein Chipexport-Gesetz als Risiko für einen ernsthaften Handelskrieg warnt",
+"s": "o",
+"r": 2
+},
+{
+"id": "9664b95d-666f-3741-a447-2315a18baee8",
+"t": "Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-surged-29-195713288.html",
+"ts": 1798055833,
+"de": "Super Micro um 29% in einer Woche gestiegen; was braucht es für 43 Dollar?",
 "s": "o",
 "r": 2
 },
@@ -7200,19 +7210,9 @@
 "de": "Rechtfertigt Dell Technologies (DELL) seinen Preis mit dem Cashflow?",
 "s": "o",
 "r": 2
-},
-{
-"id": "56151f97-aa68-3b5b-9a95-101849af9165",
-"t": "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn’t an AI Stock",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/best-stock-p-500-733-180255925.html",
-"ts": 1797962575,
-"de": "Die beste S&P-500-Aktie dieses Jahres steigt um 733 %, ist aber keine KI-Aktie",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-24T08:32+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 17,
@@ -7328,7 +7328,7 @@
 "mean": 1.8333,
 "n": 26
 },
-"at": "2026-12-24T08:32+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "AKAM": {
 "rd": {
@@ -7440,7 +7440,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-24T08:32+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 12,
@@ -7534,7 +7534,7 @@
 },
 "yfund": {
 "pf": 17.015,
-"pe": 45.3591,
+"pe": 45.7121,
 "mc": 16944043008.0,
 "nm": 8.836,
 "gm": 56.393,
@@ -7549,7 +7549,7 @@
 "mean": 2.16,
 "n": 22
 },
-"at": "2026-12-24T08:32+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "SNOW": {
 "rd": {
@@ -7591,6 +7591,16 @@
 "ts": 1798030806,
 "de": "Snowflake Inc. zieht Investoreninteresse auf sich: Das sollten Sie wissen.",
 "s": "o",
+"r": 2
+},
+{
+"id": "88636ed0-6e68-3865-bf29-8a0bd044bb3e",
+"t": "How Far Could Oracle Stock Fall If Cash Arrives Late?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/far-could-oracle-stock-fall-125032470.html",
+"ts": 1797943832,
+"de": "Wie weit könnte die Oracle-Aktie fallen, wenn Geld verspätet eintrifft?",
+"s": "n",
 "r": 2
 },
 {
@@ -7652,19 +7662,9 @@
 "de": "Was gewinnt Snowflake durch neue Datenworkflows für Privatmärkte?",
 "s": "p",
 "r": 2
-},
-{
-"id": "9b079261-4b22-3447-ad92-3e4ab45f8c12",
-"t": "Snowflake Stock Could Be 1 of the Biggest AI Winners of 2027",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/technology/ai/articles/snowflake-stock-could-1-biggest-133624370.html",
-"ts": 1797600984,
-"de": "Snowflake könnte 2027 zu den größten KI-Gewinnern zählen",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-24T08:32+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 35,
@@ -7780,7 +7780,7 @@
 "mean": 1.38,
 "n": 47
 },
-"at": "2026-12-24T08:32+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "ALAB": {
 "rd": {
@@ -7791,6 +7791,26 @@
 },
 "tk": "ALAB",
 "news": [
+{
+"id": "f7fc13ed-1522-3b0f-8d9d-af51f0419a08",
+"t": "ALAB vs FORM: Which AI Infrastructure Stock is a Buy Now?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/technology/ai/articles/alab-vs-form-ai-infrastructure-150800720.html",
+"ts": 1798038480,
+"de": "ALAB vs. FORM: Welche KI-Infrastrukturaktie ist jetzt ein Kauf?",
+"s": "o",
+"r": 2
+},
+{
+"id": "94fc1340-b196-301c-9367-25830c1f3535",
+"t": "Should You Buy Astera Labs Stock Now Or Wait?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/buy-astera-labs-stock-now-014309693.html",
+"ts": 1797990189,
+"de": "Sollten Sie Astera-Labs-Aktien jetzt kaufen oder warten?",
+"s": "o",
+"r": 2
+},
 {
 "id": "9df705e3-3034-3c41-b91b-60f62fc01217",
 "t": "Michael Burry Is Betting on Nvidia’s Rebound. Is Astera Labs (ALAB) the Next AI Stock to Watch?",
@@ -7870,29 +7890,9 @@
 "de": "Marvell steigt in einer Woche um 19%, da China sagt, Trump wolle mehr Chips exportieren",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144816789",
-"t": "Astera Labs Is Up 25% in 2026. Marvell Says Part of Its Plan Has “No Longer a Market”",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=6231557cd95c6cca177ad771c653c490a39d58231a374b659f853b939e8c647a",
-"ts": 1797916702,
-"de": "Astera Labs ist 2026 um 25 % gestiegen; Marvell sagt, Teil seines Plans habe keinen Markt mehr.",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144785975",
-"t": "JPMorgan Names Top 7 Semiconductor Stocks for 2027",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=fdd8fbd25046be09f2e2fa601df49f2976d74e13eb800afde0c41a1716e9b018",
-"ts": 1797870254,
-"de": "JPMorgan nennt die Top 7 der Halbleiteraktien für 2027.",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-24T08:32+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 15,
@@ -8008,7 +8008,7 @@
 "mean": 1.75,
 "n": 24
 },
-"at": "2026-12-24T08:32+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "STRL": {
 "rd": {
@@ -8120,7 +8120,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-24T08:32+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 9,
@@ -8193,7 +8193,7 @@
 "mean": 1.1111,
 "n": 8
 },
-"at": "2026-12-24T08:32+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "IBM": {
 "rd": {
@@ -8308,7 +8308,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-24T08:32+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 8,
@@ -8381,7 +8381,7 @@
 "mean": 2.2308,
 "n": 24
 },
-"at": "2026-12-24T08:32+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "BE": {
 "rd": {
@@ -8446,6 +8446,16 @@
 "r": 2
 },
 {
+"id": "fh144861221",
+"t": "S&P 500 Top Movers: Gainers and Decliners in Dec. 23, 2026 US Session",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=d49137afdbf9aeabf689e0c32af9d73e0b7f4f10754b0d4804f18687ae5a4290",
+"ts": 1798056357,
+"de": "S&P-500-Top-Bewegungen: Gewinner und Verlierer in der US-Sitzung vom 23. Dezember 2026.",
+"s": "o",
+"r": 2
+},
+{
 "id": "eaa85a4d-f0f2-3669-bed7-fb4085d23d04",
 "t": "Bloom Energy Is Up 16% in a Week, Even After Oracle’s Jupiter Pipeline Slipped 3 Months. Time to Buy?",
 "src": "TIKR",
@@ -8484,19 +8494,9 @@
 "de": "Bloom Energy fällt stärker als der breite Markt: Das sollten Sie wissen",
 "s": "n",
 "r": 2
-},
-{
-"id": "7f133af9-afc8-3945-8bd2-9c4e293bbc67",
-"t": "Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-falls-3-vertiv-200128463.html",
-"ts": 1797969688,
-"de": "Bloom Energy fällt um 3 %, Vertiv um 7 % wegen Chip-Exportbeschränkungen für KI-Infrastruktur",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-24T08:32+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -8612,7 +8612,7 @@
 "mean": 2.1786,
 "n": 25
 },
-"at": "2026-12-24T08:32+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "IONQ": {
 "rd": {
@@ -8724,7 +8724,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-24T08:32+00:00",
+"newsAsOf": "2026-12-24T11:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 12,
@@ -8805,7 +8805,7 @@
 "mean": 1.3333,
 "n": 15
 },
-"at": "2026-12-24T08:32+00:00"
+"at": "2026-12-24T11:32+00:00"
 },
 "GLXY": {
 "rd": {
