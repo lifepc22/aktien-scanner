@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T02:32+00:00",
+"updated": "2026-12-24T03:06+00:00",
 "weights": {
 "tech": 25,
 "fund": 20,
@@ -22,57 +22,54 @@
 },
 "market": "gemischt",
 "top": [
-"PLTR",
 "CON.DE",
 "S",
-"AIR.DE",
+"PANW",
 "NET",
-"FROG",
 "FTNT",
 "DIS",
-"AVGO",
-"IBM",
+"AIR.DE",
 "GEN",
-"CDW",
 "ANET",
+"G1A.DE",
+"FROG",
 "AMZN",
+"IBM",
 "P",
+"CDW",
 "META",
-"GM",
-"AMT",
-"CSCO",
-"VRSK",
 "BR",
-"MPWR",
-"AAPL",
-"FOXA"
+"AMT",
+"FOXA",
+"AVGO",
+"VRSK",
+"P911.DE",
+"GM"
 ],
 "near": [
-"ANET",
 "AVGO",
+"PANW",
+"ANET",
 "CVNA",
-"CON.DE",
-"AMT",
-"NET",
-"GE",
 "FOXA",
+"GE",
+"AMT",
 "FTNT",
-"S",
+"CON.DE",
 "DIS",
-"ALV",
+"NET",
+"S",
 "AMZN",
 "P911.DE",
-"CDW",
 "BR",
-"AIR.DE",
 "VRSK",
-"PLTR",
+"CDW",
+"AIR.DE",
 "GEN",
 "GM",
-"MPWR",
+"G1A.DE",
 "IBM",
 "FROG",
-"AAPL",
 "META"
 ],
 "stocks": {
@@ -80,10 +77,10 @@
 "t": 62,
 "lbl": "positiv",
 "parts": {
-"tech": 50,
+"tech": 57,
 "fund": 70,
 "ana": 67,
-"sect": 65,
+"sect": 49,
 "ins": 58,
 "pos": 61,
 "sent": 69,
@@ -92,8 +89,8 @@
 "cov": 100,
 "chg": -1,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 4/8, rel. Stärke 89/99, unter SMA 50 gefallen, RSI 51",
+"Branche Halbleiter: Abfluss",
+"Technik: Minervini 4/8, rel. Stärke 89/99, RSI 51",
 "Bewertung: guenstig",
 "SEC: Umsatz +366 %, FCF-Marge 50 %",
 "Kursziel +67 %",
@@ -122,31 +119,31 @@
 "st": null,
 "piv": 1097.39,
 "dist": 42.33,
-"tight": false,
+"tight": true,
 "rng10": 21.1,
 "dry": false,
 "depth": 84.6,
-"rv": 0.65,
+"rv": 0.66,
 "days": null
 },
 "sec": {
 "k": "SMH",
 "n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"s": -19,
+"lbl": "Abfluss",
+"tr": null,
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 61.7,
+"pts": 60.1,
 "tags": [
 [
-"g",
-"💸 Halbleiter +37 Zufluss"
+"r",
+"💸 Halbleiter -19 Abfluss"
 ]
 ]
 }
@@ -155,10 +152,10 @@
 "t": 52,
 "lbl": "neutral",
 "parts": {
-"tech": 23,
-"fund": 69,
+"tech": 25,
+"fund": 72,
 "ana": 58,
-"sect": 65,
+"sect": 49,
 "ins": 40,
 "pos": 64,
 "sent": 72,
@@ -167,27 +164,27 @@
 "cov": 100,
 "chg": -1,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 1/8, rel. Stärke 22/99, RSI 46",
-"Bewertung: fair",
+"Branche Halbleiter: Abfluss",
+"Technik: Minervini 1/8, rel. Stärke 23/99, RSI 47",
+"Bewertung: guenstig",
 "SEC: Umsatz +103 %, FCF-Marge 44 %",
 "Analysten stufen herab",
 "Kursziel +64 %"
 ],
 "risk": {
-"s": 49,
+"s": 47,
 "lbl": "erhöht",
 "parts": {
 "vola": 59,
-"beta": 75,
+"beta": 76,
 "dd": 69,
 "bil": 15,
-"val": 35,
+"val": 20,
 "earn": 0
 },
 "info": {
 "vola": 65,
-"beta": 2.38,
+"beta": 2.39,
 "dd": -41.1,
 "bil": "Netto-Cash",
 "earnD": 61
@@ -207,53 +204,53 @@
 "sec": {
 "k": "SMH",
 "n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"s": -19,
+"lbl": "Abfluss",
+"tr": null,
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 55.7,
+"pts": 50.1,
 "tags": [
 [
-"g",
-"💸 Halbleiter +37 Zufluss"
+"r",
+"💸 Halbleiter -19 Abfluss"
 ]
 ]
 }
 },
 "AMD": {
-"t": 60,
+"t": 62,
 "lbl": "positiv",
 "parts": {
-"tech": 60,
+"tech": 76,
 "fund": 62,
 "ana": 66,
-"sect": 65,
+"sect": 49,
 "ins": 57,
 "pos": 62,
 "sent": 40,
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": 1,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 5/8, rel. Stärke 92/99, unter SMA 50 gefallen, RSI 53",
+"Branche Halbleiter: Abfluss",
+"Technik: Minervini 6/8, rel. Stärke 91/99, RSI 53",
 "Bewertung: ambitioniert",
 "SEC: Umsatz +45 %, FCF-Marge 16 %",
 "Kursziel +32 %",
 "Abgeordnete: 5 Käufe/1 Verkäufe"
 ],
 "risk": {
-"s": 56,
+"s": 57,
 "lbl": "erhöht",
 "parts": {
-"vola": 81,
+"vola": 82,
 "beta": 84,
 "dd": 42,
 "bil": 15,
@@ -262,7 +259,7 @@
 },
 "info": {
 "vola": 84,
-"beta": 2.6,
+"beta": 2.59,
 "dd": -24.9,
 "bil": "Netto-Cash",
 "earnD": 39
@@ -282,46 +279,46 @@
 "sec": {
 "k": "SMH",
 "n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"s": -19,
+"lbl": "Abfluss",
+"tr": null,
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 59.7,
+"pts": 60.1,
 "tags": [
 [
 "g",
-"🟢 neues Einstieg-Signal"
+"✅ Minervini 6/8"
 ],
 [
-"g",
-"💸 Halbleiter +37 Zufluss"
+"r",
+"💸 Halbleiter -19 Abfluss"
 ]
 ]
 }
 },
 "TSM": {
-"t": 57,
-"lbl": "positiv",
+"t": 56,
+"lbl": "neutral",
 "parts": {
-"tech": 32,
+"tech": 33,
 "fund": 68,
 "ana": 68,
-"sect": 65,
+"sect": 49,
 "ins": 79,
 "pos": 46,
 "sent": 53,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
+"Branche Halbleiter: Abfluss",
 "Technik: Minervini 1/8, rel. Stärke 50/99, RSI 48",
 "Bewertung: fair",
 "SEC: Umsatz +25 %, FCF-Marge 30 %",
@@ -339,8 +336,8 @@
 "val": 35
 },
 "info": {
-"vola": 52,
-"beta": 0.93,
+"vola": 51,
+"beta": 0.92,
 "dd": -28.0,
 "bil": "Netto-Cash"
 }
@@ -359,42 +356,42 @@
 "sec": {
 "k": "SMH",
 "n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"s": -19,
+"lbl": "Abfluss",
+"tr": null,
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 60.7,
+"pts": 54.1,
 "tags": [
 [
-"g",
-"💸 Halbleiter +37 Zufluss"
+"r",
+"💸 Halbleiter -19 Abfluss"
 ]
 ]
 }
 },
 "ASML": {
-"t": 51,
+"t": 49,
 "lbl": "neutral",
 "parts": {
-"tech": 33,
+"tech": 34,
 "fund": 57,
 "ana": 68,
-"sect": 65,
+"sect": 49,
 "ins": 40,
 "pos": 49,
 "sent": 49,
 "mkt": 62
 },
 "cov": 100,
-"chg": 1,
+"chg": -1,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
+"Branche Halbleiter: Abfluss",
 "Technik: Minervini 1/8, rel. Stärke 52/99, RSI 49",
 "Bewertung: ambitioniert",
 "SEC: Umsatz +16 %, FCF-Marge 34 %",
@@ -411,7 +408,7 @@
 "val": 60
 },
 "info": {
-"vola": 51,
+"vola": 50,
 "beta": 2.01,
 "dd": -31.4,
 "bil": "Netto-Cash"
@@ -425,49 +422,49 @@
 "rng10": 15.0,
 "dry": false,
 "depth": 49.7,
-"rv": 0.6,
+"rv": 0.65,
 "days": null
 },
 "sec": {
 "k": "SMH",
 "n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"s": -19,
+"lbl": "Abfluss",
+"tr": null,
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 54.7,
+"pts": 47.1,
 "tags": [
 [
-"g",
-"💸 Halbleiter +37 Zufluss"
+"r",
+"💸 Halbleiter -19 Abfluss"
 ]
 ]
 }
 },
 "AAPL": {
-"t": 59,
+"t": 57,
 "lbl": "positiv",
 "parts": {
-"tech": 76,
+"tech": 70,
 "fund": 52,
 "ana": 45,
-"sect": 66,
+"sect": 58,
 "ins": 38,
 "pos": 62,
 "sent": 66,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -2,
 "why": [
-"Branche Technologie: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 7/8, rel. Stärke 76/99, nahe 52W-Hoch, RSI 50",
+"Branche Technologie: Zufluss, dreht ins Plus",
+"Technik: Minervini 7/8, rel. Stärke 79/99, nahe 52W-Hoch, RSI 50",
 "Bewertung: teuer",
 "SEC: Umsatz +12 %, FCF-Marge 28 %",
 "Kursziel +2 %",
@@ -497,7 +494,7 @@
 "piv": 358.54,
 "dist": 4.7,
 "tight": false,
-"rng10": 7.9,
+"rng10": 4.9,
 "dry": false,
 "depth": 9.8,
 "rv": 0.52,
@@ -506,14 +503,14 @@
 "sec": {
 "k": "XLK",
 "n": "Technologie",
-"s": 41,
-"lbl": "starker Zufluss",
+"s": 21,
+"lbl": "Zufluss",
 "tr": "dreht ins Plus",
 "q": "erholend"
 },
 "hot": {
-"h": 1,
-"pts": 66.1,
+"h": 0,
+"pts": 62.1,
 "tags": [
 [
 "b",
@@ -525,7 +522,7 @@
 ],
 [
 "g",
-"💸 Technologie +41 Zufluss"
+"💸 Technologie +21 Zufluss"
 ]
 ]
 }
@@ -537,7 +534,7 @@
 "tech": 76,
 "fund": 54,
 "ana": 58,
-"sect": 59,
+"sect": 58,
 "ins": 40,
 "pos": 62,
 "sent": 62,
@@ -547,7 +544,7 @@
 "chg": 1,
 "why": [
 "Branche Internet: Zufluss",
-"Technik: Minervini 8/8, rel. Stärke 77/99, nahe 52W-Hoch, RSI 63",
+"Technik: Minervini 8/8, rel. Stärke 76/99, nahe 52W-Hoch, RSI 63",
 "Bewertung: fair",
 "SEC: Umsatz +12 %, FCF-Marge 21 %",
 "Kursziel +20 %",
@@ -580,23 +577,23 @@
 "rng10": 9.3,
 "dry": false,
 "depth": 12.7,
-"rv": 0.5,
-"days": 1
+"rv": 0.49,
+"days": 2
 },
 "sec": {
 "k": "FDN",
 "n": "Internet",
-"s": 17,
+"s": 12,
 "lbl": "Zufluss",
 "tr": null,
 "q": "führend",
 "sk": "XLY",
 "sn": "Zyklischer Konsum",
-"ss": 28
+"ss": 32
 },
 "hot": {
 "h": 1,
-"pts": 70.7,
+"pts": 70.2,
 "tags": [
 [
 "g",
@@ -612,7 +609,7 @@
 ],
 [
 "g",
-"💸 Internet +17 Zufluss"
+"💸 Internet +12 Zufluss"
 ]
 ]
 }
@@ -624,7 +621,7 @@
 "tech": 29,
 "fund": 53,
 "ana": 65,
-"sect": 66,
+"sect": 65,
 "ins": 50,
 "pos": 64,
 "sent": 30,
@@ -644,7 +641,7 @@
 "s": 28,
 "lbl": "moderat",
 "parts": {
-"vola": 29,
+"vola": 28,
 "beta": 28,
 "dd": 47,
 "bil": 15,
@@ -652,7 +649,7 @@
 "earn": 0
 },
 "info": {
-"vola": 40,
+"vola": 39,
 "beta": 1.21,
 "dd": -28.1,
 "bil": "Netto-Cash",
@@ -667,13 +664,13 @@
 "rng10": 10.5,
 "dry": false,
 "depth": 35.2,
-"rv": 0.48,
+"rv": 0.52,
 "days": null
 },
 "sec": {
 "k": "FDN",
 "n": "Internet",
-"s": 17,
+"s": 12,
 "lbl": "Zufluss",
 "tr": null,
 "q": "führend",
@@ -683,11 +680,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 49.7,
+"pts": 49.2,
 "tags": [
 [
 "g",
-"💸 Internet +17 Zufluss"
+"💸 Internet +12 Zufluss"
 ]
 ]
 }
@@ -696,10 +693,10 @@
 "t": 52,
 "lbl": "neutral",
 "parts": {
-"tech": 56,
+"tech": 55,
 "fund": 40,
 "ana": 45,
-"sect": 61,
+"sect": 63,
 "ins": 54,
 "pos": 61,
 "sent": 60,
@@ -709,27 +706,27 @@
 "chg": -1,
 "why": [
 "Branche Zyklischer Konsum: Zufluss",
-"Technik: Minervini 5/8, rel. Stärke 57/99, RSI 56",
+"Technik: Minervini 5/8, rel. Stärke 55/99, RSI 56",
 "Bewertung: teuer",
 "SEC: Umsatz -0 %, FCF-Marge 3 %",
 "Kursziel +3 %",
 "Abgeordnete: 2 Käufe/1 Verkäufe"
 ],
 "risk": {
-"s": 46,
+"s": 45,
 "lbl": "erhöht",
 "parts": {
-"vola": 49,
+"vola": 47,
 "beta": 50,
-"dd": 32,
+"dd": 31,
 "bil": 40,
 "val": 85,
 "earn": 0
 },
 "info": {
-"vola": 57,
+"vola": 55,
 "beta": 1.74,
-"dd": -19.4,
+"dd": -18.9,
 "bil": "Netto-Cash",
 "earnD": 33
 }
@@ -748,14 +745,14 @@
 "sec": {
 "k": "XLY",
 "n": "Zyklischer Konsum",
-"s": 28,
+"s": 32,
 "lbl": "Zufluss",
 "tr": null,
 "q": "schwächer werdend"
 },
 "hot": {
 "h": 0,
-"pts": 57.8,
+"pts": 58.2,
 "tags": [
 [
 "b",
@@ -767,7 +764,7 @@
 ],
 [
 "g",
-"💸 Zyklischer Konsum +28 Zufluss"
+"💸 Zyklischer Konsum +32 Zufluss"
 ]
 ]
 }
@@ -795,33 +792,31 @@
 "Kursziel +29 %"
 ],
 "risk": {
-"s": 36,
+"s": 38,
 "lbl": "moderat",
 "parts": {
 "vola": 24,
 "beta": 41,
 "dd": 67,
 "bil": 40,
-"val": 35,
-"earn": 0
+"val": 35
 },
 "info": {
 "vola": 35,
 "beta": 1.53,
 "dd": -39.9,
-"bil": "gemischt",
-"earnD": 28
+"bil": "gemischt"
 }
 },
 "bo": {
 "st": null,
-"piv": 77.9,
-"dist": 20.31,
+"piv": 76.41,
+"dist": 18.01,
 "tight": false,
 "rng10": 10.6,
 "dry": false,
-"depth": 37.3,
-"rv": 0.8,
+"depth": 34.7,
+"rv": 0.81,
 "days": null
 },
 "sec": {
@@ -847,10 +842,10 @@
 "t": 55,
 "lbl": "neutral",
 "parts": {
-"tech": 37,
+"tech": 38,
 "fund": 55,
 "ana": 69,
-"sect": 67,
+"sect": 62,
 "ins": 65,
 "pos": 57,
 "sent": 51,
@@ -859,7 +854,7 @@
 "cov": 100,
 "chg": 0,
 "why": [
-"Branche Software: starker Zufluss, dreht ins Plus",
+"Branche Software: starker Zufluss, nimmt zu",
 "Technik: Minervini 1/8, rel. Stärke 35/99, RSI 56",
 "Bewertung: fair",
 "SEC: Umsatz +38 %, FCF-Marge -56 %",
@@ -891,7 +886,7 @@
 "dist": 27.81,
 "tight": true,
 "rng10": 25.0,
-"dry": false,
+"dry": true,
 "depth": 58.9,
 "rv": 0.32,
 "days": null
@@ -899,21 +894,21 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 42,
+"s": 38,
 "lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"tr": "nimmt zu",
 "q": "führend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 59.2,
+"pts": 58.8,
 "tags": [
 [
 "g",
-"💸 Software +42 Zufluss"
+"💸 Software +38 Zufluss"
 ]
 ]
 }
@@ -922,10 +917,10 @@
 "t": 63,
 "lbl": "positiv",
 "parts": {
-"tech": 83,
+"tech": 84,
 "fund": 61,
 "ana": 50,
-"sect": 66,
+"sect": 58,
 "ins": 40,
 "pos": 52,
 "sent": 66,
@@ -934,19 +929,19 @@
 "cov": 100,
 "chg": -1,
 "why": [
-"Branche Technologie: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 7/8, rel. Stärke 86/99, nahe 52W-Hoch, RSI 76",
+"Branche Technologie: Zufluss, dreht ins Plus",
+"Technik: Minervini 7/8, rel. Stärke 87/99, nahe 52W-Hoch, RSI 75",
 "Bewertung: ambitioniert",
 "SEC: Umsatz +24 %, FCF-Marge 20 %",
 "Analysten stufen hoch",
 "Kursziel -2 %"
 ],
 "risk": {
-"s": 28,
+"s": 27,
 "lbl": "moderat",
 "parts": {
-"vola": 31,
-"beta": 17,
+"vola": 30,
+"beta": 16,
 "dd": 1,
 "bil": 40,
 "val": 60,
@@ -954,7 +949,7 @@
 },
 "info": {
 "vola": 41,
-"beta": 0.92,
+"beta": 0.9,
 "dd": -0.3,
 "bil": "gemischt",
 "earnD": 47
@@ -968,20 +963,20 @@
 "rng10": 13.3,
 "dry": false,
 "depth": 33.0,
-"rv": 1.63,
-"days": 4
+"rv": 1.77,
+"days": 5
 },
 "sec": {
 "k": "XLK",
 "n": "Technologie",
-"s": 41,
-"lbl": "starker Zufluss",
+"s": 21,
+"lbl": "Zufluss",
 "tr": "dreht ins Plus",
 "q": "erholend"
 },
 "hot": {
-"h": 1,
-"pts": 67.1,
+"h": 0,
+"pts": 65.1,
 "tags": [
 [
 "a",
@@ -993,28 +988,28 @@
 ],
 [
 "g",
-"💸 Technologie +41 Zufluss"
+"💸 Technologie +21 Zufluss"
 ]
 ]
 }
 },
 "INTC": {
-"t": 49,
+"t": 48,
 "lbl": "neutral",
 "parts": {
-"tech": 38,
+"tech": 40,
 "fund": 50,
 "ana": 58,
-"sect": 65,
+"sect": 49,
 "ins": 55,
 "pos": 43,
 "sent": 39,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
+"Branche Halbleiter: Abfluss",
 "Technik: Minervini 3/8, rel. Stärke 40/99, RSI 48",
 "SEC: Umsatz +21 %, FCF-Marge 6 %",
 "Kursziel +50 %",
@@ -1051,21 +1046,21 @@
 "sec": {
 "k": "SMH",
 "n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"s": -19,
+"lbl": "Abfluss",
+"tr": null,
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 52.7,
+"pts": 46.1,
 "tags": [
 [
-"g",
-"💸 Halbleiter +37 Zufluss"
+"r",
+"💸 Halbleiter -19 Abfluss"
 ]
 ]
 }
@@ -1074,10 +1069,10 @@
 "t": 54,
 "lbl": "neutral",
 "parts": {
-"tech": 50,
+"tech": 49,
 "fund": 60,
 "ana": 65,
-"sect": 38,
+"sect": 41,
 "ins": 42,
 "pos": 58,
 "sent": 54,
@@ -1086,8 +1081,8 @@
 "cov": 100,
 "chg": 0,
 "why": [
-"Branche Gesundheit: Abfluss, dreht ins Minus",
-"Technik: Minervini 4/8, rel. Stärke 59/99, RSI 42",
+"Branche Gesundheit: Abfluss, nimmt ab",
+"Technik: Minervini 4/8, rel. Stärke 60/99, RSI 42",
 "Bewertung: fair",
 "SEC: Umsatz -0 %, FCF-Marge 5 %",
 "Kursziel +34 %"
@@ -1116,27 +1111,27 @@
 "piv": 424.98,
 "dist": 22.72,
 "tight": true,
-"rng10": 6.5,
-"dry": false,
+"rng10": 3.4,
+"dry": true,
 "depth": 28.6,
-"rv": 0.5,
+"rv": 0.51,
 "days": null
 },
 "sec": {
 "k": "XLV",
 "n": "Gesundheit",
-"s": -31,
+"s": -23,
 "lbl": "Abfluss",
-"tr": "dreht ins Minus",
+"tr": "nimmt ab",
 "q": "Nachzügler"
 },
 "hot": {
 "h": 0,
-"pts": 50.9,
+"pts": 51.7,
 "tags": [
 [
 "r",
-"💸 Gesundheit -31 Abfluss"
+"💸 Gesundheit -23 Abfluss"
 ]
 ]
 }
@@ -1148,7 +1143,7 @@
 "tech": 76,
 "fund": 53,
 "ana": 33,
-"sect": 33,
+"sect": 35,
 "ins": null,
 "pos": null,
 "sent": 50,
@@ -1157,10 +1152,10 @@
 "cov": 85,
 "chg": 0,
 "why": [
-"Branche Versicherungen: starker Abfluss, nimmt ab",
-"Technik: Minervini 8/8, rel. Stärke 79/99, nahe 52W-Hoch, RSI 66",
+"Branche Versicherungen: starker Abfluss",
+"Technik: Minervini 8/8, rel. Stärke 81/99, nahe 52W-Hoch, RSI 62",
 "Bewertung: fair",
-"Kursziel -4 %"
+"Kursziel -3 %"
 ],
 "risk": {
 "s": 19,
@@ -1168,7 +1163,7 @@
 "parts": {
 "vola": 4,
 "beta": 36,
-"dd": 0,
+"dd": 1,
 "bil": 45,
 "val": 35,
 "earn": 0
@@ -1176,40 +1171,40 @@
 "info": {
 "vola": 18,
 "beta": 1.39,
-"dd": 0.0,
+"dd": -0.4,
 "bil": "gemischt",
 "earnD": 36
 }
 },
 "bo": {
-"st": "aus",
+"st": "nah",
 "piv": 477.2,
-"dist": -1.12,
+"dist": 0.44,
 "tight": false,
-"rng10": 7.2,
+"rng10": 5.6,
 "dry": false,
 "depth": 15.8,
-"rv": 0.98,
-"days": 1
+"rv": 0.86,
+"days": null
 },
 "sec": {
 "k": "KIE",
 "n": "Versicherungen",
-"s": -53,
+"s": -49,
 "lbl": "starker Abfluss",
-"tr": "nimmt ab",
+"tr": null,
 "q": "Nachzügler",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -29
+"ss": -21
 },
 "hot": {
 "h": 0,
-"pts": 57,
+"pts": 56.1,
 "tags": [
 [
-"g",
-"🚀 Ausbruch über 477,20"
+"b",
+"⏳ 0,4 % bis zur Ausbruchsmarke"
 ],
 [
 "g",
@@ -1217,7 +1212,7 @@
 ],
 [
 "r",
-"💸 Versicherungen -53 Abfluss"
+"💸 Versicherungen -49 Abfluss"
 ]
 ]
 }
@@ -1226,10 +1221,10 @@
 "t": 52,
 "lbl": "neutral",
 "parts": {
-"tech": 27,
+"tech": 25,
 "fund": null,
 "ana": 67,
-"sect": 70,
+"sect": 77,
 "ins": null,
 "pos": null,
 "sent": 68,
@@ -1239,47 +1234,47 @@
 "chg": 0,
 "why": [
 "Branche Luftfahrt & Rüstung: starker Zufluss, nimmt zu",
-"Technik: Minervini 0/8, rel. Stärke 25/99, RSI 54",
-"Kursziel +39 %",
+"Technik: Minervini 0/8, rel. Stärke 22/99, RSI 48",
+"Kursziel +44 %",
 "News überwiegend positiv"
 ],
 "risk": {
-"s": 43,
+"s": 44,
 "lbl": "erhöht",
 "parts": {
-"vola": 37,
+"vola": 38,
 "beta": 2,
-"dd": 95,
+"dd": 98,
 "bil": 45
 },
 "info": {
 "vola": 47,
 "beta": 0.55,
-"dd": -57.1,
+"dd": -58.5,
 "bil": "gemischt"
 }
 },
 "bo": {
 "st": null,
 "piv": 1090.2,
-"dist": 32.26,
+"dist": 36.96,
 "tight": true,
 "rng10": 7.5,
 "dry": false,
 "depth": 57.2,
-"rv": 0.78,
+"rv": 0.62,
 "days": null
 },
 "sec": {
 "k": "ITA",
 "n": "Luftfahrt & Rüstung",
-"s": 62,
+"s": 84,
 "lbl": "starker Zufluss",
 "tr": "nimmt zu",
 "q": "schwächer werdend",
 "sk": "XLI",
 "sn": "Industrie",
-"ss": 30
+"ss": 45
 },
 "hot": {
 "h": 0,
@@ -1287,32 +1282,32 @@
 "tags": [
 [
 "g",
-"💸 Luftfahrt & Rüstung +62 Zufluss"
+"💸 Luftfahrt & Rüstung +84 Zufluss"
 ]
 ]
 }
 },
 "SNDK": {
-"t": 56,
+"t": 55,
 "lbl": "neutral",
 "parts": {
 "tech": 42,
 "fund": 73,
 "ana": 66,
-"sect": 65,
+"sect": 49,
 "ins": 46,
 "pos": 42,
 "sent": 52,
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": -2,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 3/8, rel. Stärke 60/99, RSI 42",
+"Branche Halbleiter: Abfluss",
+"Technik: Minervini 3/8, rel. Stärke 59/99, RSI 42",
 "Bewertung: guenstig",
 "SEC: Umsatz +378 %, FCF-Marge 60 %",
-"Kursziel +152 %"
+"Kursziel +155 %"
 ],
 "risk": {
 "s": 70,
@@ -1328,7 +1323,7 @@
 "info": {
 "vola": 117,
 "beta": 3.39,
-"dd": -70.1,
+"dd": -70.4,
 "bil": "Netto-Cash",
 "earnD": 34
 }
@@ -1336,57 +1331,57 @@
 "bo": {
 "st": null,
 "piv": 235.88,
-"dist": 170.15,
+"dist": 173.2,
 "tight": true,
 "rng10": 17.4,
 "dry": false,
 "depth": 220.4,
-"rv": 0.65,
+"rv": 0.82,
 "days": null
 },
 "sec": {
 "k": "SMH",
 "n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"s": -19,
+"lbl": "Abfluss",
+"tr": null,
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 59.7,
+"pts": 53.1,
 "tags": [
 [
-"g",
-"💸 Halbleiter +37 Zufluss"
+"r",
+"💸 Halbleiter -19 Abfluss"
 ]
 ]
 }
 },
 "FROG": {
-"t": 62,
+"t": 61,
 "lbl": "positiv",
 "parts": {
-"tech": 84,
+"tech": 83,
 "fund": 57,
-"ana": 50,
-"sect": 67,
+"ana": 51,
+"sect": 62,
 "ins": 42,
 "pos": 49,
 "sent": 56,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
-"Branche Software: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 8/8, rel. Stärke 96/99, nahe 52W-Hoch, RSI 56",
+"Branche Software: starker Zufluss, nimmt zu",
+"Technik: Minervini 8/8, rel. Stärke 96/99, nahe 52W-Hoch, RSI 55",
 "Bewertung: teuer",
 "SEC: Umsatz +31 %, FCF-Marge 32 %",
-"Kursziel +1 %"
+"Kursziel +3 %"
 ],
 "risk": {
 "s": 55,
@@ -1394,7 +1389,7 @@
 "parts": {
 "vola": 80,
 "beta": 29,
-"dd": 5,
+"dd": 7,
 "bil": 65,
 "val": 85,
 "earn": 0
@@ -1402,7 +1397,7 @@
 "info": {
 "vola": 83,
 "beta": 1.22,
-"dd": -2.8,
+"dd": -4.2,
 "bil": "Verlust",
 "earnD": 48
 }
@@ -1410,32 +1405,32 @@
 "bo": {
 "st": "nah",
 "piv": 120.1,
-"dist": 2.26,
+"dist": 3.73,
 "tight": true,
 "rng10": 16.5,
 "dry": true,
 "depth": 60.9,
-"rv": 0.47,
+"rv": 0.63,
 "days": null
 },
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 42,
+"s": 38,
 "lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"tr": "nimmt zu",
 "q": "führend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 2,
-"pts": 75.2,
+"pts": 71.8,
 "tags": [
 [
 "b",
-"⏳ 2,3 % bis zur Ausbruchsmarke"
+"⏳ 3,7 % bis zur Ausbruchsmarke"
 ],
 [
 "b",
@@ -1447,7 +1442,7 @@
 ],
 [
 "g",
-"💸 Software +42 Zufluss"
+"💸 Software +38 Zufluss"
 ]
 ]
 }
@@ -1456,9 +1451,9 @@
 "t": 47,
 "lbl": "neutral",
 "parts": {
-"tech": 39,
+"tech": 40,
 "fund": 51,
-"ana": 31,
+"ana": 30,
 "sect": 80,
 "ins": 46,
 "pos": 54,
@@ -1469,10 +1464,10 @@
 "chg": 0,
 "why": [
 "Branche Kommunikation & Medien: starker Zufluss, nimmt zu",
-"Technik: Minervini 1/8, rel. Stärke 42/99, RSI 54",
+"Technik: Minervini 1/8, rel. Stärke 44/99, RSI 57",
 "Bewertung: fair",
 "SEC: Umsatz -0 %, FCF-Marge 29 %",
-"Kursziel -1 %",
+"Kursziel -4 %",
 "Leerverkauf 19 %"
 ],
 "risk": {
@@ -1480,7 +1475,7 @@
 "lbl": "erhöht",
 "parts": {
 "vola": 59,
-"beta": 17,
+"beta": 16,
 "dd": 100,
 "bil": 30,
 "val": 35,
@@ -1488,8 +1483,8 @@
 },
 "info": {
 "vola": 65,
-"beta": 0.92,
-"dd": -62.6,
+"beta": 0.91,
+"dd": -61.5,
 "bil": "Netto-Cash",
 "earnD": 61
 }
@@ -1497,12 +1492,12 @@
 "bo": {
 "st": "nah",
 "piv": 15.98,
-"dist": 6.39,
+"dist": 3.56,
 "tight": false,
 "rng10": 9.9,
 "dry": true,
 "depth": 34.1,
-"rv": 0.83,
+"rv": 0.68,
 "days": null
 },
 "sec": {
@@ -1515,11 +1510,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 53,
+"pts": 55,
 "tags": [
 [
 "b",
-"⏳ 6,4 % bis zur Ausbruchsmarke"
+"⏳ 3,6 % bis zur Ausbruchsmarke"
 ],
 [
 "g",
@@ -1535,7 +1530,7 @@
 "tech": 90,
 "fund": 54,
 "ana": 41,
-"sect": 79,
+"sect": 76,
 "ins": 50,
 "pos": 60,
 "sent": 69,
@@ -1545,7 +1540,7 @@
 "chg": 0,
 "why": [
 "Branche Cybersecurity: starker Zufluss, nimmt zu",
-"Technik: Minervini 8/8, rel. Stärke 99/99, nahe 52W-Hoch, RSI 72",
+"Technik: Minervini 8/8, rel. Stärke 99/99, nahe 52W-Hoch, RSI 71",
 "Bewertung: teuer",
 "SEC: Umsatz +22 %, FCF-Marge 6 %",
 "Kursziel -4 %",
@@ -1564,8 +1559,8 @@
 },
 "info": {
 "vola": 67,
-"beta": 0.5,
-"dd": 0.0,
+"beta": 0.49,
+"dd": -0.1,
 "bil": "Verlust",
 "earnD": 76
 }
@@ -1573,12 +1568,12 @@
 "bo": {
 "st": "aus",
 "piv": 33.68,
-"dist": -1.86,
+"dist": -1.0,
 "tight": true,
-"rng10": 13.2,
+"rng10": 12.3,
 "dry": true,
 "depth": 59.2,
-"rv": 0.39,
+"rv": 0.59,
 "days": 3
 },
 "sec": {
@@ -1590,7 +1585,7 @@
 "q": "führend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 3,
@@ -1612,43 +1607,43 @@
 }
 },
 "AFRM": {
-"t": 62,
+"t": 57,
 "lbl": "positiv",
 "parts": {
-"tech": 65,
+"tech": 46,
 "fund": 67,
 "ana": 67,
-"sect": 53,
+"sect": 55,
 "ins": 50,
 "pos": 50,
 "sent": 61,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -5,
 "why": [
 "Branche Fintech: Zufluss, dreht ins Plus",
-"Technik: Minervini 6/8, rel. Stärke 65/99, RSI 59",
+"Technik: Minervini 5/8, rel. Stärke 64/99, unter SMA 200 gefallen, RSI 53",
 "Bewertung: guenstig",
 "SEC: Umsatz +35 %, FCF-Marge 18 %",
-"Kursziel +39 %",
+"Kursziel +44 %",
 "News überwiegend positiv"
 ],
 "risk": {
-"s": 45,
+"s": 46,
 "lbl": "erhöht",
 "parts": {
 "vola": 43,
 "beta": 100,
-"dd": 33,
+"dd": 37,
 "bil": 40,
 "val": 20,
 "earn": 0
 },
 "info": {
 "vola": 52,
-"beta": 3.78,
-"dd": -19.6,
+"beta": 3.77,
+"dd": -22.3,
 "bil": "gemischt",
 "earnD": 41
 }
@@ -1656,12 +1651,12 @@
 "bo": {
 "st": null,
 "piv": 80.7,
-"dist": 16.97,
+"dist": 21.1,
 "tight": false,
-"rng10": 11.9,
-"dry": false,
+"rng10": 11.1,
+"dry": true,
 "depth": 49.4,
-"rv": 0.97,
+"rv": 0.75,
 "days": null
 },
 "sec": {
@@ -1673,16 +1668,12 @@
 "q": "führend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -29
+"ss": -21
 },
 "hot": {
 "h": 0,
-"pts": 65.3,
+"pts": 50.3,
 "tags": [
-[
-"g",
-"✅ Minervini 6/8"
-],
 [
 "g",
 "💸 Fintech +33 Zufluss"
@@ -1696,8 +1687,8 @@
 "parts": {
 "tech": 89,
 "fund": 58,
-"ana": 51,
-"sect": 79,
+"ana": 52,
+"sect": 76,
 "ins": 42,
 "pos": 42,
 "sent": 54,
@@ -1707,11 +1698,11 @@
 "chg": 0,
 "why": [
 "Branche Cybersecurity: starker Zufluss, nimmt zu",
-"Technik: Minervini 8/8, rel. Stärke 94/99, nahe 52W-Hoch, RSI 64",
+"Technik: Minervini 8/8, rel. Stärke 94/99, nahe 52W-Hoch, RSI 62",
 "Bewertung: teuer",
 "SEC: Umsatz +39 %, FCF-Marge 13 %",
 "Analysten stufen hoch",
-"Kursziel -4 %"
+"Kursziel -2 %"
 ],
 "risk": {
 "s": 49,
@@ -1719,7 +1710,7 @@
 "parts": {
 "vola": 64,
 "beta": 32,
-"dd": 1,
+"dd": 4,
 "bil": 65,
 "val": 85,
 "earn": 0
@@ -1727,7 +1718,7 @@
 "info": {
 "vola": 70,
 "beta": 1.29,
-"dd": -0.7,
+"dd": -2.4,
 "bil": "Verlust",
 "earnD": 46
 }
@@ -1735,12 +1726,12 @@
 "bo": {
 "st": "aus",
 "piv": 384.01,
-"dist": -2.87,
+"dist": -1.18,
 "tight": false,
 "rng10": 28.6,
 "dry": false,
 "depth": 57.1,
-"rv": 0.37,
+"rv": 0.59,
 "days": 2
 },
 "sec": {
@@ -1752,7 +1743,7 @@
 "q": "führend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 2,
@@ -1780,7 +1771,7 @@
 "tech": 51,
 "fund": 62,
 "ana": 67,
-"sect": 67,
+"sect": 62,
 "ins": 46,
 "pos": 28,
 "sent": 50,
@@ -1789,11 +1780,11 @@
 "cov": 100,
 "chg": 0,
 "why": [
-"Branche Software: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 4/8, rel. Stärke 67/99, RSI 53",
+"Branche Software: starker Zufluss, nimmt zu",
+"Technik: Minervini 4/8, rel. Stärke 65/99, RSI 53",
 "Bewertung: teuer",
 "SEC: Umsatz +35 %, FCF-Marge 29 %",
-"Kursziel +37 %",
+"Kursziel +36 %",
 "Abgeordnete: 2 Käufe/1 Verkäufe"
 ],
 "risk": {
@@ -1802,7 +1793,7 @@
 "parts": {
 "vola": 68,
 "beta": 42,
-"dd": 56,
+"dd": 55,
 "bil": 30,
 "val": 85,
 "earn": 0
@@ -1810,7 +1801,7 @@
 "info": {
 "vola": 73,
 "beta": 1.55,
-"dd": -33.4,
+"dd": -33.0,
 "bil": "Netto-Cash",
 "earnD": 47
 }
@@ -1818,32 +1809,32 @@
 "bo": {
 "st": null,
 "piv": 293.26,
-"dist": 50.24,
+"dist": 49.28,
 "tight": false,
 "rng10": 23.5,
 "dry": false,
 "depth": 86.4,
-"rv": 0.42,
+"rv": 0.71,
 "days": null
 },
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 42,
+"s": 38,
 "lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"tr": "nimmt zu",
 "q": "führend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 60.2,
+"pts": 59.8,
 "tags": [
 [
 "g",
-"💸 Software +42 Zufluss"
+"💸 Software +38 Zufluss"
 ]
 ]
 }
@@ -1855,7 +1846,7 @@
 "tech": 32,
 "fund": 52,
 "ana": 65,
-"sect": 53,
+"sect": 55,
 "ins": 61,
 "pos": 50,
 "sent": 61,
@@ -1865,10 +1856,10 @@
 "chg": -1,
 "why": [
 "Branche Fintech: Zufluss, dreht ins Plus",
-"Technik: Minervini 1/8, rel. Stärke 32/99, RSI 54",
+"Technik: Minervini 1/8, rel. Stärke 32/99, RSI 53",
 "Bewertung: ambitioniert",
 "SEC: Umsatz +12 %, FCF-Marge 60 %",
-"Kursziel +53 %",
+"Kursziel +54 %",
 "Insider kaufen (1 Pers.)"
 ],
 "risk": {
@@ -1876,16 +1867,16 @@
 "lbl": "erhöht",
 "parts": {
 "vola": 64,
-"beta": 86,
-"dd": 65,
+"beta": 85,
+"dd": 66,
 "bil": 15,
 "val": 60,
 "earn": 0
 },
 "info": {
 "vola": 69,
-"beta": 2.64,
-"dd": -39.3,
+"beta": 2.63,
+"dd": -39.6,
 "bil": "Netto-Cash",
 "earnD": 46
 }
@@ -1893,12 +1884,12 @@
 "bo": {
 "st": null,
 "piv": 124.25,
-"dist": 64.0,
+"dist": 64.98,
 "tight": false,
-"rng10": 18.5,
+"rng10": 17.8,
 "dry": false,
 "depth": 99.9,
-"rv": 0.58,
+"rv": 0.7,
 "days": null
 },
 "sec": {
@@ -1910,7 +1901,7 @@
 "q": "führend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -29
+"ss": -21
 },
 "hot": {
 "h": 0,
@@ -1924,32 +1915,32 @@
 }
 },
 "PTC": {
-"t": 54,
+"t": 53,
 "lbl": "neutral",
 "parts": {
-"tech": 70,
+"tech": 71,
 "fund": 44,
 "ana": 36,
-"sect": 67,
+"sect": 62,
 "ins": 46,
 "pos": 66,
 "sent": 43,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
-"Branche Software: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 8/8, rel. Stärke 87/99, nahe 52W-Hoch, RSI 59",
+"Branche Software: starker Zufluss, nimmt zu",
+"Technik: Minervini 8/8, rel. Stärke 92/99, nahe 52W-Hoch, RSI 59",
 "Bewertung: ambitioniert",
 "SEC: Umsatz -25 %, FCF-Marge 32 %",
 "Kursziel +3 %"
 ],
 "risk": {
-"s": 32,
+"s": 31,
 "lbl": "moderat",
 "parts": {
-"vola": 44,
+"vola": 43,
 "beta": 16,
 "dd": 0,
 "bil": 40,
@@ -1969,26 +1960,26 @@
 "piv": 196.9,
 "dist": 0.24,
 "tight": false,
-"rng10": 0.5,
+"rng10": 0.4,
 "dry": false,
 "depth": 50.1,
-"rv": 0.21,
+"rv": 0.22,
 "days": null
 },
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 42,
+"s": 38,
 "lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"tr": "nimmt zu",
 "q": "führend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 65.2,
+"pts": 63.8,
 "tags": [
 [
 "b",
@@ -2000,28 +1991,28 @@
 ],
 [
 "g",
-"💸 Software +42 Zufluss"
+"💸 Software +38 Zufluss"
 ]
 ]
 }
 },
 "LRCX": {
-"t": 48,
+"t": 47,
 "lbl": "neutral",
 "parts": {
-"tech": 23,
+"tech": 25,
 "fund": 68,
 "ana": 64,
-"sect": 65,
+"sect": 49,
 "ins": 58,
 "pos": 28,
 "sent": 24,
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": -2,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
+"Branche Halbleiter: Abfluss",
 "Technik: Minervini 1/8, rel. Stärke 20/99, RSI 42",
 "Bewertung: fair",
 "SEC: Umsatz +54 %, FCF-Marge 29 %",
@@ -2032,7 +2023,7 @@
 "s": 57,
 "lbl": "erhöht",
 "parts": {
-"vola": 77,
+"vola": 76,
 "beta": 61,
 "dd": 97,
 "bil": 15,
@@ -2040,8 +2031,8 @@
 "earn": 0
 },
 "info": {
-"vola": 81,
-"beta": 2.02,
+"vola": 80,
+"beta": 2.03,
 "dd": -58.2,
 "bil": "Netto-Cash",
 "earnD": 33
@@ -2061,21 +2052,21 @@
 "sec": {
 "k": "SMH",
 "n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"s": -19,
+"lbl": "Abfluss",
+"tr": null,
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 51.7,
+"pts": 45.1,
 "tags": [
 [
-"g",
-"💸 Halbleiter +37 Zufluss"
+"r",
+"💸 Halbleiter -19 Abfluss"
 ]
 ]
 }
@@ -2087,7 +2078,7 @@
 "tech": 24,
 "fund": 56,
 "ana": 65,
-"sect": 36,
+"sect": 38,
 "ins": 54,
 "pos": 44,
 "sent": 46,
@@ -2097,10 +2088,10 @@
 "chg": 0,
 "why": [
 "Branche Krypto-Firmen: starker Abfluss, nimmt zu",
-"Technik: Minervini 0/8, rel. Stärke 8/99, RSI 43",
+"Technik: Minervini 0/8, rel. Stärke 8/99, RSI 42",
 "Bewertung: fair",
 "SEC: Umsatz -35 %, FCF-Marge 25 %",
-"Kursziel +75 %",
+"Kursziel +78 %",
 "Abgeordnete: 1 Käufe/0 Verkäufe"
 ],
 "risk": {
@@ -2117,7 +2108,7 @@
 "info": {
 "vola": 75,
 "beta": 3.5,
-"dd": -61.6,
+"dd": -62.1,
 "bil": "Verlust",
 "earnD": 40
 }
@@ -2125,12 +2116,12 @@
 "bo": {
 "st": null,
 "piv": 201.07,
-"dist": 104.69,
+"dist": 107.12,
 "tight": false,
 "rng10": 24.0,
 "dry": false,
 "depth": 132.3,
-"rv": 0.6,
+"rv": 0.81,
 "days": null
 },
 "sec": {
@@ -2142,7 +2133,7 @@
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -29
+"ss": -21
 },
 "hot": {
 "h": 0,
@@ -2162,7 +2153,7 @@
 "tech": 42,
 "fund": 69,
 "ana": 53,
-"sect": 66,
+"sect": 65,
 "ins": 50,
 "pos": 38,
 "sent": 39,
@@ -2172,10 +2163,10 @@
 "chg": 0,
 "why": [
 "Branche Internet: Zufluss",
-"Technik: Minervini 2/8, rel. Stärke 23/99, RSI 68",
+"Technik: Minervini 2/8, rel. Stärke 25/99, RSI 66",
 "Bewertung: fair",
 "SEC: Umsatz +53 %, FCF-Marge 39 %",
-"Kursziel +20 %",
+"Kursziel +22 %",
 "Leerverkauf 15 %"
 ],
 "risk": {
@@ -2183,16 +2174,16 @@
 "lbl": "erhöht",
 "parts": {
 "vola": 83,
-"beta": 65,
-"dd": 92,
+"beta": 64,
+"dd": 93,
 "bil": 15,
 "val": 35,
 "earn": 0
 },
 "info": {
 "vola": 85,
-"beta": 2.13,
-"dd": -55.4,
+"beta": 2.11,
+"dd": -55.9,
 "bil": "Netto-Cash",
 "earnD": 41
 }
@@ -2200,18 +2191,18 @@
 "bo": {
 "st": null,
 "piv": 159.93,
-"dist": 38.52,
+"dist": 40.01,
 "tight": true,
-"rng10": 23.5,
+"rng10": 22.1,
 "dry": false,
 "depth": 87.4,
-"rv": 0.52,
+"rv": 0.76,
 "days": null
 },
 "sec": {
 "k": "FDN",
 "n": "Internet",
-"s": 17,
+"s": 12,
 "lbl": "Zufluss",
 "tr": null,
 "q": "führend",
@@ -2221,11 +2212,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 54.7,
+"pts": 54.2,
 "tags": [
 [
 "g",
-"💸 Internet +17 Zufluss"
+"💸 Internet +12 Zufluss"
 ]
 ]
 }
@@ -2237,7 +2228,7 @@
 "tech": 86,
 "fund": 59,
 "ana": 37,
-"sect": 79,
+"sect": 76,
 "ins": 50,
 "pos": 59,
 "sent": 60,
@@ -2258,7 +2249,7 @@
 "lbl": "moderat",
 "parts": {
 "vola": 54,
-"beta": 16,
+"beta": 15,
 "dd": 0,
 "bil": 15,
 "val": 85,
@@ -2266,7 +2257,7 @@
 },
 "info": {
 "vola": 61,
-"beta": 0.9,
+"beta": 0.88,
 "dd": 0.0,
 "bil": "Netto-Cash",
 "earnD": 41
@@ -2280,8 +2271,8 @@
 "rng10": 18.4,
 "dry": false,
 "depth": 63.9,
-"rv": 0.56,
-"days": 2
+"rv": 0.55,
+"days": 3
 },
 "sec": {
 "k": "CIBR",
@@ -2292,7 +2283,7 @@
 "q": "führend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 2,
@@ -2317,10 +2308,10 @@
 "t": 48,
 "lbl": "neutral",
 "parts": {
-"tech": 31,
+"tech": 30,
 "fund": 54,
 "ana": 57,
-"sect": 53,
+"sect": 55,
 "ins": 50,
 "pos": 50,
 "sent": 52,
@@ -2330,10 +2321,10 @@
 "chg": 0,
 "why": [
 "Branche Fintech: Zufluss, dreht ins Plus",
-"Technik: Minervini 0/8, rel. Stärke 30/99, RSI 49",
+"Technik: Minervini 0/8, rel. Stärke 27/99, RSI 45",
 "Bewertung: fair",
 "SEC: Umsatz +4 %, FCF-Marge -1655 %",
-"Kursziel +53 %",
+"Kursziel +57 %",
 "Leerverkauf 18 %"
 ],
 "risk": {
@@ -2342,7 +2333,7 @@
 "parts": {
 "vola": 46,
 "beta": 73,
-"dd": 91,
+"dd": 93,
 "bil": 90,
 "val": 35,
 "earn": 0
@@ -2350,7 +2341,7 @@
 "info": {
 "vola": 54,
 "beta": 2.32,
-"dd": -54.6,
+"dd": -55.7,
 "bil": "Verlust",
 "earnD": 35
 }
@@ -2358,12 +2349,12 @@
 "bo": {
 "st": null,
 "piv": 17.61,
-"dist": 32.36,
+"dist": 35.67,
 "tight": false,
 "rng10": 11.3,
 "dry": false,
 "depth": 47.0,
-"rv": 0.82,
+"rv": 0.75,
 "days": null
 },
 "sec": {
@@ -2375,7 +2366,7 @@
 "q": "führend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -29
+"ss": -21
 },
 "hot": {
 "h": 0,
@@ -2389,23 +2380,23 @@
 }
 },
 "AXON": {
-"t": 53,
+"t": 54,
 "lbl": "neutral",
 "parts": {
-"tech": 47,
+"tech": 48,
 "fund": 42,
 "ana": 59,
-"sect": 70,
+"sect": 77,
 "ins": 50,
 "pos": 58,
 "sent": 58,
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": 0,
 "why": [
 "Branche Luftfahrt & Rüstung: starker Zufluss, nimmt zu",
-"Technik: Minervini 3/8, rel. Stärke 45/99, RSI 62",
+"Technik: Minervini 3/8, rel. Stärke 49/99, RSI 61",
 "Bewertung: teuer",
 "SEC: Umsatz +28 %, FCF-Marge 2 %",
 "Kursziel +23 %"
@@ -2414,16 +2405,16 @@
 "s": 57,
 "lbl": "erhöht",
 "parts": {
-"vola": 66,
-"beta": 41,
+"vola": 65,
+"beta": 40,
 "dd": 57,
 "bil": 55,
 "val": 85,
 "earn": 0
 },
 "info": {
-"vola": 71,
-"beta": 1.52,
+"vola": 70,
+"beta": 1.51,
 "dd": -34.3,
 "bil": "gemischt",
 "earnD": 60
@@ -2437,52 +2428,52 @@
 "rng10": 15.7,
 "dry": false,
 "depth": 60.9,
-"rv": 0.52,
+"rv": 0.51,
 "days": null
 },
 "sec": {
 "k": "ITA",
 "n": "Luftfahrt & Rüstung",
-"s": 62,
+"s": 84,
 "lbl": "starker Zufluss",
 "tr": "nimmt zu",
 "q": "schwächer werdend",
 "sk": "XLI",
 "sn": "Industrie",
-"ss": 30
+"ss": 45
 },
 "hot": {
 "h": 0,
-"pts": 58,
+"pts": 59,
 "tags": [
 [
 "g",
-"💸 Luftfahrt & Rüstung +62 Zufluss"
+"💸 Luftfahrt & Rüstung +84 Zufluss"
 ]
 ]
 }
 },
 "IREN": {
-"t": 40,
+"t": 38,
 "lbl": "schwach",
 "parts": {
-"tech": 16,
+"tech": 9,
 "fund": 39,
 "ana": 64,
-"sect": 47,
+"sect": 48,
 "ins": 50,
 "pos": 47,
 "sent": 36,
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": -3,
 "why": [
 "Branche Bitcoin-Miner: neutral, dreht ins Plus",
-"Technik: Minervini 0/8, rel. Stärke 0/99, RSI 40",
+"Technik: Minervini 0/8, rel. Stärke 0/99, Kurssturz, RSI 39",
 "Bewertung: ambitioniert",
 "SEC: Umsatz -5 %, FCF-Marge -354 %",
-"Kursziel +281 %",
+"Kursziel +290 %",
 "Leerverkauf 32 %"
 ],
 "risk": {
@@ -2498,8 +2489,8 @@
 },
 "info": {
 "vola": 119,
-"beta": 4.56,
-"dd": -81.4,
+"beta": 4.57,
+"dd": -81.8,
 "bil": "Verlust",
 "earnD": 41
 }
@@ -2507,12 +2498,12 @@
 "bo": {
 "st": null,
 "piv": 48.55,
-"dist": 283.79,
+"dist": 293.44,
 "tight": false,
 "rng10": 23.8,
 "dry": false,
 "depth": 320.7,
-"rv": 0.78,
+"rv": 1.02,
 "days": null
 },
 "sec": {
@@ -2524,32 +2515,32 @@
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -29
+"ss": -21
 },
 "hot": {
 "h": 0,
-"pts": 40.6,
+"pts": 28.6,
 "tags": []
 }
 },
 "MRVL": {
-"t": 52,
+"t": 51,
 "lbl": "neutral",
 "parts": {
-"tech": 51,
+"tech": 53,
 "fund": 43,
 "ana": 64,
-"sect": 65,
+"sect": 49,
 "ins": 42,
 "pos": 56,
 "sent": 43,
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": -2,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 4/8, rel. Stärke 70/99, RSI 52",
+"Branche Halbleiter: Abfluss",
+"Technik: Minervini 4/8, rel. Stärke 69/99, RSI 52",
 "Bewertung: teuer",
 "SEC: Umsatz +52 %, FCF-Marge 17 %",
 "Kursziel +55 %",
@@ -2567,8 +2558,8 @@
 "earn": 0
 },
 "info": {
-"vola": 93,
-"beta": 2.3,
+"vola": 94,
+"beta": 2.29,
 "dd": -48.0,
 "bil": "gemischt",
 "earnD": 69
@@ -2582,61 +2573,61 @@
 "rng10": 21.7,
 "dry": true,
 "depth": 134.7,
-"rv": 0.42,
+"rv": 0.43,
 "days": null
 },
 "sec": {
 "k": "SMH",
 "n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"s": -19,
+"lbl": "Abfluss",
+"tr": null,
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 55.7,
+"pts": 49.1,
 "tags": [
 [
-"g",
-"💸 Halbleiter +37 Zufluss"
+"r",
+"💸 Halbleiter -19 Abfluss"
 ]
 ]
 }
 },
 "DELL": {
-"t": 60,
+"t": 59,
 "lbl": "positiv",
 "parts": {
-"tech": 57,
+"tech": 55,
 "fund": 69,
-"ana": 65,
-"sect": 66,
+"ana": 67,
+"sect": 58,
 "ins": 46,
 "pos": 36,
 "sent": 57,
 "mkt": 62
 },
 "cov": 100,
-"chg": 1,
+"chg": 0,
 "why": [
-"Branche Technologie: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 4/8, rel. Stärke 91/99, RSI 53",
+"Branche Technologie: Zufluss, dreht ins Plus",
+"Technik: Minervini 4/8, rel. Stärke 86/99, RSI 50",
 "Bewertung: guenstig",
 "SEC: Umsatz +103 %, FCF-Marge 6 %",
-"Kursziel +32 %",
+"Kursziel +36 %",
 "Abgeordnete: 2 Käufe/1 Verkäufe"
 ],
 "risk": {
-"s": 60,
+"s": 61,
 "lbl": "hoch",
 "parts": {
 "vola": 89,
 "beta": 43,
-"dd": 64,
+"dd": 68,
 "bil": 55,
 "val": 20,
 "earn": 0
@@ -2644,7 +2635,7 @@
 "info": {
 "vola": 91,
 "beta": 1.57,
-"dd": -38.7,
+"dd": -40.7,
 "bil": "hoch verschuldet",
 "earnD": 64
 }
@@ -2652,29 +2643,29 @@
 "bo": {
 "st": null,
 "piv": 588.4,
-"dist": 63.1,
+"dist": 68.73,
 "tight": false,
-"rng10": 20.9,
+"rng10": 19.2,
 "dry": true,
 "depth": 111.6,
-"rv": 0.5,
+"rv": 0.54,
 "days": null
 },
 "sec": {
 "k": "XLK",
 "n": "Technologie",
-"s": 41,
-"lbl": "starker Zufluss",
+"s": 21,
+"lbl": "Zufluss",
 "tr": "dreht ins Plus",
 "q": "erholend"
 },
 "hot": {
 "h": 0,
-"pts": 64.1,
+"pts": 61.1,
 "tags": [
 [
 "g",
-"💸 Technologie +41 Zufluss"
+"💸 Technologie +21 Zufluss"
 ]
 ]
 }
@@ -2686,7 +2677,7 @@
 "tech": 62,
 "fund": 47,
 "ana": 49,
-"sect": 79,
+"sect": 76,
 "ins": 69,
 "pos": 40,
 "sent": 63,
@@ -2696,7 +2687,7 @@
 "chg": 0,
 "why": [
 "Branche Cybersecurity: starker Zufluss, nimmt zu",
-"Technik: Minervini 5/8, rel. Stärke 64/99, RSI 68",
+"Technik: Minervini 5/8, rel. Stärke 67/99, RSI 68",
 "Bewertung: teuer",
 "SEC: Umsatz +6 %, FCF-Marge 12 %",
 "Kursziel +10 %",
@@ -2707,7 +2698,7 @@
 "lbl": "erhöht",
 "parts": {
 "vola": 52,
-"beta": 6,
+"beta": 5,
 "dd": 45,
 "bil": 30,
 "val": 85,
@@ -2715,7 +2706,7 @@
 },
 "info": {
 "vola": 59,
-"beta": 0.64,
+"beta": 0.63,
 "dd": -27.1,
 "bil": "Netto-Cash",
 "earnD": 55
@@ -2729,7 +2720,7 @@
 "rng10": 10.6,
 "dry": true,
 "depth": 52.2,
-"rv": 0.71,
+"rv": 0.7,
 "days": null
 },
 "sec": {
@@ -2741,7 +2732,7 @@
 "q": "führend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
@@ -2763,26 +2754,26 @@
 }
 },
 "SNOW": {
-"t": 61,
+"t": 60,
 "lbl": "positiv",
 "parts": {
-"tech": 69,
+"tech": 70,
 "fund": 56,
 "ana": 66,
-"sect": 67,
+"sect": 62,
 "ins": 38,
 "pos": 61,
 "sent": 56,
 "mkt": 62
 },
 "cov": 100,
-"chg": 1,
+"chg": 0,
 "why": [
-"Branche Software: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 7/8, rel. Stärke 81/99, RSI 52",
+"Branche Software: starker Zufluss, nimmt zu",
+"Technik: Minervini 7/8, rel. Stärke 82/99, RSI 53",
 "Bewertung: teuer",
 "SEC: Umsatz +43 %, FCF-Marge 21 %",
-"Kursziel +47 %"
+"Kursziel +46 %"
 ],
 "risk": {
 "s": 46,
@@ -2798,7 +2789,7 @@
 "info": {
 "vola": 52,
 "beta": 1.3,
-"dd": -20.6,
+"dd": -20.1,
 "bil": "Verlust",
 "earnD": 61
 }
@@ -2806,28 +2797,28 @@
 "bo": {
 "st": null,
 "piv": 368.89,
-"dist": 25.92,
+"dist": 25.22,
 "tight": false,
 "rng10": 12.0,
 "dry": true,
 "depth": 44.8,
-"rv": 0.33,
+"rv": 0.57,
 "days": null
 },
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 42,
+"s": 38,
 "lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"tr": "nimmt zu",
 "q": "führend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 65.2,
+"pts": 63.8,
 "tags": [
 [
 "g",
@@ -2835,32 +2826,32 @@
 ],
 [
 "g",
-"💸 Software +42 Zufluss"
+"💸 Software +38 Zufluss"
 ]
 ]
 }
 },
 "ALAB": {
-"t": 53,
+"t": 50,
 "lbl": "neutral",
 "parts": {
-"tech": 40,
+"tech": 34,
 "fund": 65,
 "ana": 64,
-"sect": 65,
+"sect": 49,
 "ins": 42,
 "pos": 52,
 "sent": 41,
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": -4,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 3/8, rel. Stärke 54/99, RSI 49",
+"Branche Halbleiter: Abfluss",
+"Technik: Minervini 3/8, rel. Stärke 54/99, Kurssturz, RSI 48",
 "Bewertung: ambitioniert",
 "SEC: Umsatz +154 %, FCF-Marge 22 %",
-"Kursziel +54 %"
+"Kursziel +57 %"
 ],
 "risk": {
 "s": 73,
@@ -2868,15 +2859,15 @@
 "parts": {
 "vola": 100,
 "beta": 100,
-"dd": 94,
+"dd": 95,
 "bil": 15,
 "val": 60,
 "earn": 0
 },
 "info": {
-"vola": 112,
-"beta": 3.98,
-"dd": -56.1,
+"vola": 113,
+"beta": 3.96,
+"dd": -56.9,
 "bil": "Netto-Cash",
 "earnD": 46
 }
@@ -2884,32 +2875,32 @@
 "bo": {
 "st": null,
 "piv": 389.8,
-"dist": 83.89,
+"dist": 87.08,
 "tight": false,
 "rng10": 34.1,
 "dry": false,
 "depth": 117.2,
-"rv": 0.52,
+"rv": 1.06,
 "days": null
 },
 "sec": {
 "k": "SMH",
 "n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"s": -19,
+"lbl": "Abfluss",
+"tr": null,
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 56.7,
+"pts": 38.1,
 "tags": [
 [
-"g",
-"💸 Halbleiter +37 Zufluss"
+"r",
+"💸 Halbleiter -19 Abfluss"
 ]
 ]
 }
@@ -2918,10 +2909,10 @@
 "t": 54,
 "lbl": "neutral",
 "parts": {
-"tech": 28,
+"tech": 27,
 "fund": 67,
 "ana": 69,
-"sect": 63,
+"sect": 66,
 "ins": 50,
 "pos": 36,
 "sent": 73,
@@ -2931,7 +2922,7 @@
 "chg": -1,
 "why": [
 "Branche Infrastruktur & Bau: starker Zufluss, nimmt zu",
-"Technik: Minervini 1/8, rel. Stärke 17/99, RSI 48",
+"Technik: Minervini 0/8, rel. Stärke 18/99, RSI 48",
 "Bewertung: fair",
 "SEC: Umsatz +127 %, FCF-Marge 11 %",
 "Kursziel +124 %",
@@ -2950,7 +2941,7 @@
 },
 "info": {
 "vola": 91,
-"beta": 2.09,
+"beta": 2.1,
 "dd": -70.0,
 "bil": "Netto-Cash",
 "earnD": 61
@@ -2962,9 +2953,9 @@
 "dist": 89.0,
 "tight": true,
 "rng10": 15.9,
-"dry": false,
+"dry": true,
 "depth": 130.7,
-"rv": 0.7,
+"rv": 0.69,
 "days": null
 },
 "sec": {
@@ -2976,7 +2967,7 @@
 "q": "schwächer werdend",
 "sk": "XLI",
 "sn": "Industrie",
-"ss": 30
+"ss": 45
 },
 "hot": {
 "h": 0,
@@ -2990,23 +2981,23 @@
 }
 },
 "IBM": {
-"t": 60,
+"t": 59,
 "lbl": "positiv",
 "parts": {
 "tech": 80,
 "fund": 55,
 "ana": 42,
-"sect": 66,
+"sect": 58,
 "ins": 42,
 "pos": 64,
 "sent": 57,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
-"Branche Technologie: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 8/8, rel. Stärke 69/99, RSI 64",
+"Branche Technologie: Zufluss, dreht ins Plus",
+"Technik: Minervini 8/8, rel. Stärke 70/99, RSI 63",
 "Bewertung: ambitioniert",
 "SEC: Umsatz +5 %, FCF-Marge 21 %",
 "Kursziel -1 %"
@@ -3015,7 +3006,7 @@
 "s": 35,
 "lbl": "moderat",
 "parts": {
-"vola": 46,
+"vola": 45,
 "beta": 10,
 "dd": 25,
 "bil": 40,
@@ -3024,7 +3015,7 @@
 },
 "info": {
 "vola": 54,
-"beta": 0.75,
+"beta": 0.74,
 "dd": -14.9,
 "bil": "gemischt",
 "earnD": 33
@@ -3035,23 +3026,23 @@
 "piv": 286.19,
 "dist": 2.18,
 "tight": true,
-"rng10": 6.8,
+"rng10": 5.9,
 "dry": false,
 "depth": 30.1,
-"rv": 0.5,
+"rv": 0.49,
 "days": null
 },
 "sec": {
 "k": "XLK",
 "n": "Technologie",
-"s": 41,
-"lbl": "starker Zufluss",
+"s": 21,
+"lbl": "Zufluss",
 "tr": "dreht ins Plus",
 "q": "erholend"
 },
 "hot": {
-"h": 2,
-"pts": 73.1,
+"h": 1,
+"pts": 70.1,
 "tags": [
 [
 "b",
@@ -3067,41 +3058,41 @@
 ],
 [
 "g",
-"💸 Technologie +41 Zufluss"
+"💸 Technologie +21 Zufluss"
 ]
 ]
 }
 },
 "BE": {
-"t": 58,
+"t": 60,
 "lbl": "positiv",
 "parts": {
-"tech": 65,
+"tech": 64,
 "fund": 62,
-"ana": 60,
-"sect": 62,
+"ana": 63,
+"sect": 68,
 "ins": 50,
 "pos": 51,
-"sent": 40,
+"sent": 45,
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": 1,
 "why": [
-"Branche Industrie: Zufluss, nimmt zu",
-"Technik: Minervini 5/8, rel. Stärke 82/99, RSI 58",
+"Branche Industrie: starker Zufluss, nimmt zu",
+"Technik: Minervini 5/8, rel. Stärke 77/99, RSI 54",
 "Bewertung: fair",
 "SEC: Umsatz +138 %, FCF-Marge 11 %",
-"Kursziel +28 %",
+"Kursziel +35 %",
 "Abgeordnete: 1 Käufe/1 Verkäufe"
 ],
 "risk": {
-"s": 69,
+"s": 70,
 "lbl": "hoch",
 "parts": {
 "vola": 100,
 "beta": 100,
-"dd": 62,
+"dd": 67,
 "bil": 30,
 "val": 35,
 "earn": 0
@@ -3109,7 +3100,7 @@
 "info": {
 "vola": 113,
 "beta": 3.71,
-"dd": -37.1,
+"dd": -40.1,
 "bil": "Netto-Cash",
 "earnD": 41
 }
@@ -3117,29 +3108,29 @@
 "bo": {
 "st": null,
 "piv": 295.78,
-"dist": 35.98,
+"dist": 42.88,
 "tight": true,
-"rng10": 23.6,
+"rng10": 21.0,
 "dry": true,
 "depth": 107.7,
-"rv": 0.62,
+"rv": 0.49,
 "days": null
 },
 "sec": {
 "k": "XLI",
 "n": "Industrie",
-"s": 30,
-"lbl": "Zufluss",
+"s": 45,
+"lbl": "starker Zufluss",
 "tr": "nimmt zu",
 "q": "schwächer werdend"
 },
 "hot": {
 "h": 0,
-"pts": 61.0,
+"pts": 64.5,
 "tags": [
 [
 "g",
-"💸 Industrie +30 Zufluss"
+"💸 Industrie +45 Zufluss"
 ]
 ]
 }
@@ -3148,10 +3139,10 @@
 "t": 50,
 "lbl": "neutral",
 "parts": {
-"tech": 44,
+"tech": 45,
 "fund": 54,
 "ana": 68,
-"sect": 63,
+"sect": 60,
 "ins": 50,
 "pos": 41,
 "sent": 17,
@@ -3161,27 +3152,27 @@
 "chg": 0,
 "why": [
 "Branche Quantencomputer: Zufluss, dreht ins Plus",
-"Technik: Minervini 3/8, rel. Stärke 29/99, RSI 51",
+"Technik: Minervini 3/8, rel. Stärke 34/99, RSI 54",
 "Bewertung: ambitioniert",
 "SEC: Umsatz +336 %, FCF-Marge -181 %",
-"Kursziel +71 %",
+"Kursziel +63 %",
 "Leerverkauf 13 %"
 ],
 "risk": {
-"s": 71,
+"s": 70,
 "lbl": "hoch",
 "parts": {
-"vola": 95,
+"vola": 93,
 "beta": 100,
-"dd": 94,
+"dd": 91,
 "bil": 15,
 "val": 60,
 "earn": 0
 },
 "info": {
-"vola": 95,
-"beta": 3.5,
-"dd": -56.7,
+"vola": 94,
+"beta": 3.51,
+"dd": -54.6,
 "bil": "Netto-Cash",
 "earnD": 61
 }
@@ -3189,12 +3180,12 @@
 "bo": {
 "st": null,
 "piv": 45.48,
-"dist": 45.72,
+"dist": 39.08,
 "tight": false,
 "rng10": 29.3,
 "dry": false,
 "depth": 119.5,
-"rv": 0.75,
+"rv": 0.98,
 "days": null
 },
 "sec": {
@@ -3206,7 +3197,7 @@
 "q": "führend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
@@ -3220,26 +3211,26 @@
 }
 },
 "GLXY": {
-"t": 40,
+"t": 38,
 "lbl": "schwach",
 "parts": {
-"tech": 15,
+"tech": 9,
 "fund": 36,
 "ana": 68,
-"sect": 36,
+"sect": 38,
 "ins": 75,
 "pos": 44,
 "sent": 22,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -2,
 "why": [
 "Branche Krypto-Firmen: starker Abfluss, nimmt zu",
-"Technik: Minervini 0/8, rel. Stärke 3/99, RSI 41",
+"Technik: Minervini 0/8, rel. Stärke 5/99, Kurssturz, RSI 40",
 "Bewertung: teuer",
 "SEC: Umsatz -72 %, FCF-Marge -1 %",
-"Kursziel +235 %",
+"Kursziel +244 %",
 "Insider kaufen (3 Pers.)"
 ],
 "risk": {
@@ -3253,21 +3244,21 @@
 "val": 85
 },
 "info": {
-"vola": 102,
-"beta": 3.72,
-"dd": -71.3,
+"vola": 103,
+"beta": 3.73,
+"dd": -72.1,
 "bil": "Verlust"
 }
 },
 "bo": {
 "st": null,
 "piv": 27.17,
-"dist": 176.4,
+"dist": 183.91,
 "tight": false,
 "rng10": 23.8,
 "dry": false,
 "depth": 209.1,
-"rv": 0.45,
+"rv": 1.02,
 "days": null
 },
 "sec": {
@@ -3279,11 +3270,11 @@
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -29
+"ss": -21
 },
 "hot": {
 "h": 0,
-"pts": 36.3,
+"pts": 24.3,
 "tags": [
 [
 "r",
@@ -3293,26 +3284,26 @@
 }
 },
 "DOCN": {
-"t": 54,
+"t": 53,
 "lbl": "neutral",
 "parts": {
 "tech": 40,
 "fund": 55,
 "ana": 68,
-"sect": 67,
+"sect": 62,
 "ins": 65,
 "pos": 44,
 "sent": 39,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
-"Branche Software: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 3/8, rel. Stärke 44/99, RSI 50",
+"Branche Software: starker Zufluss, nimmt zu",
+"Technik: Minervini 3/8, rel. Stärke 42/99, RSI 50",
 "Bewertung: teuer",
 "SEC: Umsatz +40 %, FCF-Marge 22 %",
-"Kursziel +88 %",
+"Kursziel +89 %",
 "Insider kaufen (1 Pers.)"
 ],
 "risk": {
@@ -3321,7 +3312,7 @@
 "parts": {
 "vola": 93,
 "beta": 48,
-"dd": 91,
+"dd": 92,
 "bil": 65,
 "val": 85,
 "earn": 0
@@ -3329,7 +3320,7 @@
 "info": {
 "vola": 94,
 "beta": 1.7,
-"dd": -54.8,
+"dd": -54.9,
 "bil": "gemischt",
 "earnD": 60
 }
@@ -3337,32 +3328,32 @@
 "bo": {
 "st": null,
 "piv": 146.16,
-"dist": 78.22,
+"dist": 78.77,
 "tight": true,
 "rng10": 17.4,
 "dry": true,
 "depth": 118.9,
-"rv": 0.34,
+"rv": 0.49,
 "days": null
 },
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 42,
+"s": 38,
 "lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"tr": "nimmt zu",
 "q": "führend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 58.2,
+"pts": 56.8,
 "tags": [
 [
 "g",
-"💸 Software +42 Zufluss"
+"💸 Software +38 Zufluss"
 ]
 ]
 }
@@ -3371,23 +3362,23 @@
 "t": 53,
 "lbl": "neutral",
 "parts": {
-"tech": 40,
+"tech": 39,
 "fund": 48,
 "ana": 63,
-"sect": 70,
+"sect": 77,
 "ins": 50,
 "pos": 54,
-"sent": 59,
+"sent": 56,
 "mkt": 62
 },
 "cov": 100,
 "chg": 0,
 "why": [
 "Branche Luftfahrt & Rüstung: starker Zufluss, nimmt zu",
-"Technik: Minervini 1/8, rel. Stärke 37/99, RSI 51",
+"Technik: Minervini 1/8, rel. Stärke 37/99, RSI 50",
 "Bewertung: teuer",
 "SEC: Umsatz +73 %, FCF-Marge -37 %",
-"Kursziel +56 %"
+"Kursziel +60 %"
 ],
 "risk": {
 "s": 80,
@@ -3402,8 +3393,8 @@
 },
 "info": {
 "vola": 83,
-"beta": 3.22,
-"dd": -61.8,
+"beta": 3.23,
+"dd": -62.6,
 "bil": "Verlust",
 "earnD": 62
 }
@@ -3411,24 +3402,24 @@
 "bo": {
 "st": null,
 "piv": 75.06,
-"dist": 30.78,
+"dist": 33.46,
 "tight": true,
 "rng10": 13.6,
 "dry": false,
 "depth": 65.3,
-"rv": 0.75,
+"rv": 0.91,
 "days": null
 },
 "sec": {
 "k": "ITA",
 "n": "Luftfahrt & Rüstung",
-"s": 62,
+"s": 84,
 "lbl": "starker Zufluss",
 "tr": "nimmt zu",
 "q": "schwächer werdend",
 "sk": "XLI",
 "sn": "Industrie",
-"ss": 30
+"ss": 45
 },
 "hot": {
 "h": 0,
@@ -3436,7 +3427,7 @@
 "tags": [
 [
 "g",
-"💸 Luftfahrt & Rüstung +62 Zufluss"
+"💸 Luftfahrt & Rüstung +84 Zufluss"
 ]
 ]
 }
@@ -3445,23 +3436,24 @@
 "t": 50,
 "lbl": "neutral",
 "parts": {
-"tech": 40,
+"tech": 37,
 "fund": 51,
 "ana": 63,
-"sect": 67,
+"sect": 62,
 "ins": 42,
 "pos": 26,
-"sent": 51,
+"sent": 63,
 "mkt": 62
 },
 "cov": 100,
 "chg": 0,
 "why": [
-"Branche Software: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 2/8, rel. Stärke 18/99, RSI 58",
+"Branche Software: starker Zufluss, nimmt zu",
+"Technik: Minervini 2/8, rel. Stärke 13/99, RSI 53",
 "SEC: Umsatz +168 %, FCF-Marge -207 %",
-"Kursziel +90 %",
-"Leerverkauf 31 %"
+"Kursziel +102 %",
+"Leerverkauf 31 %",
+"News überwiegend positiv"
 ],
 "risk": {
 "s": 92,
@@ -3469,14 +3461,14 @@
 "parts": {
 "vola": 100,
 "beta": 100,
-"dd": 99,
+"dd": 100,
 "bil": 90,
 "earn": 0
 },
 "info": {
 "vola": 112,
 "beta": 3.69,
-"dd": -59.6,
+"dd": -62.1,
 "bil": "Verlust",
 "earnD": 64
 }
@@ -3484,56 +3476,56 @@
 "bo": {
 "st": null,
 "piv": 91.72,
-"dist": 64.55,
+"dist": 75.47,
 "tight": false,
-"rng10": 40.9,
+"rng10": 40.4,
 "dry": false,
 "depth": 132.1,
-"rv": 0.64,
+"rv": 0.49,
 "days": null
 },
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 42,
+"s": 38,
 "lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"tr": "nimmt zu",
 "q": "führend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 54.2,
+"pts": 53.8,
 "tags": [
 [
 "g",
-"💸 Software +42 Zufluss"
+"💸 Software +38 Zufluss"
 ]
 ]
 }
 },
 "APLD": {
-"t": 50,
+"t": 48,
 "lbl": "neutral",
 "parts": {
-"tech": 16,
+"tech": 14,
 "fund": 59,
 "ana": 66,
-"sect": 66,
+"sect": 58,
 "ins": 75,
 "pos": 30,
 "sent": 52,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -2,
 "why": [
-"Branche Technologie: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 0/8, rel. Stärke 3/99, RSI 42",
+"Branche Technologie: Zufluss, dreht ins Plus",
+"Technik: Minervini 0/8, rel. Stärke 2/99, RSI 38",
 "SEC: Umsatz +322 %, FCF-Marge 28 %",
-"Kursziel +324 %",
+"Kursziel +360 %",
 "Insider kaufen (3 Pers.)",
 "Leerverkauf 26 %"
 ],
@@ -3548,9 +3540,9 @@
 "earn": 60
 },
 "info": {
-"vola": 102,
-"beta": 5.41,
-"dd": -76.7,
+"vola": 103,
+"beta": 5.42,
+"dd": -78.5,
 "bil": "Verlust",
 "earnD": 12
 }
@@ -3558,61 +3550,61 @@
 "bo": {
 "st": null,
 "piv": 28.54,
-"dist": 146.46,
-"tight": true,
+"dist": 167.23,
+"tight": false,
 "rng10": 26.2,
 "dry": false,
 "depth": 176.0,
-"rv": 0.83,
+"rv": 0.87,
 "days": null
 },
 "sec": {
 "k": "XLK",
 "n": "Technologie",
-"s": 41,
-"lbl": "starker Zufluss",
+"s": 21,
+"lbl": "Zufluss",
 "tr": "dreht ins Plus",
 "q": "erholend"
 },
 "hot": {
 "h": 0,
-"pts": 54.1,
+"pts": 50.1,
 "tags": [
 [
 "g",
-"💸 Technologie +41 Zufluss"
+"💸 Technologie +21 Zufluss"
 ]
 ]
 }
 },
 "AMAT": {
-"t": 48,
+"t": 47,
 "lbl": "neutral",
 "parts": {
-"tech": 26,
+"tech": 27,
 "fund": 68,
 "ana": 67,
-"sect": 65,
+"sect": 49,
 "ins": 42,
 "pos": 28,
 "sent": 31,
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": -2,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 1/8, rel. Stärke 34/99, RSI 42",
+"Branche Halbleiter: Abfluss",
+"Technik: Minervini 1/8, rel. Stärke 30/99, RSI 43",
 "Bewertung: fair",
 "SEC: Umsatz +53 %, FCF-Marge 18 %",
 "Kursziel +79 %",
 "Abgeordnete: 2 Käufe/4 Verkäufe"
 ],
 "risk": {
-"s": 53,
+"s": 52,
 "lbl": "erhöht",
 "parts": {
-"vola": 71,
+"vola": 69,
 "beta": 48,
 "dd": 97,
 "bil": 15,
@@ -3620,7 +3612,7 @@
 "earn": 0
 },
 "info": {
-"vola": 75,
+"vola": 74,
 "beta": 1.69,
 "dd": -58.2,
 "bil": "Netto-Cash",
@@ -3641,59 +3633,59 @@
 "sec": {
 "k": "SMH",
 "n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"s": -19,
+"lbl": "Abfluss",
+"tr": null,
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 51.7,
+"pts": 45.1,
 "tags": [
 [
-"g",
-"💸 Halbleiter +37 Zufluss"
+"r",
+"💸 Halbleiter -19 Abfluss"
 ]
 ]
 }
 },
 "ULTA": {
-"t": 56,
+"t": 54,
 "lbl": "neutral",
 "parts": {
-"tech": 61,
+"tech": 55,
 "fund": 59,
 "ana": 53,
-"sect": 46,
+"sect": 47,
 "ins": 50,
 "pos": 40,
 "sent": 59,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -2,
 "why": [
-"Branche Einzelhandel: starker Abfluss, dreht ins Minus",
+"Branche Einzelhandel: Abfluss, nimmt ab",
 "Technik: Minervini 6/8, rel. Stärke 72/99, RSI 44",
 "Bewertung: fair",
 "SEC: Umsatz +8 %, FCF-Marge 10 %",
 "Kursziel +14 %"
 ],
 "risk": {
-"s": 29,
+"s": 28,
 "lbl": "moderat",
 "parts": {
-"vola": 23,
+"vola": 21,
 "beta": 11,
 "dd": 22,
 "bil": 55,
 "val": 35
 },
 "info": {
-"vola": 34,
+"vola": 33,
 "beta": 0.77,
 "dd": -13.3,
 "bil": "gemischt"
@@ -3704,7 +3696,7 @@
 "piv": 673.89,
 "dist": 9.93,
 "tight": false,
-"rng10": 9.8,
+"rng10": 6.3,
 "dry": false,
 "depth": 27.0,
 "rv": 0.91,
@@ -3713,17 +3705,17 @@
 "sec": {
 "k": "XRT",
 "n": "Einzelhandel",
-"s": -35,
-"lbl": "starker Abfluss",
-"tr": "dreht ins Minus",
+"s": -33,
+"lbl": "Abfluss",
+"tr": "nimmt ab",
 "q": "Nachzügler",
 "sk": "XLY",
 "sn": "Zyklischer Konsum",
-"ss": 28
+"ss": 32
 },
 "hot": {
 "h": 0,
-"pts": 52.5,
+"pts": 50.7,
 "tags": [
 [
 "g",
@@ -3731,7 +3723,7 @@
 ],
 [
 "r",
-"💸 Einzelhandel -35 Abfluss"
+"💸 Einzelhandel -33 Abfluss"
 ]
 ]
 }
@@ -3740,10 +3732,10 @@
 "t": 40,
 "lbl": "schwach",
 "parts": {
-"tech": 17,
+"tech": 16,
 "fund": 42,
 "ana": 66,
-"sect": 47,
+"sect": 48,
 "ins": 50,
 "pos": 54,
 "sent": 24,
@@ -3753,9 +3745,9 @@
 "chg": -1,
 "why": [
 "Branche Bitcoin-Miner: neutral, dreht ins Plus",
-"Technik: Minervini 0/8, rel. Stärke 7/99, RSI 42",
+"Technik: Minervini 0/8, rel. Stärke 7/99, RSI 40",
 "SEC: Umsatz -35 %, FCF-Marge -170 %",
-"Kursziel +204 %",
+"Kursziel +219 %",
 "Leerverkauf 40 %",
 "News überwiegend negativ"
 ],
@@ -3772,7 +3764,7 @@
 "info": {
 "vola": 99,
 "beta": 5.45,
-"dd": -67.9,
+"dd": -69.4,
 "bil": "Verlust",
 "earnD": 62
 }
@@ -3780,12 +3772,12 @@
 "bo": {
 "st": null,
 "piv": 13.63,
-"dist": 185.74,
+"dist": 199.56,
 "tight": false,
 "rng10": 28.1,
 "dry": true,
 "depth": 216.2,
-"rv": 0.6,
+"rv": 0.87,
 "days": null
 },
 "sec": {
@@ -3797,7 +3789,7 @@
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -29
+"ss": -21
 },
 "hot": {
 "h": 0,
@@ -3809,10 +3801,10 @@
 "t": 42,
 "lbl": "schwach",
 "parts": {
-"tech": 21,
+"tech": 20,
 "fund": 40,
 "ana": 65,
-"sect": 47,
+"sect": 48,
 "ins": 50,
 "pos": 46,
 "sent": 38,
@@ -3822,9 +3814,9 @@
 "chg": 0,
 "why": [
 "Branche Bitcoin-Miner: neutral, dreht ins Plus",
-"Technik: Minervini 1/8, rel. Stärke 2/99, RSI 44",
+"Technik: Minervini 1/8, rel. Stärke 3/99, RSI 42",
 "SEC: Umsatz -100 %",
-"Kursziel +249 %",
+"Kursziel +263 %",
 "Leerverkauf 46 %",
 "News überwiegend negativ"
 ],
@@ -3839,9 +3831,9 @@
 "earn": 0
 },
 "info": {
-"vola": 104,
+"vola": 105,
 "beta": 3.88,
-"dd": -73.6,
+"dd": -74.6,
 "bil": "Verlust",
 "earnD": 41
 }
@@ -3849,12 +3841,12 @@
 "bo": {
 "st": null,
 "piv": 15.14,
-"dist": 204.63,
+"dist": 216.74,
 "tight": false,
 "rng10": 29.4,
-"dry": false,
+"dry": true,
 "depth": 256.2,
-"rv": 0.84,
+"rv": 0.71,
 "days": null
 },
 "sec": {
@@ -3866,7 +3858,7 @@
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -29
+"ss": -21
 },
 "hot": {
 "h": 0,
@@ -3875,35 +3867,35 @@
 }
 },
 "RIOT": {
-"t": 50,
+"t": 49,
 "lbl": "neutral",
 "parts": {
-"tech": 51,
+"tech": 49,
 "fund": 38,
 "ana": 69,
-"sect": 47,
+"sect": 48,
 "ins": 50,
 "pos": 58,
 "sent": 31,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
 "Branche Bitcoin-Miner: neutral, dreht ins Plus",
-"Technik: Minervini 4/8, rel. Stärke 49/99, RSI 52",
+"Technik: Minervini 4/8, rel. Stärke 45/99, RSI 49",
 "Bewertung: ambitioniert",
 "SEC: Umsatz +1 %, FCF-Marge -133 %",
-"Kursziel +82 %",
+"Kursziel +88 %",
 "Leerverkauf 15 %"
 ],
 "risk": {
-"s": 81,
+"s": 82,
 "lbl": "sehr hoch",
 "parts": {
 "vola": 93,
 "beta": 100,
-"dd": 63,
+"dd": 67,
 "bil": 90,
 "val": 60,
 "earn": 0
@@ -3911,7 +3903,7 @@
 "info": {
 "vola": 94,
 "beta": 3.93,
-"dd": -37.9,
+"dd": -39.9,
 "bil": "Verlust",
 "earnD": 67
 }
@@ -3919,12 +3911,12 @@
 "bo": {
 "st": null,
 "piv": 24.93,
-"dist": 39.98,
+"dist": 44.61,
 "tight": false,
 "rng10": 16.8,
 "dry": true,
 "depth": 110.6,
-"rv": 0.44,
+"rv": 0.68,
 "days": null
 },
 "sec": {
@@ -3936,11 +3928,11 @@
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -29
+"ss": -21
 },
 "hot": {
 "h": 0,
-"pts": 50.6,
+"pts": 49.6,
 "tags": []
 }
 },
@@ -3948,10 +3940,10 @@
 "t": 50,
 "lbl": "neutral",
 "parts": {
-"tech": 33,
+"tech": 34,
 "fund": 49,
 "ana": 66,
-"sect": 47,
+"sect": 48,
 "ins": 50,
 "pos": 68,
 "sent": 55,
@@ -3969,14 +3961,14 @@
 "s": 85,
 "lbl": "sehr hoch",
 "parts": {
-"vola": 93,
-"beta": 78,
+"vola": 92,
+"beta": 79,
 "dd": 100,
 "bil": 65
 },
 "info": {
-"vola": 94,
-"beta": 2.46,
+"vola": 93,
+"beta": 2.48,
 "dd": -67.6,
 "bil": "Verlust"
 }
@@ -4001,7 +3993,7 @@
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -29
+"ss": -21
 },
 "hot": {
 "h": 0,
@@ -4013,10 +4005,10 @@
 "t": 43,
 "lbl": "neutral",
 "parts": {
-"tech": 20,
+"tech": 18,
 "fund": 48,
 "ana": 67,
-"sect": 58,
+"sect": 55,
 "ins": 50,
 "pos": 41,
 "sent": 28,
@@ -4026,9 +4018,9 @@
 "chg": -1,
 "why": [
 "Branche Bitcoin-Miner: neutral, dreht ins Plus",
-"Technik: Minervini 0/8, rel. Stärke 13/99, RSI 46",
+"Technik: Minervini 0/8, rel. Stärke 12/99, RSI 44",
 "SEC: Umsatz +187 %, FCF-Marge -223 %",
-"Kursziel +126 %",
+"Kursziel +135 %",
 "Leerverkauf 26 %",
 "News überwiegend negativ"
 ],
@@ -4044,8 +4036,8 @@
 },
 "info": {
 "vola": 91,
-"beta": 4.31,
-"dd": -61.0,
+"beta": 4.33,
+"dd": -62.6,
 "bil": "Verlust",
 "earnD": 67
 }
@@ -4053,12 +4045,12 @@
 "bo": {
 "st": null,
 "piv": 18.79,
-"dist": 65.26,
+"dist": 72.07,
 "tight": true,
 "rng10": 16.6,
 "dry": false,
 "depth": 83.1,
-"rv": 0.54,
+"rv": 0.72,
 "days": null
 },
 "sec": {
@@ -4070,7 +4062,7 @@
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
@@ -4079,10 +4071,10 @@
 }
 },
 "ECHO": {
-"t": 58,
+"t": 59,
 "lbl": "positiv",
 "parts": {
-"tech": 49,
+"tech": 53,
 "fund": 48,
 "ana": 68,
 "sect": 80,
@@ -4092,10 +4084,10 @@
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": 0,
 "why": [
 "Branche Kommunikation & Medien: starker Zufluss, nimmt zu",
-"Technik: Minervini 2/8, rel. Stärke 62/99, RSI 64",
+"Technik: Minervini 2/8, rel. Stärke 62/99, RSI 63",
 "Bewertung: fair",
 "SEC: Umsatz -69 %, FCF-Marge -4 %",
 "Kursziel +37 %",
@@ -4128,7 +4120,7 @@
 "rng10": 10.0,
 "dry": false,
 "depth": 23.6,
-"rv": 0.92,
+"rv": 0.94,
 "days": null
 },
 "sec": {
@@ -4141,7 +4133,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 70,
+"pts": 71,
 "tags": [
 [
 "b",
@@ -4159,26 +4151,26 @@
 }
 },
 "BABA": {
-"t": 51,
+"t": 50,
 "lbl": "neutral",
 "parts": {
 "tech": 24,
 "fund": 63,
 "ana": 69,
-"sect": 59,
+"sect": 58,
 "ins": 50,
 "pos": 31,
-"sent": 61,
+"sent": 60,
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": -2,
 "why": [
 "Branche Internet: Zufluss",
-"Technik: Minervini 0/8, rel. Stärke 25/99, RSI 42",
+"Technik: Minervini 0/8, rel. Stärke 29/99, RSI 41",
 "Bewertung: guenstig",
 "SEC: Umsatz +8 %, FCF-Marge 7 %",
-"Kursziel +81 %",
+"Kursziel +82 %",
 "News überwiegend positiv"
 ],
 "risk": {
@@ -4194,8 +4186,8 @@
 },
 "info": {
 "vola": 41,
-"beta": 0.5,
-"dd": -52.0,
+"beta": 0.51,
+"dd": -52.2,
 "bil": "Netto-Cash",
 "earnD": 83
 }
@@ -4203,67 +4195,67 @@
 "bo": {
 "st": null,
 "piv": 116.31,
-"dist": 36.64,
+"dist": 37.4,
 "tight": true,
 "rng10": 5.6,
 "dry": true,
 "depth": 43.5,
-"rv": 0.72,
+"rv": 0.74,
 "days": null
 },
 "sec": {
 "k": "FDN",
 "n": "Internet",
-"s": 17,
+"s": 12,
 "lbl": "Zufluss",
 "tr": null,
 "q": "führend",
 "sk": "XLY",
 "sn": "Zyklischer Konsum",
-"ss": 28
+"ss": 32
 },
 "hot": {
 "h": 0,
-"pts": 52.7,
+"pts": 51.2,
 "tags": [
 [
 "g",
-"💸 Internet +17 Zufluss"
+"💸 Internet +12 Zufluss"
 ]
 ]
 }
 },
 "HYNIX": {
-"t": 58,
-"lbl": "positiv",
+"t": 55,
+"lbl": "neutral",
 "parts": {
 "tech": 45,
 "fund": null,
 "ana": 73,
-"sect": 65,
+"sect": 49,
 "ins": null,
 "pos": null,
 "sent": 58,
 "mkt": 62
 },
 "cov": 65,
-"chg": 2,
+"chg": -1,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 3/8, rel. Stärke 55/99, RSI 46",
+"Branche Halbleiter: Abfluss",
+"Technik: Minervini 3/8, rel. Stärke 57/99, RSI 46",
 "Kursziel +131 %"
 ],
 "risk": {
-"s": 77,
+"s": 76,
 "lbl": "sehr hoch",
 "parts": {
-"vola": 100,
+"vola": 98,
 "beta": 79,
 "dd": 99,
 "bil": 20
 },
 "info": {
-"vola": 100,
+"vola": 99,
 "beta": 2.48,
 "dd": -59.7,
 "bil": "solide"
@@ -4274,30 +4266,30 @@
 "piv": 1868000.0,
 "dist": 58.71,
 "tight": true,
-"rng10": 9.8,
+"rng10": 8.0,
 "dry": true,
 "depth": 81.4,
-"rv": 0.45,
+"rv": 0.2,
 "days": null
 },
 "sec": {
 "k": "SMH",
 "n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"s": -19,
+"lbl": "Abfluss",
+"tr": null,
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 61.7,
+"pts": 53.1,
 "tags": [
 [
-"g",
-"💸 Halbleiter +37 Zufluss"
+"r",
+"💸 Halbleiter -19 Abfluss"
 ]
 ]
 }
@@ -4306,10 +4298,10 @@
 "t": 57,
 "lbl": "positiv",
 "parts": {
-"tech": 47,
+"tech": 50,
 "fund": 48,
 "ana": 74,
-"sect": 66,
+"sect": 58,
 "ins": 50,
 "pos": null,
 "sent": 68,
@@ -4318,7 +4310,7 @@
 "cov": 95,
 "chg": 0,
 "why": [
-"Branche Technologie: starker Zufluss, dreht ins Plus",
+"Branche Technologie: Zufluss, dreht ins Plus",
 "Technik: Minervini 4/8, rel. Stärke 74/99, RSI 47",
 "Bewertung: ambitioniert",
 "Analysten stufen hoch",
@@ -4326,18 +4318,18 @@
 "News überwiegend positiv"
 ],
 "risk": {
-"s": 68,
+"s": 67,
 "lbl": "hoch",
 "parts": {
-"vola": 84,
+"vola": 83,
 "beta": 0,
 "dd": 85,
 "bil": 80,
 "val": 60
 },
 "info": {
-"vola": 87,
-"beta": -0.01,
+"vola": 86,
+"beta": -0.03,
 "dd": -51.0,
 "bil": "Verlust"
 }
@@ -4350,46 +4342,46 @@
 "rng10": 14.3,
 "dry": true,
 "depth": 140.8,
-"rv": 0.12,
+"rv": 0.11,
 "days": null
 },
 "sec": {
 "k": "XLK",
 "n": "Technologie",
-"s": 41,
-"lbl": "starker Zufluss",
+"s": 21,
+"lbl": "Zufluss",
 "tr": "dreht ins Plus",
 "q": "erholend"
 },
 "hot": {
 "h": 0,
-"pts": 61.1,
+"pts": 59.1,
 "tags": [
 [
 "g",
-"💸 Technologie +41 Zufluss"
+"💸 Technologie +21 Zufluss"
 ]
 ]
 }
 },
 "EZJ": {
-"t": 58,
+"t": 57,
 "lbl": "positiv",
 "parts": {
-"tech": 79,
+"tech": 76,
 "fund": null,
 "ana": 33,
-"sect": 52,
+"sect": 54,
 "ins": null,
 "pos": null,
 "sent": 47,
 "mkt": 62
 },
 "cov": 65,
-"chg": 0,
+"chg": -1,
 "why": [
 "Branche Fluggesellschaften: Abfluss, dreht ins Minus",
-"Technik: Minervini 8/8, rel. Stärke 84/99, nahe 52W-Hoch, RSI 61",
+"Technik: Minervini 8/8, rel. Stärke 84/99, nahe 52W-Hoch, RSI 59",
 "Kursziel -3 %"
 ],
 "risk": {
@@ -4404,19 +4396,19 @@
 "info": {
 "vola": 31,
 "beta": 1.54,
-"dd": -0.4,
+"dd": -0.6,
 "bil": "gemischt"
 }
 },
 "bo": {
 "st": "nah",
 "piv": 7.0,
-"dist": 0.43,
+"dist": 0.57,
 "tight": false,
 "rng10": 1.0,
-"dry": true,
+"dry": false,
 "depth": 4.9,
-"rv": 0.38,
+"rv": 0.95,
 "days": null
 },
 "sec": {
@@ -4428,15 +4420,15 @@
 "q": "schwächer werdend",
 "sk": "XLI",
 "sn": "Industrie",
-"ss": 30
+"ss": 45
 },
 "hot": {
 "h": 0,
-"pts": 63.7,
+"pts": 62.7,
 "tags": [
 [
 "b",
-"⏳ 0,4 % bis zur Ausbruchsmarke"
+"⏳ 0,6 % bis zur Ausbruchsmarke"
 ],
 [
 "g",
@@ -4450,23 +4442,23 @@
 }
 },
 "KTOS": {
-"t": 53,
+"t": 54,
 "lbl": "neutral",
 "parts": {
-"tech": 26,
+"tech": 27,
 "fund": 55,
 "ana": 68,
-"sect": 70,
+"sect": 77,
 "ins": 65,
 "pos": 58,
 "sent": 62,
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": 0,
 "why": [
 "Branche Luftfahrt & Rüstung: starker Zufluss, nimmt zu",
-"Technik: Minervini 0/8, rel. Stärke 12/99, RSI 54",
+"Technik: Minervini 0/8, rel. Stärke 15/99, RSI 53",
 "Bewertung: teuer",
 "SEC: Umsatz +36 %, FCF-Marge -2 %",
 "Kursziel +109 %",
@@ -4499,27 +4491,27 @@
 "rng10": 10.3,
 "dry": false,
 "depth": 80.7,
-"rv": 0.72,
+"rv": 0.73,
 "days": null
 },
 "sec": {
 "k": "ITA",
 "n": "Luftfahrt & Rüstung",
-"s": 62,
+"s": 84,
 "lbl": "starker Zufluss",
 "tr": "nimmt zu",
 "q": "schwächer werdend",
 "sk": "XLI",
 "sn": "Industrie",
-"ss": 30
+"ss": 45
 },
 "hot": {
 "h": 0,
-"pts": 58,
+"pts": 59,
 "tags": [
 [
 "g",
-"💸 Luftfahrt & Rüstung +62 Zufluss"
+"💸 Luftfahrt & Rüstung +84 Zufluss"
 ]
 ]
 }
@@ -4531,7 +4523,7 @@
 "tech": 25,
 "fund": 46,
 "ana": 65,
-"sect": 66,
+"sect": 65,
 "ins": 65,
 "pos": 40,
 "sent": 29,
@@ -4541,10 +4533,10 @@
 "chg": 0,
 "why": [
 "Branche Internet: Zufluss",
-"Technik: Minervini 1/8, rel. Stärke 15/99, RSI 44",
+"Technik: Minervini 1/8, rel. Stärke 17/99, RSI 44",
 "Bewertung: teuer",
 "SEC: Umsatz +479 %, FCF-Marge -695 %",
-"Kursziel +129 %",
+"Kursziel +135 %",
 "Insider kaufen (1 Pers.)"
 ],
 "risk": {
@@ -4552,7 +4544,7 @@
 "lbl": "sehr hoch",
 "parts": {
 "vola": 100,
-"beta": 35,
+"beta": 36,
 "dd": 100,
 "bil": 55,
 "val": 85,
@@ -4560,8 +4552,8 @@
 },
 "info": {
 "vola": 131,
-"beta": 1.38,
-"dd": -66.8,
+"beta": 1.39,
+"dd": -67.6,
 "bil": "gemischt",
 "earnD": 48
 }
@@ -4569,18 +4561,18 @@
 "bo": {
 "st": null,
 "piv": 249.87,
-"dist": 162.17,
+"dist": 168.59,
 "tight": false,
 "rng10": 26.0,
 "dry": true,
 "depth": 207.3,
-"rv": 0.41,
+"rv": 0.53,
 "days": null
 },
 "sec": {
 "k": "FDN",
 "n": "Internet",
-"s": 17,
+"s": 12,
 "lbl": "Zufluss",
 "tr": null,
 "q": "führend",
@@ -4590,76 +4582,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 47.7,
+"pts": 47.2,
 "tags": [
 [
 "g",
-"💸 Internet +17 Zufluss"
-]
-]
-}
-},
-"AIR.DE": {
-"t": 69,
-"lbl": "positiv",
-"parts": {
-"tech": 75,
-"fund": null,
-"ana": null,
-"sect": null,
-"ins": null,
-"pos": null,
-"sent": 58,
-"mkt": 62
-},
-"cov": 40,
-"chg": 0,
-"why": [
-"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 63"
-],
-"risk": {
-"s": 20,
-"lbl": "niedrig",
-"parts": {
-"vola": 15,
-"beta": 14,
-"dd": 7,
-"bil": 45
-},
-"info": {
-"vola": 28,
-"beta": 0.85,
-"dd": -4.5,
-"bil": "gemischt"
-}
-},
-"bo": {
-"st": "nah",
-"piv": 210.6,
-"dist": 0.1,
-"tight": true,
-"rng10": 7.6,
-"dry": false,
-"depth": 13.4,
-"rv": 1.65,
-"days": null
-},
-"sec": null,
-"hot": {
-"h": 2,
-"pts": 78,
-"tags": [
-[
-"b",
-"⏳ 0,1 % bis zur Ausbruchsmarke"
-],
-[
-"b",
-"🎯 enge Spanne"
-],
-[
-"g",
-"✅ Minervini 8/8"
+"💸 Internet +12 Zufluss"
 ]
 ]
 }
@@ -4668,9 +4595,9 @@
 "t": 71,
 "lbl": "stark",
 "parts": {
-"tech": 84,
+"tech": 83,
 "fund": null,
-"ana": 52,
+"ana": 53,
 "sect": null,
 "ins": null,
 "pos": null,
@@ -4680,8 +4607,8 @@
 "cov": 45,
 "chg": 0,
 "why": [
-"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 70",
-"Kursziel +4 %"
+"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 66",
+"Kursziel +5 %"
 ],
 "risk": {
 "s": 25,
@@ -4702,13 +4629,13 @@
 "bo": {
 "st": "aus",
 "piv": 76.24,
-"dist": -3.15,
+"dist": -1.7,
 "tight": true,
-"rng10": 5.8,
-"dry": true,
+"rng10": 4.2,
+"dry": false,
 "depth": 14.6,
-"rv": 0.6,
-"days": 3
+"rv": 0.57,
+"days": 2
 },
 "sec": null,
 "hot": {
@@ -4726,66 +4653,59 @@
 ]
 }
 },
-"VRSK": {
-"t": 58,
+"AIR.DE": {
+"t": 66,
 "lbl": "positiv",
 "parts": {
-"tech": 77,
-"fund": 51,
-"ana": 48,
+"tech": 70,
+"fund": null,
+"ana": null,
 "sect": null,
-"ins": 50,
-"pos": 56,
-"sent": 50,
+"ins": null,
+"pos": null,
+"sent": 58,
 "mkt": 62
 },
-"cov": 90,
-"chg": 0,
+"cov": 40,
+"chg": -3,
 "why": [
-"Technik: Minervini 8/8, RSI 60",
-"Bewertung: ambitioniert",
-"Kursziel +11 %"
+"Technik: Minervini 8/8, RSI 60"
 ],
 "risk": {
-"s": 28,
-"lbl": "moderat",
+"s": 21,
+"lbl": "niedrig",
 "parts": {
-"vola": 26,
-"beta": 4,
-"dd": 9,
-"bil": 50,
-"val": 60
+"vola": 15,
+"beta": 14,
+"dd": 10,
+"bil": 45
 },
 "info": {
-"vola": 37,
-"beta": 0.6,
-"dd": -5.5,
-"bil": "hoch verschuldet"
+"vola": 28,
+"beta": 0.85,
+"dd": -5.8,
+"bil": "gemischt"
 }
 },
 "bo": {
 "st": "nah",
-"piv": 212.76,
-"dist": 0.13,
-"tight": true,
-"rng10": 3.7,
+"piv": 210.6,
+"dist": 1.52,
+"tight": false,
+"rng10": 6.1,
 "dry": false,
-"depth": 30.3,
-"rv": 0.54,
+"depth": 13.4,
+"rv": 1.16,
 "days": null
 },
 "sec": null,
 "hot": {
-"h": 1,
-"pts": 67,
+"h": 2,
+"pts": 73,
 "tags": [
 [
 "b",
-"⏳ 0,1 % bis zur Ausbruchsmarke"
-],
-[
-"b",
-"🎯 enge Spanne"
+"⏳ 1,5 % bis zur Ausbruchsmarke"
 ],
 [
 "g",
@@ -4800,7 +4720,7 @@
 "parts": {
 "tech": 78,
 "fund": 47,
-"ana": 48,
+"ana": 49,
 "sect": null,
 "ins": 42,
 "pos": 18,
@@ -4810,9 +4730,9 @@
 "cov": 90,
 "chg": 0,
 "why": [
-"Technik: Minervini 7/8, RSI 66",
+"Technik: Minervini 7/8, RSI 65",
 "Bewertung: fair",
-"Kursziel +1 %",
+"Kursziel +2 %",
 "Leerverkauf 13 %"
 ],
 "risk": {
@@ -4821,26 +4741,26 @@
 "parts": {
 "vola": 50,
 "beta": 100,
-"dd": 25,
+"dd": 26,
 "bil": 53,
 "val": 35
 },
 "info": {
 "vola": 58,
-"beta": 3.62,
-"dd": -14.8,
+"beta": 3.61,
+"dd": -15.3,
 "bil": "gemischt"
 }
 },
 "bo": {
 "st": "aus",
 "piv": 78.21,
-"dist": -4.03,
+"dist": -3.47,
 "tight": true,
-"rng10": 9.7,
+"rng10": 9.1,
 "dry": true,
 "depth": 38.2,
-"rv": 0.38,
+"rv": 0.48,
 "days": 3
 },
 "sec": null,
@@ -4859,24 +4779,157 @@
 ]
 }
 },
-"AVGO": {
-"t": 64,
+"VRSK": {
+"t": 57,
 "lbl": "positiv",
 "parts": {
-"tech": 72,
+"tech": 71,
+"fund": 51,
+"ana": 48,
+"sect": null,
+"ins": 50,
+"pos": 56,
+"sent": 50,
+"mkt": 62
+},
+"cov": 90,
+"chg": -1,
+"why": [
+"Technik: Minervini 8/8, RSI 60",
+"Bewertung: ambitioniert",
+"Kursziel +11 %"
+],
+"risk": {
+"s": 28,
+"lbl": "moderat",
+"parts": {
+"vola": 26,
+"beta": 4,
+"dd": 9,
+"bil": 50,
+"val": 60
+},
+"info": {
+"vola": 37,
+"beta": 0.59,
+"dd": -5.5,
+"bil": "hoch verschuldet"
+}
+},
+"bo": {
+"st": "nah",
+"piv": 212.76,
+"dist": 0.13,
+"tight": true,
+"rng10": 3.7,
+"dry": false,
+"depth": 30.3,
+"rv": 0.53,
+"days": null
+},
+"sec": null,
+"hot": {
+"h": 1,
+"pts": 66,
+"tags": [
+[
+"b",
+"⏳ 0,1 % bis zur Ausbruchsmarke"
+],
+[
+"b",
+"🎯 enge Spanne"
+],
+[
+"g",
+"✅ Minervini 8/8"
+]
+]
+}
+},
+"DIS": {
+"t": 66,
+"lbl": "positiv",
+"parts": {
+"tech": 87,
+"fund": 64,
+"ana": 49,
+"sect": null,
+"ins": 40,
+"pos": 66,
+"sent": 70,
+"mkt": 62
+},
+"cov": 90,
+"chg": 0,
+"why": [
+"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 68",
+"Bewertung: fair",
+"Kursziel +3 %",
+"News überwiegend positiv"
+],
+"risk": {
+"s": 23,
+"lbl": "niedrig",
+"parts": {
+"vola": 12,
+"beta": 34,
+"dd": 0,
+"bil": 45,
+"val": 35
+},
+"info": {
+"vola": 25,
+"beta": 1.36,
+"dd": 0.0,
+"bil": "gemischt"
+}
+},
+"bo": {
+"st": "aus",
+"piv": 133.17,
+"dist": -1.31,
+"tight": false,
+"rng10": 6.9,
+"dry": false,
+"depth": 31.4,
+"rv": 1.0,
+"days": 1
+},
+"sec": null,
+"hot": {
+"h": 2,
+"pts": 74,
+"tags": [
+[
+"g",
+"🚀 Ausbruch über 133,17"
+],
+[
+"g",
+"✅ Minervini 8/8"
+]
+]
+}
+},
+"AVGO": {
+"t": 62,
+"lbl": "positiv",
+"parts": {
+"tech": 73,
 "fund": 61,
 "ana": 61,
-"sect": 65,
+"sect": 49,
 "ins": 58,
 "pos": 68,
 "sent": 54,
 "mkt": 62
 },
 "cov": 100,
-"chg": 1,
+"chg": -1,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 6/8, RSI 69",
+"Branche Halbleiter: Abfluss",
+"Technik: Minervini 6/8, RSI 67",
 "Bewertung: fair",
 "Kursziel +26 %",
 "Abgeordnete: 3 Käufe/1 Verkäufe"
@@ -4903,26 +4956,26 @@
 "piv": 376.51,
 "dist": -5.79,
 "tight": true,
-"rng10": 26.4,
+"rng10": 23.9,
 "dry": false,
 "depth": 29.1,
 "rv": 0.58,
-"days": 4
+"days": 5
 },
 "sec": {
 "k": "SMH",
 "n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
+"s": -19,
+"lbl": "Abfluss",
+"tr": null,
 "q": "erholend",
 "sk": "XLK",
 "sn": "Technologie",
-"ss": 41
+"ss": 21
 },
 "hot": {
-"h": 2,
-"pts": 73.7,
+"h": 1,
+"pts": 66.1,
 "tags": [
 [
 "g",
@@ -4933,70 +4986,192 @@
 "✅ Minervini 6/8"
 ],
 [
-"g",
-"💸 Halbleiter +37 Zufluss"
+"r",
+"💸 Halbleiter -19 Abfluss"
 ]
 ]
 }
 },
-"DIS": {
-"t": 66,
+"P911.DE": {
+"t": 60,
 "lbl": "positiv",
 "parts": {
-"tech": 88,
-"fund": 64,
-"ana": 49,
+"tech": 71,
+"fund": null,
+"ana": 40,
 "sect": null,
-"ins": 40,
-"pos": 66,
-"sent": 70,
+"ins": null,
+"pos": null,
+"sent": null,
 "mkt": 62
 },
-"cov": 90,
-"chg": 0,
+"cov": 45,
+"chg": 1,
 "why": [
-"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 68",
-"Bewertung: fair",
-"Kursziel +3 %",
-"News überwiegend positiv"
+"Technik: Minervini 7/8, nahe 52W-Hoch, RSI 63",
+"Kursziel +2 %"
 ],
 "risk": {
-"s": 23,
+"s": 21,
 "lbl": "niedrig",
 "parts": {
-"vola": 12,
-"beta": 35,
-"dd": 0,
-"bil": 45,
-"val": 35
+"vola": 17,
+"beta": 13,
+"dd": 7,
+"bil": 45
 },
 "info": {
-"vola": 26,
-"beta": 1.37,
-"dd": 0.0,
+"vola": 30,
+"beta": 0.82,
+"dd": -4.4,
 "bil": "gemischt"
 }
 },
 "bo": {
 "st": "aus",
-"piv": 133.17,
-"dist": -1.31,
+"piv": 47.58,
+"dist": -0.06,
 "tight": false,
-"rng10": 6.9,
+"rng10": 6.4,
 "dry": false,
-"depth": 31.4,
-"rv": 0.93,
+"depth": 16.2,
+"rv": 0.89,
 "days": 1
 },
 "sec": null,
 "hot": {
-"h": 2,
-"pts": 74,
+"h": 1,
+"pts": 66,
 "tags": [
 [
 "g",
-"🚀 Ausbruch über 133,17"
+"🚀 Ausbruch über 47,58"
 ],
+[
+"g",
+"✅ Minervini 7/8"
+]
+]
+}
+},
+"GM": {
+"t": 61,
+"lbl": "positiv",
+"parts": {
+"tech": 72,
+"fund": 62,
+"ana": 54,
+"sect": null,
+"ins": 50,
+"pos": 58,
+"sent": 57,
+"mkt": 62
+},
+"cov": 90,
+"chg": -2,
+"why": [
+"Technik: Minervini 7/8, nahe 52W-Hoch, RSI 62",
+"Bewertung: fair",
+"Kursziel +14 %"
+],
+"risk": {
+"s": 35,
+"lbl": "moderat",
+"parts": {
+"vola": 26,
+"beta": 37,
+"dd": 3,
+"bil": 75,
+"val": 35
+},
+"info": {
+"vola": 37,
+"beta": 1.42,
+"dd": -2.0,
+"bil": "hoch verschuldet"
+}
+},
+"bo": {
+"st": "nah",
+"piv": 92.43,
+"dist": 2.01,
+"tight": false,
+"rng10": 13.0,
+"dry": false,
+"depth": 21.7,
+"rv": 0.91,
+"days": null
+},
+"sec": null,
+"hot": {
+"h": 1,
+"pts": 66,
+"tags": [
+[
+"b",
+"⏳ 2,0 % bis zur Ausbruchsmarke"
+],
+[
+"g",
+"✅ Minervini 7/8"
+]
+]
+}
+},
+"P": {
+"t": 68,
+"lbl": "positiv",
+"parts": {
+"tech": 86,
+"fund": 64,
+"ana": 57,
+"sect": null,
+"ins": 42,
+"pos": 56,
+"sent": 81,
+"mkt": 62
+},
+"cov": 90,
+"chg": 0,
+"why": [
+"Technik: Minervini 8/8, RSI 66",
+"Bewertung: fair",
+"Kursziel +11 %",
+"News überwiegend positiv"
+],
+"risk": {
+"s": 49,
+"lbl": "erhöht",
+"parts": {
+"vola": 77,
+"beta": 36,
+"dd": 22,
+"bil": 35,
+"val": 35
+},
+"info": {
+"vola": 81,
+"beta": 1.4,
+"dd": -13.0,
+"bil": "solide"
+}
+},
+"bo": {
+"st": null,
+"piv": 156.97,
+"dist": 14.94,
+"tight": true,
+"rng10": 30.4,
+"dry": false,
+"depth": 70.5,
+"rv": 0.7,
+"days": null
+},
+"sec": null,
+"hot": {
+"h": 1,
+"pts": 70,
+"tags": [
 [
 "g",
 "✅ Minervini 8/8"
@@ -5050,7 +5225,7 @@
 "dry": false,
 "depth": 21.2,
 "rv": 0.59,
-"days": 2
+"days": 3
 },
 "sec": null,
 "hot": {
@@ -5069,10 +5244,10 @@
 }
 },
 "BR": {
-"t": 59,
+"t": 60,
 "lbl": "positiv",
 "parts": {
-"tech": 72,
+"tech": 75,
 "fund": 49,
 "ana": 44,
 "sect": null,
@@ -5082,7 +5257,7 @@
 "mkt": 62
 },
 "cov": 90,
-"chg": 0,
+"chg": 1,
 "why": [
 "Technik: Minervini 8/8, RSI 62",
 "Bewertung: fair",
@@ -5101,8 +5276,8 @@
 "val": 35
 },
 "info": {
-"vola": 31,
-"beta": 0.83,
+"vola": 30,
+"beta": 0.82,
 "dd": -13.7,
 "bil": "gemischt"
 }
@@ -5115,134 +5290,8 @@
 "rng10": 3.5,
 "dry": false,
 "depth": 25.5,
-"rv": 0.9,
+"rv": 0.89,
 "days": 1
-},
-"sec": null,
-"hot": {
-"h": 1,
-"pts": 67,
-"tags": [
-[
-"g",
-"🚀 Ausbruch über 196,97"
-],
-[
-"g",
-"✅ Minervini 8/8"
-]
-]
-}
-},
-"P911.DE": {
-"t": 59,
-"lbl": "positiv",
-"parts": {
-"tech": 70,
-"fund": null,
-"ana": 40,
-"sect": null,
-"ins": null,
-"pos": null,
-"sent": null,
-"mkt": 62
-},
-"cov": 45,
-"chg": 0,
-"why": [
-"Technik: Minervini 7/8, nahe 52W-Hoch, RSI 65",
-"Kursziel +1 %"
-],
-"risk": {
-"s": 21,
-"lbl": "niedrig",
-"parts": {
-"vola": 17,
-"beta": 13,
-"dd": 6,
-"bil": 45
-},
-"info": {
-"vola": 29,
-"beta": 0.82,
-"dd": -3.7,
-"bil": "gemischt"
-}
-},
-"bo": {
-"st": "aus",
-"piv": 47.58,
-"dist": -0.85,
-"tight": false,
-"rng10": 7.3,
-"dry": false,
-"depth": 16.2,
-"rv": 0.55,
-"days": 2
-},
-"sec": null,
-"hot": {
-"h": 0,
-"pts": 65,
-"tags": [
-[
-"g",
-"🚀 Ausbruch über 47,58"
-],
-[
-"g",
-"✅ Minervini 7/8"
-]
-]
-}
-},
-"GM": {
-"t": 63,
-"lbl": "positiv",
-"parts": {
-"tech": 77,
-"fund": 62,
-"ana": 54,
-"sect": null,
-"ins": 50,
-"pos": 58,
-"sent": 57,
-"mkt": 62
-},
-"cov": 90,
-"chg": 0,
-"why": [
-"Technik: Minervini 7/8, nahe 52W-Hoch, RSI 63",
-"Bewertung: fair",
-"Kursziel +14 %"
-],
-"risk": {
-"s": 35,
-"lbl": "moderat",
-"parts": {
-"vola": 26,
-"beta": 37,
-"dd": 3,
-"bil": 75,
-"val": 35
-},
-"info": {
-"vola": 37,
-"beta": 1.43,
-"dd": -2.0,
-"bil": "hoch verschuldet"
-}
-},
-"bo": {
-"st": "nah",
-"piv": 92.43,
-"dist": 2.01,
-"tight": false,
-"rng10": 13.0,
-"dry": false,
-"depth": 21.7,
-"rv": 0.91,
-"days": null
 },
 "sec": null,
 "hot": {
@@ -5250,133 +5299,8 @@
 "pts": 68,
 "tags": [
 [
-"b",
-"⏳ 2,0 % bis zur Ausbruchsmarke"
-],
-[
 "g",
-"✅ Minervini 7/8"
-]
-]
-}
-},
-"P": {
-"t": 68,
-"lbl": "positiv",
-"parts": {
-"tech": 86,
-"fund": 64,
-"ana": 56,
-"sect": null,
-"ins": 42,
-"pos": 56,
-"sent": 81,
-"mkt": 62
-},
-"cov": 90,
-"chg": 0,
-"why": [
-"Technik: Minervini 8/8, RSI 68",
-"Bewertung: fair",
-"Kursziel +9 %",
-"News überwiegend positiv"
-],
-"risk": {
-"s": 48,
-"lbl": "erhöht",
-"parts": {
-"vola": 77,
-"beta": 36,
-"dd": 19,
-"bil": 35,
-"val": 35
-},
-"info": {
-"vola": 81,
-"beta": 1.4,
-"dd": -11.3,
-"bil": "solide"
-}
-},
-"bo": {
-"st": null,
-"piv": 156.97,
-"dist": 12.77,
-"tight": true,
-"rng10": 32.3,
-"dry": false,
-"depth": 70.5,
-"rv": 0.56,
-"days": null
-},
-"sec": null,
-"hot": {
-"h": 1,
-"pts": 70,
-"tags": [
-[
-"g",
-"✅ Minervini 8/8"
-]
-]
-}
-},
-"CDW": {
-"t": 63,
-"lbl": "positiv",
-"parts": {
-"tech": 87,
-"fund": 58,
-"ana": 46,
-"sect": null,
-"ins": 46,
-"pos": 60,
-"sent": 55,
-"mkt": 62
-},
-"cov": 90,
-"chg": 0,
-"why": [
-"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 60",
-"Bewertung: fair",
-"Kursziel +1 %"
-],
-"risk": {
-"s": 37,
-"lbl": "moderat",
-"parts": {
-"vola": 42,
-"beta": 14,
-"dd": 1,
-"bil": 75,
-"val": 35
-},
-"info": {
-"vola": 51,
-"beta": 0.84,
-"dd": -0.7,
-"bil": "hoch verschuldet"
-}
-},
-"bo": {
-"st": "aus",
-"piv": 184.17,
-"dist": -0.38,
-"tight": false,
-"rng10": 11.7,
-"dry": false,
-"depth": 43.7,
-"rv": 0.4,
-"days": 1
-},
-"sec": null,
-"hot": {
-"h": 2,
-"pts": 71,
-"tags": [
-[
-"g",
-"🚀 Ausbruch über 184,17"
+"🚀 Ausbruch über 196,97"
 ],
 [
 "g",
@@ -5418,7 +5342,7 @@
 },
 "info": {
 "vola": 46,
-"beta": 1.28,
+"beta": 1.27,
 "dd": -1.8,
 "bil": "hoch verschuldet"
 }
@@ -5428,7 +5352,7 @@
 "piv": 32.81,
 "dist": 1.8,
 "tight": true,
-"rng10": 7.5,
+"rng10": 7.0,
 "dry": false,
 "depth": 57.4,
 "rv": 0.38,
@@ -5481,14 +5405,14 @@
 "s": 24,
 "lbl": "niedrig",
 "parts": {
-"vola": 16,
+"vola": 15,
 "beta": 10,
 "dd": 0,
 "bil": 50,
 "val": 60
 },
 "info": {
-"vola": 29,
+"vola": 28,
 "beta": 0.76,
 "dd": 0.0,
 "bil": "hoch verschuldet"
@@ -5496,13 +5420,13 @@
 },
 "bo": {
 "st": "aus",
-"piv": 194.86,
-"dist": -3.14,
+"piv": 195.61,
+"dist": -2.77,
 "tight": true,
 "rng10": 7.0,
 "dry": false,
-"depth": 21.0,
-"rv": 0.65,
+"depth": 21.5,
+"rv": 0.67,
 "days": 5
 },
 "sec": null,
@@ -5512,7 +5436,7 @@
 "tags": [
 [
 "g",
-"🚀 Ausbruch über 194,86"
+"🚀 Ausbruch über 195,61"
 ],
 [
 "g",
@@ -5522,12 +5446,12 @@
 }
 },
 "ANET": {
-"t": 63,
+"t": 64,
 "lbl": "positiv",
 "parts": {
 "tech": 90,
 "fund": 58,
-"ana": 54,
+"ana": 56,
 "sect": null,
 "ins": 34,
 "pos": 50,
@@ -5535,44 +5459,44 @@
 "mkt": 62
 },
 "cov": 90,
-"chg": 0,
+"chg": 1,
 "why": [
-"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 70",
+"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 66",
 "Bewertung: ambitioniert",
-"Kursziel +8 %"
+"Kursziel +10 %"
 ],
 "risk": {
 "s": 38,
 "lbl": "moderat",
 "parts": {
-"vola": 56,
-"beta": 41,
-"dd": 0,
+"vola": 57,
+"beta": 40,
+"dd": 3,
 "bil": 20,
 "val": 60
 },
 "info": {
 "vola": 63,
-"beta": 1.52,
-"dd": 0.0,
+"beta": 1.51,
+"dd": -1.9,
 "bil": "solide"
 }
 },
 "bo": {
 "st": "aus",
 "piv": 216.74,
-"dist": -6.51,
+"dist": -4.22,
 "tight": true,
-"rng10": 23.3,
+"rng10": 22.7,
 "dry": false,
 "depth": 36.2,
-"rv": 0.58,
+"rv": 0.77,
 "days": 4
 },
 "sec": null,
 "hot": {
 "h": 2,
-"pts": 71,
+"pts": 72,
 "tags": [
 [
 "g",
@@ -5657,7 +5581,7 @@
 "tech": 79,
 "fund": 62,
 "ana": 56,
-"sect": 66,
+"sect": 65,
 "ins": 65,
 "pos": 58,
 "sent": 46,
@@ -5685,25 +5609,25 @@
 "info": {
 "vola": 47,
 "beta": 1.24,
-"dd": -6.1,
+"dd": -5.9,
 "bil": "solide"
 }
 },
 "bo": {
 "st": "nah",
 "piv": 777.59,
-"dist": 6.49,
+"dist": 6.22,
 "tight": false,
-"rng10": 12.5,
+"rng10": 12.7,
 "dry": true,
 "depth": 38.6,
-"rv": 0.42,
+"rv": 0.63,
 "days": null
 },
 "sec": {
 "k": "FDN",
 "n": "Internet",
-"s": 17,
+"s": 12,
 "lbl": "Zufluss",
 "tr": null,
 "q": "führend",
@@ -5713,11 +5637,11 @@
 },
 "hot": {
 "h": 1,
-"pts": 68.7,
+"pts": 68.2,
 "tags": [
 [
 "b",
-"⏳ 6,5 % bis zur Ausbruchsmarke"
+"⏳ 6,2 % bis zur Ausbruchsmarke"
 ],
 [
 "g",
@@ -5725,180 +5649,80 @@
 ],
 [
 "g",
-"💸 Internet +17 Zufluss"
+"💸 Internet +12 Zufluss"
 ]
 ]
 }
 },
-"MPWR": {
-"t": 58,
+"CDW": {
+"t": 62,
 "lbl": "positiv",
 "parts": {
-"tech": 66,
-"fund": 52,
-"ana": 66,
-"sect": 65,
-"ins": 50,
-"pos": 44,
-"sent": 49,
+"tech": 84,
+"fund": 58,
+"ana": 47,
+"sect": null,
+"ins": 46,
+"pos": 60,
+"sent": 55,
 "mkt": 62
 },
-"cov": 100,
+"cov": 90,
 "chg": -1,
 "why": [
-"Branche Halbleiter: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 7/8, RSI 55",
-"Bewertung: teuer",
-"Kursziel +26 %"
+"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 59",
+"Bewertung: fair",
+"Kursziel +2 %"
 ],
 "risk": {
-"s": 50,
-"lbl": "erhöht",
-"parts": {
-"vola": 70,
-"beta": 47,
-"dd": 24,
-"bil": 20,
-"val": 85
-},
-"info": {
-"vola": 74,
-"beta": 1.68,
-"dd": -14.2,
-"bil": "solide"
-}
-},
-"bo": {
-"st": "nah",
-"piv": 1479.89,
-"dist": 2.09,
-"tight": false,
-"rng10": 20.3,
-"dry": false,
-"depth": 30.8,
-"rv": 0.5,
-"days": null
-},
-"sec": {
-"k": "SMH",
-"n": "Halbleiter",
-"s": 37,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
-"q": "erholend",
-"sk": "XLK",
-"sn": "Technologie",
-"ss": 41
-},
-"hot": {
-"h": 1,
-"pts": 66.7,
-"tags": [
-[
-"b",
-"⏳ 2,1 % bis zur Ausbruchsmarke"
-],
-[
-"g",
-"✅ Minervini 7/8"
-],
-[
-"g",
-"💸 Halbleiter +37 Zufluss"
-]
-]
-}
-},
-"PLTR": {
-"t": 67,
-"lbl": "positiv",
-"parts": {
-"tech": 89,
-"fund": 58,
-"ana": 50,
-"sect": 67,
-"ins": 69,
-"pos": 61,
-"sent": 60,
-"mkt": 62
-},
-"cov": 100,
-"chg": 0,
-"why": [
-"Branche Software: starker Zufluss, dreht ins Plus",
-"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 69",
-"Bewertung: ambitioniert",
-"Kursziel +8 %",
-"Insider kaufen (1 Pers.)",
-"Abgeordnete: 1 Käufe/0 Verkäufe"
-],
-"risk": {
-"s": 39,
+"s": 38,
 "lbl": "moderat",
 "parts": {
-"vola": 58,
-"beta": 44,
-"dd": 1,
-"bil": 20,
-"val": 60
+"vola": 42,
+"beta": 14,
+"dd": 3,
+"bil": 75,
+"val": 35
 },
 "info": {
-"vola": 64,
-"beta": 1.59,
-"dd": -0.6,
-"bil": "solide"
+"vola": 51,
+"beta": 0.84,
+"dd": -1.6,
+"bil": "hoch verschuldet"
 }
 },
 "bo": {
 "st": "nah",
-"piv": 209.05,
-"dist": 0.59,
-"tight": true,
-"rng10": 18.2,
+"piv": 184.17,
+"dist": 0.54,
+"tight": false,
+"rng10": 11.7,
 "dry": false,
-"depth": 45.7,
-"rv": 0.77,
+"depth": 43.7,
+"rv": 0.49,
 "days": null
 },
-"sec": {
-"k": "IGV",
-"n": "Software",
-"s": 42,
-"lbl": "starker Zufluss",
-"tr": "dreht ins Plus",
-"q": "führend",
-"sk": "XLK",
-"sn": "Technologie",
-"ss": 41
-},
+"sec": null,
 "hot": {
-"h": 3,
-"pts": 80.2,
+"h": 1,
+"pts": 69,
 "tags": [
 [
 "b",
-"⏳ 0,6 % bis zur Ausbruchsmarke"
-],
-[
-"b",
-"🎯 enge Spanne"
+"⏳ 0,5 % bis zur Ausbruchsmarke"
 ],
 [
 "g",
 "✅ Minervini 8/8"
-],
-[
-"g",
-"💸 Software +42 Zufluss"
 ]
 ]
 }
 },
 "FOXA": {
-"t": 58,
+"t": 59,
 "lbl": "positiv",
 "parts": {
-"tech": 84,
+"tech": 85,
 "fund": 53,
 "ana": 53,
 "sect": null,
@@ -5908,11 +5732,11 @@
 "mkt": 62
 },
 "cov": 90,
-"chg": 0,
+"chg": 1,
 "why": [
 "Technik: Minervini 8/8, nahe 52W-Hoch, RSI 67",
 "Bewertung: teuer",
-"Kursziel +12 %",
+"Kursziel +11 %",
 "Abgeordnete: 1 Käufe/1 Verkäufe",
 "News überwiegend negativ"
 ],
@@ -5928,26 +5752,26 @@
 },
 "info": {
 "vola": 33,
-"beta": 0.68,
-"dd": -4.4,
+"beta": 0.67,
+"dd": -3.9,
 "bil": "gemischt"
 }
 },
 "bo": {
 "st": "aus",
 "piv": 71.03,
-"dist": -2.4,
+"dist": -2.85,
 "tight": false,
-"rng10": 6.4,
+"rng10": 6.9,
 "dry": false,
 "depth": 15.9,
-"rv": 0.68,
+"rv": 0.59,
 "days": 2
 },
 "sec": null,
 "hot": {
 "h": 1,
-"pts": 66,
+"pts": 67,
 "tags": [
 [
 "g",
@@ -5956,6 +5780,153 @@
 [
 "g",
 "✅ Minervini 8/8"
+]
+]
+}
+},
+"G1A.DE": {
+"t": 63,
+"lbl": "positiv",
+"parts": {
+"tech": 75,
+"fund": null,
+"ana": 44,
+"sect": null,
+"ins": null,
+"pos": null,
+"sent": null,
+"mkt": 62
+},
+"cov": 45,
+"chg": null,
+"why": [
+"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 58",
+"Kursziel +4 %"
+],
+"risk": {
+"s": 13,
+"lbl": "niedrig",
+"parts": {
+"vola": 6,
+"beta": 11,
+"dd": 3,
+"bil": 35
+},
+"info": {
+"vola": 20,
+"beta": 0.77,
+"dd": -2.1,
+"bil": "solide"
+}
+},
+"bo": {
+"st": "nah",
+"piv": 73.15,
+"dist": 2.09,
+"tight": true,
+"rng10": 3.6,
+"dry": false,
+"depth": 13.4,
+"rv": 0.72,
+"days": null
+},
+"sec": null,
+"hot": {
+"h": 2,
+"pts": 72,
+"tags": [
+[
+"b",
+"⏳ 2,1 % bis zur Ausbruchsmarke"
+],
+[
+"b",
+"🎯 enge Spanne"
+],
+[
+"g",
+"✅ Minervini 8/8"
+]
+]
+}
+},
+"PANW": {
+"t": 65,
+"lbl": "positiv",
+"parts": {
+"tech": 90,
+"fund": 50,
+"ana": 42,
+"sect": 76,
+"ins": 42,
+"pos": 52,
+"sent": 83,
+"mkt": 62
+},
+"cov": 100,
+"chg": null,
+"why": [
+"Branche Cybersecurity: starker Zufluss, nimmt zu",
+"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 71",
+"Bewertung: teuer",
+"Kursziel -12 %",
+"Abgeordnete: 3 Käufe/3 Verkäufe",
+"News überwiegend positiv"
+],
+"risk": {
+"s": 42,
+"lbl": "erhöht",
+"parts": {
+"vola": 57,
+"beta": 16,
+"dd": 0,
+"bil": 45,
+"val": 85
+},
+"info": {
+"vola": 63,
+"beta": 0.91,
+"dd": -0.1,
+"bil": "gemischt"
+}
+},
+"bo": {
+"st": "aus",
+"piv": 471.11,
+"dist": -4.42,
+"tight": true,
+"rng10": 14.7,
+"dry": false,
+"depth": 52.3,
+"rv": 0.77,
+"days": 3
+},
+"sec": {
+"k": "CIBR",
+"n": "Cybersecurity",
+"s": 93,
+"lbl": "starker Zufluss",
+"tr": "nimmt zu",
+"q": "führend",
+"sk": "XLK",
+"sn": "Technologie",
+"ss": 21
+},
+"hot": {
+"h": 3,
+"pts": 78,
+"tags": [
+[
+"g",
+"🚀 Ausbruch über 471,11"
+],
+[
+"g",
+"✅ Minervini 8/8"
+],
+[
+"g",
+"💸 Cybersecurity +93 Zufluss"
 ]
 ]
 }
@@ -6020,7 +5991,7 @@
 "2026-12-21": 63,
 "2026-12-22": 57,
 "2026-12-23": 61,
-"2026-12-24": 60
+"2026-12-24": 62
 },
 "TSM": {
 "2026-12-07": 60,
@@ -6040,7 +6011,7 @@
 "2026-12-21": 61,
 "2026-12-22": 56,
 "2026-12-23": 57,
-"2026-12-24": 57
+"2026-12-24": 56
 },
 "ASML": {
 "2026-12-07": 48,
@@ -6060,7 +6031,7 @@
 "2026-12-21": 53,
 "2026-12-22": 50,
 "2026-12-23": 50,
-"2026-12-24": 51
+"2026-12-24": 49
 },
 "AAPL": {
 "2026-12-07": 59,
@@ -6080,7 +6051,7 @@
 "2026-12-21": 57,
 "2026-12-22": 57,
 "2026-12-23": 59,
-"2026-12-24": 59
+"2026-12-24": 57
 },
 "AMZN": {
 "2026-12-07": 53,
@@ -6220,7 +6191,7 @@
 "2026-12-21": 52,
 "2026-12-22": 51,
 "2026-12-23": 49,
-"2026-12-24": 49
+"2026-12-24": 48
 },
 "UNH": {
 "2026-12-07": 54,
@@ -6300,7 +6271,7 @@
 "2026-12-21": 59,
 "2026-12-22": 56,
 "2026-12-23": 57,
-"2026-12-24": 56
+"2026-12-24": 55
 },
 "FROG": {
 "2026-12-07": 61,
@@ -6320,7 +6291,7 @@
 "2026-12-21": 61,
 "2026-12-22": 60,
 "2026-12-23": 62,
-"2026-12-24": 62
+"2026-12-24": 61
 },
 "TTD": {
 "2026-12-07": 45,
@@ -6380,7 +6351,7 @@
 "2026-12-21": 61,
 "2026-12-22": 57,
 "2026-12-23": 62,
-"2026-12-24": 62
+"2026-12-24": 57
 },
 "NET": {
 "2026-12-07": 58,
@@ -6460,7 +6431,7 @@
 "2026-12-21": 52,
 "2026-12-22": 52,
 "2026-12-23": 54,
-"2026-12-24": 54
+"2026-12-24": 53
 },
 "LRCX": {
 "2026-12-07": 49,
@@ -6480,7 +6451,7 @@
 "2026-12-21": 54,
 "2026-12-22": 49,
 "2026-12-23": 49,
-"2026-12-24": 48
+"2026-12-24": 47
 },
 "COIN": {
 "2026-12-07": 41,
@@ -6580,7 +6551,7 @@
 "2026-12-21": 56,
 "2026-12-22": 52,
 "2026-12-23": 54,
-"2026-12-24": 53
+"2026-12-24": 54
 },
 "IREN": {
 "2026-12-07": 36,
@@ -6600,7 +6571,7 @@
 "2026-12-21": 42,
 "2026-12-22": 40,
 "2026-12-23": 41,
-"2026-12-24": 40
+"2026-12-24": 38
 },
 "MRVL": {
 "2026-12-07": 53,
@@ -6620,7 +6591,7 @@
 "2026-12-21": 53,
 "2026-12-22": 49,
 "2026-12-23": 53,
-"2026-12-24": 52
+"2026-12-24": 51
 },
 "DELL": {
 "2026-12-07": 49,
@@ -6640,7 +6611,7 @@
 "2026-12-21": 60,
 "2026-12-22": 61,
 "2026-12-23": 59,
-"2026-12-24": 60
+"2026-12-24": 59
 },
 "AKAM": {
 "2026-12-07": 53,
@@ -6680,7 +6651,7 @@
 "2026-12-21": 61,
 "2026-12-22": 59,
 "2026-12-23": 60,
-"2026-12-24": 61
+"2026-12-24": 60
 },
 "ALAB": {
 "2026-12-07": 46,
@@ -6700,7 +6671,7 @@
 "2026-12-21": 56,
 "2026-12-22": 50,
 "2026-12-23": 54,
-"2026-12-24": 53
+"2026-12-24": 50
 },
 "STRL": {
 "2026-12-07": 50,
@@ -6740,7 +6711,7 @@
 "2026-12-21": 59,
 "2026-12-22": 59,
 "2026-12-23": 60,
-"2026-12-24": 60
+"2026-12-24": 59
 },
 "BE": {
 "2026-12-07": 46,
@@ -6760,7 +6731,7 @@
 "2026-12-21": 59,
 "2026-12-22": 58,
 "2026-12-23": 59,
-"2026-12-24": 58
+"2026-12-24": 60
 },
 "IONQ": {
 "2026-12-07": 48,
@@ -6800,7 +6771,7 @@
 "2026-12-21": 43,
 "2026-12-22": 39,
 "2026-12-23": 40,
-"2026-12-24": 40
+"2026-12-24": 38
 },
 "DOCN": {
 "2026-12-07": 47,
@@ -6820,7 +6791,7 @@
 "2026-12-21": 55,
 "2026-12-22": 54,
 "2026-12-23": 54,
-"2026-12-24": 54
+"2026-12-24": 53
 },
 "RKLB": {
 "2026-12-07": 45,
@@ -6880,7 +6851,7 @@
 "2026-12-21": 48,
 "2026-12-22": 49,
 "2026-12-23": 50,
-"2026-12-24": 50
+"2026-12-24": 48
 },
 "AMAT": {
 "2026-12-07": 48,
@@ -6900,7 +6871,7 @@
 "2026-12-21": 54,
 "2026-12-22": 51,
 "2026-12-23": 49,
-"2026-12-24": 48
+"2026-12-24": 47
 },
 "ULTA": {
 "2026-12-07": 65,
@@ -6920,7 +6891,7 @@
 "2026-12-21": 53,
 "2026-12-22": 54,
 "2026-12-23": 56,
-"2026-12-24": 56
+"2026-12-24": 54
 },
 "MARA": {
 "2026-12-07": 34,
@@ -6980,7 +6951,7 @@
 "2026-12-21": 50,
 "2026-12-22": 49,
 "2026-12-23": 50,
-"2026-12-24": 50
+"2026-12-24": 49
 },
 "HIVE": {
 "2026-12-07": 41,
@@ -7040,7 +7011,7 @@
 "2026-12-21": 51,
 "2026-12-22": 51,
 "2026-12-23": 52,
-"2026-12-24": 51
+"2026-12-24": 50
 },
 "HYNIX": {
 "2026-12-07": 39,
@@ -7060,7 +7031,7 @@
 "2026-12-21": 64,
 "2026-12-22": 51,
 "2026-12-23": 56,
-"2026-12-24": 58
+"2026-12-24": 55
 },
 "LNVGY": {
 "2026-12-07": 56,
@@ -7100,7 +7071,7 @@
 "2026-12-21": 57,
 "2026-12-22": 56,
 "2026-12-23": 58,
-"2026-12-24": 58
+"2026-12-24": 57
 },
 "KTOS": {
 "2026-12-07": 48,
@@ -7120,7 +7091,7 @@
 "2026-12-21": 55,
 "2026-12-22": 53,
 "2026-12-23": 54,
-"2026-12-24": 53
+"2026-12-24": 54
 },
 "NBIS": {
 "2026-12-07": 39,
@@ -7148,7 +7119,7 @@
 "2026-12-21": 63,
 "2026-12-22": 62,
 "2026-12-23": 63,
-"2026-12-24": 64
+"2026-12-24": 62
 },
 "ECHO": {
 "2026-12-19": 56,
@@ -7156,7 +7127,7 @@
 "2026-12-21": 56,
 "2026-12-22": 58,
 "2026-12-23": 59,
-"2026-12-24": 58
+"2026-12-24": 59
 },
 "CON.DE": {
 "2026-12-21": 70,
@@ -7180,7 +7151,7 @@
 "2026-12-21": 65,
 "2026-12-22": 62,
 "2026-12-23": 63,
-"2026-12-24": 63
+"2026-12-24": 61
 },
 "DIS": {
 "2026-12-21": 64,
@@ -7210,38 +7181,34 @@
 "2026-12-21": 63,
 "2026-12-22": 65,
 "2026-12-23": 63,
-"2026-12-24": 63
+"2026-12-24": 64
 },
 "CDW": {
 "2026-12-21": 63,
 "2026-12-22": 65,
 "2026-12-23": 63,
-"2026-12-24": 63
+"2026-12-24": 62
 },
 "FOXA": {
 "2026-12-21": 55,
 "2026-12-22": 60,
 "2026-12-23": 58,
-"2026-12-24": 58
+"2026-12-24": 59
 },
 "BR": {
 "2026-12-21": 58,
 "2026-12-22": 58,
 "2026-12-23": 59,
-"2026-12-24": 59
+"2026-12-24": 60
 },
 "AIR.DE": {
 "2026-12-22": 63,
 "2026-12-23": 69,
-"2026-12-24": 69
-},
-"MPWR": {
-"2026-12-23": 59,
-"2026-12-24": 58
+"2026-12-24": 66
 },
 "VRSK": {
 "2026-12-23": 58,
-"2026-12-24": 58
+"2026-12-24": 57
 },
 "GE": {
 "2026-12-23": 56,
@@ -7249,15 +7216,17 @@
 },
 "P911.DE": {
 "2026-12-23": 59,
-"2026-12-24": 59
+"2026-12-24": 60
 },
 "META": {
 "2026-12-23": 64,
 "2026-12-24": 64
 },
-"PLTR": {
-"2026-12-23": 67,
-"2026-12-24": 67
+"G1A.DE": {
+"2026-12-24": 63
+},
+"PANW": {
+"2026-12-24": 65
 }
 }
 }

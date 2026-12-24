@@ -75,54 +75,54 @@
   "risiken": "Die Bewertung ist mit PEG 2,4 anspruchsvoll, das Umsatzwachstum liegt bei 6,5 % über zwölf Monate. Die Verschuldung ist mit Schulden/Eigenkapital 0,98 spürbar, die Liquidität eng (current ratio 1,03)."
  },
  "AFRM": {
-  "asOf": "2026-12-23T18:06+00:00",
-  "basis": "2026-12-23",
-  "bilanz": "hohe Verschuldung, hohe Profitabilität",
+  "asOf": "2026-12-24T03:06+00:00",
+  "basis": "2026-12-22",
+  "bilanz": "Netto-Cash, sehr profitabel, hohe Verschuldung",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Letztes Quartal 21,9 % über Erwartung",
+    "text": "Schlusskurs unter SMA 200, Trend gebrochen",
+    "typ": "bad"
+   },
+   {
+    "text": "Letztes Quartal 4 von 4 Erwartungen übertroffen",
     "typ": "ok"
    },
    {
-    "text": "Beta 3,78, starke Kursschwankungen möglich",
+    "text": "Hoher Beta von 3,77, starke Schwankungen",
     "typ": "warn"
-   },
-   {
-    "text": "Analysten mehrheitlich kaufen, Kursziel 95,84 USD",
-    "typ": "ok"
    }
   ],
-  "fazit": "Affirm notiert bei 67,81 USD, rund 21 % unter dem 52-Wochen-Hoch, der Trend ist seitwärts ohne klares Signal. Die Aktie gilt mit einem KGV von 11,4 als günstig bewertet, und die letzten Zahlen übertrafen die Erwartungen deutlich. Analysten sehen im Schnitt ein Kursziel von 95,84 USD, rund 41 % über dem Kurs. Das wichtigste Thema in den News ist der CEO-Verweis auf fehlende Schwäche nach einem starken Monat.",
-  "lvl": "hold",
+  "fazit": "Affirm notiert bei 66,64 USD, rund 22 % unter dem 52-Wochen-Hoch, und hat den langfristigen Trend mit einem Schluss unter der 200-Tage-Linie gebrochen; das Signal lautet Verkauf bzw. Stop prüfen. Bewertet ist die Aktie mit einem KGV von 11 als günstig, die letzten Zahlen lagen mit 21,9 % über den Erwartungen. Die Analysten sehen im Schnitt ein Kursziel von 95,84 USD, rund 44 % über dem Kurs. Wichtigstes Thema aus den News ist der Kurssprung von 23 % im Monatsvergleich, den der CEO als fehlende Schwäche wertet.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Verschuldung ist mit einem Verhältnis Schulden zu Eigenkapital von 1,78 hoch, und die Aktie schwankt mit einem Beta von 3,78 stark. Die Verkäufe von Insidern über 5,61 Mio. USD ohne Käufe sind zu beachten."
+  "risiken": "Die Aktie ist mit einem Beta von 3,77 stark schwankungsanfällig und der Kurs liegt unter der 200-Tage-Linie. Die Verschuldung ist mit einem Schulden/Eigenkapital-Verhältnis von 1,78 hoch."
  },
  "AIR.DE": {
-  "asOf": "2026-12-23T12:05+00:00",
-  "basis": "2026-12-23",
-  "bilanz": "moderate Verschuldung, positive Nettomarge",
+  "asOf": "2026-12-24T03:06+00:00",
+  "basis": "2026-12-22",
+  "bilanz": "Moderat verschuldet, solide Margen",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Nettomarge 8,0 %, Bruttomarge 16,7 %",
+    "text": "Kurs über SMA 50 und SMA 200",
     "typ": "ok"
    },
    {
-    "text": "Quartalsumsatz 2,0 % unter Vorjahr",
+    "text": "Umsatz im Quartal 2 % rückläufig",
     "typ": "warn"
    },
    {
-    "text": "Erwartetes KGV 43,9 – hohe Bewertung",
+    "text": "Erwartetes KGV bei rund 44",
     "typ": "warn"
    }
   ],
-  "fazit": "Airbus notiert bei 209,75 EUR, rund 4,8 % unter dem 52-Wochen-Hoch von 220,25 EUR, und liegt im Aufwärtstrend; das Scanner-Signal lautet Einstieg prüfen. Das KGV liegt bei 26,9 (ttm) bzw. 43,9 (erwartet), was auf eine hohe Bewertung nach erwarteten Gewinnen hindeutet. Analystenkonsens und Kursziel liegen nicht vor. Aktuelles Thema sind Meldungen zu Flottenfinanzierungen und Kundenaufträgen ohne klare Kursauswirkung.",
-  "lvl": "buy",
+  "fazit": "Airbus notiert bei 207,45 EUR und liegt damit rund 5,8 % unter dem 52-Wochen-Hoch von 220,25 EUR. Der Scanner sieht einen Aufwärtstrend, da der Kurs über SMA 50 und SMA 200 liegt; das Handelsvolumen ist leicht erhöht. Das KGV liegt bei 27 auf Basis der letzten zwölf Monate und bei 44 erwartet, was eine anspruchsvolle Bewertung zeigt. Analysten-Konsens liegt nicht vor. Die Nachrichtenlage ist überwiegend neutral bis positiv, etwa mit Flottenleasing-Verträgen über A320neo und A321.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": null,
-  "risiken": "Der Umsatz im Quartal liegt 2,0 % unter dem Vorjahr. Die erwartete Bewertung mit einem KGV von 43,9 lässt wenig Spielraum bei Enttäuschungen."
+  "risiken": "Der Quartalsumsatz liegt laut Fakten 2 % unter dem Vorjahr, und die Gewinnerwartung deutet auf eine hohe Bewertung hin. Das gemischte Marktumfeld mit einer 10-Jahres-Rendite von 5,03 % kann Bewertungen zusätzlich belasten."
  },
  "AKAM": {
   "asOf": "2026-12-21T06:04+00:00",
@@ -150,8 +150,8 @@
   "risiken": "Der Gewinn je Aktie ging im Quartal um knapp 20 % zurück und der Gewinn der SEC-Zahlen sank um 16,5 %. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,47 spürbar, und die Bewertung lässt wenig Spielraum bei Enttäuschungen."
  },
  "ALAB": {
-  "asOf": "2026-12-23T22:36+00:00",
-  "basis": "2026-12-23",
+  "asOf": "2026-12-24T03:06+00:00",
+  "basis": "2026-12-22",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
@@ -160,19 +160,19 @@
     "typ": "ok"
    },
    {
-    "text": "Abwärtstrend, Kurs 56 % unter Hoch",
-    "typ": "warn"
+    "text": "Kurs unter SMA 50, Trend abgeschwächt",
+    "typ": "bad"
    },
    {
-    "text": "Beta 3,98, sehr starke Kursschwankungen",
-    "typ": "bad"
+    "text": "Insider verkauften 92 Mio. USD, keine Käufe",
+    "typ": "warn"
    }
   ],
-  "fazit": "Astera Labs notiert bei 211,97 USD und liegt 56 % unter dem 52-Wochen-Hoch, der Trend ist laut Scanner abwärts gerichtet. Die Bewertung gilt als ambitioniert: PEG 2,9 und KUV 25,2, gedeckt nur durch sehr hohes Umsatzwachstum von 115 %. Analysten sehen im Schnitt 326 USD Kursziel, was rund 54 % Aufwärtspotenzial bedeutet, bei 24 Analysten mit überwiegend Kaufempfehlungen. Aktuelles Thema sind Chip-Exportbeschränkungen, die am 22.12. den Kurs um 7 % drückten.",
-  "lvl": "warn",
+  "fazit": "Astera Labs notiert bei 208,36 USD und liegt 7,2 % unter dem 50-Tage-Schnitt; der Trend hat sich abgeschwächt, der Scanner gibt ein Verkaufs- bzw. Stop-Signal. Die Aktie ist mit KGV 85 und PEG 2,9 ambitioniert bewertet, getragen von 115 % Umsatzwachstum und vier übertroffenen Quartalen. Analysten sehen im Schnitt ein Kursziel von 326 USD, rund 57 % über dem Kurs. Das wichtigste Thema sind neue Chip-Exportbeschränkungen, die den Kurs am 22.12. belastet haben.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Neue US-Exportbeschränkungen für Chips können das Geschäft belasten, zudem ist die Aktie mit Beta 3,98 sehr schwankungsanfällig. Insider haben in den letzten 90 Tagen Aktien für 92 Mio. USD verkauft, ohne Käufe."
+  "risiken": "Der Kurs liegt 57 % unter dem 52-Wochen-Hoch bei hoher Schwankungsbreite (Beta 3,96). Die Bewertung setzt weiterhin sehr hohes Wachstum voraus, und die Exportregeln betreffen den KI-Infrastruktursektor."
  },
  "ALV": {
   "asOf": "2026-12-21T09:05+00:00",
@@ -225,29 +225,29 @@
   "risiken": "Ein mögliches US-Verbot bzw. Begrenzung der Werkzeugverkäufe nach China trifft ein wichtiges Geschäftsfeld. Der hohe Beta-Wert von 1,69 bedeutet zusätzliche Kursschwankungen bei schwächerem Marktumfeld."
  },
  "AMD": {
-  "asOf": "2026-12-23T15:06+00:00",
+  "asOf": "2026-12-24T03:06+00:00",
   "basis": "2026-12-23",
-  "bilanz": "Netto-Cash, solide Marge",
+  "bilanz": "Netto-Cash, solide Liquidität",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Gewinn je Aktie 6,1 % über Erwartung",
+    "text": "Umsatz im Quartal um 44,7 % gewachsen",
     "typ": "ok"
    },
    {
-    "text": "Kurs unter 50-Tage-Linie gebrochen",
+    "text": "Bewertung ambitioniert, KGV ttm 102",
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 78,76 Mio. USD",
+    "text": "Insider verkauften für 78,8 Mio. USD",
     "typ": "bad"
    }
   ],
-  "fazit": "AMD notiert bei 478,25 USD und liegt 26,4 % unter dem 52-Wochen-Hoch; der Schlusskurs unter der 50-Tage-Linie signalisiert einen gebrochenen kurzfristigen Trend, während der Haupttrend noch aufwärts zeigt. Die Bewertung gilt als ambitioniert (PEG 2,0), das KGV liegt ttm bei 108,7. Die 49 Analysten sehen im Schnitt 643 USD Kursziel, also rund 34 % Potenzial, und die Zahlen des letzten Quartals übertrafen die Erwartungen. Das wichtigste Thema sind die Sorgen um Chipexporte nach China und der Ausverkauf bei Chipaktien.",
-  "lvl": "warn",
+  "fazit": "AMD notiert bei 487,62 USD und liegt 24,9 % unter dem 52-Wochen-Hoch, im Aufwärtstrend mit Rücksetzer an der 50-Tage-Linie; das Signal lautet Beobachten. Die Bewertung gilt als ambitioniert (KGV erwartet 27,6, PEG 2,0). Analysten sehen im Schnitt 643 USD Kursziel, rund 32 % Potenzial, bei 51 Empfehlungen überwiegend Kauf. Aktuelles Thema sind Chip-Exportregeln und Warnungen vor Bewertungsrisiken.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Kongress und mögliche China-Chipbeschränkungen belasten die Branche spürbar. Mit einem Beta von 2,6 reagiert die Aktie zudem stark auf Marktschwankungen."
+  "risiken": "Die Bewertung ist mit einem KGV ttm von 102 und einem PEG von 2,0 hoch, und die Aktie schwankt stark (Beta 2,59). Handelspolitische Risiken rund um Chip-Exporte werden in den Schlagzeilen genannt."
  },
  "AMGN": {
   "asOf": "2026-12-17T22:35+00:00",
@@ -1300,29 +1300,29 @@
   "risiken": "Der Gewinn je Aktie ist im Quartalsvergleich um 20 % gesunken, und die Nettomarge ist negativ. Die Verschuldung im Verhältnis zum Eigenkapital ist mit 2,22 hoch."
  },
  "GLXY": {
-  "asOf": "2026-12-23T20:06+00:00",
-  "basis": "2026-12-23",
-  "bilanz": "Netto-Cash, aber negative Margen",
+  "asOf": "2026-12-24T03:06+00:00",
+  "basis": "2026-12-22",
+  "bilanz": "Netto-Cash, aber Verluste",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Netto-Cash von 4,5 Mrd. USD",
-    "typ": "ok"
+    "text": "Umsatz im Quartal um 71,6 % gesunken",
+    "typ": "bad"
    },
    {
-    "text": "Leerverkaufsquote über 23 Prozent",
+    "text": "Leerverkaufsquote über 23 % des Streubesitzes",
     "typ": "warn"
    },
    {
-    "text": "Umsatz im Quartal minus 71,6 Prozent",
-    "typ": "bad"
+    "text": "Insider haben 22,2 Mio. USD gekauft",
+    "typ": "ok"
    }
   ],
-  "fazit": "Galaxy Digital (GLXY) notiert bei 9,69 USD, rund 72 % unter dem 52-Wochen-Hoch, nach -7 % am Tag. Der Trend ist klar negativ, der RSI liegt bei 40. Das KGV von 51 bei schrumpfendem Gewinn gilt als teuer, während Analysten im Schnitt ein Kursziel von 32,94 USD sehen. Im Vordergrund steht das Gerichtsurteil mit 100 Mio. USD Zahlung nach dem geplatzten BitGo-Deal.",
-  "lvl": "warn",
+  "fazit": "Galaxy Digital (GLXY) notiert bei 9,57 USD und damit 8,1 % unter der 50-Tage-Linie, der Trend ist klar negativ, das Signal lautet Verkauf/Stop prüfen. Die Aktie gilt mit einem KGV von 47 als teuer, bei schrumpfendem Gewinn. Die Analysten sehen im Schnitt ein Kursziel von 32,94 USD, was rund 244 % Potenzial entspricht. Das wichtigste Thema sind die Schlagzeilen um das Delaware-Urteil: Galaxy muss BitGo 100 Mio. Dollar wegen der beendeten Fusion zahlen.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Umsatz im Quartal ist um 70 % gefallen und die Nettomarge ist negativ. Der Beta von 3,72 und die Leerverkaufsquote von 23,6 % machen die Aktie zusätzlich stark schwankungsanfällig."
+  "risiken": "Der Umsatz im Quartal sank laut SEC-Zahlen um 71,6 % zum Vorjahr, der Gewinn um 36,1 %. Die Leerverkaufsquote liegt bei 23,6 % des Streubesitzes, und die Aktie ist mit einem Beta von 3,73 sehr schwankungsanfällig."
  },
  "GM": {
   "asOf": "2026-12-21T22:36+00:00",
@@ -1550,29 +1550,29 @@
   "risiken": "Die Free-Cashflow-Marge liegt bei -181 %, und die Aktienanzahl ist zum Vorjahr um 22 % gestiegen. Mit einem Beta von 3,47 reagiert der Kurs stark auf Marktschwankungen."
  },
  "IREN": {
-  "asOf": "2026-12-23T22:36+00:00",
-  "basis": "2026-12-23",
+  "asOf": "2026-12-24T03:06+00:00",
+  "basis": "2026-12-22",
   "bilanz": "hohe Verschuldung, Verluste",
   "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Gewinn im Quartal stark negativ, Nettomarge -194 %",
+    "text": "Kurs unter 50-Tage-Linie, Trend gebrochen",
     "typ": "bad"
    },
    {
-    "text": "Leerverkaufsquote bei 31,7 % des Streubesitzes",
+    "text": "Leerverkaufsquote über 30 % des Streubesitzes",
     "typ": "warn"
    },
    {
-    "text": "Bruttomarge bei 73 %, Liquiditätsgrad 1,6",
-    "typ": "ok"
+    "text": "Nettomarge -194 %, Umsatz zuletzt rückläufig",
+    "typ": "bad"
    }
   ],
-  "fazit": "IREN notiert bei 12,65 USD, rund 81 % unter dem 52-Wochen-Hoch, und befindet sich im Abwärtstrend mit RSI 39,6. Das KUV von 8,2 gilt als ambitioniert, das Quartal lag leicht unter den Erwartungen und verfehlte den Gewinn je Aktie knapp. Analysten sehen ein Kursziel von im Schnitt 48,15 USD, die Spanne reicht aber von 20 bis 80 USD. Aktuell dominieren Schlagzeilen über ein mögliches Chipgesetz, das die GPU-Vermietung ins Visier nimmt, und der Kursrückgang um 6,3 % am Schlusstag.",
-  "lvl": "warn",
+  "fazit": "IREN notiert bei 12,34 USD und liegt 8,6 % unter dem 50-Tage-Schnitt, der Trend ist also gebrochen, der RSI bei 38,7 zeigt schwache Dynamik. Mit einem Kurs-Umsatz-Verhältnis von 8,2 und einem erwarteten KGV von rund 47 gilt die Aktie als ambitioniert bewertet. Die 21 Analysten sehen im Durchschnitt ein Kursziel von 48,15 USD, die Spanne reicht von 20 bis 80 USD. Im Vordergrund stehen die Kursschwäche und Berichte über den ersten KI-Cloud-Start sowie Finanzierungsrisiken. Auffällig ist die Leerverkaufsquote von 31,7 % des Streubesitzes.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Das Chipgesetz könnte das GPU-Vermietungsgeschäft direkt belasten, zudem ist das Umsatzwachstum zuletzt negativ. Die Nettomarge liegt bei minus 194 % und der Gewinn schrumpft deutlich."
+  "risiken": "Die Nettomarge liegt bei -194 %, und der Umsatz im letzten Quartal ging laut SEC-Zahlen um 5 % zurück. Hinzu kommen ein Beta von 4,57 und eine Verschuldung mit Schulden/Eigenkapital von 2,0."
  },
  "KEYS": {
   "asOf": "2026-12-21T22:36+00:00",
