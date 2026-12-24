@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-24T18:34+00:00",
-"indexAt": "2026-12-24T18:06+00:00",
+"updated": "2026-12-24T19:06+00:00",
+"indexAt": "2026-12-24T19:06+00:00",
 "src": "Clerk of the House (Pflichtmeldungen)",
 "done": [
 "20020055",
@@ -244,6 +244,7 @@
 "20038047",
 "20038054",
 "20038076",
+"20038106",
 "9116141",
 "9116146",
 "9116197",
@@ -602,6 +603,17 @@
 "st": "OK01",
 "filed": "2026-12-22",
 "doc": "20038076"
+},
+{
+"tk": "NVDA",
+"t": "S",
+"tx": "2026-12-11",
+"lo": 1001,
+"hi": 15000,
+"who": "Dwight Evans",
+"st": "PA03",
+"filed": "2026-12-23",
+"doc": "20038106"
 },
 {
 "tk": "INTC",
@@ -18458,6 +18470,29 @@
 ],
 "last": "2026-12-14"
 },
+"NVDA": {
+"bN": 8,
+"sN": 14,
+"bLo": 8008,
+"bHi": 120000,
+"sLo": 56014,
+"sHi": 315000,
+"who": [
+"Dwight Evans",
+"Dan Newhouse",
+"Maria Elvira Salazar",
+"Lucia Kay Ms McBath",
+"Gilbert Cisneros",
+"John J Mr McGuire",
+"Jonathan Jackson",
+"Michael Rulli",
+"Daniel Meuser",
+"Harriet Hageman",
+"Pete Sessions",
+"Cleo Fields"
+],
+"last": "2026-12-11"
+},
 "INTC": {
 "bN": 0,
 "sN": 4,
@@ -18758,28 +18793,6 @@
 "sHi": 15000,
 "who": [
 "Dan Newhouse"
-],
-"last": "2026-12-11"
-},
-"NVDA": {
-"bN": 8,
-"sN": 13,
-"bLo": 8008,
-"bHi": 120000,
-"sLo": 55013,
-"sHi": 300000,
-"who": [
-"Dan Newhouse",
-"Maria Elvira Salazar",
-"Lucia Kay Ms McBath",
-"Gilbert Cisneros",
-"John J Mr McGuire",
-"Jonathan Jackson",
-"Michael Rulli",
-"Daniel Meuser",
-"Harriet Hageman",
-"Pete Sessions",
-"Cleo Fields"
 ],
 "last": "2026-12-11"
 },
@@ -22341,7 +22354,7 @@
 }
 },
 "read": {
-"run": 0,
+"run": 1,
 "scanned": 0,
 "left": 0
 }
