@@ -175,29 +175,29 @@
   "risiken": "Die Exportbeschränkungen für Chips können das Geschäft mit KI-Infrastruktur belasten. Der hohe Beta-Wert von 3,96 bedeutet starke Kursschwankungen, und Insider haben in den letzten 90 Tagen Aktien im Wert von 92 Mio. USD verkauft."
  },
  "ALV": {
-  "asOf": "2026-12-24T09:05+00:00",
-  "basis": "2026-12-22",
-  "bilanz": "Moderate Verschuldung, geringe Marge",
+  "asOf": "2026-12-24T22:34+00:00",
+  "basis": "2026-12-23",
+  "bilanz": "moderate Verschuldung, geringe Marge",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Aufwärtstrend, nahe 52-Wochen-Hoch",
+    "text": "Neues 52-Wochen-Hoch, Trend aufwärts",
     "typ": "ok"
    },
    {
-    "text": "Letztes Quartal unter Erwartung",
+    "text": "Kurs über Analysten-Kursziel von 462 EUR",
     "typ": "warn"
    },
    {
-    "text": "Dividendenrendite 2,65 %",
-    "typ": "ok"
+    "text": "Gewinn im Quartal leicht rückläufig",
+    "typ": "warn"
    }
   ],
-  "fazit": "Die Allianz-Aktie notiert bei 475,1 EUR nahe ihrem 52-Wochen-Hoch von 477,2 EUR im Aufwärtstrend mit RSI 62,2, das Signal lautet Einstieg prüfen. Mit einem KGV von 14 gilt sie als fair bewertet. Das Kursziel der Analysten liegt im Schnitt bei 462,17 EUR, rund 2,7 % unter dem Kurs, der Konsens lautet Hold. Das letzte Quartal blieb mit einem Gewinn je Aktie von 2,19 EUR unter den Erwartungen von 2,34 EUR.",
+  "fazit": "Die Allianz-Aktie notiert mit 482,60 EUR auf einem neuen 52-Wochen-Hoch nach einem Ausbruch, der Trend ist aufwärts und der RSI bei 66 noch nicht überhitzt. Das KGV von rund 14 gilt als fair. Das Analysten-Kursziel von im Schnitt 462 EUR liegt 4 % unter dem Kurs, der Konsens lautet Halten. Das wichtigste Thema in den Schlagzeilen ist die Warnung vor einem möglichen Platzen des KI-Booms.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
-  "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie und der Umsatz lagen im letzten Quartal unter dem Vorjahr, und der Quartalsgewinn verfehlte die Erwartungen um 6,2 %. Die Nettomarge von 5,6 % und die Verschuldung mit einem Verhältnis von Schulden zu Eigenkapital von 0,79 sind eng."
+  "period": null,
+  "risiken": "Gewinn je Aktie im Quartal sank um 6,8 %, der Umsatz stagniert leicht. Die Nettomarge liegt bei nur 5,6 %, zudem ist der Kurs mit einem Beta von 1,39 überdurchschnittlich schwankungsanfällig."
  },
  "AMAT": {
   "asOf": "2026-12-23T18:06+00:00",
@@ -1199,6 +1199,31 @@
   "period": null,
   "risiken": "Das Marktumfeld ist gemischt: Der S&P 500 und der Nasdaq 100 liegen leicht unter ihren 200-Tage-Linien, und die Rendite zehnjähriger US-Staatsanleihen liegt bei 5,01 %."
  },
+ "GD": {
+  "asOf": "2026-12-24T22:34+00:00",
+  "basis": "2026-12-24",
+  "bilanz": "Moderate Verschuldung, solide Liquidität",
+  "bilanzKlasse": "g",
+  "chips": [
+   {
+    "text": "Letztes Quartal Gewinn je Aktie über Erwartung",
+    "typ": "ok"
+   },
+   {
+    "text": "Ambitioniert bewertet, PEG 2,1",
+    "typ": "warn"
+   },
+   {
+    "text": "Insider verkauften für 21,23 Mio. USD",
+    "typ": "bad"
+   }
+  ],
+  "fazit": "General Dynamics notiert bei 381,32 USD, rund 3,7 % unter dem 52-Wochen-Hoch, im Aufwärtstrend laut Scanner-Signal, bei geringem Handelsvolumen. Die Bewertung gilt als ambitioniert (KGV ttm 22,0, PEG 2,1). Analysten sehen im Durchschnitt ein Kursziel von 413,24 USD, rund 8,4 % über dem Kurs, bei überwiegend positiven Empfehlungen. Die letzten Zahlen übertrafen die Erwartungen um 5,6 %; aktuell beschäftigen vor allem Vergleiche mit Rüstungswerten und Spekulationen um einen Golden Cross die Berichterstattung.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": "2026-09-30",
+  "risiken": "Die Bewertung ist anspruchsvoll, sodass Enttäuschungen bei künftigen Zahlen stärker wirken könnten. Zudem hat das Insiderverkaufsvolumen von 21,23 Mio. USD in 90 Tagen keine Käufe gegenüberstehend."
+ },
  "GE": {
   "asOf": "2026-12-23T22:36+00:00",
   "basis": "2026-12-23",
@@ -1423,6 +1448,31 @@
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
   "risiken": "Der Gewinn je Aktie verfehlte im letzten Quartal die Erwartungen um 9 % und schrumpft. Die Schulden-Eigenkapital-Quote von 2,21 und ein Beta von 2,63 deuten auf erhöhte Schwankungen hin."
+ },
+ "HPQ": {
+  "asOf": "2026-12-24T22:34+00:00",
+  "basis": "2026-12-24",
+  "bilanz": "hohe Verschuldung, dünne Marge",
+  "bilanzKlasse": "r",
+  "chips": [
+   {
+    "text": "Letzte Quartale 4 von 4 übertroffen",
+    "typ": "ok"
+   },
+   {
+    "text": "Kurs liegt über Analystenkurszielen",
+    "typ": "warn"
+   },
+   {
+    "text": "Verschuldung hoch, Liquidität unter 1",
+    "typ": "bad"
+   }
+  ],
+  "fazit": "HP steht bei 32,94 USD knapp 7 % unter dem 52-Wochen-Hoch und liegt über SMA 50 und SMA 200, das Signal zeigt einen Aufwärtstrend. Mit einem KGV von 12 gilt die Aktie laut Regel als fair bewertet, die letzten Zahlen übertrafen die Erwartungen um 9,8 %. Die 17 Analysten sehen ein Durchschnittskursziel von 27,85 USD, also rund 15 % unter dem Kurs, und überwiegend Halten oder Verkaufen. Das wichtigste Thema in den News ist die KI-Geräteoffensive und die Frage, ob die Cashflow-Story trägt.",
+  "lvl": "watch",
+  "model": "claude-haiku-5-5",
+  "period": "2026-12-31",
+  "risiken": "Die Gewinnentwicklung je Aktie im Quartal lag 0,3 % unter dem Vorjahr, und die Nettomarge ist mit 4 % dünn. Eine Verschuldung von 17,6 bei Schulden zu Eigenkapital und eine Liquidität von 0,81 bleiben als Belastung."
  },
  "HYNIX": {
   "asOf": "2026-12-24T19:06+00:00",
@@ -2499,6 +2549,31 @@
   "period": "2026-09-30",
   "risiken": "Der Kurs ist stark gefallen, und das Beta von 2,09 deutet auf deutlich überdurchschnittliche Schwankungen hin. Zudem wird ein langsameres Wachstum im Jahr 2027 erwartet."
  },
+ "TKO": {
+  "asOf": "2026-12-24T22:34+00:00",
+  "basis": "2026-12-24",
+  "bilanz": "Solide Margen, moderate Verschuldung",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Gewinn je Aktie im Quartal stark gestiegen",
+    "typ": "ok"
+   },
+   {
+    "text": "Bewertung teuer, KGV bei 144",
+    "typ": "warn"
+   },
+   {
+    "text": "Insider verkauften 5,64 Mio. USD, keine Käufe",
+    "typ": "bad"
+   }
+  ],
+  "fazit": "TKO notiert mit 227,05 USD auf einem neuen 52-Wochen-Hoch, der Kurs liegt über SMA 50 und SMA 200, das Signal ist also ein Ausbruch im Aufwärtstrend. Bewertet ist die Aktie als teuer: das KGV liegt bei 144 bei nur 4 % Umsatzwachstum. Das Analysten-Kursziel von 233,67 USD liegt nur 2,9 % über dem Kurs, die Mehrheit der Analysten empfiehlt Kauf. Im Mittelpunkt der News steht die mögliche Prüfung eines Verkaufs des Sport-Streamers DAZN sowie aufgetauchte Übernahmegespräche rund um die Formula One Group.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": "2026-09-30",
+  "risiken": "Die Bewertung ist hoch, das KGV liegt bei 143,5, und der Abstand zum Kursziel ist gering. Die Verschuldung je Eigenkapital ist mit 1,45 erhöht, und ein Analyst hat die Aktie kürzlich auf Neutral abgestuft."
+ },
  "TSLA": {
   "asOf": "2026-12-24T18:06+00:00",
   "basis": "2026-12-24",
@@ -2625,9 +2700,9 @@
   "risiken": "Die Strafe wegen Überberechnung bei Medicare-Advantage-Patienten und die schwache Marge (Nettomarge 3,5 %) belasten. Die Umsätze stagnieren zum Vorjahr, und drei US-Abgeordnete haben in den letzten 90 Tagen verkauft."
  },
  "VRSK": {
-  "asOf": "2026-12-23T22:36+00:00",
-  "basis": "2026-12-23",
-  "bilanz": "hohe Verschuldung, aber sehr profitabel",
+  "asOf": "2026-12-24T22:34+00:00",
+  "basis": "2026-12-24",
+  "bilanz": "Hohe Nettomarge, aber angespannte Verschuldung",
   "bilanzKlasse": "a",
   "chips": [
    {
@@ -2635,19 +2710,19 @@
     "typ": "ok"
    },
    {
-    "text": "KGV ttm 33,1, PEG 2,7 hoch",
+    "text": "Schulden/Eigenkapital 15,3, Liquidität 1,07",
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften 4,73 Mio. USD, keine Käufe",
-    "typ": "bad"
+    "text": "Handelsvolumen nur 0,16x des 50-Tage-Schnitts",
+    "typ": "warn"
    }
   ],
-  "fazit": "Verisk Analytics notiert bei 212,48 USD, rund 5,5 % unter dem 52-Wochen-Hoch, und liegt über SMA 50 und SMA 200 im Aufwärtstrend. Bewertet ist die Aktie ambitioniert: KGV ttm 33,1, PEG 2,7 und KUV 9,2. Analysten sehen im Schnitt 235,64 USD Kursziel, rund 10,9 % Aufschlag, bei 15 Kaufempfehlungen und 11 Halten. Das wichtigste Thema aus den News sind Umsatz- und Gewinnzahlen knapp unter Erwartung sowie Insider-Verkäufe über 4,73 Mio. USD.",
-  "lvl": "watch",
+  "fazit": "Verisk Analytics notiert bei 215,45 USD, rund 4,2 % unter dem 52-Wochen-Hoch, im Aufwärtstrend mit Signal Einstieg prüfen. Die Bewertung gilt als ambitioniert (PEG 2,7, KGV ttm 33,3). Analysten sehen im Schnitt ein Kursziel von 235,64 USD, etwa 9,4 % über dem Kurs, bei 15 Kaufempfehlungen und 11 Halten. Die letzten Quartalszahlen lagen knapp unter den Erwartungen (-0,2 %). Das wichtigste Thema in den News sind Branchenausblicke und die Datennachfrage im Versicherungsumfeld.",
+  "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist hoch, während Umsatzwachstum mit 4,9 % moderat ausfällt und das letzte Quartal knapp unter den Erwartungen lag. Die Verschuldung im Verhältnis zum Eigenkapital liegt bei 15,33."
+  "risiken": "Die Bewertung ist anspruchsvoll, und Wachstum muss die hohen Kennzahlen rechtfertigen. Zuletzt verfehlte das Quartal die Gewinnerwartung leicht, und Insider verkauften in den letzten 90 Tagen Aktien für 4,73 Mio. USD ohne Käufe."
  },
  "XEL": {
   "asOf": "2026-12-15T17:00+00:00",
