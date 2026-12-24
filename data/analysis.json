@@ -900,29 +900,29 @@
   "risiken": "Die Bewertung ist mit einem KGV ttm von 281 sehr hoch, und die Aktie bleibt im Abwärtstrend unter der 200-Tage-Linie. Zudem liegt das Put/Call-Verhältnis bei 1,65, was vorsichtige Erwartungen am Optionsmarkt signalisiert."
  },
  "DELL": {
-  "asOf": "2026-12-23T23:05+00:00",
-  "basis": "2026-12-23",
-  "bilanz": "hohe Verschuldung, aber solide Marge",
+  "asOf": "2026-12-24T15:07+00:00",
+  "basis": "2026-12-24",
+  "bilanz": "Hohe Verschuldung, aber solide Ertragslage",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Letztes Quartal Gewinn je Aktie 40,6 % über Erwartung",
+    "text": "Death Cross, Verkaufssignal laut Regel",
+    "typ": "bad"
+   },
+   {
+    "text": "Gewinne deutlich über Erwartung, 4 von 4 Quartalen",
     "typ": "ok"
    },
    {
-    "text": "Kurs 38,7 % unter 52-Wochen-Hoch",
+    "text": "Verschuldung hoch, Schulden/Eigenkapital 5,36",
     "typ": "warn"
-   },
-   {
-    "text": "Put/Call-Verhältnis 1,91 zeigt Vorsicht",
-    "typ": "bad"
    }
   ],
-  "fazit": "Dell notiert bei 360,77 USD und damit 38,7 % unter dem 52-Wochen-Hoch; Kurs liegt unter SMA 50 und 200, der Trend ist angeschlagen, der RSI liegt bei 53. Die Bewertung wirkt günstig (KGV 14, PEG 0,45) nach einem Quartal mit 40,6 % Gewinnübertreffung. Analysten sehen im Schnitt ein Kursziel von 474,65 USD (ca. 31,6 % Potenzial), 27 von 37 Empfehlungen lauten auf kaufen. Wichtigstes Thema in den News ist der Druck auf das PC-Geschäft durch Apple und HP.",
-  "lvl": "hold",
+  "fazit": "Dell notiert mit 371,12 USD rund 37 % unter dem 52-Wochen-Hoch, das Trend-Signal zeigt ein Death Cross (SMA 50 unter SMA 200) und ein dringendes Verkaufs-/Stop-Signal laut Regelwerk. Die Bewertung wird als günstig eingestuft (KGV 14, PEG 0,45), nach vier übertroffenen Quartalen mit einem Gewinn je Aktie von 9,45 gegenüber 6,72 erwartet. Analysten sehen im Schnitt 474,65 USD Kursziel (ca. 28 % Aufwärtspotenzial). Das wichtigste Thema in den News ist die starke Kursentwicklung in diesem Jahr und die Frage, ob Gewinne mitgenommen oder nachgekauft werden sollten.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Verschuldung ist hoch (Schulden/Eigenkapital 5,36) bei einer Nettomarge von 8,65 % und einem Liquiditätsgrad von 1,05. Der Put/Call-Wert von 1,91 zeigt vorsichtige Optionspositionierung, und Insider haben in 90 Tagen 146,97 Mio. USD verkauft."
+  "risiken": "Die Verschuldung ist mit einem Schulden/Eigenkapital-Verhältnis von 5,36 hoch, und der Druck im PC-Geschäft durch Apple und HP wird in den Schlagzeilen thematisiert. Der Put/Call-Wert von 1,74 zeigt vorsichtige Optionsmarktpositionierung."
  },
  "DG": {
   "asOf": "2026-12-21T22:36+00:00",
