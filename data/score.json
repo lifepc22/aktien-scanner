@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T15:07+00:00",
+"updated": "2026-12-24T15:34+00:00",
 "weights": {
 "tech": 25,
 "fund": 20,
@@ -44,11 +44,11 @@
 "META",
 "FOXA",
 "PTC",
+"EZJ",
 "AFRM",
 "VRSK",
 "P911.DE",
-"GM",
-"DG"
+"GM"
 ],
 "near": [
 "ANET",
@@ -72,7 +72,7 @@
 "PTC",
 "AIR.DE",
 "VRSK",
-"DG",
+"EZJ",
 "FROG",
 "IBM",
 "G1A.DE",
@@ -372,8 +372,8 @@
 "ana": 68,
 "sect": 55,
 "ins": 40,
-"pos": 49,
-"sent": 44,
+"pos": 48,
+"sent": 52,
 "mkt": 69
 },
 "cov": 100,
@@ -438,8 +438,8 @@
 "ana": 45,
 "sect": 58,
 "ins": 38,
-"pos": 58,
-"sent": 64,
+"pos": 66,
+"sent": 67,
 "mkt": 69
 },
 "cov": 100,
@@ -565,7 +565,7 @@
 "sec": {
 "k": "FDN",
 "n": "Internet",
-"s": 15,
+"s": 14,
 "lbl": "Zufluss",
 "tr": null,
 "q": "führend",
@@ -575,7 +575,7 @@
 },
 "hot": {
 "h": 1,
-"pts": 70.5,
+"pts": 70.4,
 "tags": [
 [
 "g",
@@ -591,7 +591,7 @@
 ],
 [
 "g",
-"💸 Internet +15 Zufluss"
+"💸 Internet +14 Zufluss"
 ]
 ]
 }
@@ -652,7 +652,7 @@
 "sec": {
 "k": "FDN",
 "n": "Internet",
-"s": 15,
+"s": 14,
 "lbl": "Zufluss",
 "tr": null,
 "q": "führend",
@@ -662,11 +662,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 52.5,
+"pts": 52.4,
 "tags": [
 [
 "g",
-"💸 Internet +15 Zufluss"
+"💸 Internet +14 Zufluss"
 ]
 ]
 }
@@ -827,7 +827,7 @@
 "tech": 40,
 "fund": 55,
 "ana": 69,
-"sect": 62,
+"sect": 63,
 "ins": 65,
 "pos": 52,
 "sent": 41,
@@ -876,7 +876,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 38,
+"s": 39,
 "lbl": "starker Zufluss",
 "tr": "nimmt zu",
 "q": "führend",
@@ -886,11 +886,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 57.8,
+"pts": 57.9,
 "tags": [
 [
 "g",
-"💸 Software +38 Zufluss"
+"💸 Software +39 Zufluss"
 ]
 ]
 }
@@ -904,8 +904,8 @@
 "ana": 49,
 "sect": 58,
 "ins": 40,
-"pos": 52,
-"sent": 58,
+"pos": 50,
+"sent": 63,
 "mkt": 69
 },
 "cov": 100,
@@ -976,7 +976,7 @@
 }
 },
 "INTC": {
-"t": 51,
+"t": 50,
 "lbl": "neutral",
 "parts": {
 "tech": 40,
@@ -984,12 +984,12 @@
 "ana": 58,
 "sect": 55,
 "ins": 55,
-"pos": 36,
+"pos": 28,
 "sent": 58,
 "mkt": 69
 },
 "cov": 100,
-"chg": 2,
+"chg": 1,
 "why": [
 "Technik: Minervini 3/8, rel. Stärke 40/99, RSI 48",
 "SEC: Umsatz +21 %, FCF-Marge 6 %",
@@ -1036,7 +1036,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 51.6,
+"pts": 50.6,
 "tags": []
 }
 },
@@ -1047,7 +1047,7 @@
 "tech": 49,
 "fund": 60,
 "ana": 64,
-"sect": 37,
+"sect": 38,
 "ins": 42,
 "pos": 58,
 "sent": 54,
@@ -1095,18 +1095,18 @@
 "sec": {
 "k": "XLV",
 "n": "Gesundheit",
-"s": -32,
+"s": -30,
 "lbl": "Abfluss",
 "tr": null,
 "q": "Nachzügler"
 },
 "hot": {
 "h": 0,
-"pts": 50.8,
+"pts": 51.0,
 "tags": [
 [
 "r",
-"💸 Gesundheit -32 Abfluss"
+"💸 Gesundheit -30 Abfluss"
 ]
 ]
 }
@@ -1165,7 +1165,7 @@
 "sec": {
 "k": "KIE",
 "n": "Versicherungen",
-"s": -43,
+"s": -42,
 "lbl": "starker Abfluss",
 "tr": "nimmt zu",
 "q": "Nachzügler",
@@ -1175,7 +1175,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 58.7,
+"pts": 58.8,
 "tags": [
 [
 "g",
@@ -1187,7 +1187,7 @@
 ],
 [
 "r",
-"💸 Versicherungen -43 Abfluss"
+"💸 Versicherungen -42 Abfluss"
 ]
 ]
 }
@@ -1338,7 +1338,7 @@
 "tech": 85,
 "fund": 57,
 "ana": 49,
-"sect": 62,
+"sect": 63,
 "ins": 42,
 "pos": 49,
 "sent": 35,
@@ -1387,7 +1387,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 38,
+"s": 39,
 "lbl": "starker Zufluss",
 "tr": "nimmt zu",
 "q": "führend",
@@ -1397,7 +1397,7 @@
 },
 "hot": {
 "h": 2,
-"pts": 72.8,
+"pts": 72.9,
 "tags": [
 [
 "b",
@@ -1413,7 +1413,7 @@
 ],
 [
 "g",
-"💸 Software +38 Zufluss"
+"💸 Software +39 Zufluss"
 ]
 ]
 }
@@ -1588,7 +1588,7 @@
 "tech": 64,
 "fund": 67,
 "ana": 67,
-"sect": 57,
+"sect": 56,
 "ins": 50,
 "pos": 50,
 "sent": 64,
@@ -1637,7 +1637,7 @@
 "sec": {
 "k": "ARKF",
 "n": "Fintech",
-"s": 44,
+"s": 42,
 "lbl": "starker Zufluss",
 "tr": "dreht ins Plus",
 "q": "führend",
@@ -1647,7 +1647,7 @@
 },
 "hot": {
 "h": 1,
-"pts": 66.4,
+"pts": 66.2,
 "tags": [
 [
 "g",
@@ -1655,7 +1655,7 @@
 ],
 [
 "g",
-"💸 Fintech +44 Zufluss"
+"💸 Fintech +42 Zufluss"
 ]
 ]
 }
@@ -1744,20 +1744,20 @@
 }
 },
 "DDOG": {
-"t": 55,
+"t": 56,
 "lbl": "neutral",
 "parts": {
 "tech": 51,
 "fund": 62,
 "ana": 67,
-"sect": 62,
+"sect": 63,
 "ins": 46,
 "pos": 28,
 "sent": 46,
 "mkt": 69
 },
 "cov": 100,
-"chg": -1,
+"chg": 0,
 "why": [
 "Branche Software: starker Zufluss, nimmt zu",
 "Technik: Minervini 4/8, rel. Stärke 62/99, RSI 53",
@@ -1799,7 +1799,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 38,
+"s": 39,
 "lbl": "starker Zufluss",
 "tr": "nimmt zu",
 "q": "führend",
@@ -1809,11 +1809,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 58.8,
+"pts": 59.9,
 "tags": [
 [
 "g",
-"💸 Software +38 Zufluss"
+"💸 Software +39 Zufluss"
 ]
 ]
 }
@@ -1825,10 +1825,10 @@
 "tech": 33,
 "fund": 52,
 "ana": 65,
-"sect": 57,
+"sect": 56,
 "ins": 61,
-"pos": 50,
-"sent": 44,
+"pos": 54,
+"sent": 52,
 "mkt": 69
 },
 "cov": 100,
@@ -1874,7 +1874,7 @@
 "sec": {
 "k": "ARKF",
 "n": "Fintech",
-"s": 44,
+"s": 42,
 "lbl": "starker Zufluss",
 "tr": "dreht ins Plus",
 "q": "führend",
@@ -1884,11 +1884,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 55.4,
+"pts": 55.2,
 "tags": [
 [
 "g",
-"💸 Fintech +44 Zufluss"
+"💸 Fintech +42 Zufluss"
 ]
 ]
 }
@@ -1900,7 +1900,7 @@
 "tech": 70,
 "fund": 44,
 "ana": 36,
-"sect": 62,
+"sect": 63,
 "ins": 46,
 "pos": 66,
 "sent": 50,
@@ -1948,7 +1948,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 38,
+"s": 39,
 "lbl": "starker Zufluss",
 "tr": "nimmt zu",
 "q": "führend",
@@ -1958,7 +1958,7 @@
 },
 "hot": {
 "h": 1,
-"pts": 66.8,
+"pts": 66.9,
 "tags": [
 [
 "b",
@@ -1974,7 +1974,7 @@
 ],
 [
 "g",
-"💸 Software +38 Zufluss"
+"💸 Software +39 Zufluss"
 ]
 ]
 }
@@ -2104,7 +2104,7 @@
 "sec": {
 "k": "BITQ",
 "n": "Krypto-Firmen",
-"s": -12,
+"s": -13,
 "lbl": "Abfluss",
 "tr": "nimmt zu",
 "q": "erholend",
@@ -2114,11 +2114,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 43.8,
+"pts": 43.7,
 "tags": [
 [
 "r",
-"💸 Krypto-Firmen -12 Abfluss"
+"💸 Krypto-Firmen -13 Abfluss"
 ]
 ]
 }
@@ -2179,7 +2179,7 @@
 "sec": {
 "k": "FDN",
 "n": "Internet",
-"s": 15,
+"s": 14,
 "lbl": "Zufluss",
 "tr": null,
 "q": "führend",
@@ -2189,11 +2189,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 55.5,
+"pts": 55.4,
 "tags": [
 [
 "g",
-"💸 Internet +15 Zufluss"
+"💸 Internet +14 Zufluss"
 ]
 ]
 }
@@ -2288,7 +2288,7 @@
 "tech": 25,
 "fund": 54,
 "ana": 57,
-"sect": 57,
+"sect": 56,
 "ins": 50,
 "pos": 50,
 "sent": 52,
@@ -2337,7 +2337,7 @@
 "sec": {
 "k": "ARKF",
 "n": "Fintech",
-"s": 44,
+"s": 42,
 "lbl": "starker Zufluss",
 "tr": "dreht ins Plus",
 "q": "führend",
@@ -2347,11 +2347,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 51.4,
+"pts": 51.2,
 "tags": [
 [
 "g",
-"💸 Fintech +44 Zufluss"
+"💸 Fintech +42 Zufluss"
 ]
 ]
 }
@@ -2445,7 +2445,7 @@
 "tech": 20,
 "fund": 39,
 "ana": 64,
-"sect": 45,
+"sect": 46,
 "ins": 50,
 "pos": 47,
 "sent": 44,
@@ -2494,7 +2494,7 @@
 "sec": {
 "k": "WGMI",
 "n": "Bitcoin-Miner",
-"s": -3,
+"s": -2,
 "lbl": "neutral",
 "tr": "nimmt zu",
 "q": "erholend",
@@ -2504,7 +2504,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 41.7,
+"pts": 41.8,
 "tags": []
 }
 },
@@ -2735,7 +2735,7 @@
 "tech": 80,
 "fund": 56,
 "ana": 66,
-"sect": 62,
+"sect": 63,
 "ins": 38,
 "pos": 61,
 "sent": 56,
@@ -2783,7 +2783,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 38,
+"s": 39,
 "lbl": "starker Zufluss",
 "tr": "nimmt zu",
 "q": "führend",
@@ -2793,7 +2793,7 @@
 },
 "hot": {
 "h": 1,
-"pts": 68.8,
+"pts": 68.9,
 "tags": [
 [
 "g",
@@ -2801,7 +2801,7 @@
 ],
 [
 "g",
-"💸 Software +38 Zufluss"
+"💸 Software +39 Zufluss"
 ]
 ]
 }
@@ -2882,7 +2882,7 @@
 "tech": 26,
 "fund": 67,
 "ana": 69,
-"sect": 70,
+"sect": 71,
 "ins": 50,
 "pos": 36,
 "sent": 72,
@@ -2931,7 +2931,7 @@
 "sec": {
 "k": "PAVE",
 "n": "Infrastruktur & Bau",
-"s": 54,
+"s": 55,
 "lbl": "starker Zufluss",
 "tr": "nimmt zu",
 "q": "schwächer werdend",
@@ -2945,7 +2945,7 @@
 "tags": [
 [
 "g",
-"💸 Infrastruktur & Bau +54 Zufluss"
+"💸 Infrastruktur & Bau +55 Zufluss"
 ]
 ]
 }
@@ -3162,7 +3162,7 @@
 "sec": {
 "k": "QTUM",
 "n": "Quantencomputer",
-"s": 12,
+"s": 13,
 "lbl": "Zufluss",
 "tr": null,
 "q": "führend",
@@ -3172,11 +3172,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 50.2,
+"pts": 50.3,
 "tags": [
 [
 "g",
-"💸 Quantencomputer +12 Zufluss"
+"💸 Quantencomputer +13 Zufluss"
 ]
 ]
 }
@@ -3235,7 +3235,7 @@
 "sec": {
 "k": "BITQ",
 "n": "Krypto-Firmen",
-"s": -12,
+"s": -13,
 "lbl": "Abfluss",
 "tr": "nimmt zu",
 "q": "erholend",
@@ -3245,11 +3245,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 39.8,
+"pts": 39.7,
 "tags": [
 [
 "r",
-"💸 Krypto-Firmen -12 Abfluss"
+"💸 Krypto-Firmen -13 Abfluss"
 ]
 ]
 }
@@ -3261,7 +3261,7 @@
 "tech": 43,
 "fund": 55,
 "ana": 68,
-"sect": 62,
+"sect": 63,
 "ins": 65,
 "pos": 44,
 "sent": 55,
@@ -3310,7 +3310,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 38,
+"s": 39,
 "lbl": "starker Zufluss",
 "tr": "nimmt zu",
 "q": "führend",
@@ -3320,11 +3320,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 59.8,
+"pts": 59.9,
 "tags": [
 [
 "g",
-"💸 Software +38 Zufluss"
+"💸 Software +39 Zufluss"
 ]
 ]
 }
@@ -3410,7 +3410,7 @@
 "tech": 41,
 "fund": 51,
 "ana": 63,
-"sect": 62,
+"sect": 63,
 "ins": 42,
 "pos": 24,
 "sent": 57,
@@ -3457,7 +3457,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 38,
+"s": 39,
 "lbl": "starker Zufluss",
 "tr": "nimmt zu",
 "q": "führend",
@@ -3467,11 +3467,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 54.8,
+"pts": 54.9,
 "tags": [
 [
 "g",
-"💸 Software +38 Zufluss"
+"💸 Software +39 Zufluss"
 ]
 ]
 }
@@ -3624,7 +3624,7 @@
 "tech": 55,
 "fund": 59,
 "ana": 52,
-"sect": 45,
+"sect": 44,
 "ins": 50,
 "pos": 42,
 "sent": 59,
@@ -3670,7 +3670,7 @@
 "sec": {
 "k": "XRT",
 "n": "Einzelhandel",
-"s": -42,
+"s": -45,
 "lbl": "starker Abfluss",
 "tr": "nimmt ab",
 "q": "Nachzügler",
@@ -3680,7 +3680,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 49.8,
+"pts": 49.5,
 "tags": [
 [
 "g",
@@ -3688,7 +3688,7 @@
 ],
 [
 "r",
-"💸 Einzelhandel -42 Abfluss"
+"💸 Einzelhandel -45 Abfluss"
 ]
 ]
 }
@@ -3700,7 +3700,7 @@
 "tech": 18,
 "fund": 42,
 "ana": 66,
-"sect": 45,
+"sect": 46,
 "ins": 50,
 "pos": 50,
 "sent": 31,
@@ -3748,7 +3748,7 @@
 "sec": {
 "k": "WGMI",
 "n": "Bitcoin-Miner",
-"s": -3,
+"s": -2,
 "lbl": "neutral",
 "tr": "nimmt zu",
 "q": "erholend",
@@ -3758,7 +3758,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 40.7,
+"pts": 40.8,
 "tags": []
 }
 },
@@ -3769,9 +3769,9 @@
 "tech": 19,
 "fund": 40,
 "ana": 65,
-"sect": 45,
+"sect": 46,
 "ins": 50,
-"pos": 46,
+"pos": 49,
 "sent": 44,
 "mkt": 69
 },
@@ -3816,7 +3816,7 @@
 "sec": {
 "k": "WGMI",
 "n": "Bitcoin-Miner",
-"s": -3,
+"s": -2,
 "lbl": "neutral",
 "tr": "nimmt zu",
 "q": "erholend",
@@ -3826,7 +3826,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 41.7,
+"pts": 41.8,
 "tags": []
 }
 },
@@ -3837,10 +3837,10 @@
 "tech": 52,
 "fund": 38,
 "ana": 69,
-"sect": 45,
+"sect": 46,
 "ins": 50,
 "pos": 58,
-"sent": 31,
+"sent": 29,
 "mkt": 69
 },
 "cov": 100,
@@ -3886,7 +3886,7 @@
 "sec": {
 "k": "WGMI",
 "n": "Bitcoin-Miner",
-"s": -3,
+"s": -2,
 "lbl": "neutral",
 "tr": "nimmt zu",
 "q": "erholend",
@@ -3896,7 +3896,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 49.7,
+"pts": 49.8,
 "tags": []
 }
 },
@@ -3907,9 +3907,9 @@
 "tech": 43,
 "fund": 49,
 "ana": 66,
-"sect": 45,
+"sect": 46,
 "ins": 50,
-"pos": 68,
+"pos": 61,
 "sent": 56,
 "mkt": 69
 },
@@ -3951,7 +3951,7 @@
 "sec": {
 "k": "WGMI",
 "n": "Bitcoin-Miner",
-"s": -3,
+"s": -2,
 "lbl": "neutral",
 "tr": "nimmt zu",
 "q": "erholend",
@@ -3961,7 +3961,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 51.7,
+"pts": 51.8,
 "tags": []
 }
 },
@@ -3972,9 +3972,9 @@
 "tech": 24,
 "fund": 48,
 "ana": 67,
-"sect": 52,
+"sect": 53,
 "ins": 50,
-"pos": 41,
+"pos": 34,
 "sent": 28,
 "mkt": 69
 },
@@ -4020,7 +4020,7 @@
 "sec": {
 "k": "WGMI",
 "n": "Bitcoin-Miner",
-"s": -3,
+"s": -2,
 "lbl": "neutral",
 "tr": "nimmt zu",
 "q": "erholend",
@@ -4030,7 +4030,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 43.7,
+"pts": 43.8,
 "tags": []
 }
 },
@@ -4043,7 +4043,7 @@
 "ana": 68,
 "sect": 81,
 "ins": 65,
-"pos": 48,
+"pos": 46,
 "sent": 56,
 "mkt": 69
 },
@@ -4169,7 +4169,7 @@
 "sec": {
 "k": "FDN",
 "n": "Internet",
-"s": 15,
+"s": 14,
 "lbl": "Zufluss",
 "tr": null,
 "q": "führend",
@@ -4179,17 +4179,17 @@
 },
 "hot": {
 "h": 0,
-"pts": 51.5,
+"pts": 51.4,
 "tags": [
 [
 "g",
-"💸 Internet +15 Zufluss"
+"💸 Internet +14 Zufluss"
 ]
 ]
 }
 },
 "HYNIX": {
-"t": 59,
+"t": 58,
 "lbl": "positiv",
 "parts": {
 "tech": 45,
@@ -4198,11 +4198,11 @@
 "sect": 55,
 "ins": null,
 "pos": null,
-"sent": 75,
+"sent": 68,
 "mkt": 69
 },
 "cov": 65,
-"chg": 3,
+"chg": 2,
 "why": [
 "Technik: Minervini 3/8, rel. Stärke 55/99, RSI 46",
 "Kursziel +131 %",
@@ -4248,7 +4248,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 59.6,
+"pts": 58.6,
 "tags": []
 }
 },
@@ -4323,20 +4323,20 @@
 }
 },
 "EZJ": {
-"t": 59,
+"t": 60,
 "lbl": "positiv",
 "parts": {
 "tech": 79,
 "fund": null,
 "ana": 33,
-"sect": 55,
+"sect": 56,
 "ins": null,
 "pos": null,
 "sent": 50,
 "mkt": 69
 },
 "cov": 65,
-"chg": 1,
+"chg": 2,
 "why": [
 "Technik: Minervini 8/8, rel. Stärke 84/99, nahe 52W-Hoch, RSI 57",
 "Kursziel -3 %"
@@ -4371,7 +4371,7 @@
 "sec": {
 "k": "JETS",
 "n": "Fluggesellschaften",
-"s": -9,
+"s": -6,
 "lbl": "neutral",
 "tr": null,
 "q": "schwächer werdend",
@@ -4380,8 +4380,8 @@
 "ss": 46
 },
 "hot": {
-"h": 0,
-"pts": 65.1,
+"h": 1,
+"pts": 66.4,
 "tags": [
 [
 "b",
@@ -4525,7 +4525,7 @@
 "sec": {
 "k": "FDN",
 "n": "Internet",
-"s": 15,
+"s": 14,
 "lbl": "Zufluss",
 "tr": null,
 "q": "führend",
@@ -4535,11 +4535,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 51.5,
+"pts": 51.4,
 "tags": [
 [
 "g",
-"💸 Internet +15 Zufluss"
+"💸 Internet +14 Zufluss"
 ]
 ]
 }
@@ -5447,7 +5447,7 @@
 "sec": {
 "k": "FDN",
 "n": "Internet",
-"s": 15,
+"s": 14,
 "lbl": "Zufluss",
 "tr": null,
 "q": "führend",
@@ -5457,7 +5457,7 @@
 },
 "hot": {
 "h": 1,
-"pts": 67.5,
+"pts": 67.4,
 "tags": [
 [
 "b",
@@ -5469,7 +5469,7 @@
 ],
 [
 "g",
-"💸 Internet +15 Zufluss"
+"💸 Internet +14 Zufluss"
 ]
 ]
 }
@@ -5675,7 +5675,7 @@
 }
 },
 "DG": {
-"t": 59,
+"t": 58,
 "lbl": "positiv",
 "parts": {
 "tech": 65,
@@ -5683,7 +5683,7 @@
 "ana": 48,
 "sect": null,
 "ins": 50,
-"pos": 50,
+"pos": 33,
 "sent": 69,
 "mkt": 69
 },
@@ -5725,8 +5725,8 @@
 },
 "sec": null,
 "hot": {
-"h": 1,
-"pts": 66,
+"h": 0,
+"pts": 65,
 "tags": [
 [
 "b",
@@ -6129,7 +6129,7 @@
 "2026-12-21": 52,
 "2026-12-22": 51,
 "2026-12-23": 49,
-"2026-12-24": 51
+"2026-12-24": 50
 },
 "UNH": {
 "2026-12-07": 54,
@@ -6329,7 +6329,7 @@
 "2026-12-21": 55,
 "2026-12-22": 56,
 "2026-12-23": 56,
-"2026-12-24": 55
+"2026-12-24": 56
 },
 "HOOD": {
 "2026-12-07": 43,
@@ -6969,7 +6969,7 @@
 "2026-12-21": 64,
 "2026-12-22": 51,
 "2026-12-23": 56,
-"2026-12-24": 59
+"2026-12-24": 58
 },
 "LNVGY": {
 "2026-12-07": 56,
@@ -7009,7 +7009,7 @@
 "2026-12-21": 57,
 "2026-12-22": 56,
 "2026-12-23": 58,
-"2026-12-24": 59
+"2026-12-24": 60
 },
 "KTOS": {
 "2026-12-07": 48,
@@ -7158,7 +7158,7 @@
 "2026-12-24": 64
 },
 "DG": {
-"2026-12-24": 59
+"2026-12-24": 58
 },
 "CDW": {
 "2026-12-24": 60
