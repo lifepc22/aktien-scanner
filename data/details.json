@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T07:02:56+00:00",
+"updated": "2026-12-24T07:32:25+00:00",
 "av": {
 "date": "2026-12-24",
 "used": 2,
@@ -184,20 +184,20 @@
 ]
 },
 "batch": [
-"AIR.DE",
-"AVGO",
-"COIN",
-"CON.DE",
-"EZJ",
-"HOOD",
-"KTOS",
-"LNVGY",
-"LRCX",
-"MU",
-"NBIS",
-"NVDA",
-"PTC",
-"TSLA"
+"AMD",
+"AMT",
+"CSCO",
+"CVNA",
+"DIS",
+"GE",
+"GM",
+"META",
+"NFLX",
+"ORCL",
+"P",
+"P911.DE",
+"TSM",
+"VRSK"
 ],
 "stocks": {
 "MU": {
@@ -675,6 +675,16 @@
 "tk": "AMD",
 "news": [
 {
+"id": "07ae2fdc-5601-3c8d-9a6d-97b17bd1b24a",
+"t": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-060958466.html",
+"ts": 1798092598,
+"de": "AMD erhält mit GPT Ada einen neuen Vorteil bei KI-Software.",
+"s": "p",
+"r": 3
+},
+{
 "id": "4fedcb18-8b77-36e8-af00-37718c55f1a7",
 "t": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
 "src": "Motley Fool",
@@ -763,19 +773,9 @@
 "de": "Nvidia fiel 4,6 %, AMD verlor 5,8 %. Sollten Anleger vor 2027 den KI-Chip-Ausverkauf nutzen?",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144850323",
-"t": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=9a93711f743f1229b708fa2f9873504c0887933cc30ad694344bc56db5b4ca36",
-"ts": 1798048212,
-"de": "AMD-CEO Lisa Su verkaufte letzte Woche Aktien für 16 Mio. Dollar; Kurs seit Jahresbeginn +121%",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-24T05:02+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 34,
@@ -891,7 +891,7 @@
 "mean": 1.3518,
 "n": 49
 },
-"at": "2026-12-24T05:02+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "TSM": {
 "rd": {
@@ -905,6 +905,16 @@
 },
 "tk": "TSM",
 "news": [
+{
+"id": "b080dd39-f0c8-3953-80c0-fb3a22fe6227",
+"t": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
+"src": "Associated Press",
+"url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-china-050347111.html",
+"ts": 1798088627,
+"de": "Asiatische Aktien steigen nach Verlängerung der US-China-Handelswaffenruhe und Kursgewinnen in den USA.",
+"s": "p",
+"r": 2
+},
 {
 "id": "902e59b3-38a7-367b-a1dc-5310ec8afd9c",
 "t": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic",
@@ -986,27 +996,17 @@
 "r": 3
 },
 {
-"id": "0b77eced-3b76-3fb6-a74d-4eadcc54ab50",
+"id": "fh144850322",
 "t": "Cathie Wood’s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-boosted-taiwan-160308704.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=b8c69b4bb0dfa8a1e57b60c604e198ec0eb76189edefc9c37059a26afdf7019e",
 "ts": 1798041788,
-"de": "ARKs TSMC-Anteil stieg in einer Woche um 20 %, NVIDIA wurde fast halbiert. TSM legte in dieser Zeit 8 % zu.",
+"de": "ARK erhöhte seinen TSMC-Anteil in einer Woche um 20 % und reduzierte NVIDIA fast um die Hälfte. TSM stieg um 8 %.",
 "s": "p",
-"r": 2
-},
-{
-"id": "bedd7fd4-5176-3b78-836a-15691b141b2b",
-"t": "Are Semiconductor ETFs at Risk as US Congress Curbs AI Chip Exports?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/technology/ai/articles/semiconductor-etfs-risk-us-congress-130000243.html",
-"ts": 1798030800,
-"de": "Sind Halbleiter-ETFs gefährdet, da der US-Kongress KI-Chip-Exporte einschränkt?",
-"s": "n",
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-24T05:02+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -1122,7 +1122,7 @@
 "mean": 1.3809,
 "n": 20
 },
-"at": "2026-12-24T05:02+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "ASML": {
 "rd": {
@@ -2234,6 +2234,16 @@
 "r": 2
 },
 {
+"id": "fh144848137",
+"t": "XPO, Netflix, Union Pacific and Casey’s General Stores on CNBC’s ‘Final Trades’",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=aa3c5d8839f983ca3fbef76acbfb74500955bfa6d3d0ac8aba68e73455ddb8c1",
+"ts": 1798020695,
+"de": "XPO, Netflix, Union Pacific und Casey's General Stores bei CNBCs „Final Trades“.",
+"s": "o",
+"r": 2
+},
+{
 "id": "d6663273-d60f-3d43-b635-3e29413783ca",
 "t": "Netflix Stock Has Lost About a Third of Its Value in 2026. Here's Where I Think It Finishes 2027.",
 "src": "Motley Fool",
@@ -2302,19 +2312,9 @@
 "de": "Netflix (NFLX) hat sich kürzlich über den 50-Tage-Durchschnitt nach oben abgesetzt.",
 "s": "p",
 "r": 2
-},
-{
-"id": "fh144817538",
-"t": "Evercore's Mark Mahaney reveals his top tech stock picks",
-"src": "CNBC",
-"url": "https://finnhub.io/api/news?id=f967e8a52790340f2dae34a1c16058049775ccd97e0ec079f7ecac9a560bc391",
-"ts": 1797931286,
-"de": "Evercore-Analyst Mark Mahaney nennt seine Top-Tech-Aktien",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-24T04:32+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "rec": {
 "strongBuy": 13,
 "buy": 26,
@@ -2415,7 +2415,7 @@
 },
 "yfund": {
 "pf": 17.2281,
-"pe": 18.6599,
+"pe": 19.1568,
 "mc": 265884614656.0,
 "nm": 29.691,
 "gm": 50.685,
@@ -2430,7 +2430,7 @@
 "mean": 1.9615,
 "n": 44
 },
-"at": "2026-12-24T04:32+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "ORCL": {
 "rd": {
@@ -2444,6 +2444,26 @@
 },
 "tk": "ORCL",
 "news": [
+{
+"id": "65dc6def-1035-3970-8b3f-6ebd84a9c8d7",
+"t": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ai-billionaire-winners-losers-2026-061938479.html",
+"ts": 1798093178,
+"de": "KI-Milliardäre: Gewinner und Verlierer 2026: Musk, Bezos, Dell gewinnen über 520 Mrd. $, Ellison verliert ein Drittel seines Vermögens.",
+"s": "n",
+"r": 2
+},
+{
+"id": "13f9db75-028f-33a7-b134-bdafd0d35d37",
+"t": "Oracle (ORCL) Stock Fair Value Moves Lower As Analysts Debate AI Cloud Risks",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-fair-value-042057447.html",
+"ts": 1798086057,
+"de": "Oracle-Fairer-Wert sinkt, da Analysten über KI-Cloud-Risiken debattieren.",
+"s": "n",
+"r": 4
+},
 {
 "id": "79af2f77-af38-399c-bae6-3776eea0c178",
 "t": "Jim Cramer sends blunt warning to Oracle stock bears",
@@ -2523,29 +2543,9 @@
 "de": "TrendForce senkt Wachstumsprognose für KI-Server und warnt vor Risiken für Oracle.",
 "s": "n",
 "r": 4
-},
-{
-"id": "fh144844043",
-"t": "Oracle Targets $30 Billion in Cash Flow as Stock Trades at Discount",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=458ef9700cb3f41f332d4015c50e1f549e2127deee1962e78b1fff124e15a072",
-"ts": 1798024821,
-"de": "Oracle peilt 30 Mrd. USD Cashflow an, während die Aktie mit Abschlag notiert.",
-"s": "p",
-"r": 3
-},
-{
-"id": "81917798-7ee3-3fcc-9fcd-f51a4a25bda3",
-"t": "DZ Bank Adjusts Price Target on Oracle to $234 From $225",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dz-bank-adjusts-price-target-101808203.html",
-"ts": 1798021088,
-"de": "DZ Bank hebt Kursziel für Oracle von 225 auf 234 Dollar an",
-"s": "p",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-24T04:32+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 25,
@@ -2611,7 +2611,7 @@
 },
 "yfund": {
 "pf": 10.8406,
-"pe": 20.5979,
+"pe": 20.0715,
 "mc": 369889640448.0,
 "nm": 22.804,
 "gm": 61.937,
@@ -2626,7 +2626,7 @@
 "mean": 1.4884,
 "n": 41
 },
-"at": "2026-12-24T04:32+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "CSCO": {
 "rd": {
@@ -2640,6 +2640,16 @@
 },
 "tk": "CSCO",
 "news": [
+{
+"id": "a28a56f8-e168-30de-bd6e-9549479b075d",
+"t": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/p-500-could-fall-6-021111925.html",
+"ts": 1798078271,
+"de": "S&P 500 könnte 2027 auf 6.800 fallen, da Tech-Aktien an Stärke verlieren, sagt Piper Sandlers Craig Johnson.",
+"s": "n",
+"r": 2
+},
 {
 "id": "53d533be-3fc2-31ec-9307-c0accf3e9a9b",
 "t": "Jim Cramer Calls Cisco a Must-Own as Its AI Forecast Climbs to $9 Billion",
@@ -2729,19 +2739,9 @@
 "de": "Cisco-Aktie zieht Anlegeraufmerksamkeit auf sich: Das sollten Sie wissen",
 "s": "o",
 "r": 2
-},
-{
-"id": "3ab0df68-cbc0-3e95-bed9-2bff098d8f62",
-"t": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-ahead-key-110850178.html",
-"ts": 1798024130,
-"de": "Aktienfutures uneinheitlich vor wichtigen Inflationsdaten; NVDA, PLTR, ANT und CSCO im Fokus.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-24T04:32+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -2857,7 +2857,7 @@
 "mean": 1.8214,
 "n": 24
 },
-"at": "2026-12-24T04:32+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "INTC": {
 "rd": {
@@ -12869,6 +12869,16 @@
 "tk": "VRSK",
 "news": [
 {
+"id": "1b75276b-8272-369d-9ee1-b8095335e2c4",
+"t": "Zacks Industry Outlook Highlights FactSet, Verisk and TransUnion",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-factset-070000324.html",
+"ts": 1798009200,
+"de": "Zacks-Branchenausblick hebt FactSet, Verisk und TransUnion hervor.",
+"s": "o",
+"r": 2
+},
+{
 "id": "02557810-97d4-34d3-ae11-805a2619eb2f",
 "t": "Is Verisk Analytics (VRSK) Trading At A Discount To Cash Flow?",
 "src": "Simply Wall St.",
@@ -12939,7 +12949,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-24T04:32+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 8,
@@ -13040,7 +13050,7 @@
 },
 "yfund": {
 "pf": 24.4189,
-"pe": 31.5721,
+"pe": 32.4893,
 "mc": 27258296320.0,
 "nm": 27.677,
 "gm": 70.167,
@@ -13055,7 +13065,7 @@
 "mean": 2.05,
 "n": 18
 },
-"at": "2026-12-24T04:32+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "CVNA": {
 "rd": {
@@ -13170,7 +13180,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-24T04:32+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -13286,7 +13296,7 @@
 "mean": 1.96,
 "n": 22
 },
-"at": "2026-12-24T04:32+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "DIS": {
 "rd": {
@@ -13300,6 +13310,16 @@
 },
 "tk": "DIS",
 "news": [
+{
+"id": "8ce2db82-90af-3250-aa97-46a0e40072d9",
+"t": "Disney World’s $499 perk sends loud message on consumers",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/markets/stocks/articles/disney-world-499-perk-sends-030300969.html",
+"ts": 1798081380,
+"de": "Disney-Worlds 499-Dollar-Vorteil sendet deutliche Botschaft über Verbraucher.",
+"s": "o",
+"r": 2
+},
 {
 "id": "adb21ad8-fa71-341d-a816-62cac53e1b6e",
 "t": "DIS Stock Surges To Over Four-Year Highs: Why These Three Analysts Have Hiked Price Targets On Disney",
@@ -13389,19 +13409,9 @@
 "de": "Dividendenaktie mit 16% Plus in diesem Jahr, die noch vernünftig bewertet erscheint.",
 "s": "o",
 "r": 2
-},
-{
-"id": "c7562a3f-c6a4-392a-85ab-26dd4c6f938a",
-"t": "Guggenheim Adjusts Price Target on Walt Disney to $145 From $135",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/guggenheim-adjusts-price-target-walt-122750466.html",
-"ts": 1798028870,
-"de": "Guggenheim passt Disney-Kursziel auf 145 $ von 135 $ an",
-"s": "p",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-24T04:32+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 23,
@@ -13419,8 +13429,8 @@
 "asOf": "2026-12-24"
 },
 "tgt": {
-"a": 138.4266,
-"md": 138.0,
+"a": 139.8953,
+"md": 140.0,
 "h": 195.0,
 "l": 86.0,
 "n": 32,
@@ -13502,7 +13512,7 @@
 },
 "yfund": {
 "pf": 15.6939,
-"pe": 23.7153,
+"pe": 24.49,
 "mc": 230481526784.0,
 "nm": 9.672,
 "gm": 38.023,
@@ -13517,7 +13527,7 @@
 "mean": 1.5758,
 "n": 32
 },
-"at": "2026-12-24T04:32+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "GE": {
 "rd": {
@@ -13632,7 +13642,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-24T04:32+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 18,
@@ -13733,7 +13743,7 @@
 },
 "yfund": {
 "pf": 38.1054,
-"pe": 40.8337,
+"pe": 41.6456,
 "mc": 367945646080.0,
 "nm": 17.314,
 "gm": 30.065,
@@ -13748,7 +13758,7 @@
 "mean": 1.5,
 "n": 22
 },
-"at": "2026-12-24T04:32+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "BR": {
 "rd": {
@@ -13977,7 +13987,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-24T04:32+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "tgt": {
 "a": 48.4056,
 "md": 46.5,
@@ -14004,7 +14014,7 @@
 "mean": 2.5789,
 "n": 18
 },
-"at": "2026-12-24T04:32+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "GM": {
 "rd": {
@@ -14119,7 +14129,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-24T04:32+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 20,
@@ -14228,7 +14238,7 @@
 "mean": 1.52,
 "n": 24
 },
-"at": "2026-12-24T04:32+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "AVGO": {
 "rd": {
@@ -14471,6 +14481,16 @@
 "tk": "AMT",
 "news": [
 {
+"id": "fh144814332",
+"t": "Consumer Staples Only Sector Lower In Monday Trading As Consumer Staples Falls 1.02%",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=1af01c80627e1f0c3fac27c8fe608fb0143ccb11cb76f565ad25ba38d70aee72",
+"ts": 1797854423,
+"de": "Konsumgütersektor fällt am Montag um 1,02 % – American Tower im Sektor nur am Rande betroffen",
+"s": "n",
+"r": 2
+},
+{
 "id": "fh144770262",
 "t": "A Frosty Housing Market",
 "src": "SeekingAlpha",
@@ -14559,19 +14579,9 @@
 "de": "Ändert die Bestätigung der Dividende die Bull-These für American Tower?",
 "s": "p",
 "r": 3
-},
-{
-"id": "a4820aba-779d-3f8d-bb9f-628a445eabf5",
-"t": "Applied Materials Stocks Fall 8.92% as Export-Control Risk Returns to Toolmakers",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-fall-8-173314925.html",
-"ts": 1797010394,
-"de": "Applied-Materials-Aktien fallen um 8,92 %, da Exportkontrollrisiko für Toolmaker zurückkehrt.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-24T04:32+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 18,
@@ -14658,7 +14668,7 @@
 },
 "yfund": {
 "pf": 28.7538,
-"pe": 28.0978,
+"pe": 28.4153,
 "mc": 93299949568.0,
 "nm": 30.097,
 "gm": 73.517,
@@ -14673,7 +14683,7 @@
 "mean": 1.5,
 "n": 24
 },
-"at": "2026-12-24T04:32+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "CCL": {
 "rd": {
@@ -14988,7 +14998,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-24T04:32+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 15,
@@ -15104,7 +15114,7 @@
 "mean": 1.579,
 "n": 18
 },
-"at": "2026-12-24T04:32+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "META": {
 "rd": {
@@ -15147,6 +15157,16 @@
 "de": "Meta droht eine Wettbewerbsprüfung wegen WhatsApp-KI-Zugang in einem Markt mit 500 Mio. Nutzern",
 "s": "n",
 "r": 4
+},
+{
+"id": "aaa37451-1769-3e3a-bc85-fd83608c546e",
+"t": "VOX ETF: Almost Half Is Meta and Alphabet",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/vox-etf-almost-half-meta-202006998.html",
+"ts": 1798057206,
+"de": "VOX ETF: Fast die Hälfte entfällt auf Meta und Alphabet",
+"s": "o",
+"r": 2
 },
 {
 "id": "54b38a4c-5770-3bbc-bd6c-dc1d352b3462",
@@ -15207,19 +15227,9 @@
 "de": "Was hat Oracle seinen Aktionären nicht mehr mitgeteilt?",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144850285",
-"t": "Meta and SpaceX Just Scored Big Wins Against One of AI's Biggest Headwinds",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=e7dbfbe23a1a45922e2b1b5da84bd54085629922998fd8af495fd35e1a47d98e",
-"ts": 1798046100,
-"de": "Meta und SpaceX erzielen wichtige Erfolge gegen eines der größten KI-Hindernisse",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-24T04:32+00:00",
+"newsAsOf": "2026-12-24T07:32+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 40,
@@ -15335,7 +15345,7 @@
 "mean": 1.3968,
 "n": 59
 },
-"at": "2026-12-24T04:32+00:00"
+"at": "2026-12-24T07:32+00:00"
 },
 "G1A.DE": {
 "rd": {
