@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T15:32:32+00:00",
+"updated": "2026-12-25T16:03:33+00:00",
 "av": {
 "date": "2026-12-25",
 "used": 2,
@@ -175,20 +175,20 @@
 ]
 },
 "batch": [
-"BABA",
-"CDW",
-"CLSK",
-"CORZ",
-"ECHO",
-"HIVE",
-"HYNIX",
-"LRCX",
-"MU",
-"NVDA",
-"PTC",
-"RIOT",
-"SNDK",
-"TSLA"
+"AIR.DE",
+"AMD",
+"AVGO",
+"COIN",
+"CON.DE",
+"EZJ",
+"FROG",
+"KTOS",
+"LNVGY",
+"NBIS",
+"S",
+"TKO",
+"TTD",
+"VRSK"
 ],
 "stocks": {
 "MU": {
@@ -666,18 +666,34 @@
 "tk": "AMD",
 "news": [
 {
-"id": "3685cd1f-a57a-3f8f-acc3-5c203d773667",
-"t": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-nvidia-1-metric-123701879.html",
-"ts": 1798202221
+"id": "93ac6044-aa90-3859-b3e8-ed25b0849707",
+"t": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow?",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/supermicro-shipping-more-ai-systems-150319263.html",
+"ts": 1798210999,
+"de": "Supermicro liefert mehr KI-Systeme als je zuvor. Könnte die Aktie folgen?",
+"s": "p",
+"r": 2
+},
+{
+"id": "11f681a3-61fd-32f1-9d4b-63f4e6161f76",
+"t": "Advanced Micro Devices (AMD) Positioned to Benefit from Expanding GPU Opportunities",
+"src": "Insider Monkey",
+"url": "https://finance.yahoo.com/technology/articles/advanced-micro-devices-amd-positioned-140825182.html",
+"ts": 1798207705,
+"de": "AMD dürfte von wachsenden GPU-Chancen profitieren.",
+"s": "p",
+"r": 2
 },
 {
 "id": "9a8fde8d-1597-3faa-8abe-994de498cb58",
 "t": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
 "src": "Simply Wall St.",
 "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html",
-"ts": 1798198635
+"ts": 1798198635,
+"de": "KI-Chips heute: Nvidia ändert Zahlungsbedingungen unter finanzieller Prüfung.",
+"s": "n",
+"r": 3
 },
 {
 "id": "cfa0230a-686a-3190-a7ea-f4d786b7a4b1",
@@ -694,7 +710,20 @@
 "t": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
 "src": "TIKR",
 "url": "https://finance.yahoo.com/technology/articles/alphabet-tpu-chips-could-aws-101239221.html",
-"ts": 1798193559
+"ts": 1798193559,
+"de": "Alphabets TPU-Chips könnten das neue AWS sein, was für Nvidias Preissetzungsmacht schlecht wäre.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144877594",
+"t": "Telecom Bubble Ended With Excess Capacity, but Cathie Wood Says AI Boom Faces a Different Problem — What It Means for Chip Stocks",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=18c0b672e7d433cd35971523e99867030b6af56dddd8c9f541e5a3e658414d16",
+"ts": 1798165898,
+"de": "Telekom-Blase endete mit Überkapazitäten; Cathie Wood sieht bei KI ein anderes Problem.",
+"s": "n",
+"r": 2
 },
 {
 "id": "92268f8b-ee20-3697-8e0b-fc2f1187288e",
@@ -735,29 +764,9 @@
 "de": "Trump soll von Veto-Drohung gegen weitreichendes Chip-Exportgesetz abrücken; Seltene-Erden-Aktien erholen sich",
 "s": "p",
 "r": 3
-},
-{
-"id": "1cec4924-03d5-347a-8bb7-5306b53831ed",
-"t": "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-reportedly-gave-spacex-bigger-185055277.html",
-"ts": 1798138255,
-"de": "Nvidia soll SpaceX in einigen Quartalen mehr Rabatte gewährt haben als allen anderen Kunden zusammen",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144866357",
-"t": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=19e54fd3ffa2c1ec3b32e599c806fc61198777cce4a10772eee4b8e395d0b93d",
-"ts": 1798137340,
-"de": "Wird Nvidia 2027 ihre Wachstumsgeschichte halten können?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-25T13:32+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 34,
@@ -873,7 +882,7 @@
 "mean": 1.3518,
 "n": 49
 },
-"at": "2026-12-25T13:32+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "TSM": {
 "rd": {
@@ -3702,13 +3711,6 @@
 "r": 2
 },
 {
-"id": "fh140025213",
-"t": "Datasea shares are trading higher after the company's China operating subsidiary, Datasea Jingwei Information Technology, has entered into a strategic collaboration agreement with Nanjing Linghang Intelligent Aviation Technology.",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=4f68dddb1aeb920d6f985285ff40c30fb4bdcda27e548fdfafda07960e033203",
-"ts": 1797953267
-},
-{
 "id": "be73af04-789e-3c96-a9c2-135a1ca33bd3",
 "t": "GitHub Pushes Could Hit “36, 40 or More” Billion in 2027 After 18 Billion This Year. That’s Great News for Microsoft",
 "src": "TIKR",
@@ -3779,7 +3781,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-25T13:32+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3895,7 +3897,7 @@
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-25T13:32+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "TTD": {
 "rd": {
@@ -3917,13 +3919,6 @@
 "r": 2
 },
 {
-"id": "cb23a542-a671-3ff7-a280-b3e51dda9f6c",
-"t": "The 3 Best Comeback Stocks to Buy for 2027",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/3-best-comeback-stocks-buy-223201500.html",
-"ts": 1798065121
-},
-{
 "id": "397c3329-9644-369f-ab6d-15e382c4444c",
 "t": "AppLovin Just Gained 15% in a Week After Its Criteo Bid: Take Profits, or Buy More?",
 "src": "TIKR",
@@ -3932,13 +3927,6 @@
 "de": "AppLovin gewann nach seinem Criteo-Gebot 15% in einer Woche: Gewinne mitnehmen oder nachkaufen?",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144818302",
-"t": "monday.com: My Top Pick In Software",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=6fecfe73a4527cbe310692ddfc5338b641595bb7e773cab4a44159f898cf0d11",
-"ts": 1797944350
 },
 {
 "id": "e162a269-080f-316e-8b11-4e511288f11e",
@@ -3959,13 +3947,6 @@
 "de": "Überzahlen Sie für AppLovin-Aktie im Vergleich zu Wettbewerbern?",
 "s": "o",
 "r": 2
-},
-{
-"id": "f12fcaca-aa91-397a-ae7e-f32dd98c7cbb",
-"t": "The Trade Desk Stock in 5 Years: What a $3,000 Stake Could Be Worth",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/trade-desk-stock-5-years-033701547.html",
-"ts": 1797824221
 },
 {
 "id": "30411322-ecfb-39ad-80b4-747be56a48b0",
@@ -3996,9 +3977,29 @@
 "de": "AppLovin: Guter Preis für Criteo bei der Expansion ins Ausland.",
 "s": "o",
 "r": 2
+},
+{
+"id": "eed3f6c5-6f5b-3b8d-b1bb-b4dac1a18455",
+"t": "Has Trade Desk Stock Become A Different Bet?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/trade-desk-stock-become-different-153511037.html",
+"ts": 1797608111,
+"de": "Ist die Trade-Desk-Aktie zu einer anderen Wette geworden?",
+"s": "o",
+"r": 2
+},
+{
+"id": "afafa6e9-f277-39b6-bbfa-5683fc7f3295",
+"t": "Mizuho Sees 18% Downside in The Trade Desk. Is the Bad News Already Priced In?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-sees-18-downside-trade-081557821.html",
+"ts": 1797581757,
+"de": "Mizuho sieht 18% Abwärtspotenzial bei The Trade Desk. Ist die schlechte Nachricht schon eingepreist?",
+"s": "n",
+"r": 4
 }
 ],
-"newsAsOf": "2026-12-25T13:32+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -4083,10 +4084,10 @@
 },
 "yrec": {
 "key": "hold",
-"mean": 3.1111,
+"mean": 3.1389,
 "n": 31
 },
-"at": "2026-12-25T13:32+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "S": {
 "rd": {
@@ -4105,7 +4106,10 @@
 "t": "SentinelOne (NYSE:S) Passes Minervini Trend Template and High Growth Momentum Screen, Though Stretched Setup Favors Patience",
 "src": "ChartMill",
 "url": "https://finnhub.io/api/news?id=ef65528b6687355a71423a18afc8c234c368baa81214bcc95013fa89bad08676",
-"ts": 1798198244
+"ts": 1798198244,
+"de": "SentinelOne besteht Minervini-Trendvorlage und Wachstumsmomentum-Screen, doch Geduld wird empfohlen.",
+"s": "o",
+"r": 2
 },
 {
 "id": "5aebf028-5760-3ba8-9750-4db3bb7a69f8",
@@ -4116,20 +4120,6 @@
 "de": "SentinelOnes verbesserte Finanzen erzählen eine andere Geschichte als Jim Cramer.",
 "s": "p",
 "r": 3
-},
-{
-"id": "fh144855862",
-"t": "Madrigal Pharmaceuticals: Still On Track To Lead MASH Treatment Space",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=2dd1675b012a3a0d4f88ad39eeb44ee773788dd66c9b3aee5450250e523ccac1",
-"ts": 1798056004
-},
-{
-"id": "b54e227b-c87f-3287-ae2d-6673395bc03e",
-"t": "Fastly vs. SentinelOne: Which Cloud Tech Stock Is a Better Buy for 2027?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/fastly-vs-sentinelone-cloud-tech-164601006.html",
-"ts": 1798044361
 },
 {
 "id": "44c86085-6361-3d44-8345-903306925a3f",
@@ -4172,13 +4162,6 @@
 "r": 2
 },
 {
-"id": "fb0516dc-0540-3e02-ad3c-3f1d73ac3032",
-"t": "Should You Buy, Sell, or Hold OKTA Stock After a 159% Rise in a Year?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/buy-sell-hold-okta-stock-164900386.html",
-"ts": 1797871740
-},
-{
 "id": "49bbab67-f99e-3f96-9df6-167e48be911d",
 "t": "What Changed For Netskope, And What Did Not?",
 "src": "Trefis",
@@ -4187,9 +4170,39 @@
 "de": "Was hat sich bei Netskope geändert, und was nicht?",
 "s": "o",
 "r": 2
+},
+{
+"id": "75d11151-d860-39b3-af03-4af59e916db4",
+"t": "Can SentinelOne (S) Trade At A Premium After MITRE?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-trade-premium-mitre-001044516.html",
+"ts": 1797811844,
+"de": "Kann SentinelOne nach der MITRE-Bewertung eine Prämie erzielen?",
+"s": "p",
+"r": 2
+},
+{
+"id": "ef0dd647-d3ab-3306-821e-22898dae7f9f",
+"t": "SentinelOne Stock Has The Bull Case Changed After Cybersecurity Takeover Talk",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-stock-bull-case-changed-220555983.html",
+"ts": 1797804355,
+"de": "SentinelOne-Aktie: Hat sich die Bullenthese nach Übernahmegesprächen im Cybersecurity-Bereich geändert?",
+"s": "p",
+"r": 4
+},
+{
+"id": "143cb7ae-1a23-3868-b7ed-76d8d6dc20ef",
+"t": "SentinelOne (S) Jumped, But What Is Drawing Fresh Attention?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-jumped-drawing-fresh-attention-210747167.html",
+"ts": 1797800867,
+"de": "SentinelOne (S) ist gestiegen; was lenkt neue Aufmerksamkeit auf die Aktie?",
+"s": "p",
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-25T13:32+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4305,7 +4318,7 @@
 "mean": 2.0588,
 "n": 30
 },
-"at": "2026-12-25T13:32+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "AFRM": {
 "rd": {
@@ -5715,7 +5728,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-25T13:02+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -5810,7 +5823,7 @@
 "mean": 1.8461,
 "n": 35
 },
-"at": "2026-12-25T13:02+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "RDDT": {
 "rd": {
@@ -12047,7 +12060,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-25T13:02+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -12101,7 +12114,7 @@
 "mean": null,
 "n": 1
 },
-"at": "2026-12-25T13:02+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -12207,7 +12220,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-25T13:02+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "tgt": {
 "a": 6.7571,
 "md": 7.15,
@@ -12234,7 +12247,7 @@
 "mean": 2.9286,
 "n": 14
 },
-"at": "2026-12-25T13:02+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "KTOS": {
 "rd": {
@@ -12248,6 +12261,16 @@
 },
 "tk": "KTOS",
 "news": [
+{
+"id": "1c466c83-c4af-3371-9574-c23165c6c0a0",
+"t": "Position Exited in Kratos Defense (KTOS) Amid Heavy Reinvestment and Delayed Cash Flow Conversion",
+"src": "Insider Monkey",
+"url": "https://finance.yahoo.com/markets/stocks/articles/position-exited-kratos-defense-ktos-141729336.html",
+"ts": 1798208249,
+"de": "Position in Kratos Defense verkauft wegen hoher Reinvestitionen und verzögerter Cashflow-Umwandlung.",
+"s": "n",
+"r": 3
+},
 {
 "id": "ad7cf2be-a550-30ed-aa38-2cd503aefa6f",
 "t": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
@@ -12309,6 +12332,16 @@
 "r": 3
 },
 {
+"id": "be6bcd23-2c9a-3bfd-9058-60daaa1184d2",
+"t": "Ondas Jumps 11% as Oppenheimer Calls the Army’s DZYNE Counter-Drone Pick a ‘Massive Win,’ Putting It on Track to Snap a Three-Month Losing Streak",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ondas-jumps-11-oppenheimer-calls-190250602.html",
+"ts": 1797879770,
+"de": "Ondas steigt um 11%, da Oppenheimer die DZYNE-Auswahl der Armee als massiven Erfolg bezeichnet.",
+"s": "p",
+"r": 2
+},
+{
 "id": "c8a5bd01-f7f1-3299-a5b2-2c6f2aed5f96",
 "t": "Cathie Wood Is Dumping Nvidia to Buy Kratos, a Drone Stock Down 75%. Why You Shouldn’t Just Copy Her Trade.",
 "src": "Barchart",
@@ -12329,7 +12362,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-25T13:02+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12445,7 +12478,7 @@
 "mean": 1.32,
 "n": 25
 },
-"at": "2026-12-25T13:02+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "NBIS": {
 "rd": {
@@ -12560,7 +12593,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-25T13:02+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12676,7 +12709,7 @@
 "mean": 1.9167,
 "n": 22
 },
-"at": "2026-12-25T13:02+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "AIR.DE": {
 "rd": {
@@ -12758,7 +12791,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-25T13:02+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "yfund": {
 "pf": 43.9248,
 "pe": 26.9744,
@@ -12776,7 +12809,7 @@
 "mean": null,
 "n": null
 },
-"at": "2026-12-25T13:02+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "VRSK": {
 "rd": {
@@ -12856,19 +12889,9 @@
 "de": "Verisk-Insider verkaufte Aktien im Wert von 1.190.952 $ laut SEC-Meldung.",
 "s": "n",
 "r": 3
-},
-{
-"id": "505ffe23-2e4e-3f86-98d7-4fd610fa546b",
-"t": "High Retention and Subscription Model Drive Verisk Analytics’ (VRSK) Steady Pricing Power",
-"src": "Insider Monkey",
-"url": "https://finance.yahoo.com/markets/stocks/articles/high-retention-subscription-model-drive-152724747.html",
-"ts": 1797002844,
-"de": "Hohe Kundenbindung und Abomodell stützen Verisks stabile Preissetzungsmacht.",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-25T13:02+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 8,
@@ -12984,7 +13007,7 @@
 "mean": 2.05,
 "n": 18
 },
-"at": "2026-12-25T13:02+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "CON.DE": {
 "rd": {
@@ -13004,19 +13027,9 @@
 "de": "Tri-Continental vergrößert Verwaltungsrat um ein Mitglied und ändert Interessenvertreter",
 "s": "o",
 "r": 2
-},
-{
-"id": "5b9ff33b-5d21-38e0-8ac0-9ca0684fa9b5",
-"t": "CFOs On the Move: Week ending Dec. 11",
-"src": "CFO.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cfos-move-week-ending-dec-141503157.html",
-"ts": 1796998503,
-"de": "CFO-Wechsel: Woche bis 11. Dezember.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-25T13:02+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "tgt": {
 "a": 81.6667,
 "md": 81.0,
@@ -13043,7 +13056,7 @@
 "mean": 1.6923,
 "n": 12
 },
-"at": "2026-12-25T13:02+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "TKO": {
 "rd": {
@@ -13155,7 +13168,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-25T13:02+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -13271,7 +13284,7 @@
 "mean": 1.5,
 "n": 18
 },
-"at": "2026-12-25T13:02+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "CVNA": {
 "rd": {
@@ -15772,6 +15785,16 @@
 "tk": "AVGO",
 "news": [
 {
+"id": "ec463d60-69a2-312d-94a4-9af3ab9d66bb",
+"t": "Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/opinion-openai-may-accept-valuation-121828035.html",
+"ts": 1798201108,
+"de": "Meinung: OpenAI muss womöglich 700 Mrd. statt 1,25 Bio. Dollar Bewertung akzeptieren; Microsofts Anteil schrumpft.",
+"s": "n",
+"r": 2
+},
+{
 "id": "9a8fde8d-1597-3faa-8abe-994de498cb58",
 "t": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
 "src": "Simply Wall St.",
@@ -15779,6 +15802,16 @@
 "ts": 1798198635,
 "de": "KI-Chips heute: Nvidia ändert Zahlungsbedingungen angesichts finanzieller Prüfung",
 "s": "o",
+"r": 2
+},
+{
+"id": "26471dc9-b00d-3708-a0fe-fcc4de7ae8f2",
+"t": "Michael Burry: Oracle Did Something That “Could Be Catastrophically Stupid.” Its OpenAI-Heavy Backlog Is the Problem",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-oracle-did-something-082906986.html",
+"ts": 1798187346,
+"de": "Michael Burry: Oracle könnte katastrophal dumm handeln; das Problem ist der OpenAI-lastige Auftragsbestand.",
+"s": "n",
 "r": 2
 },
 {
@@ -15850,29 +15883,9 @@
 "de": "JPMorgan sieht Broadcom als Top-Halbleiterwahl für 2027: Was das für die AVGO-Aktie bedeutet",
 "s": "p",
 "r": 3
-},
-{
-"id": "8e63ccd8-0196-32ab-9883-9f51e2f263f5",
-"t": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-24-174005413.html",
-"ts": 1798134005,
-"de": "Börse mittags, 24. Dez.: Märkte steigen nach Verlängerung des US-China-Handelswaffenstillstands",
-"s": "p",
-"r": 2
-},
-{
-"id": "847acdc1-7147-39e4-a834-3ec1341f7928",
-"t": "Michael Burry Bets Big on Broadcom Stock After Rival Exit",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-big-broadcom-173847280.html",
-"ts": 1798133927,
-"de": "Michael Burry setzt nach dem Ausstieg eines Rivalen groß auf Broadcom",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-25T13:02+00:00",
+"newsAsOf": "2026-12-25T16:03+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 36,
@@ -15988,7 +16001,7 @@
 "mean": 1.2941,
 "n": 47
 },
-"at": "2026-12-25T13:02+00:00"
+"at": "2026-12-25T16:03+00:00"
 },
 "FOXA": {
 "rd": {
