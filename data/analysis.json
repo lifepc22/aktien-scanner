@@ -1,28 +1,28 @@
 {
  "AAPL": {
-  "asOf": "2026-12-22T05:34+00:00",
-  "basis": "2026-12-21",
+  "asOf": "2026-12-25T06:05+00:00",
+  "basis": "2026-12-24",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
+   {
+    "text": "Bewertung laut Regel teuer (PEG 3,1)",
+    "typ": "warn"
+   },
    {
     "text": "Nettomarge 27,6 %, Free-Cashflow-Marge 28,4 %",
     "typ": "ok"
    },
    {
-    "text": "Bewertung hoch: KGV 37,5, PEG 3,1",
-    "typ": "warn"
-   },
-   {
-    "text": "Aktienanzahl um 1,65 % gesunken",
+    "text": "Aktienanzahl sinkt um 1,65 % zum Vorjahr",
     "typ": "ok"
    }
   ],
-  "fazit": "Apple notiert bei 342,01 USD, rund 4,6 % unter dem 52-Wochen-Hoch, im intakten Aufwärtstrend; das Signal lautet Beobachten, da der Kurs an der SMA 50 zurücksetzt. Die Aktie gilt nach der Regel als teuer (KGV 37,5, PEG 3,1), die letzten Zahlen lagen mit 3,6 % über den Erwartungen. Analysten sehen im Schnitt ein Kursziel von 350,33 USD, nur 2,4 % über dem Kurs. Wichtigstes Thema aktuell ist die Meldung über den Deal mit Micron über 8,5 Mrd. USD.",
+  "fazit": "Apple notiert bei 345,67 USD, rund 3,6 % unter dem 52-Wochen-Hoch, im Aufwärtstrend nach einem Rücksetzer an der 50-Tage-Linie; der RSI liegt neutral bei 53. Die Bewertung gilt laut Regel als teuer (PEG 3,1, KGV 38). Das durchschnittliche Analystenkursziel von 350 USD liegt nur 1,3 % über dem Kurs, bei 38 Analysten mit mehrheitlich Kaufempfehlungen. Im Mittelpunkt der News steht die Rückkehr Apples an die Spitze als wertvollstes Unternehmen.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die hohe Bewertung lässt wenig Spielraum, falls das Gewinnwachstum von 20 % nicht hält. Zudem bremst das nachlassende Dienstleistungswachstum laut Schlagzeilen das Geschäft."
+  "risiken": "Die Bewertung ist hoch, während das Gewinnwachstum mit rund 20 % deutlich geringer ausfällt. Das Umsatzwachstum hat sich laut SEC-Zahlen von 16,4 % auf 11,7 % verlangsamt."
  },
  "ABNB": {
   "asOf": "2026-12-21T08:05+00:00",
@@ -1150,29 +1150,29 @@
   "risiken": "Die Bewertung ist sehr hoch, sodass ein Rückschlag bei enttäuschenden Erwartungen größer ausfallen kann. Verkäufe von Insidern über 64,91 Mio. USD in 90 Tagen ohne Käufe sowie ein Put/Call-Verhältnis von 1,08 zeigen vorsichtigere Stimmung."
  },
  "FTNT": {
-  "asOf": "2026-12-22T05:34+00:00",
-  "basis": "2026-12-21",
+  "asOf": "2026-12-25T06:05+00:00",
+  "basis": "2026-12-24",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Starke Marge: Bruttomarge 79,75 %",
+    "text": "Free-Cashflow-Marge 44,1 %, Netto-Cash 4,5 Mrd. USD",
     "typ": "ok"
    },
    {
-    "text": "Letztes Quartal 4 von 4 Erwartungen übertroffen",
-    "typ": "ok"
-   },
-   {
-    "text": "KGV 62, deutlich über Analysten-Kursziel",
+    "text": "KGV 64 bei 20 % Umsatzwachstum",
     "typ": "warn"
+   },
+   {
+    "text": "Kurs 23,6 % über Analysten-Durchschnittsziel",
+    "typ": "bad"
    }
   ],
-  "fazit": "Fortinet notiert mit 195,13 USD auf einem neuen 52-Wochen-Hoch, der Trend ist aufwärts, die Lage ist aber überkauft (RSI 70,3). Mit einem KGV von 62 gilt die Aktie nach Regel als teuer, obwohl die Quartalszahlen die Erwartungen übertrafen. Der Ø-Analystenkurs von 154,52 USD liegt rund 21 % unter dem Kurs, die Empfehlungen sind überwiegend Halten. Aktuelles Thema sind die gestiegenen Kursziele, etwa von TD Cowen auf 225 USD.",
+  "fazit": "Fortinet notiert auf einem neuen 52-Wochen-Hoch bei 202,14 USD, der Trend ist aufwärts, der RSI liegt mit 73 im überkauften Bereich. Mit einem KGV von 64 bei 20 % Umsatzwachstum gilt die Aktie als teuer. Die Analysten-Durchschnittsziel von 154,52 USD liegt 23,6 % unter dem Kurs, die Empfehlungen sind überwiegend auf Halten. Das wichtigste Thema sind die Enterprise-DLP-Erweiterung durch eine Übernahme und der Rekordlauf der Cybersecurity-Werte.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist hoch (KGV 62 bei 20 % Umsatzwachstum), und der Kurs liegt deutlich über dem Analysten-Durchschnitt. Ein Rückschlagrisiko ergibt sich aus dem überkauften Zustand."
+  "risiken": "Die Bewertung ist hoch, und der Kurs liegt deutlich über dem Analysten-Durchschnittsziel, was Rückschlagrisiken erhöht. Zudem notiert der US-Zins 10 Jahre bei 5,03 %, was hochbewertete Wachstumswerte belasten kann."
  },
  "G1A.DE": {
   "asOf": "2026-12-22T03:52+00:00",
@@ -2475,29 +2475,29 @@
   "risiken": "Der Kurs hat sich seit dem Hoch stark verschlechtert und der Abwärtstrend hält an. Die hohe Schwankungsbreite und die Abhängigkeit vom Speicherzyklus bleiben ein erhebliches Risiko."
  },
  "SNOW": {
-  "asOf": "2026-12-22T05:34+00:00",
-  "basis": "2026-12-21",
-  "bilanz": "Netto-Cash, starker Free-Cashflow",
+  "asOf": "2026-12-25T06:05+00:00",
+  "basis": "2026-12-24",
+  "bilanz": "Netto-Cash 5,4 Mrd. USD, hohe Verschuldung",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Umsatz im Quartal +43 % zum Vorjahr",
+    "text": "Umsatz im Quartal um 43 % gewachsen",
     "typ": "ok"
    },
    {
-    "text": "Letzte Zahlen unter Erwartung (-6,4 %)",
-    "typ": "warn"
+    "text": "Bewertung teuer, Kurs-Umsatz 17,5",
+    "typ": "bad"
    },
    {
-    "text": "Insider verkauften für 362,75 Mio. USD",
-    "typ": "bad"
+    "text": "Insider verkauften für 348 Mio. USD",
+    "typ": "warn"
    }
   ],
-  "fazit": "Snowflake notiert bei 296,92 USD und liegt 19,5 % unter dem 52-Wochen-Hoch. Der Trend ist intakt, der Kurs hat sich an der 50-Tage-Linie zurückgesetzt, das Signal lautet Beobachten. Die Bewertung gilt nach Regel als teuer, das KUV liegt bei 17,8. Analysten sehen im Schnitt 45 % Potenzial bei einem Kursziel von 431 USD, die letzten Zahlen blieben aber knapp unter den Erwartungen. Im Fokus der News stehen die stabile Kernplattform und das starke KI-Geschäft.",
+  "fazit": "Snowflake notiert bei 298,45 USD, rund 19 % unter dem 52-Wochen-Hoch, im Aufwärtstrend mit einem Rücksetzer an der 50-Tage-Linie. Die Bewertung gilt nach Regel als teuer, das Kurs-Umsatz-Verhältnis liegt bei 17,5 und der letzte Gewinn je Aktie verfehlte die Erwartung leicht. Analysten sehen im Schnitt ein Kursziel von 430 USD, rund 44 % über dem Kurs. Im Fokus stehen aktuell Berichte, der Umsatz sei voll bewertet, sowie die KI-Erzählung.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Nettomarge ist mit -17,2 % negativ und die Verschuldung hoch (Schulden/Eigenkapital 4,51). Zudem werden Software-Werte wegen höherer Zinsen neu bewertet, die Rendite zehnjähriger US-Anleihen liegt bei 5,01 %."
+  "risiken": "Die Nettomarge ist mit -17,2 % negativ und die Verschuldung hoch (Schulden/Eigenkapital 4,5). Die Bewertung ist anspruchsvoll, und ein Verfehlen der Erwartungen beim nächsten Zahlentermin am 23.02.2027 könnte den Kurs belasten."
  },
  "SOFI": {
   "asOf": "2026-12-24T18:35+00:00",
