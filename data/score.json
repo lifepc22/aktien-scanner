@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T01:05+00:00",
+"updated": "2026-12-25T01:34+00:00",
 "weights": {
 "tech": 25,
 "fund": 20,
@@ -39,13 +39,13 @@
 "CDW",
 "SNOW",
 "VRSK",
-"AMT",
 "FOXA",
 "AVGO",
+"AMT",
 "EZJ",
 "AFRM",
-"P911.DE",
-"GM"
+"GE",
+"P911.DE"
 ],
 "near": [
 "CSCO",
@@ -74,7 +74,6 @@
 "AIR.DE",
 "IBM",
 "EZJ",
-"GM",
 "FROG",
 "META"
 ],
@@ -313,7 +312,7 @@
 "ana": 68,
 "sect": 49,
 "ins": 79,
-"pos": 52,
+"pos": 50,
 "sent": 79,
 "mkt": 69
 },
@@ -458,7 +457,7 @@
 "ana": 44,
 "sect": 58,
 "ins": 38,
-"pos": 64,
+"pos": 54,
 "sent": 76,
 "mkt": 69
 },
@@ -780,7 +779,7 @@
 "ana": 59,
 "sect": 80,
 "ins": 46,
-"pos": 60,
+"pos": 52,
 "sent": 51,
 "mkt": 69
 },
@@ -3677,7 +3676,7 @@
 "sect": 47,
 "ins": 50,
 "pos": 36,
-"sent": 50,
+"sent": 45,
 "mkt": 69
 },
 "cov": 100,
@@ -4893,8 +4892,8 @@
 "ana": 49,
 "sect": null,
 "ins": 42,
-"pos": 52,
-"sent": 42,
+"pos": 48,
+"sent": 40,
 "mkt": 69
 },
 "cov": 90,
@@ -4903,7 +4902,8 @@
 "Technik: Minervini 7/8, RSI 63",
 "Bewertung: fair",
 "Kursziel +2 %",
-"Leerverkauf 13 %"
+"Leerverkauf 13 %",
+"News überwiegend negativ"
 ],
 "risk": {
 "s": 53,
@@ -4950,7 +4950,7 @@
 }
 },
 "DIS": {
-"t": 66,
+"t": 67,
 "lbl": "positiv",
 "parts": {
 "tech": 87,
@@ -4959,11 +4959,11 @@
 "sect": null,
 "ins": 40,
 "pos": 67,
-"sent": 71,
+"sent": 75,
 "mkt": 69
 },
 "cov": 90,
-"chg": 0,
+"chg": 1,
 "why": [
 "Technik: Minervini 8/8, nahe 52W-Hoch, RSI 70",
 "Bewertung: fair",
@@ -5001,7 +5001,7 @@
 "sec": null,
 "hot": {
 "h": 2,
-"pts": 74,
+"pts": 75,
 "tags": [
 [
 "g",
@@ -5015,7 +5015,7 @@
 }
 },
 "HPQ": {
-"t": 56,
+"t": 55,
 "lbl": "neutral",
 "parts": {
 "tech": 70,
@@ -5024,11 +5024,11 @@
 "sect": null,
 "ins": 46,
 "pos": 58,
-"sent": 77,
+"sent": 66,
 "mkt": 69
 },
 "cov": 90,
-"chg": 0,
+"chg": -1,
 "why": [
 "Technik: Minervini 8/8, RSI 64",
 "Bewertung: fair",
@@ -5067,7 +5067,7 @@
 "sec": null,
 "hot": {
 "h": 0,
-"pts": 61,
+"pts": 60,
 "tags": [
 [
 "b",
@@ -5085,20 +5085,20 @@
 }
 },
 "GD": {
-"t": 57,
-"lbl": "positiv",
+"t": 56,
+"lbl": "neutral",
 "parts": {
 "tech": 69,
 "fund": 53,
 "ana": 46,
 "sect": null,
 "ins": 50,
-"pos": 57,
+"pos": 47,
 "sent": 50,
 "mkt": 69
 },
 "cov": 90,
-"chg": 0,
+"chg": -1,
 "why": [
 "Technik: Minervini 7/8, nahe 52W-Hoch, RSI 63",
 "Bewertung: ambitioniert",
@@ -5135,7 +5135,7 @@
 "sec": null,
 "hot": {
 "h": 0,
-"pts": 63,
+"pts": 62,
 "tags": [
 [
 "g",
@@ -5149,7 +5149,7 @@
 }
 },
 "GE": {
-"t": 59,
+"t": 60,
 "lbl": "positiv",
 "parts": {
 "tech": 68,
@@ -5157,12 +5157,12 @@
 "ana": 50,
 "sect": null,
 "ins": 50,
-"pos": 63,
-"sent": 68,
+"pos": 62,
+"sent": 70,
 "mkt": 69
 },
 "cov": 90,
-"chg": 0,
+"chg": 1,
 "why": [
 "Technik: Minervini 7/8, RSI 64",
 "Bewertung: ambitioniert",
@@ -5199,8 +5199,8 @@
 },
 "sec": null,
 "hot": {
-"h": 0,
-"pts": 65,
+"h": 1,
+"pts": 66,
 "tags": [
 [
 "g",
@@ -5407,7 +5407,7 @@
 }
 },
 "GM": {
-"t": 61,
+"t": 60,
 "lbl": "positiv",
 "parts": {
 "tech": 71,
@@ -5415,12 +5415,12 @@
 "ana": 53,
 "sect": null,
 "ins": 50,
-"pos": 62,
-"sent": 51,
+"pos": 52,
+"sent": 46,
 "mkt": 69
 },
 "cov": 90,
-"chg": 0,
+"chg": -1,
 "why": [
 "Technik: Minervini 7/8, nahe 52W-Hoch, RSI 63",
 "Bewertung: fair",
@@ -5456,8 +5456,8 @@
 },
 "sec": null,
 "hot": {
-"h": 1,
-"pts": 66,
+"h": 0,
+"pts": 65,
 "tags": [
 [
 "b",
@@ -5471,7 +5471,7 @@
 }
 },
 "AMT": {
-"t": 62,
+"t": 61,
 "lbl": "positiv",
 "parts": {
 "tech": 79,
@@ -5480,11 +5480,11 @@
 "sect": null,
 "ins": 69,
 "pos": 52,
-"sent": 54,
+"sent": 47,
 "mkt": 69
 },
 "cov": 90,
-"chg": 0,
+"chg": -1,
 "why": [
 "Technik: Minervini 7/8, nahe 52W-Hoch, RSI 74",
 "Bewertung: ambitioniert",
@@ -5523,7 +5523,7 @@
 "sec": null,
 "hot": {
 "h": 1,
-"pts": 68,
+"pts": 67,
 "tags": [
 [
 "g",
@@ -5675,7 +5675,7 @@
 "ana": 56,
 "sect": 65,
 "ins": 65,
-"pos": 58,
+"pos": 60,
 "sent": 58,
 "mkt": 69
 },
@@ -5901,11 +5901,11 @@
 "ana": 47,
 "sect": null,
 "ins": 42,
-"pos": 34,
-"sent": null,
+"pos": 44,
+"sent": 50,
 "mkt": 69
 },
-"cov": 80,
+"cov": 90,
 "chg": 0,
 "why": [
 "Technik: Minervini 8/8, nahe 52W-Hoch, RSI 67",
@@ -7242,21 +7242,21 @@
 "2026-12-22": 62,
 "2026-12-23": 63,
 "2026-12-24": 61,
-"2026-12-25": 61
+"2026-12-25": 60
 },
 "DIS": {
 "2026-12-21": 64,
 "2026-12-22": 64,
 "2026-12-23": 66,
 "2026-12-24": 66,
-"2026-12-25": 66
+"2026-12-25": 67
 },
 "AMT": {
 "2026-12-21": 63,
 "2026-12-22": 62,
 "2026-12-23": 62,
 "2026-12-24": 62,
-"2026-12-25": 62
+"2026-12-25": 61
 },
 "GEN": {
 "2026-12-21": 67,
@@ -7293,7 +7293,7 @@
 "GE": {
 "2026-12-23": 56,
 "2026-12-24": 59,
-"2026-12-25": 59
+"2026-12-25": 60
 },
 "P911.DE": {
 "2026-12-23": 59,
@@ -7315,11 +7315,11 @@
 },
 "HPQ": {
 "2026-12-24": 56,
-"2026-12-25": 56
+"2026-12-25": 55
 },
 "GD": {
 "2026-12-24": 57,
-"2026-12-25": 57
+"2026-12-25": 56
 },
 "LYV": {
 "2026-12-24": 56,
