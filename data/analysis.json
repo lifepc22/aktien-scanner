@@ -2200,29 +2200,29 @@
   "risiken": "Die hohe Bewertung lässt wenig Spielraum, falls Wachstum oder Quartalszahlen enttäuschen. Insider verkauften in den letzten 90 Tagen deutlich mehr als sie kauften, zudem ist das Beta mit 1,59 erhöht."
  },
  "PTC": {
-  "asOf": "2026-12-22T09:34+00:00",
-  "basis": "2026-12-21",
-  "bilanz": "Netto-Cash, hohe Marge, Verschuldung moderat",
+  "asOf": "2026-12-25T09:34+00:00",
+  "basis": "2026-12-24",
+  "bilanz": "Netto-Cash, hohe Marge",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Free-Cashflow-Marge 31,9 %",
+    "text": "Free-Cashflow-Marge 31,9 %, Nettomarge 37,8 %",
     "typ": "ok"
    },
    {
-    "text": "Umsatz im Quartal stark rückläufig",
-    "typ": "warn"
+    "text": "Umsatz -24,7 %, Gewinn -54,8 % zum Vorjahr",
+    "typ": "bad"
    },
    {
-    "text": "Bewertung ambitioniert, PEG 2,1",
+    "text": "Kurs am 52-Wochen-Hoch, Kursziel nur 2,4 % entfernt",
     "typ": "warn"
    }
   ],
-  "fazit": "PTC notiert nahe dem 52-Wochen-Hoch im Aufwärtstrend, das Signal lautet Einstieg prüfen. Die Bewertung ist mit PEG 2,1 ambitioniert, das Kursziel von 201,7 USD liegt rund 2,6 % über dem Kurs. Analysten sind überwiegend zurückhaltend mit 18 Halten. Das wichtigste Thema sind die Berichte, wonach Schneider Electrics geplante Übernahme das weitere Kurspotenzial begrenzt.",
+  "fazit": "PTC notiert mit 196,94 USD auf einem neuen 52-Wochen-Hoch nach einem Ausbruch, der Trend ist aufwärts und der RSI liegt bei 62,1, allerdings bei nur 0,16-fachem Handelsvolumen. Die Bewertung gilt als ambitioniert (PEG 2,1, KGV ttm 20,7). Das Analysten-Kursziel von 201,71 USD liegt nur 2,4 % über dem Kurs, die Empfehlungen sind überwiegend Halten. Das wichtigste Thema ist die geplante Übernahme durch Schneider Electric, die laut Schlagzeile weiteres Kurspotenzial begrenzt.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Umsatz und Gewinn gingen im letzten Quartal deutlich zurück (Umsatz -24,7 %, Gewinn -54,8 %). Die Übernahmepläne von Schneider Electric könnten das Kurspotenzial begrenzen."
+  "risiken": "Umsatz im letzten Quartal fiel um 24,7 % zum Vorjahr und der Gewinn je Aktie um 50,1 %. Die Übernahmepläne von Schneider Electric begrenzen laut Berichten das weitere Kurspotenzial."
  },
  "RDDT": {
   "asOf": "2026-12-24T18:35+00:00",
@@ -2675,29 +2675,29 @@
   "risiken": "Die Aktie wird in einer Schlagzeile als beim Cashflow voll bewertet beschrieben. Das Put/Call-Verhältnis von 1,54 deutet auf vorsichtige Optionsmarkt-Anleger hin."
  },
  "UNH": {
-  "asOf": "2026-12-22T09:34+00:00",
-  "basis": "2026-12-21",
-  "bilanz": "Hohe Verschuldung, aber profitabel",
-  "bilanzKlasse": "a",
+  "asOf": "2026-12-25T09:34+00:00",
+  "basis": "2026-12-24",
+  "bilanz": "hohe Verschuldung, Liquidität knapp",
+  "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Gewinn je Aktie Quartal +76 % zum Vorjahr",
+    "text": "Letztes Quartal Gewinn je Aktie 12,2 % über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Liquiditätsgrad nur 0,78",
+    "text": "Kurs unter SMA 50 und 200",
     "typ": "warn"
    },
    {
-    "text": "Umsatz Quartal -0,4 % zum Vorjahr",
+    "text": "Umsatz im Quartal leicht rückläufig",
     "typ": "bad"
    }
   ],
-  "fazit": "UnitedHealth notiert bei 348,73 USD und liegt 20,1 % unter dem 52-Wochen-Hoch, der Kurs bleibt unter SMA 50 und 200, der Trend gilt als angeschlagen. Die Bewertung wird als fair eingestuft (KGV 19,3, erwartet 14,8), die letzten Zahlen übertrafen die Erwartungen um 12,2 %. Die Analysten sehen im Schnitt ein Kursziel von 464,69 USD, rund 33 % über dem Kurs. Wichtigstes Thema aktuell ist eine Strafe von 2 Mio. USD wegen Überberechnung von Medicare-Advantage-Patienten.",
+  "fazit": "UnitedHealth notiert bei 350,35 USD und liegt 19,7 % unter dem 52-Wochen-Hoch, der Kurs steht unter SMA 50 und 200, der Trend gilt als angeschlagen. Bewertet als fair mit KGV 19,7 (ttm) und PEG 1,49. Analysten sehen im Schnitt ein Kursziel von 464,69 USD (32,6 % Potenzial), 28 von 33 Empfehlungen lauten auf Kauf. Das wichtigste Thema der News ist die Debatte um Pharmazwischenhändler (PBMs) und Zuzahlungen, die Partnerschaft mit Jefferson Health ist eher neutral bis positiv.",
   "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Strafe wegen Überberechnung bei Medicare-Advantage-Patienten und die schwache Marge (Nettomarge 3,5 %) belasten. Die Umsätze stagnieren zum Vorjahr, und drei US-Abgeordnete haben in den letzten 90 Tagen verkauft."
+  "risiken": "Der Umsatz stagniert laut SEC-Zahlen (-0,4 % zum Vorjahr), und die Nettomarge liegt nur bei 3,5 %. Die Kritik an PBMs und Krankenhausfinanzierung im Umfeld könnte Margen zusätzlich belasten."
  },
  "VRSK": {
   "asOf": "2026-12-24T22:34+00:00",
