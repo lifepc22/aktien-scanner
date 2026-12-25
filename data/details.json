@@ -1,16 +1,15 @@
 {
-"updated": "2026-12-24T23:32:26+00:00",
+"updated": "2026-12-25T00:02:32+00:00",
 "av": {
-"date": "2026-12-24",
-"used": 2,
+"date": "2026-12-25",
+"used": 1,
 "ok": [],
 "key": true,
-"last": "2026-12-24T01:04+00:00",
+"last": "2026-12-25T00:03+00:00",
 "premium": [
-"NEWS_SENTIMENT",
-"OVERVIEW"
+"NEWS_SENTIMENT"
 ],
-"msg": "OVERVIEW: nur mit Bezahl-Zugang"
+"msg": "NEWS_SENTIMENT: nur mit Bezahl-Zugang"
 },
 "reddit": {
 "asOf": "2026-12-24T23:32+00:00",
@@ -175,20 +174,20 @@
 ]
 },
 "batch": [
-"AKAM",
-"ALAB",
-"ALV",
-"BE",
-"CSCO",
-"DELL",
-"IBM",
-"INTC",
-"IONQ",
-"IREN",
-"MRVL",
-"SNOW",
-"STRL",
-"UNH"
+"AMAT",
+"AMZN",
+"APLD",
+"CRWV",
+"DDOG",
+"DOCN",
+"FROG",
+"GLXY",
+"GOOGL",
+"MARA",
+"RHM",
+"RKLB",
+"SNDK",
+"ULTA"
 ],
 "stocks": {
 "MU": {
@@ -1647,7 +1646,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-24T21:32+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1662,7 +1661,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "tgt": {
 "a": 327.2036,
@@ -1671,7 +1670,7 @@
 "l": 230.0,
 "n": 61,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "ins": {
 "bN": 0,
@@ -1725,7 +1724,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "short": {
 "pf": 1.03,
@@ -1734,21 +1733,21 @@
 "prev": 94358323,
 "ins": 8.86,
 "date": "2026-11-30",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "pc": {
-"vol": 0.37,
+"vol": 0.57,
 "oi": 0.62,
-"pv": 70965,
-"cv": 193235,
-"po": 77642,
-"co": 125468,
+"pv": 40113,
+"cv": 70658,
+"po": 53795,
+"co": 87052,
 "exp": 4,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
 "pf": 25.0847,
-"pe": 22.1673,
+"pe": 22.2032,
 "mc": 2965070413824.0,
 "nm": 16.901,
 "gm": 51.374,
@@ -1756,14 +1755,14 @@
 "beta": 1.46,
 "de": 49.681,
 "cur": "USD",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-24T21:32+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1778,12 +1777,52 @@
 "tk": "GOOGL",
 "news": [
 {
-"id": "1cfb94cc-5463-3d80-841d-f8d6cc898c6e",
+"id": "414cb033-a8ea-39ae-85d5-6394ee119492",
+"t": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-220842538.html",
+"ts": 1798150122,
+"de": "Börse heute, 24. Dez.: Anthropic-Aktie auf Rekordhoch, 2-Billionen-Bewertung im Blick.",
+"s": "o",
+"r": 2
+},
+{
+"id": "8f94dabb-05bd-3e45-877d-52e2ece5dfbf",
+"t": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html",
+"ts": 1798148705,
+"de": "Alphabet (GOOGL) übertrifft Marktgewinne: Das sollten Sie wissen.",
+"s": "o",
+"r": 2
+},
+{
+"id": "c205029b-74f9-3ffc-ae0a-ccb8903f386e",
+"t": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-exceeds-market-214505246.html",
+"ts": 1798148705,
+"de": "Alphabet Inc. (GOOG) übertrifft Marktrenditen: Einige Fakten zur Betrachtung.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144867203",
+"t": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=ede991bfa043123e367fac4a43b58db673102f16199e2333946b161ea8b75f65",
+"ts": 1798147202,
+"de": "Nicht Nvidia, nicht Broadcom: Diese Aktie profitiert im KI-Chip-Krieg so oder so.",
+"s": "p",
+"r": 2
+},
+{
+"id": "fh144867217",
 "t": "Alphabet (GOOGL), Why Is It Drawing Fresh Attention Now?",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-why-drawing-fresh-201650382.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=815acd3c0f9cd32807272c46ad7ac0e07c4e4a6d2f254604eec793bf6c46d2af",
 "ts": 1798143410,
-"de": "Alphabet (GOOGL): Warum erhält die Aktie gerade neue Aufmerksamkeit?",
+"de": "Alphabet (GOOGL): Warum erregt die Aktie gerade neue Aufmerksamkeit?",
 "s": "o",
 "r": 2
 },
@@ -1836,49 +1875,9 @@
 "de": "Alphabet-Aktie: Dan Ives sieht 400 $, da Googles KI-Chipgeschäft durchstartet.",
 "s": "p",
 "r": 4
-},
-{
-"id": "fh144865489",
-"t": "Microsoft Has More Demand Than It Can Supply",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=ccf3221d8e20819f1bdce78f61e569e9c7d963c2b83920fdd72f39aa024beaef",
-"ts": 1798130128,
-"de": "Microsoft hat mehr Nachfrage, als es bedienen kann.",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144865537",
-"t": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=6571be730b70571768a61d1ff991d1fbbf4bf63517cdcf242c6f4dddfcbe0b72",
-"ts": 1798129481,
-"de": "Anthropics Claude Opus 5.6 schlägt Googles Gemini im DualEntry-Buchhaltungs-KI-Benchmark.",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144865538",
-"t": "A $21 Billion Fund Has 45% of Its Stock Portfolio in Alphabet. The Stock Has Slid 15% Since Sept. 30",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=8de14e81fa347111c1d6447e62b41c4dee8507cb96d9b4c4461ec4dfba38b704",
-"ts": 1798129416,
-"de": "Ein 21-Milliarden-Dollar-Fonds hat 45% seines Aktienportfolios in Alphabet, die Aktie fiel seit 30. Sept. um 15%.",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144864517",
-"t": "AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=590ceaa2361d2698e361751c35cd7ca0080672e629ad7b40d98d446e97801701",
-"ts": 1798122144,
-"de": "KI frisst die Rückkäufe: Alphabet und Meta fielen von 66 Mrd. $ auf null.",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-24T21:32+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1893,7 +1892,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "tgt": {
 "a": 391.7647,
@@ -1902,7 +1901,7 @@
 "l": 300.0,
 "n": 56,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "ins": {
 "bN": 0,
@@ -1942,7 +1941,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "short": {
 "pf": 1.49,
@@ -1951,21 +1950,21 @@
 "prev": 87622276,
 "ins": 1.65,
 "date": "2026-11-30",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "pc": {
-"vol": 0.37,
-"oi": 0.49,
-"pv": 47017,
-"cv": 126932,
-"po": 61074,
-"co": 123627,
+"vol": 0.45,
+"oi": 0.36,
+"pv": 26522,
+"cv": 58411,
+"po": 30026,
+"co": 83952,
 "exp": 4,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
-"pf": 18.9385,
-"pe": 15.3116,
+"pf": 19.0221,
+"pe": 15.1531,
 "mc": 3601035427840.0,
 "nm": 50.031,
 "gm": 60.857,
@@ -1973,14 +1972,14 @@
 "beta": 1.197,
 "de": 22.187,
 "cur": "USD",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4098,
 "n": 56
 },
-"at": "2026-12-24T21:32+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "TSLA": {
 "rd": {
@@ -3401,7 +3400,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-24T21:02+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3409,7 +3408,7 @@
 "l": 880.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
 "pf": 17.8263,
@@ -3421,14 +3420,14 @@
 "beta": 0.549,
 "de": 57.465,
 "cur": "EUR",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-24T21:02+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "SNDK": {
 "rd": {
@@ -3543,7 +3542,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-24T21:02+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3558,7 +3557,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "tgt": {
 "a": 220.4479,
@@ -3567,7 +3566,7 @@
 "l": 85.0,
 "n": 24,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "ins": {
 "bN": 0,
@@ -3621,7 +3620,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "short": {
 "pf": 5.12,
@@ -3630,17 +3629,17 @@
 "prev": 39289192,
 "ins": 1.083,
 "date": "2026-11-30",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "pc": {
-"vol": 0.83,
-"oi": 0.94,
-"pv": 116094,
-"cv": 139614,
-"po": 1133826,
-"co": 1208784,
+"vol": 0.98,
+"oi": 0.98,
+"pv": 83456,
+"cv": 85076,
+"po": 1074069,
+"co": 1095622,
 "exp": 4,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
 "pf": 2.4764,
@@ -3652,14 +3651,14 @@
 "beta": null,
 "de": 1.108,
 "cur": "USD",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-24T21:02+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "FROG": {
 "rd": {
@@ -3751,7 +3750,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-24T21:32+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3766,7 +3765,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "tgt": {
 "a": 119.0476,
@@ -3775,7 +3774,7 @@
 "l": 95.0,
 "n": 21,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "ins": {
 "bN": 0,
@@ -3829,7 +3828,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "short": {
 "pf": 4.5,
@@ -3838,7 +3837,7 @@
 "prev": 7663148,
 "ins": 9.468,
 "date": "2026-11-30",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "pc": {
 "vol": 14.39,
@@ -3848,7 +3847,7 @@
 "po": 2039,
 "co": 7051,
 "exp": 1,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
 "pf": 88.0371,
@@ -3860,14 +3859,14 @@
 "beta": 1.219,
 "de": 11.09,
 "cur": "USD",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-24T21:32+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "TTD": {
 "rd": {
@@ -4775,6 +4774,16 @@
 "r": 2
 },
 {
+"id": "aa2ac9a6-93ce-359a-83e1-115b26ad954c",
+"t": "Nebius Eyes Pre-Tax Breakeven by 2027: The Funding Shift Bulls Watch",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nebius-eyes-pre-tax-breakeven-131504684.html",
+"ts": 1798118104,
+"de": "Nebius peilt Break-even vor Steuern bis 2027 an: Die Finanzierungsverschiebung im Blick der Bullen.",
+"s": "o",
+"r": 2
+},
+{
 "id": "b4f953f4-cbbb-31e0-b6f2-ad60d8875788",
 "t": "Datadog (DDOG) Stock Could Be Undervalued On Future Cash Flow",
 "src": "Simply Wall St.",
@@ -4853,19 +4862,9 @@
 "de": "OpenAI gibt ausgewählten Kunden Zugang zu unveröffentlichten KI-Modellen",
 "s": "o",
 "r": 2
-},
-{
-"id": "254770d8-6e02-368d-86d8-350d4d5dbead",
-"t": "OliverDB Beats Datadog on Its Own Benchmark, Delivering Twice the Speed at 38% Lower Costs",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/technology/ai/articles/oliverdb-beats-datadog-own-benchmark-121500837.html",
-"ts": 1797855300,
-"de": "OliverDB schlägt Datadog bei dessen eigenem Benchmark: doppelte Geschwindigkeit bei 38% niedrigeren Kosten.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-24T21:02+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "rec": {
 "strongBuy": 16,
 "buy": 36,
@@ -4880,7 +4879,7 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "tgt": {
 "a": 267.5073,
@@ -4889,7 +4888,7 @@
 "l": 168.75,
 "n": 48,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "ins": {
 "bN": 0,
@@ -4943,7 +4942,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "short": {
 "pf": 3.99,
@@ -4952,17 +4951,17 @@
 "prev": 10653863,
 "ins": 0.535,
 "date": "2026-11-30",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "pc": {
-"vol": 1.69,
-"oi": 1.1,
-"pv": 2860,
-"cv": 1696,
-"po": 49037,
-"co": 44457,
+"vol": 1.47,
+"oi": 1.05,
+"pv": 2455,
+"cv": 1674,
+"po": 44008,
+"co": 41947,
 "exp": 4,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
 "pf": 61.5476,
@@ -4974,14 +4973,14 @@
 "beta": 1.587,
 "de": 27.72,
 "cur": "USD",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4082,
 "n": 48
 },
-"at": "2026-12-24T21:02+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "HOOD": {
 "rd": {
@@ -8903,7 +8902,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-24T21:02+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 13,
@@ -8918,7 +8917,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "tgt": {
 "a": 32.9375,
@@ -8927,7 +8926,7 @@
 "l": 16.0,
 "n": 16,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "ins": {
 "bN": 12,
@@ -8981,7 +8980,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "short": {
 "pf": 23.61,
@@ -8990,17 +8989,17 @@
 "prev": 33229065,
 "ins": 2.468,
 "date": "2026-11-30",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "pc": {
-"vol": 0.19,
-"oi": 0.33,
-"pv": 1286,
-"cv": 6596,
-"po": 28090,
-"co": 85892,
+"vol": 0.17,
+"oi": 0.3,
+"pv": 939,
+"cv": 5561,
+"po": 22963,
+"co": 76636,
 "exp": 4,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
 "pf": 259.0799,
@@ -9012,14 +9011,14 @@
 "beta": 3.625,
 "de": 311.642,
 "cur": "USD",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4375,
 "n": 16
 },
-"at": "2026-12-24T21:02+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "DOCN": {
 "rd": {
@@ -9131,7 +9130,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-24T21:02+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -9146,7 +9145,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "tgt": {
 "a": 154.2667,
@@ -9155,7 +9154,7 @@
 "l": 100.0,
 "n": 15,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "ins": {
 "bN": 1,
@@ -9202,7 +9201,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "short": {
 "pf": 10.95,
@@ -9211,17 +9210,17 @@
 "prev": 10673611,
 "ins": 16.414,
 "date": "2026-11-30",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "pc": {
-"vol": 0.35,
-"oi": 0.73,
-"pv": 795,
-"cv": 2273,
-"po": 18448,
-"co": 25260,
+"vol": 0.6,
+"oi": 0.74,
+"pv": 672,
+"cv": 1117,
+"po": 18128,
+"co": 24494,
 "exp": 4,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
 "pf": 42.05,
@@ -9233,14 +9232,14 @@
 "beta": 1.724,
 "de": 144.857,
 "cur": "USD",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4706,
 "n": 15
 },
-"at": "2026-12-24T21:02+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "RKLB": {
 "rd": {
@@ -9355,7 +9354,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-24T21:02+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -9370,7 +9369,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "tgt": {
 "a": 89.7727,
@@ -9379,7 +9378,7 @@
 "l": 40.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "ins": {
 "bN": 0,
@@ -9433,7 +9432,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "short": {
 "pf": 7.76,
@@ -9442,17 +9441,17 @@
 "prev": 46410138,
 "ins": 0.688,
 "date": "2026-11-30",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "pc": {
-"vol": 0.97,
-"oi": 0.74,
-"pv": 22528,
-"cv": 23146,
-"po": 182940,
-"co": 247481,
+"vol": 1.18,
+"oi": 0.73,
+"pv": 20016,
+"cv": 16908,
+"po": 165739,
+"co": 226806,
 "exp": 4,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
 "pf": 788.4884,
@@ -9464,14 +9463,14 @@
 "beta": 3.157,
 "de": 2.073,
 "cur": "USD",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.7727,
 "n": 22
 },
-"at": "2026-12-24T21:02+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "CRWV": {
 "rd": {
@@ -9586,7 +9585,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-24T21:02+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -9601,7 +9600,7 @@
 "sell": 1,
 "strongSell": 1
 },
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "tgt": {
 "a": 105.6829,
@@ -9610,16 +9609,37 @@
 "l": 39.0,
 "n": 41,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 45,
+"sN": 48,
 "sP": 9,
-"sV": 56376100,
+"sV": 59376124,
 "last": [
+{
+"n": "Agrawal Nitin",
+"d": "2026-12-22",
+"c": "S",
+"sh": -4081,
+"p": 53.2609
+},
+{
+"n": "Agrawal Nitin",
+"d": "2026-12-22",
+"c": "S",
+"sh": -32102,
+"p": 52.4374
+},
+{
+"n": "Agrawal Nitin",
+"d": "2026-12-22",
+"c": "S",
+"sh": -21300,
+"p": 51.6113
+},
 {
 "n": "Agrawal Nitin",
 "d": "2026-12-11",
@@ -9640,31 +9660,10 @@
 "c": "S",
 "sh": -3500,
 "p": 51.7524
-},
-{
-"n": "Agrawal Nitin",
-"d": "2026-12-01",
-"c": "S",
-"sh": -1021,
-"p": 50.735
-},
-{
-"n": "Agrawal Nitin",
-"d": "2026-12-01",
-"c": "S",
-"sh": -600,
-"p": 49.1767
-},
-{
-"n": "Venturo Brian M",
-"d": "2026-11-20",
-"c": "S",
-"sh": -6187,
-"p": 42.2841
 }
 ],
 "days": 90,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "short": {
 "pf": 30.63,
@@ -9673,17 +9672,17 @@
 "prev": 74211562,
 "ins": 18.207,
 "date": "2026-11-30",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "pc": {
-"vol": 0.69,
-"oi": 0.99,
-"pv": 64847,
-"cv": 94593,
-"po": 561452,
-"co": 567131,
+"vol": 1.29,
+"oi": 1.02,
+"pv": 53001,
+"cv": 41018,
+"po": 528550,
+"co": 520656,
 "exp": 4,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
 "pf": -35.1449,
@@ -9695,14 +9694,14 @@
 "beta": null,
 "de": 1645.242,
 "cur": "USD",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.8139,
 "n": 41
 },
-"at": "2026-12-24T21:02+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "APLD": {
 "rd": {
@@ -9817,7 +9816,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-24T21:02+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 17,
@@ -9832,7 +9831,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "tgt": {
 "a": 49.1176,
@@ -9841,7 +9840,7 @@
 "l": 17.0,
 "n": 17,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "ins": {
 "bN": 4,
@@ -9895,7 +9894,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "short": {
 "pf": 26.27,
@@ -9904,17 +9903,17 @@
 "prev": 61430942,
 "ins": 7.964,
 "date": "2026-11-30",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "pc": {
-"vol": 1.28,
-"oi": 0.39,
-"pv": 27528,
-"cv": 21566,
-"po": 130885,
-"co": 333933,
+"vol": 2.32,
+"oi": 0.41,
+"pv": 26496,
+"cv": 11438,
+"po": 120948,
+"co": 297777,
 "exp": 4,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
 "pf": -16.4604,
@@ -9926,14 +9925,14 @@
 "beta": 5.569,
 "de": 170.601,
 "cur": "USD",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3529,
 "n": 17
 },
-"at": "2026-12-24T21:02+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "AMAT": {
 "rd": {
@@ -9947,6 +9946,16 @@
 },
 "tk": "AMAT",
 "news": [
+{
+"id": "9f0c12fa-5e73-3aec-9101-7537fb1d9974",
+"t": "Applied Materials (AMAT), What Is Behind The Latest Attention?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-amat-behind-latest-210942764.html",
+"ts": 1798146582,
+"de": "Applied Materials (AMAT): Was steckt hinter der jüngsten Aufmerksamkeit?",
+"s": "o",
+"r": 2
+},
 {
 "id": "07bf7a9c-fea5-3dd4-97b8-05e89e81e13e",
 "t": "Trump’s Team Extends the China Trade Truce to July 10, 2027. That’s Six More Months of Relief for PDD and Alibaba",
@@ -9974,6 +9983,16 @@
 "url": "https://finance.yahoo.com/economy/policy/articles/trump-secures-6-month-china-144000745.html",
 "ts": 1798123200,
 "de": "Trump sichert sechsmonatige Handelspause mit China – der Kongress könnte sie bereits zerstört haben",
+"s": "o",
+"r": 2
+},
+{
+"id": "5dde2edc-55ac-3942-ace9-ecc88e52741a",
+"t": "Applied Materials, Inc. (AMAT) is Attracting Investor Attention: Here is What You Should Know",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-inc-amat-attracting-130007418.html",
+"ts": 1798117207,
+"de": "Applied Materials zieht Investoren an: Das sollten Sie wissen.",
 "s": "o",
 "r": 2
 },
@@ -10026,29 +10045,9 @@
 "de": "Applied Materials: Sorgen über Verdauung der KI-Investitionen belasten Hersteller von Chipfertigungsanlagen.",
 "s": "n",
 "r": 3
-},
-{
-"id": "fh144852857",
-"t": "My Playbook For The Export Controls Modernization Act",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=3122f0ecd7e3fedc67ea57d05ae10db3b7a15f7c35c3a3a1c741888ed44f45b8",
-"ts": 1798045842,
-"de": "Meine Strategie für den Export Controls Modernization Act.",
-"s": "o",
-"r": 2
-},
-{
-"id": "6a5cc5d3-164a-3895-b8fe-64c245d162b1",
-"t": "Lam Research Stock Sinks as $2.9 Billion China Risk Looms",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-stock-sinks-2-164524017.html",
-"ts": 1798044324,
-"de": "Lam-Research-Aktie fällt, da ein 2,9-Milliarden-Dollar-China-Risiko droht.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-24T21:02+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -10063,7 +10062,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "tgt": {
 "a": 539.6857,
@@ -10072,7 +10071,7 @@
 "l": 370.0,
 "n": 35,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "ins": {
 "bN": 0,
@@ -10091,7 +10090,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "short": {
 "pf": 2.78,
@@ -10100,17 +10099,17 @@
 "prev": 14452231,
 "ins": 0.368,
 "date": "2026-11-30",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "pc": {
-"vol": 1.88,
-"oi": 0.93,
-"pv": 16646,
-"cv": 8868,
-"po": 72230,
-"co": 77343,
+"vol": 2.29,
+"oi": 1.01,
+"pv": 15126,
+"cv": 6616,
+"po": 68071,
+"co": 67531,
 "exp": 4,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
 "pf": 11.999,
@@ -10122,14 +10121,14 @@
 "beta": 1.711,
 "de": 27.99,
 "cur": "USD",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.45,
 "n": 35
 },
-"at": "2026-12-24T21:02+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "ULTA": {
 "rd": {
@@ -10171,6 +10170,16 @@
 "ts": 1797883554,
 "de": "S&P-500-Top-Bewegungen: VST, GM, CSGP führen Gewinner; HAS, KLAC, AMAT führen Verlierer",
 "s": "n",
+"r": 2
+},
+{
+"id": "fh144806630",
+"t": "S&P 500 Top Movers Today: Vistra Leads Gainers, KLA Leads Losers",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=fbb8cbbe052ff16096c499b373a948154116a7cea4295c44c744c81e2aa2c39e",
+"ts": 1797874546,
+"de": "S&P-500-Top-Bewegungen heute: Vistra führt Gewinner an, KLA führt Verlierer an.",
+"s": "o",
 "r": 2
 },
 {
@@ -10232,19 +10241,9 @@
 "de": "Ehemaliger Ulta-CEO David Kimbell wird Mitglied im Verwaltungsrat von American Eagle Outfitters",
 "s": "o",
 "r": 2
-},
-{
-"id": "a1aaceda-0455-3e7d-b5e3-3adbe8549c84",
-"t": "Prequel Brings Its Modern Approach to Dermatological Skincare to Ulta Beauty Nationwide",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/healthcare/articles/prequel-brings-modern-approach-dermatological-180000300.html",
-"ts": 1797530400,
-"de": "Prequel bringt seinen modernen dermatologischen Hautpflege-Ansatz landesweit zu Ulta Beauty.",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-24T21:02+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 16,
@@ -10259,7 +10258,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "tgt": {
 "a": 696.8,
@@ -10268,7 +10267,7 @@
 "l": 520.0,
 "n": 25,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "ins": {
 "bN": 0,
@@ -10322,7 +10321,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "short": {
 "pf": 5.05,
@@ -10331,17 +10330,17 @@
 "prev": 2036084,
 "ins": 0.245,
 "date": "2026-11-30",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "pc": {
-"vol": 1.1,
-"oi": 1.02,
-"pv": 1724,
-"cv": 1564,
-"po": 10093,
-"co": 9883,
+"vol": 1.47,
+"oi": 1.1,
+"pv": 1825,
+"cv": 1240,
+"po": 10492,
+"co": 9519,
 "exp": 4,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
 "pf": 19.0562,
@@ -10353,14 +10352,14 @@
 "beta": 0.826,
 "de": 116.988,
 "cur": "USD",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.75,
 "n": 25
 },
-"at": "2026-12-24T21:02+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "MARA": {
 "rd": {
@@ -10393,6 +10392,16 @@
 "de": "Bitcoin-Miner erholen sich, doch Quartalszahlen von MARA, Riot und American Bitcoin stehen auf dem Prüfstand",
 "s": "o",
 "r": 3
+},
+{
+"id": "f04a954c-9f93-3d8f-a6ba-fa64e7e95c16",
+"t": "Bitcoin’s Quantum Relief Rally Is a Bigger Deal for CleanSpark Than for Coinbase",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-quantum-relief-rally-bigger-121918934.html",
+"ts": 1798114758,
+"de": "Bitcoins Erholungsrally nach Quantenängsten ist für CleanSpark bedeutender als für Coinbase.",
+"s": "o",
+"r": 2
 },
 {
 "id": "ad24a7c0-48f7-3d8a-a723-674d0a30039f",
@@ -10463,19 +10472,9 @@
 "de": "Cantor Fitzgerald stuft vier KI-Infrastrukturaktien herab: Worauf man achten sollte.",
 "s": "n",
 "r": 4
-},
-{
-"id": "487946f5-abf1-340a-a3b8-363b9b03b1b4",
-"t": "MARA Shares Fall After Cantor Fitzgerald Downgrade",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/mara-shares-fall-cantor-fitzgerald-195939092.html",
-"ts": 1797883179,
-"de": "MARA-Aktie fällt nach Abstufung durch Cantor Fitzgerald.",
-"s": "n",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-24T21:02+00:00",
+"newsAsOf": "2026-12-25T00:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 10,
@@ -10490,7 +10489,7 @@
 "sell": 2,
 "strongSell": 0
 },
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "tgt": {
 "a": 14.4943,
@@ -10499,7 +10498,7 @@
 "l": 3.0,
 "n": 14,
 "src": "Yahoo",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "ins": {
 "bN": 0,
@@ -10539,7 +10538,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "short": {
 "pf": 39.72,
@@ -10548,17 +10547,17 @@
 "prev": 112939212,
 "ins": 0.715,
 "date": "2026-11-30",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "pc": {
-"vol": 0.15,
-"oi": 0.59,
-"pv": 9703,
-"cv": 63681,
-"po": 278992,
-"co": 476437,
+"vol": 0.25,
+"oi": 0.62,
+"pv": 7756,
+"cv": 31648,
+"po": 234249,
+"co": 375144,
 "exp": 4,
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yfund": {
 "pf": -6.0681,
@@ -10570,14 +10569,14 @@
 "beta": 5.241,
 "de": 125.679,
 "cur": "USD",
-"asOf": "2026-12-24"
+"asOf": "2026-12-25"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.4375,
 "n": 14
 },
-"at": "2026-12-24T21:02+00:00"
+"at": "2026-12-25T00:02+00:00"
 },
 "CLSK": {
 "rd": {
