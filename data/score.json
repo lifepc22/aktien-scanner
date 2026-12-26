@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T02:34+00:00",
+"updated": "2026-12-26T02:56+00:00",
 "weights": {
 "tech": 25,
 "fund": 20,
@@ -28,12 +28,12 @@
 "NET",
 "FTNT",
 "DIS",
+"VLTO",
+"FROG",
 "GEN",
 "CSCO",
 "AMZN",
-"FROG",
 "IBM",
-"META",
 "TKO",
 "CDW",
 "SNOW",
@@ -74,7 +74,7 @@
 "IBM",
 "GM",
 "FROG",
-"META"
+"VLTO"
 ],
 "stocks": {
 "MU": {
@@ -148,11 +148,11 @@
 }
 },
 "NVDA": {
-"t": 51,
+"t": 50,
 "lbl": "neutral",
 "parts": {
 "tech": 26,
-"fund": 72,
+"fund": 69,
 "ana": 58,
 "sect": 53,
 "ins": 40,
@@ -161,29 +161,29 @@
 "mkt": 69
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
 "Branche Halbleiter: neutral, dreht ins Minus",
 "Technik: Minervini 1/8, rel. Stärke 22/99, RSI 47",
-"Bewertung: guenstig",
+"Bewertung: fair",
 "SEC: Umsatz +103 %, FCF-Marge 44 %",
 "Analysten stufen herab",
 "Kursziel +65 %"
 ],
 "risk": {
-"s": 47,
+"s": 49,
 "lbl": "erhöht",
 "parts": {
 "vola": 59,
 "beta": 75,
 "dd": 68,
 "bil": 15,
-"val": 20,
+"val": 35,
 "earn": 0
 },
 "info": {
 "vola": 65,
-"beta": 2.38,
+"beta": 2.37,
 "dd": -40.7,
 "bil": "Netto-Cash",
 "earnD": 59
@@ -213,7 +213,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 51.0,
+"pts": 50.0,
 "tags": []
 }
 },
@@ -241,11 +241,11 @@
 "Abgeordnete: 5 Käufe/1 Verkäufe"
 ],
 "risk": {
-"s": 56,
+"s": 57,
 "lbl": "erhöht",
 "parts": {
 "vola": 81,
-"beta": 84,
+"beta": 85,
 "dd": 43,
 "bil": 15,
 "val": 60,
@@ -253,7 +253,7 @@
 },
 "info": {
 "vola": 84,
-"beta": 2.61,
+"beta": 2.62,
 "dd": -25.9,
 "bil": "Netto-Cash",
 "earnD": 37
@@ -458,7 +458,7 @@
 },
 "info": {
 "vola": 25,
-"beta": 1.1,
+"beta": 1.09,
 "dd": -3.6,
 "bil": "gemischt",
 "earnD": 32
@@ -912,7 +912,7 @@
 "lbl": "moderat",
 "parts": {
 "vola": 30,
-"beta": 17,
+"beta": 18,
 "dd": 0,
 "bil": 40,
 "val": 60,
@@ -920,7 +920,7 @@
 },
 "info": {
 "vola": 41,
-"beta": 0.93,
+"beta": 0.95,
 "dd": 0.0,
 "bil": "gemischt",
 "earnD": 45
@@ -1322,11 +1322,11 @@
 }
 },
 "FROG": {
-"t": 59,
+"t": 60,
 "lbl": "positiv",
 "parts": {
 "tech": 84,
-"fund": 55,
+"fund": 57,
 "ana": 50,
 "sect": 62,
 "ins": 42,
@@ -1335,7 +1335,7 @@
 "mkt": 69
 },
 "cov": 100,
-"chg": 0,
+"chg": 1,
 "why": [
 "Branche Software: starker Zufluss, nimmt zu",
 "Technik: Minervini 8/8, rel. Stärke 96/99, nahe 52W-Hoch, RSI 56",
@@ -1356,7 +1356,7 @@
 },
 "info": {
 "vola": 83,
-"beta": 1.23,
+"beta": 1.22,
 "dd": -2.8,
 "bil": "Verlust",
 "earnD": 46
@@ -1385,8 +1385,8 @@
 "ss": 16
 },
 "hot": {
-"h": 1,
-"pts": 71.8,
+"h": 2,
+"pts": 72.8,
 "tags": [
 [
 "b",
@@ -1511,11 +1511,11 @@
 "News überwiegend positiv"
 ],
 "risk": {
-"s": 42,
+"s": 43,
 "lbl": "erhöht",
 "parts": {
 "vola": 60,
-"beta": 0,
+"beta": 1,
 "dd": 0,
 "bil": 65,
 "val": 85,
@@ -1523,7 +1523,7 @@
 },
 "info": {
 "vola": 66,
-"beta": 0.51,
+"beta": 0.53,
 "dd": 0.0,
 "bil": "Verlust",
 "earnD": 74
@@ -1606,7 +1606,7 @@
 },
 "info": {
 "vola": 52,
-"beta": 3.78,
+"beta": 3.79,
 "dd": -19.8,
 "bil": "gemischt",
 "earnD": 39
@@ -1685,7 +1685,7 @@
 },
 "info": {
 "vola": 70,
-"beta": 1.3,
+"beta": 1.31,
 "dd": -0.3,
 "bil": "Verlust",
 "earnD": 44
@@ -1760,7 +1760,7 @@
 "lbl": "erhöht",
 "parts": {
 "vola": 68,
-"beta": 42,
+"beta": 43,
 "dd": 55,
 "bil": 30,
 "val": 85,
@@ -1768,7 +1768,7 @@
 },
 "info": {
 "vola": 73,
-"beta": 1.56,
+"beta": 1.57,
 "dd": -32.9,
 "bil": "Netto-Cash",
 "earnD": 45
@@ -2070,7 +2070,7 @@
 },
 "info": {
 "vola": 75,
-"beta": 3.5,
+"beta": 3.49,
 "dd": -60.2,
 "bil": "Verlust",
 "earnD": 38
@@ -2132,7 +2132,7 @@
 "lbl": "erhöht",
 "parts": {
 "vola": 82,
-"beta": 66,
+"beta": 67,
 "dd": 92,
 "bil": 15,
 "val": 35,
@@ -2140,7 +2140,7 @@
 },
 "info": {
 "vola": 85,
-"beta": 2.14,
+"beta": 2.18,
 "dd": -55.5,
 "bil": "Netto-Cash",
 "earnD": 39
@@ -2207,7 +2207,7 @@
 "lbl": "moderat",
 "parts": {
 "vola": 54,
-"beta": 16,
+"beta": 17,
 "dd": 0,
 "bil": 15,
 "val": 85,
@@ -2215,7 +2215,7 @@
 },
 "info": {
 "vola": 61,
-"beta": 0.91,
+"beta": 0.93,
 "dd": 0.0,
 "bil": "Netto-Cash",
 "earnD": 39
@@ -2364,7 +2364,7 @@
 "lbl": "erhöht",
 "parts": {
 "vola": 63,
-"beta": 41,
+"beta": 42,
 "dd": 53,
 "bil": 55,
 "val": 85,
@@ -2372,7 +2372,7 @@
 },
 "info": {
 "vola": 69,
-"beta": 1.53,
+"beta": 1.54,
 "dd": -31.8,
 "bil": "gemischt",
 "earnD": 58
@@ -2420,11 +2420,11 @@
 }
 },
 "IREN": {
-"t": 43,
+"t": 44,
 "lbl": "neutral",
 "parts": {
 "tech": 21,
-"fund": 36,
+"fund": 39,
 "ana": 64,
 "sect": 47,
 "ins": 50,
@@ -2433,27 +2433,29 @@
 "mkt": 69
 },
 "cov": 100,
-"chg": 0,
+"chg": 1,
 "why": [
 "Branche Bitcoin-Miner: neutral, dreht ins Plus",
 "Technik: Minervini 0/8, rel. Stärke 0/99, RSI 45",
+"Bewertung: ambitioniert",
 "SEC: Umsatz -5 %, FCF-Marge -354 %",
 "Kursziel +250 %",
 "Leerverkauf 32 %"
 ],
 "risk": {
-"s": 92,
+"s": 89,
 "lbl": "sehr hoch",
 "parts": {
 "vola": 100,
 "beta": 100,
 "dd": 100,
 "bil": 90,
+"val": 60,
 "earn": 0
 },
 "info": {
 "vola": 120,
-"beta": 4.56,
+"beta": 4.55,
 "dd": -79.7,
 "bil": "Verlust",
 "earnD": 39
@@ -2483,7 +2485,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 43.1,
+"pts": 44.1,
 "tags": []
 }
 },
@@ -2515,7 +2517,7 @@
 "lbl": "sehr hoch",
 "parts": {
 "vola": 92,
-"beta": 72,
+"beta": 73,
 "dd": 82,
 "bil": 55,
 "val": 85,
@@ -2523,7 +2525,7 @@
 },
 "info": {
 "vola": 93,
-"beta": 2.31,
+"beta": 2.32,
 "dd": -49.2,
 "bil": "gemischt",
 "earnD": 67
@@ -2593,7 +2595,7 @@
 },
 "info": {
 "vola": 90,
-"beta": 1.57,
+"beta": 1.58,
 "dd": -37.2,
 "bil": "hoch verschuldet",
 "earnD": 62
@@ -2653,22 +2655,20 @@
 "Insider kaufen (1 Pers.)"
 ],
 "risk": {
-"s": 40,
+"s": 42,
 "lbl": "erhöht",
 "parts": {
 "vola": 52,
-"beta": 6,
+"beta": 7,
 "dd": 44,
 "bil": 30,
-"val": 85,
-"earn": 0
+"val": 85
 },
 "info": {
 "vola": 59,
-"beta": 0.65,
+"beta": 0.67,
 "dd": -26.4,
-"bil": "Netto-Cash",
-"earnD": 53
+"bil": "Netto-Cash"
 }
 },
 "bo": {
@@ -2822,7 +2822,7 @@
 },
 "info": {
 "vola": 110,
-"beta": 3.99,
+"beta": 3.97,
 "dd": -57.1,
 "bil": "Netto-Cash",
 "earnD": 44
@@ -2967,7 +2967,7 @@
 },
 "info": {
 "vola": 54,
-"beta": 0.75,
+"beta": 0.76,
 "dd": -13.6,
 "bil": "gemischt",
 "earnD": 31
@@ -3123,7 +3123,7 @@
 },
 "info": {
 "vola": 93,
-"beta": 3.53,
+"beta": 3.54,
 "dd": -57.0,
 "bil": "Netto-Cash",
 "earnD": 59
@@ -3192,7 +3192,7 @@
 },
 "info": {
 "vola": 103,
-"beta": 3.72,
+"beta": 3.71,
 "dd": -68.8,
 "bil": "Verlust"
 }
@@ -3482,7 +3482,7 @@
 },
 "info": {
 "vola": 103,
-"beta": 5.4,
+"beta": 5.38,
 "dd": -76.3,
 "bil": "Verlust",
 "earnD": 10
@@ -3542,11 +3542,11 @@
 "Abgeordnete: 2 Käufe/4 Verkäufe"
 ],
 "risk": {
-"s": 53,
+"s": 52,
 "lbl": "erhöht",
 "parts": {
 "vola": 69,
-"beta": 48,
+"beta": 47,
 "dd": 98,
 "bil": 15,
 "val": 35,
@@ -3554,7 +3554,7 @@
 },
 "info": {
 "vola": 74,
-"beta": 1.69,
+"beta": 1.68,
 "dd": -58.8,
 "bil": "Netto-Cash",
 "earnD": 46
@@ -3615,14 +3615,14 @@
 "lbl": "moderat",
 "parts": {
 "vola": 21,
-"beta": 11,
+"beta": 10,
 "dd": 22,
 "bil": 55,
 "val": 35
 },
 "info": {
 "vola": 33,
-"beta": 0.77,
+"beta": 0.76,
 "dd": -13.3,
 "bil": "gemischt"
 }
@@ -3698,7 +3698,7 @@
 },
 "info": {
 "vola": 99,
-"beta": 5.44,
+"beta": 5.43,
 "dd": -67.0,
 "bil": "Verlust",
 "earnD": 60
@@ -3766,7 +3766,7 @@
 },
 "info": {
 "vola": 105,
-"beta": 3.89,
+"beta": 3.88,
 "dd": -71.9,
 "bil": "Verlust",
 "earnD": 39
@@ -3970,7 +3970,7 @@
 },
 "info": {
 "vola": 91,
-"beta": 4.29,
+"beta": 4.25,
 "dd": -60.5,
 "bil": "Verlust",
 "earnD": 65
@@ -4643,68 +4643,6 @@
 ]
 }
 },
-"CON.DE": {
-"t": 72,
-"lbl": "stark",
-"parts": {
-"tech": 84,
-"fund": null,
-"ana": 52,
-"sect": null,
-"ins": null,
-"pos": null,
-"sent": null,
-"mkt": 69
-},
-"cov": 45,
-"chg": 0,
-"why": [
-"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 70",
-"Kursziel +4 %"
-],
-"risk": {
-"s": 25,
-"lbl": "moderat",
-"parts": {
-"vola": 13,
-"beta": 30,
-"dd": 0,
-"bil": 63
-},
-"info": {
-"vola": 26,
-"beta": 1.24,
-"dd": 0.0,
-"bil": "gemischt"
-}
-},
-"bo": {
-"st": "aus",
-"piv": 76.24,
-"dist": -3.15,
-"tight": true,
-"rng10": 5.8,
-"dry": true,
-"depth": 14.6,
-"rv": 0.6,
-"days": 3
-},
-"sec": null,
-"hot": {
-"h": 3,
-"pts": 80,
-"tags": [
-[
-"g",
-"🚀 Ausbruch über 76,24"
-],
-[
-"g",
-"✅ Minervini 8/8"
-]
-]
-}
-},
 "TKO": {
 "t": 61,
 "lbl": "positiv",
@@ -4738,7 +4676,7 @@
 },
 "info": {
 "vola": 30,
-"beta": 0.65,
+"beta": 0.66,
 "dd": 0.0,
 "bil": "gemischt"
 }
@@ -4862,14 +4800,14 @@
 "lbl": "niedrig",
 "parts": {
 "vola": 12,
-"beta": 34,
+"beta": 35,
 "dd": 0,
 "bil": 45,
 "val": 35
 },
 "info": {
 "vola": 25,
-"beta": 1.36,
+"beta": 1.37,
 "dd": 0.0,
 "bil": "gemischt"
 }
@@ -5067,7 +5005,7 @@
 },
 "info": {
 "vola": 33,
-"beta": 1.45,
+"beta": 1.46,
 "dd": -5.5,
 "bil": "solide"
 }
@@ -5456,7 +5394,7 @@
 },
 "info": {
 "vola": 51,
-"beta": 0.84,
+"beta": 0.85,
 "dd": 0.0,
 "bil": "hoch verschuldet"
 }
@@ -5510,18 +5448,18 @@
 "News überwiegend positiv"
 ],
 "risk": {
-"s": 32,
+"s": 33,
 "lbl": "moderat",
 "parts": {
 "vola": 36,
-"beta": 31,
+"beta": 32,
 "dd": 0,
 "bil": 50,
 "val": 35
 },
 "info": {
 "vola": 46,
-"beta": 1.28,
+"beta": 1.29,
 "dd": 0.0,
 "bil": "hoch verschuldet"
 }
@@ -5553,82 +5491,64 @@
 ]
 }
 },
-"META": {
-"t": 65,
-"lbl": "positiv",
+"CON.DE": {
+"t": 72,
+"lbl": "stark",
 "parts": {
-"tech": 80,
-"fund": 62,
-"ana": 56,
-"sect": 66,
-"ins": 65,
-"pos": 60,
-"sent": 43,
+"tech": 84,
+"fund": null,
+"ana": 52,
+"sect": null,
+"ins": null,
+"pos": null,
+"sent": null,
 "mkt": 69
 },
-"cov": 100,
+"cov": 45,
 "chg": 0,
 "why": [
-"Branche Internet: Zufluss",
-"Technik: Minervini 8/8, RSI 69",
-"Bewertung: fair",
-"Kursziel +14 %",
-"Abgeordnete: 6 Käufe/0 Verkäufe"
+"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 70",
+"Kursziel +4 %"
 ],
 "risk": {
-"s": 30,
+"s": 25,
 "lbl": "moderat",
 "parts": {
-"vola": 38,
+"vola": 13,
 "beta": 30,
-"dd": 9,
-"bil": 30,
-"val": 35
+"dd": 0,
+"bil": 63
 },
 "info": {
-"vola": 47,
-"beta": 1.25,
-"dd": -5.2,
-"bil": "solide"
+"vola": 26,
+"beta": 1.24,
+"dd": 0.0,
+"bil": "gemischt"
 }
 },
 "bo": {
-"st": "nah",
-"piv": 777.59,
-"dist": 5.52,
-"tight": false,
-"rng10": 12.0,
+"st": "aus",
+"piv": 76.24,
+"dist": -3.15,
+"tight": true,
+"rng10": 5.8,
 "dry": true,
-"depth": 38.6,
-"rv": 0.29,
-"days": null
+"depth": 14.6,
+"rv": 0.6,
+"days": 3
 },
-"sec": {
-"k": "FDN",
-"n": "Internet",
-"s": 14,
-"lbl": "Zufluss",
-"tr": null,
-"q": "führend",
-"sk": "XLC",
-"sn": "Kommunikation & Medien",
-"ss": 80
-},
+"sec": null,
 "hot": {
-"h": 1,
-"pts": 69.4,
+"h": 3,
+"pts": 80,
 "tags": [
 [
-"b",
-"⏳ 5,5 % bis zur Ausbruchsmarke"
+"g",
+"🚀 Ausbruch über 76,24"
 ],
 [
 "g",
 "✅ Minervini 8/8"
-],
-[
-"g",
-"💸 Internet +14 Zufluss"
 ]
 ]
 }
@@ -5667,7 +5587,7 @@
 },
 "info": {
 "vola": 53,
-"beta": 1.42,
+"beta": 1.43,
 "dd": -17.3,
 "bil": "solide"
 }
@@ -5735,14 +5655,14 @@
 "lbl": "moderat",
 "parts": {
 "vola": 21,
-"beta": 7,
+"beta": 8,
 "dd": 4,
 "bil": 45,
 "val": 85
 },
 "info": {
 "vola": 32,
-"beta": 0.68,
+"beta": 0.69,
 "dd": -2.6,
 "bil": "gemischt"
 }
@@ -5838,6 +5758,73 @@
 ]
 ]
 }
+},
+"VLTO": {
+"t": 65,
+"lbl": "positiv",
+"parts": {
+"tech": 82,
+"fund": 53,
+"ana": null,
+"sect": null,
+"ins": 46,
+"pos": null,
+"sent": null,
+"mkt": 69
+},
+"cov": 60,
+"chg": null,
+"why": [
+"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 57",
+"Bewertung: ambitioniert"
+],
+"risk": {
+"s": 17,
+"lbl": "niedrig",
+"parts": {
+"vola": 9,
+"beta": 4,
+"dd": 4,
+"bil": 30,
+"val": 60
+},
+"info": {
+"vola": 23,
+"beta": 0.6,
+"dd": -2.2,
+"bil": "solide"
+}
+},
+"bo": {
+"st": "nah",
+"piv": 120.33,
+"dist": 2.28,
+"tight": true,
+"rng10": 3.6,
+"dry": false,
+"depth": 27.6,
+"rv": 0.36,
+"days": null
+},
+"sec": null,
+"hot": {
+"h": 2,
+"pts": 74,
+"tags": [
+[
+"b",
+"⏳ 2,3 % bis zur Ausbruchsmarke"
+],
+[
+"b",
+"🎯 enge Spanne"
+],
+[
+"g",
+"✅ Minervini 8/8"
+]
+]
+}
 }
 },
 "hist": {
@@ -5883,7 +5870,7 @@
 "2026-12-23": 53,
 "2026-12-24": 50,
 "2026-12-25": 51,
-"2026-12-26": 51
+"2026-12-26": 50
 },
 "AMD": {
 "2026-12-07": 49,
@@ -6235,7 +6222,7 @@
 "2026-12-23": 62,
 "2026-12-24": 59,
 "2026-12-25": 59,
-"2026-12-26": 59
+"2026-12-26": 60
 },
 "TTD": {
 "2026-12-07": 45,
@@ -6543,7 +6530,7 @@
 "2026-12-23": 41,
 "2026-12-24": 43,
 "2026-12-25": 43,
-"2026-12-26": 43
+"2026-12-26": 44
 },
 "MRVL": {
 "2026-12-07": 53,
@@ -7256,12 +7243,6 @@
 "2026-12-25": 60,
 "2026-12-26": 60
 },
-"META": {
-"2026-12-23": 64,
-"2026-12-24": 66,
-"2026-12-25": 65,
-"2026-12-26": 65
-},
 "CDW": {
 "2026-12-24": 61,
 "2026-12-25": 61,
@@ -7286,6 +7267,9 @@
 "2026-12-24": 56,
 "2026-12-25": 56,
 "2026-12-26": 56
+},
+"VLTO": {
+"2026-12-26": 65
 }
 }
 }
