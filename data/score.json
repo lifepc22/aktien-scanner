@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T02:56+00:00",
+"updated": "2026-12-26T03:05+00:00",
 "weights": {
 "tech": 25,
 "fund": 20,
@@ -28,12 +28,12 @@
 "NET",
 "FTNT",
 "DIS",
-"VLTO",
 "FROG",
 "GEN",
-"CSCO",
 "AMZN",
+"CSCO",
 "IBM",
+"VLTO",
 "TKO",
 "CDW",
 "SNOW",
@@ -819,7 +819,7 @@
 "sect": 62,
 "ins": 65,
 "pos": 54,
-"sent": 35,
+"sent": 42,
 "mkt": 69
 },
 "cov": 100,
@@ -885,7 +885,7 @@
 }
 },
 "CSCO": {
-"t": 64,
+"t": 63,
 "lbl": "positiv",
 "parts": {
 "tech": 84,
@@ -894,11 +894,11 @@
 "sect": 56,
 "ins": 40,
 "pos": 62,
-"sent": 69,
+"sent": 66,
 "mkt": 69
 },
 "cov": 100,
-"chg": 1,
+"chg": 0,
 "why": [
 "Branche Technologie: Zufluss",
 "Technik: Minervini 7/8, rel. Stärke 87/99, nahe 52W-Hoch, RSI 76",
@@ -946,8 +946,8 @@
 "q": "erholend"
 },
 "hot": {
-"h": 2,
-"pts": 71.6,
+"h": 1,
+"pts": 70.6,
 "tags": [
 [
 "g",
@@ -1808,7 +1808,7 @@
 }
 },
 "HOOD": {
-"t": 52,
+"t": 51,
 "lbl": "neutral",
 "parts": {
 "tech": 34,
@@ -1817,11 +1817,11 @@
 "sect": 57,
 "ins": 61,
 "pos": 54,
-"sent": 55,
+"sent": 47,
 "mkt": 69
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
 "Branche Fintech: starker Zufluss, dreht ins Plus",
 "Technik: Minervini 1/8, rel. Stärke 35/99, RSI 55",
@@ -1873,7 +1873,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 56.2,
+"pts": 55.2,
 "tags": [
 [
 "g",
@@ -3310,7 +3310,7 @@
 "sect": 78,
 "ins": 50,
 "pos": 42,
-"sent": 43,
+"sent": 40,
 "mkt": 69
 },
 "cov": 100,
@@ -3320,7 +3320,8 @@
 "Technik: Minervini 1/8, rel. Stärke 34/99, RSI 50",
 "Bewertung: teuer",
 "SEC: Umsatz +73 %, FCF-Marge -37 %",
-"Kursziel +59 %"
+"Kursziel +59 %",
+"News überwiegend negativ"
 ],
 "risk": {
 "s": 78,
@@ -5760,23 +5761,24 @@
 }
 },
 "VLTO": {
-"t": 65,
+"t": 61,
 "lbl": "positiv",
 "parts": {
 "tech": 82,
 "fund": 53,
-"ana": null,
+"ana": 50,
 "sect": null,
 "ins": 46,
-"pos": null,
-"sent": null,
+"pos": 64,
+"sent": 50,
 "mkt": 69
 },
-"cov": 60,
+"cov": 90,
 "chg": null,
 "why": [
 "Technik: Minervini 8/8, nahe 52W-Hoch, RSI 57",
-"Bewertung: ambitioniert"
+"Bewertung: ambitioniert",
+"Kursziel +8 %"
 ],
 "risk": {
 "s": 17,
@@ -5808,8 +5810,8 @@
 },
 "sec": null,
 "hot": {
-"h": 2,
-"pts": 74,
+"h": 1,
+"pts": 70,
 "tags": [
 [
 "b",
@@ -6090,7 +6092,7 @@
 "2026-12-23": 64,
 "2026-12-24": 64,
 "2026-12-25": 63,
-"2026-12-26": 64
+"2026-12-26": 63
 },
 "INTC": {
 "2026-12-07": 47,
@@ -6354,7 +6356,7 @@
 "2026-12-23": 52,
 "2026-12-24": 53,
 "2026-12-25": 52,
-"2026-12-26": 52
+"2026-12-26": 51
 },
 "PTC": {
 "2026-12-07": 60,
@@ -7269,7 +7271,7 @@
 "2026-12-26": 56
 },
 "VLTO": {
-"2026-12-26": 65
+"2026-12-26": 61
 }
 }
 }
