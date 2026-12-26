@@ -1,15 +1,16 @@
 {
-"updated": "2026-12-26T00:32:38+00:00",
+"updated": "2026-12-26T01:02:59+00:00",
 "av": {
 "date": "2026-12-26",
-"used": 1,
+"used": 2,
 "ok": [],
 "key": true,
-"last": "2026-12-26T00:04+00:00",
+"last": "2026-12-26T01:04+00:00",
 "premium": [
-"NEWS_SENTIMENT"
+"NEWS_SENTIMENT",
+"OVERVIEW"
 ],
-"msg": "NEWS_SENTIMENT: nur mit Bezahl-Zugang"
+"msg": "OVERVIEW: nur mit Bezahl-Zugang"
 },
 "reddit": {
 "asOf": "2026-12-26T00:32+00:00",
@@ -155,20 +156,20 @@
 "hot": []
 },
 "batch": [
-"BABA",
-"CDW",
-"CLSK",
-"CORZ",
-"CSCO",
-"ECHO",
-"HIVE",
-"HYNIX",
-"INTC",
-"LRCX",
-"ORCL",
-"PTC",
-"RIOT",
-"UNH"
+"AIR.DE",
+"ALV",
+"AMZN",
+"AVGO",
+"COIN",
+"CON.DE",
+"EZJ",
+"GOOGL",
+"KTOS",
+"LNVGY",
+"NBIS",
+"RHM",
+"TKO",
+"VRSK"
 ],
 "stocks": {
 "MU": {
@@ -1527,6 +1528,26 @@
 "tk": "AMZN",
 "news": [
 {
+"id": "d8ae1a59-8812-31d8-8107-905cfec437b2",
+"t": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html",
+"ts": 1798236427,
+"de": "Amazon.com storniert Biopic über Sam Altman im Wert von 45 Millionen Dollar.",
+"s": "o",
+"r": 2
+},
+{
+"id": "bc2b7657-c558-398a-bf5a-785fa4aa4bea",
+"t": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/buy-amazon-stock-u-retailers-201101770.html",
+"ts": 1798229461,
+"de": "Sollten Sie Amazon-Aktien kaufen, nach dem schnellsten Weihnachtsumsatz-Wachstum der US-Händler seit 2022?",
+"s": "p",
+"r": 2
+},
+{
 "id": "38b53ae2-b928-372f-bf9a-e5e44534d1cf",
 "t": "X-Energy's Q3: An Early Permit and a 12-Unit Deal",
 "src": "Motley Fool",
@@ -1605,29 +1626,9 @@
 "de": "Warnung für Anthropic bei 2,1 Billionen Dollar: Risiko wird schneller produziert als bewertet, so David Sacks",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144869679",
-"t": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=9f10e903afdc17aabdd7f2905d1cdb4bf9bc6198807e03237709619f3e476937",
-"ts": 1798156800,
-"de": "Amazon, Walmart und Netflix müssen endlose KI-Kundenanrufe abschaffen.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144865515",
-"t": "Amazon and Uber Get Legal Relief Over NYC Delivery Rules",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=411744629f11baf7ae9633741db5b59078994a8a9a8de41e81361aeb953b6f58",
-"ts": 1798133921,
-"de": "Amazon und Uber erhalten rechtliche Entlastung bei NYC-Lieferregeln",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-25T20:03+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1642,7 +1643,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "tgt": {
 "a": 327.2036,
@@ -1651,7 +1652,7 @@
 "l": 230.0,
 "n": 61,
 "src": "Yahoo",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "ins": {
 "bN": 0,
@@ -1705,7 +1706,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "short": {
 "pf": 1.03,
@@ -1714,7 +1715,7 @@
 "prev": 94358323,
 "ins": 8.86,
 "date": "2026-11-30",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "pc": {
 "vol": 0.57,
@@ -1724,7 +1725,7 @@
 "po": 53795,
 "co": 87052,
 "exp": 4,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yfund": {
 "pf": 25.0847,
@@ -1736,14 +1737,14 @@
 "beta": 1.46,
 "de": 49.681,
 "cur": "USD",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-25T22:32+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1758,6 +1759,16 @@
 "tk": "GOOGL",
 "news": [
 {
+"id": "3bd3a753-ab35-36f0-8662-89b493997772",
+"t": "Spotify and YouTube have a Jan. 1 problem",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/media-advertising/articles/spotify-youtube-jan-1-problem-001700770.html",
+"ts": 1798244220,
+"de": "Spotify und YouTube haben ein Problem zum 1. Januar.",
+"s": "o",
+"r": 2
+},
+{
 "id": "09b20f7b-2ec9-3d50-86ba-030d74dbea9f",
 "t": "Michael Burry is buying a chip supplier to Google",
 "src": "TheStreet",
@@ -1768,13 +1779,13 @@
 "r": 2
 },
 {
-"id": "8cfb5cdd-284d-325f-9db3-6f3433e96a47",
+"id": "fh144878674",
 "t": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/opinion-cyber-names-okta-going-160757591.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=9595467d4ab56b3a530f2ae1f209d46196adc07720c11b1a866ed727e67e3800",
 "ts": 1798214877,
-"de": "Meinung: Cyber-Firmen wie Okta könnten zum Übernahmeziel werden; Microsoft und Alphabet haben das Geld.",
-"s": "p",
+"de": "Meinung: Cyber-Titel wie Okta stehen zum Verkauf; Microsoft und Alphabet haben Geld für Übernahmen.",
+"s": "o",
 "r": 2
 },
 {
@@ -1846,19 +1857,9 @@
 "de": "Alphabets TPU-Chips könnten das neue AWS werden, schlecht für Nvidias Preissetzungsmacht",
 "s": "p",
 "r": 3
-},
-{
-"id": "fh144874551",
-"t": "Google Stock Always Bounced Back After a Red Year. Can It in 2027?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=41c5d55f84a822bbe28a533787a836cc89bb552c101c3d6aa13fee1c162e7dac",
-"ts": 1798170303,
-"de": "Google-Aktie erholte sich nach jedem roten Jahr – kann sie das 2027 wieder schaffen?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-25T20:03+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1873,7 +1874,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "tgt": {
 "a": 391.7647,
@@ -1882,7 +1883,7 @@
 "l": 300.0,
 "n": 56,
 "src": "Yahoo",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "ins": {
 "bN": 0,
@@ -1922,7 +1923,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "short": {
 "pf": 1.49,
@@ -1931,7 +1932,7 @@
 "prev": 87622276,
 "ins": 1.65,
 "date": "2026-11-30",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "pc": {
 "vol": 0.45,
@@ -1941,11 +1942,11 @@
 "po": 30026,
 "co": 83952,
 "exp": 4,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yfund": {
 "pf": 18.9385,
-"pe": 15.3116,
+"pe": 15.2956,
 "mc": 3601035427840.0,
 "nm": 50.031,
 "gm": 60.857,
@@ -1953,14 +1954,14 @@
 "beta": 1.197,
 "de": 22.187,
 "cur": "USD",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4098,
 "n": 56
 },
-"at": "2026-12-25T22:32+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "TSLA": {
 "rd": {
@@ -3218,7 +3219,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-25T20:03+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "tgt": {
 "a": 462.1731,
 "md": 467.0,
@@ -3226,7 +3227,7 @@
 "l": 375.0,
 "n": 17,
 "src": "Yahoo",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yfund": {
 "pf": 14.4488,
@@ -3238,14 +3239,14 @@
 "beta": 0.645,
 "de": null,
 "cur": "EUR",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "hold",
 "mean": 2.9412,
 "n": 17
 },
-"at": "2026-12-25T22:32+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "RHM": {
 "tk": "RHM",
@@ -3341,7 +3342,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-25T20:03+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3349,7 +3350,7 @@
 "l": 880.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yfund": {
 "pf": 17.8263,
@@ -3361,14 +3362,14 @@
 "beta": 0.549,
 "de": 57.465,
 "cur": "EUR",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-25T22:32+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "SNDK": {
 "rd": {
@@ -5618,6 +5619,16 @@
 "r": 4
 },
 {
+"id": "fh144875713",
+"t": "S&P 500 Top Gainers and Losers in Today's US Session",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=d6ae6ba616378de4cf715f1e408ae722c40a8aef1404b89252da90e2c69325d8",
+"ts": 1798142736,
+"de": "S&P 500: Größte Gewinner und Verlierer der heutigen US-Sitzung.",
+"s": "o",
+"r": 2
+},
+{
 "id": "525fd194-4240-3590-9de8-8eb7fda0b9d2",
 "t": "Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading",
 "src": "GuruFocus.com",
@@ -5628,13 +5639,13 @@
 "r": 3
 },
 {
-"id": "a35b2b36-8e1e-30fd-b02e-a97d3cd80779",
+"id": "fh144866502",
 "t": "Coinbase, Circle and Block compared amid crypto equity rebound",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-circle-block-compared-amid-183942649.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=4eb010bb9dee1034a0af0c69101f9baccf76e2a9ae2640901c193c31915427a8",
 "ts": 1798137582,
-"de": "Coinbase, Circle und Block im Vergleich nach der Erholung bei Krypto-Aktien",
-"s": "o",
+"de": "Coinbase, Circle und Block im Vergleich während der Krypto-Aktienerholung.",
+"s": "p",
 "r": 2
 },
 {
@@ -5646,19 +5657,9 @@
 "de": "Mittagsbörse 24. Dez.: Märkte steigen nach Verlängerung des US-China-Handelsfriedens.",
 "s": "p",
 "r": 2
-},
-{
-"id": "fh144865640",
-"t": "How Wall Street adapted as NYSE moves into tokenized stocks",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=e935ca71d0b1d37ca045e4a5ffe67ae51e51c304778f2f30350103f075d0900a",
-"ts": 1798131600,
-"de": "Wie die Wall Street auf die Tokenisierung von Aktien durch die NYSE reagiert.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-25T22:02+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -5673,7 +5674,7 @@
 "sell": 1,
 "strongSell": 1
 },
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "tgt": {
 "a": 169.0189,
@@ -5682,7 +5683,7 @@
 "l": 85.0,
 "n": 35,
 "src": "Yahoo",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "ins": {
 "bN": 0,
@@ -5715,7 +5716,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "short": {
 "pf": 12.67,
@@ -5724,17 +5725,17 @@
 "prev": 22834387,
 "ins": 1.334,
 "date": "2026-11-30",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "pc": {
 "vol": 1.02,
 "oi": 0.5,
-"pv": 39878,
+"pv": 39877,
 "cv": 39225,
 "po": 103886,
 "co": 208321,
 "exp": 4,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yfund": {
 "pf": 40.8416,
@@ -5746,14 +5747,14 @@
 "beta": 3.407,
 "de": 49.395,
 "cur": "USD",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.8461,
 "n": 35
 },
-"at": "2026-12-25T22:02+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "RDDT": {
 "rd": {
@@ -11987,7 +11988,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-25T22:02+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -12002,7 +12003,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "tgt": {
 "a": 64.0,
@@ -12011,7 +12012,7 @@
 "l": 64.0,
 "n": 1,
 "src": "Yahoo",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "ins": {
 "bN": 0,
@@ -12022,7 +12023,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yfund": {
 "pf": 6.8285,
@@ -12034,14 +12035,14 @@
 "beta": 1.137,
 "de": 84.502,
 "cur": "USD",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": 1
 },
-"at": "2026-12-25T22:02+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -12147,7 +12148,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-25T22:02+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "tgt": {
 "a": 6.7571,
 "md": 7.15,
@@ -12155,7 +12156,7 @@
 "l": 4.5,
 "n": 14,
 "src": "Yahoo",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yfund": {
 "pf": 12.5516,
@@ -12167,14 +12168,14 @@
 "beta": 1.599,
 "de": 72.151,
 "cur": "GBP",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "hold",
 "mean": 2.9286,
 "n": 14
 },
-"at": "2026-12-25T22:02+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "KTOS": {
 "rd": {
@@ -12286,7 +12287,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-25T22:02+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12301,7 +12302,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "tgt": {
 "a": 70.88,
@@ -12310,7 +12311,7 @@
 "l": 45.0,
 "n": 25,
 "src": "Yahoo",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "ins": {
 "bN": 1,
@@ -12364,7 +12365,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "short": {
 "pf": 6.13,
@@ -12373,17 +12374,17 @@
 "prev": 10699458,
 "ins": 1.279,
 "date": "2026-11-30",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "pc": {
-"vol": 0.43,
+"vol": 0.42,
 "oi": 0.23,
-"pv": 1457,
+"pv": 1450,
 "cv": 3426,
-"po": 8849,
+"po": 8830,
 "co": 37979,
 "exp": 4,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yfund": {
 "pf": 30.1774,
@@ -12395,14 +12396,14 @@
 "beta": 1.243,
 "de": 7.128,
 "cur": "USD",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.32,
 "n": 25
 },
-"at": "2026-12-25T22:02+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "NBIS": {
 "rd": {
@@ -12517,7 +12518,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-25T22:02+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12532,7 +12533,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "tgt": {
 "a": 218.2727,
@@ -12541,7 +12542,7 @@
 "l": 84.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "ins": {
 "bN": 11,
@@ -12595,7 +12596,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "short": {
 "pf": 21.62,
@@ -12604,7 +12605,7 @@
 "prev": 50936747,
 "ins": 3.127,
 "date": "2026-11-30",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "pc": {
 "vol": 1.28,
@@ -12614,10 +12615,10 @@
 "po": 263438,
 "co": 310881,
 "exp": 4,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yfund": {
-"pf": -32.6131,
+"pf": -32.7457,
 "pe": null,
 "mc": 27875520512.0,
 "nm": 5.685,
@@ -12626,14 +12627,14 @@
 "beta": 1.659,
 "de": 130.875,
 "cur": "USD",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.9167,
 "n": 22
 },
-"at": "2026-12-25T22:02+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "AIR.DE": {
 "rd": {
@@ -12715,7 +12716,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-25T22:02+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "yfund": {
 "pf": 43.9248,
 "pe": 26.9744,
@@ -12726,14 +12727,14 @@
 "beta": 0.853,
 "de": 51.538,
 "cur": "EUR",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": null
 },
-"at": "2026-12-25T22:02+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "VRSK": {
 "rd": {
@@ -12815,7 +12816,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-25T22:02+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 8,
@@ -12830,7 +12831,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "tgt": {
 "a": 235.6356,
@@ -12839,7 +12840,7 @@
 "l": 195.0,
 "n": 18,
 "src": "Yahoo",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "ins": {
 "bN": 0,
@@ -12893,7 +12894,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "short": {
 "pf": 3.97,
@@ -12902,7 +12903,7 @@
 "prev": 4256392,
 "ins": 0.273,
 "date": "2026-11-30",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "pc": {
 "vol": null,
@@ -12912,7 +12913,7 @@
 "po": 423,
 "co": 553,
 "exp": 1,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yfund": {
 "pf": 24.7602,
@@ -12924,14 +12925,14 @@
 "beta": 0.649,
 "de": null,
 "cur": "USD",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.05,
 "n": 18
 },
-"at": "2026-12-25T22:02+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "CON.DE": {
 "rd": {
@@ -12953,7 +12954,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-25T22:02+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "tgt": {
 "a": 81.6667,
 "md": 81.0,
@@ -12961,26 +12962,26 @@
 "l": 74.0,
 "n": 12,
 "src": "Yahoo",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yfund": {
-"pf": 11.6299,
-"pe": 20.133,
-"mc": 15744471040.0,
+"pf": 11.7427,
+"pe": 19.9291,
+"mc": null,
 "nm": 4.572,
 "gm": 28.327,
 "rg": -11.4,
 "beta": 1.241,
 "de": 141.733,
 "cur": "EUR",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.6923,
 "n": 12
 },
-"at": "2026-12-25T22:02+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "TKO": {
 "rd": {
@@ -13092,7 +13093,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-25T22:02+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -13107,7 +13108,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "tgt": {
 "a": 233.6667,
@@ -13116,7 +13117,7 @@
 "l": 208.0,
 "n": 18,
 "src": "Yahoo",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "ins": {
 "bN": 0,
@@ -13170,7 +13171,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "short": {
 "pf": 11.22,
@@ -13179,7 +13180,7 @@
 "prev": 6966536,
 "ins": 18.464,
 "date": "2026-12-15",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "pc": {
 "vol": 0.51,
@@ -13189,11 +13190,11 @@
 "po": 2609,
 "co": 2739,
 "exp": 1,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yfund": {
 "pf": 51.8635,
-"pe": 60.3856,
+"pe": 60.7086,
 "mc": 42821369856.0,
 "nm": 5.183,
 "gm": 60.322,
@@ -13201,14 +13202,14 @@
 "beta": 0.619,
 "de": 59.727,
 "cur": "USD",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.5,
 "n": 18
 },
-"at": "2026-12-25T22:02+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "CVNA": {
 "rd": {
@@ -15654,6 +15655,26 @@
 "tk": "AVGO",
 "news": [
 {
+"id": "0be8e121-2b55-334c-9ba3-8f5b406c154b",
+"t": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-broadcom-avgo-ai-230904051.html",
+"ts": 1798240144,
+"de": "So reagieren Investoren auf das Wachstum von Broadcom (AVGO) bei KI-Chips.",
+"s": "p",
+"r": 2
+},
+{
+"id": "7c7a2354-2ebe-315e-8110-0a61d22283ae",
+"t": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-growth-require-action-220749950.html",
+"ts": 1798236469,
+"de": "Erfordert das KI-Chip-Wachstum Handlungen von Broadcom-(AVGO)-Investoren?",
+"s": "o",
+"r": 2
+},
+{
 "id": "09b20f7b-2ec9-3d50-86ba-030d74dbea9f",
 "t": "Michael Burry is buying a chip supplier to Google",
 "src": "TheStreet",
@@ -15704,16 +15725,6 @@
 "r": 2
 },
 {
-"id": "9a8fde8d-1597-3faa-8abe-994de498cb58",
-"t": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html",
-"ts": 1798198635,
-"de": "KI-Chips heute: Nvidia ändert Zahlungsbedingungen angesichts finanzieller Prüfung",
-"s": "o",
-"r": 2
-},
-{
 "id": "fh144877247",
 "t": "Broadcom Could Miss My 2028 EPS Estimate By $3 And Still Be A $500 Stock",
 "src": "SeekingAlpha",
@@ -15742,19 +15753,9 @@
 "de": "Nvidia will ein „größeres 2-Billionen“-Modell veröffentlichen und konkurriert so mit seinen Kunden.",
 "s": "o",
 "r": 2
-},
-{
-"id": "019e7d89-8966-313c-9507-9d94fb4ce430",
-"t": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-just-bought-broadcom-063102528.html",
-"ts": 1798180262,
-"de": "Michael Burry kaufte gerade Broadcom-Aktie und stieg bei Nvidia aus",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-25T22:02+00:00",
+"newsAsOf": "2026-12-26T01:02+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 36,
@@ -15769,7 +15770,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "tgt": {
 "a": 502.0651,
@@ -15778,7 +15779,7 @@
 "l": 350.0,
 "n": 47,
 "src": "Yahoo",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "ins": {
 "bN": 0,
@@ -15832,7 +15833,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "short": {
 "pf": 1.29,
@@ -15841,7 +15842,7 @@
 "prev": 51943604,
 "ins": 1.954,
 "date": "2026-11-30",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "pc": {
 "vol": 0.55,
@@ -15851,7 +15852,7 @@
 "po": 41221,
 "co": 63007,
 "exp": 4,
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yfund": {
 "pf": 12.9308,
@@ -15863,14 +15864,14 @@
 "beta": 1.503,
 "de": 51.901,
 "cur": "USD",
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.2941,
 "n": 47
 },
-"at": "2026-12-25T22:02+00:00"
+"at": "2026-12-26T01:02+00:00"
 },
 "FOXA": {
 "rd": {
