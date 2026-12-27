@@ -3,8 +3,8 @@
 
 Prüft Kurse (je Aktie), Signale, Bewertung, Nasdaq-Entdecker, News, Analystendaten
 und ob die GitHub-Abläufe pünktlich gelaufen sind. Ergebnis: data/health.json (die
-Webseite zeigt es an). Bei Problemen kommt eine Telegram-Warnung – pro Problem höchstens
-einmal am Tag, und eine Entwarnung, sobald wieder alles stimmt.
+Webseite zeigt es an). Bei Problemen kommt eine Telegram-Warnung – 🔴 höchstens einmal am Tag,
+🟠 nur einmal bis zur Entwarnung (oder wenn weitere Werte betroffen sind).
 
 Umgebung: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, GITHUB_TOKEN, GITHUB_REPOSITORY (in Actions automatisch)
 Optional: HEALTH_TEST=1 -> Bericht immer senden.
@@ -16,6 +16,7 @@ import urllib.request
 from datetime import date, datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from boerse import exchange, last_open, prev_open  # noqa: E402
 from notify import BERLIN, PAGE, esc, send  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -31,19 +32,19 @@ def load(name):
         return None
 
 
-def prev_bday(d):
-    d -= timedelta(days=1)
-    while d.weekday() >= 5:
-        d -= timedelta(days=1)
-    return d
-
-
-def expected_close(now):
-    """Letzter Handelstag, dessen Schlusskurs inzwischen da sein sollte (Update läuft werktags 23:40 Uhr)."""
+def expected_close(now, ex="US"):
+    """Letzter Handelstag der Börse, dessen Schlusskurs inzwischen da sein sollte (Update läuft werktags 23:40 Uhr)."""
     d = now.date()
-    if d.weekday() < 5 and (now.hour, now.minute) >= (23, 55):
-        return d
-    return prev_bday(d)
+    return last_open(d if (now.hour, now.minute) >= (23, 55) else d - timedelta(days=1), ex)
+
+
+def oldest_ok(now, ex):
+    """Ältester Schlusskurs, der noch in Ordnung ist."""
+    exp = expected_close(now, ex)
+    if ex is None:                       # Börse ohne hinterlegte Feiertage (z. B. Korea): eine Woche Spielraum
+        return exp - timedelta(days=7)
+    # bis 3 Uhr darf der Abend-Lauf noch ausstehen, danach muss der letzte Handelstag da sein
+    return prev_open(exp, ex) if now.hour < 3 or (now.hour, now.minute) >= (23, 55) else exp
 
 
 def hours_since(iso, now):
@@ -74,11 +75,14 @@ def main():
     now_u = datetime.now(timezone.utc)
     now = now_u.astimezone(BERLIN)
     exp = expected_close(now)
-    allow = prev_bday(exp)          # einen Handelstag Puffer (Feiertage, Auslandsbörsen)
+    allow = oldest_ok(now, "US")
     items = []
 
-    def add(area, status, text, as_of=None):
+    names = {}       # Bereich -> einzeln betroffene Werte (kommt einer dazu, wird neu gewarnt)
+
+    def add(area, status, text, as_of=None, what=()):
         items.append({"area": area, "status": status, "text": text, "asOf": as_of})
+        names[area] = sorted(what)
 
     # --- Kurse je Aktie ---
     P = load("prices.json") or {}
@@ -88,12 +92,14 @@ def main():
         add("Kurse", "bad", "prices.json fehlt oder ist leer")
     else:
         latest = max(p.get("asOf", "") for p in stocks.values())
-        old = sorted(tk for tk, p in stocks.items() if p.get("asOf", "") < allow.isoformat())
+        ex = {x["tk"]: exchange(x.get("yahoo", x["tk"])) for x in wl}
+        old = sorted(tk for tk, p in stocks.items() if p.get("asOf", "") < oldest_ok(now, ex.get(tk, "US")).isoformat())
         missing = sorted(x["tk"] for x in wl if x["tk"] not in stocks)
         if latest < allow.isoformat():
             add("Kurse", "bad", f"Letzter Schlusskurs vom {latest} – erwartet {exp.isoformat()}", latest)
         elif old or missing:
-            add("Kurse", "warn", "Veraltet: " + ", ".join(old + [f"{t} (fehlt)" for t in missing]), latest)
+            add("Kurse", "warn", "Veraltet: " + ", ".join(old + [f"{t} (fehlt)" for t in missing]), latest,
+                what=old + missing)
         else:
             add("Kurse", "ok", f"Alle {len(stocks)} Werte mit Schlusskurs vom {latest}", latest)
         # Bewertung / Fundamentaldaten
@@ -238,7 +244,7 @@ def main():
         if h is None or h > 3:
             add("Marktumfeld", "warn", f"Ampel seit {h:.0f} h nicht berechnet" if h else "Ampel nie berechnet", M.get("updated"))
         elif stale:
-            add("Marktumfeld", "warn", "Veraltete Indikatoren: " + ", ".join(stale), M.get("updated"))
+            add("Marktumfeld", "warn", "Veraltete Indikatoren: " + ", ".join(stale), M.get("updated"), what=stale)
         else:
             add("Marktumfeld", "ok", f"{M.get('label')} · {len(M.get('items', []))} Indikatoren aktuell (Yahoo, FRED u. a.)", M.get("updated"))
 
@@ -269,8 +275,18 @@ def main():
     # --- Ergebnis ---
     bad = [i for i in items if i["status"] != "ok"]
     prev = load("health.json") or {}
-    sent = {k: v for k, v in (prev.get("sent") or {}).items() if v == now.date().isoformat()}
-    new_bad = [i for i in bad if i["area"] not in sent]
+    today_s = now.date().isoformat()
+    bad_areas = {i["area"] for i in bad}
+    # sent: Bereich -> {"d": Tag der letzten Warnung, "what": gemeldete Werte}; ältere Dateien enthalten nur den Tag
+    sent = {k: v if isinstance(v, dict) else {"d": v, "what": names.get(k, [])} for k, v in (prev.get("sent") or {}).items()}
+    sent = {k: v for k, v in sent.items() if k in bad_areas or v["d"] == today_s}
+
+    def is_new(i):
+        """🔴 täglich, 🟠 nur einmal bis zur Entwarnung – oder wenn weitere Werte betroffen sind."""
+        s = sent.get(i["area"])
+        return not s or (i["status"] == "bad" and s["d"] != today_s) or bool(set(names[i["area"]]) - set(s["what"]))
+
+    new_bad = [i for i in bad if is_new(i)]
     recovered = bool(prev.get("bad")) and not bad
     for i in items:
         print(f"  {'✓' if i['status'] == 'ok' else '⚠' if i['status'] == 'warn' else '✗'} {i['area']}: {i['text']}")
@@ -282,7 +298,7 @@ def main():
                + ("\n".join(lines) if lines else "✅ Alle Daten aktuell, alle Abläufe pünktlich.")
                + f"\n\n👉 <a href=\"{PAGE}\">Scanner öffnen</a>")
         for i in new_bad:
-            sent[i["area"]] = now.date().isoformat()
+            sent[i["area"]] = {"d": today_s, "what": sorted({*names[i["area"]], *(sent.get(i["area"]) or {}).get("what", [])})}
     elif recovered:
         msg = f"✅ <b>Scanner-Check</b> · {now:%d.%m. %H:%M} Uhr\nAlles wieder aktuell, alle Abläufe pünktlich."
     out = {"checked": now_u.isoformat(timespec="minutes"), "ok": not bad, "bad": len(bad), "items": items, "sent": sent}

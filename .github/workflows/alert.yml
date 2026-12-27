@@ -28,6 +28,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          # neuester Stand statt des Stands beim Auslösen (sonst arbeitet ein wartender Lauf mit alten Daten)
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v6
         with:
@@ -188,13 +191,6 @@ jobs:
         run: python scripts/health.py
 
       - name: Meldestand speichern (gegen Doppelmeldungen)
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/profile.json data/score.json data/health.json data/de_quotes.json data/de_symbols.json data/telegram_state.json data/sectors.json data/prices.json data/signals.json data/lf_state.json; do if [ -f "$f" ]; then git add "$f"; fi; done
-          if git diff --cached --quiet; then
-            echo "Keine Änderungen."
-          else
-            git commit -m "Eilmeldung-Status $(date -u +%Y-%m-%dT%H:%M)"
-            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
-          fi
+        run: >-
+          bash scripts/save_data.sh "Eilmeldung-Status $(date -u +%Y-%m-%dT%H:%M)"
+          data/alert_state.json data/news_state.json data/details.json data/analysis.json data/market.json data/sec.json data/congress.json data/profile.json data/score.json data/health.json data/de_quotes.json data/de_symbols.json data/telegram_state.json data/sectors.json data/prices.json data/signals.json data/lf_state.json

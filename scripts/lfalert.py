@@ -60,6 +60,14 @@ def main():
         old = None
     ins, outs = [], []
     if old is not None:
+        # Datenlücke bei Yahoo: ein Signal, das älter ist als das zuletzt gemeldete, ist keine Neuigkeit
+        for tk, s in cur.items():
+            o = old.get(tk) or {}
+            known = (o.get("since") if o.get("st") == "long" else o.get("exit")) or ""
+            now_d = (s["since"] if s["st"] == "long" else s["exit"]) or ""
+            if s["st"] != o.get("st") and known and now_d < known:
+                print(f"  ~ {tk}: Signal vom {now_d or '?'} ist älter als das gemeldete vom {known} – ignoriert")
+                cur[tk] = o
         for tk, s in sorted(cur.items()):
             o = old.get(tk)
             if not o:
