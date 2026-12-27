@@ -15,6 +15,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections import Counter
 from datetime import datetime
 from datetime import timedelta, timezone
 
@@ -93,7 +94,9 @@ def load_discover():
 
 def build_messages(data, prices, market, now):
     acts = data.get("actions", [])
-    as_of = max((p.get("asOf", "") for p in prices.values()), default="")
+    # häufigstes Datum: einzelne Auslandsbörsen (Korea) sind morgens schon einen Tag weiter
+    days = Counter(p["asOf"] for p in prices.values() if p.get("asOf"))
+    as_of = days.most_common(1)[0][0] if days else ""
     out = [f"📊 <b>Aktien-Scanner</b> · {WD[now.weekday()]} {now:%d.%m.}"]
     if as_of:
         d = datetime.fromisoformat(as_of)

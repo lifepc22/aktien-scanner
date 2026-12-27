@@ -223,6 +223,7 @@ def fmt(x, nd=2):
 
 
 MARKET = [("^NDX", "Nasdaq 100"), ("^GSPC", "S&P 500"), ("^GDAXI", "DAX"), ("^VIX", "VIX")]
+MARKET_CHART = {"^NDX": "INDEX_NDX", "^GSPC": "INDEX_GSPC", "^GDAXI": "INDEX_GDAXI", "^VIX": "INDEX_VIX"}
 
 LEVELS = ["danger", "warn", "buy", "watch", "hold"]
 LABELS = {
@@ -368,6 +369,34 @@ def volume_note(vi, chg):
 
 def chart_file(tk):
     return os.path.join(CHARTS, "".join(ch if ch.isalnum() else "_" for ch in tk) + ".json")
+
+
+def fill_missing_days(tk, vrows):
+    """Handelstage ergänzen, die Yahoo gerade nicht liefert, die wir aber schon gespeichert haben.
+
+    Nachts fehlt bei Yahoo teils der letzte US-Handelstag; ohne Ergänzung würden neuere Kurse durch ältere
+    ersetzt und falsche Signale entstehen. Quelle ist die Chartdatei des letzten Tageslaufs. Nur die letzten
+    10 Kalendertage vor heute und nur, wenn der Tag davor zum gespeicherten Kurs passt (sonst z. B. Split)."""
+    try:
+        with open(chart_file(tk), encoding="utf-8") as f:
+            stored = json.load(f)["d"]
+    except Exception:  # noqa: BLE001
+        return vrows
+    today = datetime.now(timezone.utc).date()
+    have = {r[0]: r for r in vrows}
+    known = {date.fromisoformat(d): (c, v) for d, c, v in stored}
+    added = []
+    for d in sorted(known):
+        if d in have or not today - timedelta(days=10) <= d < today:
+            continue
+        before = max((x for x in have if x < d), default=None)
+        if before not in known or abs(have[before][1] / known[before][0] - 1) > 0.005:
+            continue
+        have[d] = (d, known[d][0], int(known[d][1] or 0))
+        added.append(d.isoformat())
+    if added:
+        print(f"    ~ {tk}: bei Yahoo fehlende Tage aus eigenem Bestand ergänzt: {', '.join(added)}")
+    return [have[d] for d in sorted(have)]
 
 
 def write_chart(tk, symbol, daily, cur):
@@ -528,11 +557,12 @@ def main():
                 earnings[sym] = d
     print(f"Finnhub: {'Key gesetzt' if key else 'kein Key'}, {len(earnings)} Earnings-Termine in 100 Tagen")
 
-    old_stocks, old_spx = {}, None
+    old_stocks, old_spx, old_market = {}, None, {}
     try:
         with open(os.path.join(DATA, "prices.json"), encoding="utf-8") as f:
             old_all = json.load(f)
         old_stocks, old_spx = old_all.get("stocks", {}), old_all.get("spxRs")
+        old_market = old_all.get("market", {})
     except Exception:  # noqa: BLE001
         pass
 
@@ -541,22 +571,38 @@ def main():
     for sym, label in MARKET:
         try:
             rows, meta = yahoo_history(sym, with_volume=True)
+            rows = fill_missing_days(MARKET_CHART[sym], rows)
+            if rows[-1][0].isoformat() < (old_market.get(label) or {}).get("asOf", ""):
+                raise ValueError(f"Yahoo liefert nur Daten bis {rows[-1][0]}")
             c = [r[1] for r in rows]
             if sym == "^GSPC":  # Vergleichsmaßstab für die relative Stärke (Minervini)
                 spx_rs = rs_raw(c)
                 spx_map = {r[0].isoformat(): r[1] for r in rows}
-            if sym == "^NDX" and not INTRADAY:   # Vergleichslinie im Chart
-                write_chart("INDEX_NDX", sym, rows, meta.get("currency"))
+            if not INTRADAY:   # Nasdaq: Vergleichslinie im Chart; alle: eigener Bestand für fehlende Tage
+                write_chart(MARKET_CHART[sym], sym, rows, meta.get("currency"))
             market[label] = {"price": round(c[-1], 2), "chg": round((c[-1] / c[-2] - 1) * 100, 2),
                              "asOf": rows[-1][0].isoformat()}
             rows = [r[:2] for r in rows]
             print(f"  ✓ Markt {label}: {c[-1]:.2f}")
         except Exception as e:  # noqa: BLE001
             print(f"  ✗ Markt {label}: {e}")
+            if old_market.get(label):       # letzten Stand behalten
+                market[label] = old_market[label]
 
     if spx_rs is None:
         spx_rs = old_spx                    # S&P 500 nicht geladen: letzten Vergleichswert nehmen
     prices, signals, failed, actions = {}, [], [], []
+
+    def keep_old(item):
+        """Letzten Stand samt Handlungshinweis übernehmen."""
+        tk = item["tk"]
+        o = prices[tk] = old_stocks[tk]
+        oa = o.get("action") or {}
+        if oa.get("lvl", "hold") != "hold":
+            actions.append({"tk": tk, "name": item.get("name", tk),
+                            **{k: oa.get(k) for k in ("lvl", "label", "why", "idea", "stop", "new")},
+                            "val": (o.get("val") or {}).get("lvl"), "rvol": (o.get("vol") or {}).get("rvol")})
+
     for item in wl:
         tk, ysym = item["tk"], item.get("yahoo", item["tk"])
         try:
@@ -565,7 +611,13 @@ def main():
             print(f"  ✗ {tk} ({ysym}): {e}")
             failed.append(tk)
             if old_stocks.get(tk):          # letzten Stand behalten statt die Aktie von der Seite zu nehmen
-                prices[tk] = old_stocks[tk]
+                keep_old(item)
+            continue
+        vrows = fill_missing_days(tk, vrows)
+        o = old_stocks.get(tk) or {}
+        if vrows[-1][0].isoformat() < o.get("asOf", ""):   # nie neuere Kurse durch ältere ersetzen
+            print(f"  ~ {tk}: Yahoo liefert nur Daten bis {vrows[-1][0]}, Stand {o['asOf']} bleibt")
+            keep_old(item)
             continue
         if not INTRADAY:
             try:
@@ -616,7 +668,6 @@ def main():
             elif act["lvl"] in ("danger", "warn"):
                 act["why"].append("Dazu: hoch bewertet")
         # "neu" = Stufe anders als am vorherigen Handelstag (Wiederholungslauf am selben Tag behält den Vergleich)
-        o = old_stocks.get(tk) or {}
         oa = o.get("action") or {}
         prev_lvl = oa.get("prevLvl") if o.get("asOf") == rows[-1][0].isoformat() else oa.get("lvl")
         act["prevLvl"] = prev_lvl

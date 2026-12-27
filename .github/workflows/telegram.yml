@@ -21,6 +21,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          # neuester Stand statt des Stands beim Auslösen (sonst arbeitet ein wartender Lauf mit alten Daten)
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v6
         with:

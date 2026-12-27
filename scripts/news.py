@@ -4,7 +4,8 @@
 Stündlich: holt aktuelle Marktnachrichten und Firmennachrichten zu den
 Watchlist-Aktien von Finnhub. Claude Haiku bewertet die neuen Schlagzeilen
 streng (1–10); nur echte Marktbeweger (ab 8) gehen als Eilmeldung raus.
-Jede Nachricht wird nur einmal gemeldet (data/news_state.json).
+Jede Nachricht wird nur einmal gemeldet, dasselbe Thema nur bei einer wirklich neuen Entwicklung
+(data/news_state.json).
 
 Umgebungsvariablen: FINNHUB_KEY, ANTHROPIC_API_KEY, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
 Optional: NEWS_MIN_SCORE (Standard 8), NEWS_TEST=1 (zeigt Bewertung, sendet die beste Meldung)
@@ -26,6 +27,7 @@ WATCHLIST = os.path.join(ROOT, "data", "watchlist.json")
 MODEL = "claude-haiku-5-5"
 FH = "https://finnhub.io/api/v1/"
 MAX_AGE_H = 3          # nur Nachrichten der letzten 3 Stunden
+SENT_DAYS = 3          # so lange gilt eine gemeldete Nachricht als bekannt
 MAX_CANDIDATES = 120   # Obergrenze pro Lauf (Kosten)
 
 SYSTEM = (
@@ -40,7 +42,11 @@ SYSTEM = (
     "Werbung, Rückblicke, Ratgeber, Gerüchte ohne Quelle und Wiederholungen bekannter Themen höchstens 5. "
     "Sei streng: an einem normalen Tag erreicht keine oder höchstens eine Meldung 8. "
     "Gib für jede Meldung eine deutsche Kurzfassung (ein Satz, max. 25 Wörter) und in wenigen Wörtern, "
-    "welche Aktien oder Märkte betroffen sind. Erfinde nichts, was nicht in Schlagzeile/Zusammenfassung steht."
+    "welche Aktien oder Märkte betroffen sind. "
+    "Setze wiederholung auf true, wenn das Ereignis schon in der Liste der bereits gemeldeten Eilmeldungen steht "
+    "oder eine andere Meldung dieser Liste dasselbe Ereignis besser beschreibt – auch bei anderer Quelle, anderem "
+    "Wortlaut, Hintergrund oder bloßer Kursreaktion darauf. Setze es auf false, wenn sich die Lage wirklich ändert "
+    "(z. B. Gesetz tritt in Kraft, Veto, neue Gegenmaßnahme, deutlich größerer Schaden). Erfinde nichts, was nicht in Schlagzeile/Zusammenfassung steht."
 )
 
 SCHEMA = {
@@ -55,8 +61,9 @@ SCHEMA = {
                     "score": {"type": "integer"},
                     "de": {"type": "string"},
                     "betrifft": {"type": "string"},
+                    "wiederholung": {"type": "boolean"},
                 },
-                "required": ["n", "score", "de", "betrifft"],
+                "required": ["n", "score", "de", "betrifft", "wiederholung"],
                 "additionalProperties": False,
             },
         }
@@ -90,6 +97,7 @@ def main():
     seen = {k: v for k, v in state.get("seen", {}).items()
             if v >= (now - timedelta(days=4)).strftime("%Y-%m-%d")}
     first_run = not seen
+    sent = [s for s in state.get("sent", []) if s["d"] >= (now - timedelta(days=SENT_DAYS)).strftime("%Y-%m-%d")]
 
     with open(WATCHLIST, encoding="utf-8") as f:
         wl = json.load(f)["tickers"]
@@ -142,7 +150,9 @@ def main():
                 max_tokens=8000,
                 output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
                 system=SYSTEM + "\n\nWatchlist: " + wl_txt,
-                messages=[{"role": "user", "content": "Bewerte diese Meldungen:\n" + "\n".join(lines)}],
+                messages=[{"role": "user", "content": "Bereits gemeldete Eilmeldungen:\n"
+                           + ("\n".join(f"- {s['d']}: {s['de']}" for s in sent) or "(keine)")
+                           + "\n\nBewerte diese Meldungen:\n" + "\n".join(lines)}],
             )
             if resp.stop_reason == "refusal":
                 print("  ! Bewertung abgelehnt")
@@ -152,7 +162,9 @@ def main():
                     if 0 <= it["n"] < len(cand):
                         if it["score"] >= 7 or test:
                             print(f"  {it['score']:>2} · {cand[it['n']]['headline'][:100]}")
-                        if it["score"] >= min_score:
+                        if it["score"] >= min_score and it["wiederholung"] and not test:
+                            print("     → Thema schon gemeldet, keine neue Eilmeldung")
+                        elif it["score"] >= min_score:
                             hits.append((it, cand[it["n"]]))
                 if test and not hits and data.get("items"):
                     best = max(data["items"], key=lambda x: x["score"])
@@ -165,14 +177,16 @@ def main():
     elif first_run and cand:
         print("Erster Lauf: vorhandene Meldungen nur gemerkt, nichts gesendet.")
 
-    state["seen"] = seen
+    hits.sort(key=lambda h: -h[0]["score"])
+    if not test:
+        sent += [{"d": day, "de": it["de"] or n["headline"]} for it, n in hits[:5]]
+    state["seen"], state["sent"] = seen, sent
     with open(STATE, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=0, sort_keys=True)
 
     if not hits:
         print("Keine ganz wichtige Nachricht – keine Meldung.")
         return
-    hits.sort(key=lambda h: -h[0]["score"])
     loc = datetime.now(BERLIN)
     parts = []
     for it, n in hits[:5]:

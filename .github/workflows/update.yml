@@ -23,6 +23,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          # neuester Stand statt des Stands beim Auslösen (sonst arbeitet ein wartender Lauf mit alten Daten)
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v6
         with:
@@ -48,14 +51,6 @@ jobs:
           python scripts/texts.py
 
       - name: Daten committen
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/prices.json data/signals.json data/charts
-          for f in data/texts.json data/discover.json data/universe.json; do if [ -f "$f" ]; then git add "$f"; fi; done
-          if git diff --cached --quiet; then
-            echo "Keine Änderungen."
-          else
-            git commit -m "Kursdaten $(date -u +%Y-%m-%d)"
-            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
-          fi
+        run: >-
+          bash scripts/save_data.sh "Kursdaten $(date -u +%Y-%m-%d)"
+          data/prices.json data/signals.json data/charts data/texts.json data/discover.json data/universe.json
