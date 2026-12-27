@@ -275,13 +275,13 @@
   "risiken": "Die Bewertung ist hoch, das Kurs-Gewinn-Verhältnis liegt deutlich über dem erwarteten Gewinnwachstum. Die Verschuldung ist mit einem Schulden/Eigenkapital-Verhältnis von 3,76 hoch."
  },
  "AMT": {
-  "asOf": "2026-12-24T22:47+00:00",
+  "asOf": "2026-12-27T23:05+00:00",
   "basis": "2026-12-24",
-  "bilanz": "hohe Verschuldung, sehr profitabel",
+  "bilanz": "hohe Verschuldung, starke Marge",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Neues 52-Wochen-Hoch, Trend positiv",
+    "text": "Nettomarge 30,1 %, Bruttomarge 73,5 %",
     "typ": "ok"
    },
    {
@@ -289,15 +289,15 @@
     "typ": "warn"
    },
    {
-    "text": "Schulden/Eigenkapital 10,69, hohe Verschuldung",
+    "text": "Gewinn je Aktie Quartal -9,6 % zum Vorjahr",
     "typ": "bad"
    }
   ],
-  "fazit": "American Tower notiert mit 204,29 USD auf einem neuen 52-Wochen-Hoch, der Kurs liegt über SMA 50 und SMA 200, das Signal lautet Einstieg prüfen. Bewertet ist die Aktie ambitioniert: PEG 2,1, KGV ttm 28,1 und KUV 8,5. Analysten sehen im Schnitt 217,83 USD Kursziel (6,6 % Potenzial) bei 26 Stimmen überwiegend positiv. Das wichtigste Thema ist die Goldman-Sachs-Anhebung des Kursziels auf 220 USD; das letzte Quartal verfehlte die Gewinnerwartung leicht um 1,1 %.",
+  "fazit": "American Tower notiert mit 204,29 USD auf einem neuen 52-Wochen-Hoch und liegt über SMA 50 und SMA 200, das Signal lautet Chance mit Einstieg prüfen. Die Bewertung gilt als ambitioniert (KGV ttm 28,6, PEG 2,1), das Analystenkursziel von 217,83 USD liegt 6,6 % darüber. Die Mehrheit der 24 Analysten rät zum Kauf. Das wichtigste Thema ist die Zahlung von 525 Millionen Dollar durch Dish.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie sank im letzten Quartal um 9,6 % zum Vorjahr, und die Verschuldung ist mit einem Schulden/Eigenkapital-Verhältnis von 10,69 hoch. Zudem wurden Schuldenrisiken zum Start 2027 genannt."
+  "risiken": "Das letzte Quartal verfehlte die Gewinnerwartung leicht (-1,1 %), der Gewinn je Aktie sank gegenüber dem Vorjahr um 9,6 %. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 10,69 hoch."
  },
  "AMZN": {
   "asOf": "2026-12-26T15:34+00:00",
@@ -425,54 +425,54 @@
   "risiken": "Neue China-Chip-Regeln könnten den Umsatz laut Berichten um 10 bis 20 Prozent beeinflussen. Die Bewertung ist mit einem KGV von 46 anspruchsvoll, falls Wachstum und Gewinne nachlassen."
  },
  "AVGO": {
-  "asOf": "2026-12-24T23:05+00:00",
+  "asOf": "2026-12-27T23:05+00:00",
   "basis": "2026-12-24",
-  "bilanz": "Hohe Marge, moderate Verschuldung",
+  "bilanz": "Hohe Margen, moderate Verschuldung",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Nettomarge 42,7 %, Bruttomarge 68,6 %",
+    "text": "Nettomarge 42,7 %, Umsatz im Quartal +97 %",
     "typ": "ok"
    },
    {
-    "text": "Insider verkauften 250 Mio. USD",
+    "text": "Insider verkauften für 276 Mio. USD",
     "typ": "warn"
    },
    {
-    "text": "Analysten: 53 von 57 positiv",
-    "typ": "ok"
+    "text": "Kurs 17 % unter dem 52-Wochen-Hoch",
+    "typ": "bad"
    }
   ],
-  "fazit": "Broadcom notiert bei 398,38 USD, rund 17 % unter dem 52-Wochen-Hoch, ohne klares Trend-Signal. Die Bewertung gilt als fair: KGV ttm 40,9, erwartetes KGV 12,9, PEG 0,63 bei starkem Wachstum von 96 % im Quartal. Analysten sehen im Schnitt 502 USD Kursziel (ca. 26 % Potenzial), 53 der 57 Empfehlungen lauten Kaufen. Im Fokus stehen Berichte, dass Michael Burry seine Position in Broadcom ausbaut.",
+  "fazit": "Broadcom notiert bei 398,38 USD, rund 17 % unter dem 52-Wochen-Hoch, ein klares Trendsignal liegt nicht vor. Die Bewertung wird als fair eingestuft, das KGV liegt bei 42, der PEG bei 0,63. Analysten sehen im Schnitt ein Kursziel von 502 USD, rund 26 % über dem Kurs, bei überwiegend Kaufempfehlungen. Das wichtigste Thema in den News ist die KI-Chip-Nachfrage, begleitet von Berichten über einen Burry-Kauf und einen 43-Mrd.-Dollar-Backstop.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Insiderverkäufe von 250 Mio. USD in 90 Tagen und ein bevorstehendes Chip-Exportkontrollgesetz gegen China könnten belasten. Das hohe Zinsniveau (US-Zins 10 Jahre 5,03 %) und ein Beta von 1,41 erhöhen zusätzlich die Schwankungsanfälligkeit."
+  "risiken": "Die Bewertung liegt auf Gewinnbasis weiterhin hoch, und die Insider verkauften in den letzten 90 Tagen für rund 276 Mio. USD ohne Käufe. Das Beta von 1,43 bedeutet stärkere Schwankungen als der Markt."
  },
  "AXON": {
-  "asOf": "2026-12-24T22:47+00:00",
+  "asOf": "2026-12-27T23:05+00:00",
   "basis": "2026-12-24",
-  "bilanz": "Netto-Cash, Liquidität stark",
+  "bilanz": "Netto-Cash, solide Liquidität",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "KGV 136 bei schrumpfendem Gewinn",
+    "text": "Unter SMA 200, Abwärtstrend",
     "typ": "bad"
    },
    {
-    "text": "Unter 200-Tage-Linie im Abwärtstrend",
-    "typ": "warn"
+    "text": "KGV 139 bei schrumpfendem Gewinn",
+    "typ": "bad"
    },
    {
-    "text": "Analysten mehrheitlich kaufen, Ø-Ziel 521,85 USD",
+    "text": "Umsatz im Quartal plus 27,8 %",
     "typ": "ok"
    }
   ],
-  "fazit": "Die Aktie liegt 31,8 % unter ihrem 52-Wochen-Hoch und notiert unter der 200-Tage-Linie im Abwärtstrend, das Signal lautet absichern. Mit einem KGV von 136 gilt sie als teuer, nach einem Quartal unter den Erwartungen. Analysten sehen im Schnitt ein Kursziel von 521,85 USD, rund 18,5 % über dem Kurs. Das wichtigste Thema sind die gesenkten Kursziele, etwa von Goldman Sachs auf 555 USD.",
+  "fazit": "Axon notiert bei 440,53 USD und liegt etwa 32 % unter dem 52-Wochen-Hoch. Die Aktie handelt unter der 200-Tage-Linie im Abwärtstrend, das Signal ist Warnung. Mit einem KGV von 139 gilt sie als teuer, die Analysten sehen im Schnitt 18 % Potenzial bis zu einem Kursziel von 520,85 USD. Aktuell dominiert die Meldung, dass die Aktie 2026 rund 22 % verloren hat, während Motorola deutlich zulegte; die Zahlen des letzten Quartals verfehlten die Erwartungen.",
   "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Das letzte Quartal verfehlte die Gewinnerwartung um 10,6 %, und der Gewinn schrumpft. Die Free-Cashflow-Marge liegt nur bei 2,4 %, und die Aktienanzahl stieg zum Vorjahr um 3,2 %."
+  "risiken": "Der Gewinn je Aktie verfehlte die Erwartung im letzten Quartal um 10,6 %, der Gewinn schrumpft. Die Leerverkaufsquote liegt bei 8,9 % des Streubesitzes, und das Put/Call-Verhältnis von 1,34 zeigt vorsichtige Anleger."
  },
  "BABA": {
   "asOf": "2026-12-27T19:06+00:00",
@@ -525,29 +525,29 @@
   "risiken": "Die Leerverkaufsquote liegt bei 9,17 % des Streubesitzes und die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,38 erhöht. Der Beta-Wert von 3,72 zeigt starke Kursschwankungen."
  },
  "BR": {
-  "asOf": "2026-12-24T22:47+00:00",
+  "asOf": "2026-12-27T23:05+00:00",
   "basis": "2026-12-24",
   "bilanz": "Solide Marge, moderate Verschuldung",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Letztes Quartal über Gewinnerwartung",
+    "text": "Letztes Quartal Gewinn je Aktie über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Gewinn je Aktie im Quartal stark gesunken",
+    "text": "Gewinn je Aktie im Quartalsvergleich -40,8 %",
     "typ": "warn"
    },
    {
-    "text": "Schulden zu Eigenkapital bei 1,28",
-    "typ": "warn"
+    "text": "Leerverkaufsquote moderat bei 4,34 %",
+    "typ": "ok"
    }
   ],
-  "fazit": "Broadridge notiert mit 198,3 USD rund 13 % unter dem 52-Wochen-Hoch, liegt aber über SMA 50 und SMA 200 und zeigt damit einen Aufwärtstrend. Die Bewertung wird als fair eingestuft (KGV 21, PEG 1,4), das Analystenkursziel von 213,7 USD liegt rund 8 % darüber. Im Mittelpunkt der jüngsten Nachrichten steht die Ausweitung der Onchain-Stimmrechtsausübung und die Kooperation mit Superstate bei tokenisierter Stimmrechtsausübung. Der letzte Quartalsgewinn übertraf die Erwartung um 10,5 %.",
+  "fazit": "Broadridge liegt mit 198,30 USD rund 13 % unter dem 52-Wochen-Hoch, notiert aber über SMA 50 und SMA 200, also im Aufwärtstrend. Mit einem KGV von 21 gilt die Aktie als fair bewertet, das erwartete KGV liegt bei 16,9. Analysten sehen im Schnitt ein Kursziel von 213,70 USD, etwa 7,8 % über dem Kurs. Das wichtigste Thema der News sind Onchain-Stimmrechtsausübung und die Kooperation mit Superstate bei tokenisierter Aktien-Stimmrechtsausübung.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie fiel im letzten Quartal gegenüber dem Vorjahr um rund 41 %, und die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,28 erhöht. Das Umsatzwachstum von 7,1 % über zwölf Monate ist moderat."
+  "risiken": "Der Gewinn je Aktie im Quartalsvergleich ist um 40,8 % gesunken, und die Verschuldung liegt bei einem Schulden/Eigenkapital-Verhältnis von 1,28. Der US-Zins 10 Jahre liegt bei 5,03 % und belastet das Bewertungsumfeld."
  },
  "CCEP": {
   "asOf": "2026-12-16T09:34+00:00",
@@ -575,54 +575,54 @@
   "risiken": "Die Leerverkaufsquote liegt bei 9,21 % des Streubesitzes, und das letzte Quartal verfehlte die Gewinnerwartung knapp um 1,0 %. Die Verschuldung (Schulden/Eigenkapital 1,47) und die angespannte Liquidität (current ratio 0,89) sind zusätzliche Belastungsfaktoren."
  },
  "CCL": {
-  "asOf": "2026-12-24T22:47+00:00",
+  "asOf": "2026-12-27T23:05+00:00",
   "basis": "2026-12-24",
   "bilanz": "hohe Verschuldung, knappe Liquidität",
   "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "4 von 4 Quartalen übertroffen",
+    "text": "Letzte 4 Quartale über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Put/Call-Verhältnis erhöht bei 1,72",
+    "text": "Put/Call-Verhältnis 1,78 vorsichtig",
     "typ": "warn"
    },
    {
-    "text": "Liquiditätsgrad nur 0,27",
+    "text": "Hohe Verschuldung, niedrige Liquidität",
     "typ": "bad"
    }
   ],
-  "fazit": "Carnival notiert bei 30,51 USD und liegt 10,2 % unter dem 52-Wochen-Hoch, der Kurs steht über SMA 50 und SMA 200, das Signal lautet Auf dem Radar. Die Bewertung gilt als fair mit KGV 13 und PEG 1,3, die letzten Zahlen übertrafen die Erwartungen um 6,9 %. Die Analysten sehen ein Kursziel von Ø 36,19 USD, rund 18,6 % über dem Kurs, bei 27 Analysten. Das wichtigste Thema sind die Dividendenerhöhung um 33 % und die Kursziel-Anhebung von TD Cowen auf 38 USD.",
+  "fazit": "Carnival notiert mit 30,51 USD etwa 10 % unter dem 52-Wochen-Hoch und liegt über SMA 50 und SMA 200, das Signal ist somit ein Aufwärtstrend. Die Bewertung gilt mit einem KGV von 13 als fair, und die letzten Zahlen übertrafen die Erwartungen um 6,9 %. Analysten sehen im Schnitt 36,30 USD Kursziel, rund 19 % über dem Kurs. Das wichtigste aktuelle Thema ist die Dividendenerhöhung um 33 %, begleitet von Lob von Goldman Sachs und einer Kursziel-Anhebung durch TD Cowen.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Verschuldung ist mit Schulden/Eigenkapital von 1,69 hoch und der Liquiditätsgrad liegt bei 0,27. Der Beta von 2,47 deutet auf starke Kursschwankungen hin, zudem liegt das Put/Call-Verhältnis bei 1,72."
+  "risiken": "Die Verschuldung ist hoch (Schulden/Eigenkapital 1,69) bei einer niedrigen Liquidität (current ratio 0,27). Die Aktie schwankt stark (Beta 2,48) und das Put/Call-Verhältnis von 1,78 zeigt vorsichtige Optionsanleger."
  },
  "CDW": {
-  "asOf": "2026-12-24T22:47+00:00",
+  "asOf": "2026-12-27T23:05+00:00",
   "basis": "2026-12-24",
-  "bilanz": "hohe Verschuldung, dünne Margen",
+  "bilanz": "hohe Verschuldung, geringe Marge",
   "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Letztes Quartal über Erwartung (+8,3 %)",
+    "text": "Gewinn über Erwartung im letzten Quartal",
     "typ": "ok"
    },
    {
-    "text": "Kurs am 52-Wochen-Hoch, Kursziel praktisch erreicht",
+    "text": "Kurs auf 52-Wochen-Hoch, Kursziel nahezu erreicht",
     "typ": "warn"
    },
    {
-    "text": "Verschuldung 2,7 bei dünner Nettomarge",
+    "text": "Hohe Verschuldung bei niedriger Nettomarge",
     "typ": "bad"
    }
   ],
-  "fazit": "CDW notiert mit 188,06 USD auf einem neuen 52-Wochen-Hoch nach Ausbruch, der Kurs liegt über SMA 50 und SMA 200. Das Handelsvolumen ist mit 0,27-fachem Schnitt schwach. Die Bewertung gilt als fair (KGV 21, PEG 1,8). Analysten sehen das Kursziel im Schnitt bei 187,22 USD und damit praktisch auf Kursniveau, die Empfehlungen sind überwiegend positiv. Im Fokus stehen der Margendruck und der angekündigte KI-Führungswechsel.",
+  "fazit": "CDW notiert auf einem neuen 52-Wochen-Hoch bei 188,06 USD, der Trend ist aufwärts, Kurs über SMA 50 und 200. Die Bewertung gilt als fair (KGV 21,4 ttm, erwartet 15,1). Die Analysten sehen im Schnitt ein Kursziel von 187,22 USD, praktisch auf dem aktuellen Niveau, bei überwiegend Kauf-Empfehlungen. Im Mittelpunkt der News stehen Margendruck und die Frage, ob Wachstum im Dienstleistungsgeschäft die Wende bringt.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bruttomarge von 21 % und die Nettomarge von 4,5 % sind dünn, und der Verschuldungsgrad liegt bei 2,7. Der Kurs liegt bereits am Hoch, während das Kursziel kaum Spielraum nach oben zeigt."
+  "risiken": "Die Nettomarge liegt bei 4,5 Prozent und die Verschuldung im Verhältnis zum Eigenkapital bei 2,7. Der Kurs ist nach dem starken Anstieg auf dem Hoch, das Handelsvolumen liegt zuletzt deutlich unter dem Schnitt."
  },
  "CLSK": {
   "asOf": "2026-12-26T17:35+00:00",
@@ -675,29 +675,29 @@
   "risiken": "Der Sicherheitsvorfall mit möglichen Verlusten und eingefrorenen Geldern könnte Vertrauen und Geschäft belasten. Der Umsatz ist im letzten Quartal um 35 % gesunken, und die hohe Beta von 3,49 deutet auf starke Schwankungen hin."
  },
  "CON.DE": {
-  "asOf": "2026-12-24T22:47+00:00",
+  "asOf": "2026-12-27T23:05+00:00",
   "basis": "2026-12-23",
-  "bilanz": "Hohe Verschuldung, geringe Marge",
+  "bilanz": "hohe Verschuldung, geringe Nettomarge",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Neues 52-Wochen-Hoch erreicht",
+    "text": "Neues 52-Wochen-Hoch, Kurs über SMA 50 und 200",
     "typ": "ok"
    },
    {
-    "text": "Umsatz im Quartal 11,4 % rückläufig",
+    "text": "Quartalsumsatz minus 11,4 Prozent zum Vorjahr",
     "typ": "warn"
    },
    {
-    "text": "Analysten-Kursziel nur 3,7 % entfernt",
+    "text": "Kursziel nur 3,7 Prozent über dem Kurs",
     "typ": "warn"
    }
   ],
-  "fazit": "Continental notiert mit 78,72 EUR auf einem neuen 52-Wochen-Hoch und liegt über SMA 50 und SMA 200, das Signal lautet Einstieg prüfen. Das KGV von 19,9 (ttm) sinkt erwartet auf 11,7, die Analysten sehen mit Kursziel 81,67 EUR und Konsens Kaufen nur noch 3,7 % Potenzial. Das wichtigste Thema aus den News ist ein CFO-Wechsel.",
+  "fazit": "Continental notiert auf einem neuen 52-Wochen-Hoch bei 78,72 EUR, das Signal sieht nach Ausbruch aus und der Kurs liegt über SMA 50 und SMA 200. Das Kurspotenzial laut Analysten-Durchschnitt ist mit 3,7 Prozent gering, der Konsens lautet Buy bei 12 Analysten. Das KGV liegt trailing bei 20,1 und erwartet bei 11,6. Das wichtigste Thema aus den Schlagzeilen ist eine rein formale Verwaltungsratsänderung bei einem anderen Unternehmen, für Continental ist das nicht aussagekräftig.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": null,
-  "risiken": "Der Umsatz im letzten Quartal lag 11,4 % unter dem Vorjahr, und die Verschuldung ist mit Schulden/Eigenkapital von 1,42 relativ hoch. Die Nettomarge liegt bei nur 4,6 %."
+  "risiken": "Der Quartalsumsatz liegt 11,4 Prozent unter dem Vorjahr, und die Verschuldung ist mit einem Schulden/Eigenkapital-Wert von 1,42 hoch. Die Nettomarge liegt bei nur 4,6 Prozent."
  },
  "CORZ": {
   "asOf": "2026-12-27T19:06+00:00",
@@ -850,29 +850,29 @@
   "risiken": "Die hohe Bewertung macht die Aktie anfällig für Rückschläge, falls Wachstum oder Gewinne enttäuschen. Das Marktumfeld ist gemischt, S&P 500 und Nasdaq 100 liegen unter ihren 200-Tage-Linien."
  },
  "CVNA": {
-  "asOf": "2026-12-24T22:47+00:00",
+  "asOf": "2026-12-27T23:05+00:00",
   "basis": "2026-12-24",
-  "bilanz": "Liquide, aber hohe Verschuldung",
+  "bilanz": "Solide Liquidität, moderate Marge, hohe Schulden",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Umsatz im Quartal plus 42 % zum Vorjahr",
-    "typ": "ok"
+    "text": "Letztes Quartal unter Gewinnerwartung",
+    "typ": "warn"
    },
    {
-    "text": "Gewinn je Aktie im Quartal unter Erwartung",
-    "typ": "warn"
+    "text": "Umsatz im Quartal 42 % über Vorjahr",
+    "typ": "ok"
    },
    {
     "text": "Insider verkauften für 132 Mio. USD",
     "typ": "bad"
    }
   ],
-  "fazit": "Carvana notiert mit 80,65 USD rund 15,7 % unter dem 52-Wochen-Hoch, liegt aber über SMA 50 und SMA 200, der Scanner sieht einen Aufwärtstrend auf dem Radar. Das KGV von 52 ist hoch, das PEG von 0,21 spricht bei 50 % Wachstum dagegen; die Regel stuft die Aktie als fair bewertet ein. Analysten sehen im Schnitt kaum Potenzial (Kursziel 82,45 USD, rund 2 % Abstand), die letzten Quartalszahlen blieben bei Gewinn je Aktie unter Erwartung. Aktuelles Thema sind die Schlagzeilen zur möglichen Übernahme von Cars.com durch Capital One und die Frage, ob steigende Zinsen die Bewertungsprämie gegenüber CarMax bedrohen.",
+  "fazit": "Carvana liegt mit 80,65 USD etwa 15,7 % unter dem 52-Wochen-Hoch, der Trend ist laut Signal aufwärts, Kurs über SMA 50 und 200. Das KGV von 52 ist hoch, das PEG von 0,21 wirkt bei 50 % Wachstum günstig, die Regel stuft die Aktie als fair bewertet ein. Analysten sehen im Schnitt ein Kursziel von 82,45 USD, also praktisch auf Kursniveau. Das wichtigste Thema: Das letzte Quartal verfehlte die Erwartungen beim Gewinn je Aktie um 13,2 %, und in den News geht es um die Konkurrenz zu CarMax und die Zinsen.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Leerverkaufsquote liegt bei 13,38 % des Streubesitzes, die Verschuldung (Schulden/Eigenkapital 1,2) ist erhöht, und das Beta von 3,61 zeigt starke Kursschwankungen. Der US-Zins von 5,03 % belastet zusätzlich."
+  "risiken": "Der letzte Gewinn je Aktie lag unter Erwartung und fiel gegenüber dem Vorjahr um 62 %. Die Nettomarge von 6,2 % und die hohe Schuldenquote von 1,2 sowie das Beta von 3,63 bedeuten starke Kursschwankungen."
  },
  "DDOG": {
   "asOf": "2026-12-26T15:34+00:00",
@@ -975,29 +975,29 @@
   "risiken": "Die Bewertung ist hoch, Rückschlagrisiken sind laut Scanner größer. Insider haben in den letzten 90 Tagen Aktien für rund 15,9 Mio. USD verkauft, ohne Käufe."
  },
  "DIS": {
-  "asOf": "2026-12-24T22:47+00:00",
+  "asOf": "2026-12-27T23:05+00:00",
   "basis": "2026-12-24",
-  "bilanz": "moderate Verschuldung, solide Marge",
+  "bilanz": "Moderate Verschuldung, knappe Liquidität",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Letztes Quartal über Erwartungen, 4 von 4",
+    "text": "Letzte vier Quartale über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Kursziel nur 2,7 % über Kurs",
+    "text": "Handelsvolumen deutlich unter Schnitt",
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 47 Mio. USD",
-    "typ": "warn"
+    "text": "Insider verkauften für 47,14 Mio. USD",
+    "typ": "bad"
    }
   ],
-  "fazit": "Die Disney-Aktie notiert auf einem 52-Wochen-Hoch mit Ausbruchssignal und liegt über SMA 50 und SMA 200. Das KGV von 22,8 wirkt bei einem Wachstum von 8 % eher fair, das PEG liegt bei 1,8. Die Analysten sehen das Kursziel von 139,90 USD nur 2,7 % über dem Kurs, die Empfehlungen sind überwiegend positiv. Im Mittelpunkt stehen die jüngsten Kursziel-Anhebungen und die Dividendenerhöhung um 33 %.",
+  "fazit": "Die Disney-Aktie notiert auf einem neuen 52-Wochen-Hoch mit Ausbruchssignal und liegt über SMA 50 und SMA 200. Mit einem KGV von 24 und PEG von 1,8 gilt sie als fair bewertet, die letzten Zahlen übertrafen die Erwartungen um 4,7 %. Die 32 Analysten sehen im Schnitt ein Kursziel von 139,90 USD, rund 2,7 % über dem Kurs. Aktuelles Thema laut News sind Kursziel-Anhebungen nach dem Höchststand seit 2022.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Das Kursziel liegt nur knapp über dem aktuellen Kurs, wodurch das Aufwärtspotenzial begrenzt erscheint. Die Liquidität ist mit einer Current Ratio von 0,74 knapp, und der Verschuldungsgrad liegt bei 0,4."
+  "risiken": "Die Analystenspanne reicht von 86 bis 195 USD, die Schuldenquote liegt bei 0,4 und die Liquidität (current ratio) nur bei 0,74. Das Handelsvolumen ist mit 0,32-fach des 50-Tage-Schnitts schwach, und der Kurs ist im Hoch anfällig für Rücksetzer."
  },
  "DOCN": {
   "asOf": "2026-12-27T18:35+00:00",
@@ -1275,29 +1275,29 @@
   "risiken": "Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 0,86 spürbar. Zudem liegt das Umsatzwachstum mit 6,9 % im moderaten Bereich, während das Marktumfeld mit hohem VIX und einem Zins von 5,00 % gemischt ist."
  },
  "GEN": {
-  "asOf": "2026-12-24T22:47+00:00",
+  "asOf": "2026-12-27T23:05+00:00",
   "basis": "2026-12-24",
   "bilanz": "hohe Verschuldung, aber profitabel",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Quartalsgewinn viermal in Folge über Erwartung",
+    "text": "Letztes Quartal über Erwartung, 4 von 4",
     "typ": "ok"
    },
    {
-    "text": "Handelsvolumen nur 0,37x des Schnitts",
+    "text": "Put/Call-Verhältnis 1,67, vorsichtig",
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 12,4 Mio. USD, keine Käufe",
+    "text": "Schulden/Eigenkapital 2,96, knappe Liquidität",
     "typ": "bad"
    }
   ],
-  "fazit": "Gen Digital notiert mit 32,82 USD auf einem neuen 52-Wochen-Hoch, der Kurs liegt über SMA 50 und SMA 200, das Handelsvolumen ist aktuell aber deutlich unterdurchschnittlich. Die Bewertung wird als fair eingestuft (KGV 16, PEG 1,1), die letzten Quartale wurden jeweils übertroffen. Das Analysten-Kursziel von im Schnitt 33,08 USD liegt praktisch auf dem aktuellen Kurs. Im Vordergrund stehen aktuell Kursziel-Anhebungen von Evercore ISI und Wells Fargo.",
+  "fazit": "Gen Digital notiert auf einem neuen 52-Wochen-Hoch bei 32,82 USD und zeigt ein Ausbruchssignal mit Kurs über SMA 50 und SMA 200, allerdings bei unterdurchschnittlichem Handelsvolumen. Das KGV liegt bei 16 und der PEG bei 1,1, die Bewertung gilt als fair. Der Analystendurchschnitt von 33,08 USD liegt praktisch auf dem Kurs, die Spanne reicht von 25 bis 46 USD. Das wichtigste Thema aus den News ist die Kursziel-Anhebung von Evercore ISI auf 39 USD.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Verschuldung ist mit einem Verhältnis Schulden zu Eigenkapital von 2,96 hoch und die Liquidität mit einem current ratio von 0,37 knapp. Das Put/Call-Verhältnis von 1,67 zeigt zudem vorsichtige Positionierung am Optionsmarkt."
+  "risiken": "Die Verschuldung ist hoch (Schulden/Eigenkapital 2,96) und die Liquidität knapp (current ratio 0,37). Das Put/Call-Verhältnis von 1,67 zeigt vorsichtige Stimmung unter Optionshändlern."
  },
  "GILD": {
   "asOf": "2026-12-10T17:34+00:00",
@@ -1350,13 +1350,13 @@
   "risiken": "Der Umsatz im letzten Quartal fiel um 71,6 % zum Vorjahr, der Gewinn um 36,1 %. Die Leerverkaufsquote liegt bei 25,5 % des Streubesitzes und das Beta bei 3,71, die Schwankungen können daher stark sein."
  },
  "GM": {
-  "asOf": "2026-12-24T22:47+00:00",
+  "asOf": "2026-12-27T23:05+00:00",
   "basis": "2026-12-24",
-  "bilanz": "hohe Verschuldung, dünne Margen",
-  "bilanzKlasse": "r",
+  "bilanz": "hohe Verschuldung, geringe Marge",
+  "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Nahe 52-Wochen-Hoch im Aufwärtstrend",
+    "text": "Kurs 0,8 % unter 52-Wochen-Hoch",
     "typ": "ok"
    },
    {
@@ -1364,15 +1364,15 @@
     "typ": "warn"
    },
    {
-    "text": "Hohe Verschuldung, Schulden/Eigenkapital 2,05",
+    "text": "Insider verkauften 14,44 Mio. USD",
     "typ": "bad"
    }
   ],
-  "fazit": "General Motors notiert nahe dem 52-Wochen-Hoch im Aufwärtstrend, das Scanner-Signal lautet Einstieg prüfen. Bewertet wird die Aktie als fair mit KGV 19 und PEG 1,4, die Analysten sehen im Schnitt 12,7 % Potenzial zum Kursziel von 103,33 USD. Das wichtigste Thema aus den News ist das Ende der 25-jährigen Partnerschaft mit Honda wegen auseinanderlaufender E-Auto-Pläne. Das letzte Quartal blieb beim Gewinn je Aktie knapp unter den Erwartungen.",
+  "fazit": "General Motors notiert nahe seinem 52-Wochen-Hoch im Aufwärtstrend, das Scanner-Signal lautet Einstieg prüfen. Die Bewertung gilt als fair mit einem KGV von 20 und einem PEG von 1,4. Die 24 Analysten sehen im Schnitt ein Kursziel von 103,33 USD, rund 12,7 % über dem Kurs. Das wichtigste Thema der News ist der Vergleich mit Tesla, während das letzte Quartal knapp unter den Erwartungen lag.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie verfehlte im letzten Quartal die Erwartung leicht, und die Verschuldung ist mit Schulden/Eigenkapital von 2,05 hoch. Die Nettomarge liegt bei 2,12 %, der Umsatz im 12-Monats-Vergleich sank leicht."
+  "risiken": "Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 2,05 hoch, und die Nettomarge liegt nur bei 2,12 %. Zudem lag der Gewinn je Aktie im letzten Quartal leicht unter der Erwartung."
  },
  "GOOGL": {
   "asOf": "2026-12-25T23:05+00:00",
@@ -1725,29 +1725,29 @@
   "risiken": "Ein neues Chip-Gesetz könnte laut Berichten den Sektor belasten, Lam hat dabei nach Einschätzung der Schlagzeilen viel zu verlieren. Die Aktie ist mit Beta 2,02 stark schwankungsanfällig, und das Put/Call-Verhältnis von 2,35 zeigt vorsichtige Stimmung."
  },
  "LYV": {
-  "asOf": "2026-12-24T22:47+00:00",
+  "asOf": "2026-12-27T23:05+00:00",
   "basis": "2026-12-24",
-  "bilanz": "hohe Verschuldung, geringe Nettomarge",
+  "bilanz": "hohe Verschuldung, geringe Marge",
   "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Neues 52-Wochen-Hoch, Kurs über SMA 50 und 200",
-    "typ": "ok"
-   },
-   {
-    "text": "KGV 303, teuer bewertet",
+    "text": "KGV ttm 308, sehr teuer bewertet",
     "typ": "bad"
    },
    {
-    "text": "Leerverkaufsquote 17,23 % des Streubesitzes",
+    "text": "Leerverkaufsquote 18,23 % des Streubesitzes",
     "typ": "warn"
+   },
+   {
+    "text": "Neues 52-Wochen-Hoch, Aufwärtstrend intakt",
+    "typ": "ok"
    }
   ],
-  "fazit": "Die Aktie notiert auf einem neuen 52-Wochen-Hoch und liegt über SMA 50 und SMA 200, das Signal zeigt damit einen Ausbruch bei allerdings nur 0,25-fachem Handelsvolumen. Bewertet ist sie teuer: das KGV liegt bei 303 bei 13,5 % Umsatzwachstum, und der Gewinn je Aktie schrumpfte zuletzt leicht. Das Analystenkursziel von 204,33 USD liegt nur 3,5 % über dem Kurs, bei 24 Analysten überwiegen Kauf-Empfehlungen. Das wichtigste Thema aus den News ist der Gerüchte-Stand um den Rivalen Anschutz, der einen Börsengang erwägen soll.",
+  "fazit": "Live Nation notiert auf einem neuen 52-Wochen-Hoch bei 197,50 USD, der Trend ist laut Scanner aufwärts mit Kurs über SMA 50 und 200. Die Bewertung gilt als teuer: KGV ttm 308 bei stark schwankendem Gewinn je Aktie. Analysten sehen im Schnitt ein Kursziel von 204,33 USD, nur 3,5 % über dem Kurs, bei überwiegend Kaufempfehlungen. Das wichtigste Thema aus den News sind Vergleiche mit der Konkurrenz und Quartalserwartungen, ohne klaren Kurstreiber.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist sehr hoch, sodass Rückschläge bei enttäuschenden Zahlen deutlich ausfallen könnten. Zudem liegt die Leerverkaufsquote bei 17,23 % des Streubesitzes und das Put/Call-Verhältnis bei 1,33, was vorsichtige Erwartungen signalisiert."
+  "risiken": "Die Bewertung ist sehr hoch, bei nur 0,54 % Nettomarge und einem Gewinn je Aktie, der im Quartal um knapp 5 % fiel. Die Leerverkaufsquote von 18,23 % des Streubesitzes ist erhöht und das Put/Call-Verhältnis liegt bei 0,94."
  },
  "MARA": {
   "asOf": "2026-12-26T15:34+00:00",
