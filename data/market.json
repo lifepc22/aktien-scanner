@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T15:05+00:00",
- "score": 1.12,
+ "updated": "2026-12-28T16:06+00:00",
+ "score": 1.0,
  "st": "a",
  "label": "gemischt",
  "items": [
@@ -8,31 +8,31 @@
    "k": "vix",
    "label": "Angstindex VIX",
    "st": "g",
-   "val": "16,8",
+   "val": "16,3",
    "note": "ruhig",
    "asOf": "2026-12-28",
    "src": "Yahoo",
-   "got": "2026-12-28T15:05+00:00"
+   "got": "2026-12-28T16:06+00:00"
   },
   {
    "k": "spx",
    "label": "S&P 500 Trend",
    "st": "a",
-   "val": "-0,0 % zur 200-Tage-Linie",
+   "val": "-0,1 % zur 200-Tage-Linie",
    "note": "knapp unter der 200-Tage-Linie",
    "asOf": "2026-12-28",
    "src": "Yahoo",
-   "got": "2026-12-28T15:05+00:00"
+   "got": "2026-12-28T16:06+00:00"
   },
   {
    "k": "ndx",
    "label": "Nasdaq 100 Trend",
-   "st": "a",
-   "val": "-1,9 % zur 200-Tage-Linie",
-   "note": "knapp unter der 200-Tage-Linie",
+   "st": "r",
+   "val": "-2,0 % zur 200-Tage-Linie",
+   "note": "Abwärtstrend (unter der 200-Tage-Linie)",
    "asOf": "2026-12-28",
    "src": "Yahoo",
-   "got": "2026-12-28T15:05+00:00"
+   "got": "2026-12-28T16:06+00:00"
   },
   {
    "k": "y10",
@@ -42,7 +42,7 @@
    "note": "Zinsen steigen",
    "asOf": "2026-12-28",
    "src": "Yahoo",
-   "got": "2026-12-28T15:05+00:00"
+   "got": "2026-12-28T16:06+00:00"
   },
   {
    "k": "curve",
@@ -106,7 +106,7 @@
   }
  ],
  "errors": [
-  "hy: FRED antwortet nicht (FRED antwortet gerade nicht) – letzter Stand bleibt",
+  "hy: FRED antwortet nicht (The read operation timed out) – letzter Stand bleibt",
   "claims: FRED antwortet nicht (FRED antwortet gerade nicht) – letzter Stand bleibt"
  ]
 }
