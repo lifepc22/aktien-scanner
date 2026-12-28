@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T12:27:56+00:00",
+"updated": "2026-12-28T13:03:30+00:00",
 "av": {
 "date": "2026-12-28",
 "used": 2,
@@ -13,44 +13,44 @@
 "msg": "OVERVIEW: nur mit Bezahl-Zugang"
 },
 "reddit": {
-"asOf": "2026-12-28T12:03+00:00",
+"asOf": "2026-12-28T13:03+00:00",
 "src": "ApeWisdom (Reddit)",
 "n": 468,
 "top": [
 {
 "tk": "NVDA",
 "rank": 1,
-"m": 111,
-"m24": 29,
-"up": 620,
+"m": 114,
+"m24": 30,
+"up": 665,
 "r24": 1,
 "name": "NVIDIA"
 },
 {
 "tk": "SPY",
 "rank": 2,
-"m": 68,
+"m": 105,
 "m24": 25,
-"up": 586,
-"r24": 2,
+"up": 639,
+"r24": 3,
 "name": "SPDR S&amp;P 500 ETF Trust"
 },
 {
 "tk": "QQQ",
 "rank": 3,
-"m": 34,
+"m": 36,
 "m24": 14,
-"up": 71,
+"up": 76,
 "r24": 6,
 "name": "Invesco QQQ ETF"
 },
 {
 "tk": "MU",
 "rank": 4,
-"m": 23,
+"m": 26,
 "m24": 5,
-"up": 51,
-"r24": 21,
+"up": 56,
+"r24": 20,
 "name": "Micron Technology"
 },
 {
@@ -58,45 +58,45 @@
 "rank": 5,
 "m": 21,
 "m24": 0,
-"up": 114,
-"r24": 343,
+"up": 119,
+"r24": 341,
 "name": "MicroStrategy"
 },
 {
 "tk": "GOOG",
 "rank": 6,
-"m": 17,
-"m24": 6,
+"m": 16,
+"m24": 5,
 "up": 45,
-"r24": 15,
+"r24": 14,
 "name": "Alphabet (Google)"
 },
 {
 "tk": "EU",
 "rank": 7,
-"m": 15,
+"m": 14,
 "m24": 8,
 "up": 10,
-"r24": 13,
+"r24": 12,
 "name": "enCore Energy"
 },
 {
-"tk": "TSLA",
+"tk": "SPCX",
 "rank": 8,
-"m": 12,
-"m24": 7,
-"up": 12,
-"r24": 9,
-"name": "Tesla"
+"m": 13,
+"m24": 6,
+"up": 24,
+"r24": 13,
+"name": "SpaceX"
 },
 {
-"tk": "SPCX",
+"tk": "TSLA",
 "rank": 9,
 "m": 12,
 "m24": 7,
-"up": 23,
-"r24": 14,
-"name": "SpaceX"
+"up": 12,
+"r24": 15,
+"name": "Tesla"
 },
 {
 "tk": "SOXL",
@@ -108,17 +108,35 @@
 "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share"
 },
 {
-"tk": "AMD",
+"tk": "MAGA",
 "rank": 11,
+"m": 12,
+"m24": 4,
+"up": 183,
+"r24": 53,
+"name": "ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF"
+},
+{
+"tk": "NBIS",
+"rank": 12,
+"m": 12,
+"m24": 1,
+"up": 30,
+"r24": 463,
+"name": "Nebius Group"
+},
+{
+"tk": "AMD",
+"rank": 13,
 "m": 11,
 "m24": 11,
-"up": 37,
+"up": 42,
 "r24": 8,
 "name": "AMD"
 },
 {
 "tk": "DTE",
-"rank": 12,
+"rank": 14,
 "m": 11,
 "m24": 8,
 "up": 17,
@@ -127,40 +145,22 @@
 },
 {
 "tk": "MT",
-"rank": 13,
+"rank": 15,
 "m": 11,
 "m24": 2,
 "up": 25,
 "r24": 144,
 "name": "ArcelorMittal"
-},
-{
-"tk": "VOO",
-"rank": 14,
-"m": 11,
-"m24": 27,
-"up": 36,
-"r24": 3,
-"name": "Vanguard S&amp;P 500 ETF"
-},
-{
-"tk": "MAGA",
-"rank": 15,
-"m": 10,
-"m24": 4,
-"up": 161,
-"r24": 52,
-"name": "ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF"
 }
 ],
 "hot": [
 {
 "tk": "MU",
 "rank": 4,
-"m": 23,
+"m": 26,
 "m24": 5,
-"up": 51,
-"r24": 21,
+"up": 56,
+"r24": 20,
 "name": "Micron Technology"
 },
 {
@@ -168,65 +168,74 @@
 "rank": 5,
 "m": 21,
 "m24": 0,
-"up": 114,
-"r24": 343,
+"up": 119,
+"r24": 341,
 "name": "MicroStrategy"
 },
 {
 "tk": "NVDA",
 "rank": 1,
-"m": 111,
-"m24": 29,
-"up": 620,
+"m": 114,
+"m24": 30,
+"up": 665,
 "r24": 1,
 "name": "NVIDIA"
 },
 {
 "tk": "GOOG",
 "rank": 6,
-"m": 17,
-"m24": 6,
+"m": 16,
+"m24": 5,
 "up": 45,
-"r24": 15,
+"r24": 14,
 "name": "Alphabet (Google)"
 },
 {
 "tk": "NBIS",
-"rank": 17,
-"m": 10,
+"rank": 12,
+"m": 12,
 "m24": 1,
-"up": 24,
-"r24": 469,
+"up": 30,
+"r24": 463,
 "name": "Nebius Group"
+},
+{
+"tk": "SPCX",
+"rank": 8,
+"m": 13,
+"m24": 6,
+"up": 24,
+"r24": 13,
+"name": "SpaceX"
 }
 ]
 },
 "batch": [
-"BABA",
-"CDW",
-"CLSK",
-"CORZ",
-"CSCO",
-"ECHO",
-"HIVE",
-"HYNIX",
-"INTC",
-"LRCX",
-"ORCL",
-"PTC",
-"RIOT",
-"S"
+"AIR.DE",
+"ALV",
+"AMZN",
+"AVGO",
+"COIN",
+"CON.DE",
+"EZJ",
+"GOOGL",
+"KTOS",
+"LNVGY",
+"NBIS",
+"TKO",
+"UNH",
+"VRSK"
 ],
 "stocks": {
 "MU": {
 "rd": {
 "rank": 4,
-"m": 23,
+"m": 26,
 "m24": 5,
-"up": 51,
-"r24": 21,
+"up": 56,
+"r24": 20,
 "name": "Micron Technology",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "MU",
 "news": [
@@ -452,12 +461,12 @@
 "NVDA": {
 "rd": {
 "rank": 1,
-"m": 111,
-"m24": 29,
-"up": 620,
+"m": 114,
+"m24": 30,
+"up": 665,
 "r24": 1,
 "name": "NVIDIA",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "NVDA",
 "news": [
@@ -682,13 +691,13 @@
 },
 "AMD": {
 "rd": {
-"rank": 11,
+"rank": 13,
 "m": 11,
 "m24": 11,
-"up": 37,
+"up": 42,
 "r24": 8,
 "name": "AMD",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "AMD",
 "news": [
@@ -919,7 +928,7 @@
 "up": 4,
 "r24": 16,
 "name": "TSMC",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "TSM",
 "news": [
@@ -1144,13 +1153,13 @@
 },
 "ASML": {
 "rd": {
-"rank": 43,
+"rank": 44,
 "m": 4,
 "m24": 2,
-"up": 18,
-"r24": 46,
+"up": 24,
+"r24": 47,
 "name": "ASML",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "ASML",
 "news": [
@@ -1338,7 +1347,7 @@
 "up": 11,
 "r24": 25,
 "name": "Apple",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "AAPL",
 "news": [
@@ -1543,16 +1552,66 @@
 },
 "AMZN": {
 "rd": {
-"rank": 42,
+"rank": 43,
 "m": 4,
 "m24": 2,
 "up": 11,
-"r24": 41,
+"r24": 42,
 "name": "Amazon",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "AMZN",
 "news": [
+{
+"id": "bacb8e0b-b0dd-3637-8d33-ad5f2ac6cd8f",
+"t": "Musk: Grok’s Training Speed Is Up “~50X Since June,” “Albeit From a Weak Base.” Can Anthropic Stay Ahead?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/musk-grok-training-speed-50x-122031431.html",
+"ts": 1798460431,
+"de": "Musk: Grok-Trainingsgeschwindigkeit seit Juni etwa 50-fach gestiegen, allerdings von schwacher Basis. Kann Anthropic vorne bleiben?",
+"s": "o",
+"r": 2
+},
+{
+"id": "2b1af07b-aa21-3ffb-a3b8-7f4d4ab7e367",
+"t": "SpaceX Has Launched More Than 130 Times This Year. Amazon Has Completed Barely Half Its Missions",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/articles/spacex-launched-more-130-times-122002127.html",
+"ts": 1798460402,
+"de": "SpaceX hat dieses Jahr über 130 Mal gestartet, Amazon hat erst knapp die Hälfte seiner Missionen absolviert.",
+"s": "n",
+"r": 3
+},
+{
+"id": "aa3b8981-0fd3-381a-bba7-36af95bf1d24",
+"t": "Prediction: Vistra's Amazon Deal Could Start Changing the Story in 2027.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/energy/articles/prediction-vistras-amazon-deal-could-122002396.html",
+"ts": 1798460402,
+"de": "Prognose: Vistras Amazon-Deal könnte die Story ab 2027 verändern.",
+"s": "p",
+"r": 2
+},
+{
+"id": "dbd1951e-b42b-3415-8185-bc86d890ffdf",
+"t": "Claude AI Predicts 55% Chance of 10,000 Amazon Job Cuts",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/claude-ai-predicts-55-chance-115337335.html",
+"ts": 1798458817,
+"de": "Claude KI sieht eine Wahrscheinlichkeit von 55 % für 10.000 Stellenstreichungen bei Amazon.",
+"s": "o",
+"r": 2
+},
+{
+"id": "728fb36d-3ab4-376b-a18a-59850de5df1c",
+"t": "Market Chatter: Prices of Credit Default Swaps Tied to Bonds Issued By Nvidia, Other Tech Giants Reach New Highs",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/options/articles/market-chatter-prices-credit-default-105209324.html",
+"ts": 1798455129,
+"de": "Kreditausfallswaps auf Anleihen von Nvidia und anderen Tech-Riesen erreichen neue Höchststände.",
+"s": "n",
+"r": 2
+},
 {
 "id": "abfcd422-8f00-3273-80c2-041a44d2ee6c",
 "t": "Anthropic Is “the Riskiest Superintelligence Company,” per David Sacks. That’s a Problem for Its Valuation",
@@ -1574,6 +1633,16 @@
 "r": 3
 },
 {
+"id": "fh144923526",
+"t": "Anthropic's Biotech Bet Is Just One Reason I'm Bullish",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=0de5d26dc8cdc77881af4a755881b4fa3c909aa6045627620b19e18e8a33580f",
+"ts": 1798438525,
+"de": "Anthropics Biotech-Wette ist nur einer von mehreren Gründen für meinen Optimismus.",
+"s": "p",
+"r": 2
+},
+{
 "id": "a8a20599-df76-3540-87ee-7682bfaf8159",
 "t": "SPCX, GOOGL, AMZN, META, INTC— Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
 "src": "Stocktwits",
@@ -1584,77 +1653,17 @@
 "r": 2
 },
 {
-"id": "7aab1953-5c91-399b-bf19-812e9652f73c",
+"id": "fh144899513",
 "t": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech",
-"src": "BeInCrypto",
-"url": "https://finance.yahoo.com/technology/ai/articles/cerebras-lawsuit-highlights-36-billion-220000340.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=dcafca1686fccd3f07d434a31f8d20e7cc141ef6aef5b83c6ca22859b377ae72",
 "ts": 1798408800,
-"de": "Cerebras-Klage verdeutlicht ein AI-Bilanzierungsrisiko von 36 Milliarden Dollar für Big Tech.",
+"de": "Cerebras-Klage zeigt ein KI-Bilanzierungsrisiko von 36 Milliarden Dollar für Big Tech.",
 "s": "n",
 "r": 3
-},
-{
-"id": "0065960f-db96-373a-ba33-07bf0549faaa",
-"t": "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-down-1-3-2026-202033706.html",
-"ts": 1798402833,
-"de": "Microsoft ist 2026 trotz 48 % Azure-Wachstum um 1,3 % gefallen; der Januar-Bericht muss zeigen, dass sich Investitionen lohnen.",
-"s": "o",
-"r": 2
-},
-{
-"id": "6d0c7f78-49b6-3d20-8d84-a2bc8b500ded",
-"t": "JPMorgan Maps a $595 Billion Hole in Big Tech’s Cash Flow. Bond Buyers Will Have to Help Fill It",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-maps-595-billion-hole-194831973.html",
-"ts": 1798400911,
-"de": "JPMorgan beziffert eine Finanzierungslücke von 595 Mrd. US-Dollar im Cashflow der Big Tech; Anleihekäufer sollen helfen.",
-"s": "n",
-"r": 3
-},
-{
-"id": "0109fdf6-0b9d-3da5-a432-5463e1883a87",
-"t": "AI debt insurance surges to record level",
-"src": "Financial Times",
-"url": "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html",
-"ts": 1798390800,
-"de": "Versicherungen gegen KI-Schulden erreichen Rekordniveau",
-"s": "o",
-"r": 2
-},
-{
-"id": "982f0858-8bfc-32ed-9e39-1dcfb860865a",
-"t": "Will Anthropic Stock Be Worth More Than Amazon?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-worth-more-amazon-165003338.html",
-"ts": 1798390203,
-"de": "Wird die Anthropic-Aktie mehr wert sein als Amazon?",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144897461",
-"t": "Amazon Reportedly Wants a “Fair Fee” From Meta’s and OpenAI’s Shopping Agents. That Turns a Threat Into a Toll",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=fe2f8bb73ac541449650044a433e5f5667e160621a34c8167be5ef6faccbfe22",
-"ts": 1798387790,
-"de": "Amazon will angeblich eine „faire Gebühr“ von Meta- und OpenAI-Shopping-Agenten, aus Bedrohung wird Maut.",
-"s": "p",
-"r": 3
-},
-{
-"id": "fh144897439",
-"t": "Microsoft, Nvidia And 4 Giants Earn $470 Billion More",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=4169f5e3ad7b171dc2936459bfdaa3efa2ee237e0d5b2deae4221f12dfb59bab",
-"ts": 1798387205,
-"de": "Microsoft, Nvidia und 4 Riesen verdienen 470 Mrd. Dollar mehr",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-28T10:33+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1744,12 +1753,12 @@
 "asOf": "2026-12-28"
 },
 "pc": {
-"vol": 0.54,
-"oi": 0.7,
-"pv": 38350,
-"cv": 71589,
-"po": 64431,
-"co": 92044,
+"vol": 0.72,
+"oi": 0.72,
+"pv": 14653,
+"cv": 20275,
+"po": 69899,
+"co": 96608,
 "exp": 4,
 "asOf": "2026-12-28"
 },
@@ -1770,7 +1779,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-28T10:33+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1778,12 +1787,42 @@
 "m": 8,
 "m24": 3,
 "up": 18,
-"r24": 39,
+"r24": 40,
 "name": "Alphabet (Google)",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "GOOGL",
 "news": [
+{
+"id": "18861633-cd8c-38c8-aa26-9098d48fd2aa",
+"t": "Berkshire Hathaway Is Closing Out the Year Near an All-Time High. Here’s What Could Power the Stock in 2027.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-closing-near-time-123501626.html",
+"ts": 1798461301,
+"de": "Berkshire Hathaway schließt das Jahr nahe am Allzeithoch ab. Was 2027 die Aktie antreiben könnte.",
+"s": "p",
+"r": 2
+},
+{
+"id": "81805d26-4087-3986-b237-a25095c36452",
+"t": "After OpenAI and Anthropic, Google Locks Gemini Out of Code-Breaking",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/openai-anthropic-google-locks-gemini-121316874.html",
+"ts": 1798459996,
+"de": "Nach OpenAI und Anthropic sperrt Google Gemini von Code-Knacken aus.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144925168",
+"t": "Alphabet Is Down 10% in 2026. Is It a Buy for 2027?",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=3d6791be10e8f1d28e75d00cf01317c3adf2dfe99e95c0d4248e2bfa6f0c40e5",
+"ts": 1798454102,
+"de": "Alphabet liegt 2026 um 10 % im Minus. Ist die Aktie ein Kauf für 2027?",
+"s": "n",
+"r": 2
+},
 {
 "id": "60973b66-e1ff-3c8d-8ceb-556513050d0c",
 "t": "Google Adds Gemini Safeguards to Prevent AI-Assisted Cryptographic Attacks",
@@ -1795,34 +1834,14 @@
 "r": 2
 },
 {
-"id": "c151d334-eaba-361d-8f2e-e4a9627d703d",
+"id": "fh144911911",
 "t": "Alphabet Stock Is Headed for a Losing Year. History Says What Happens to \"Magnificent Seven\" Stocks After One.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-headed-losing-history-072901957.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=8921ea79f0b6f903a51090ba68bfd53395aa7a4e5931465e3a13f52021da4c4c",
 "ts": 1798442941,
-"de": "Alphabet-Aktie steuert auf ein Verlustjahr zu; die Historie zeigt, was danach bei Magnificent-Seven-Aktien passiert",
+"de": "Alphabet-Aktie steuert auf ein Verlustjahr zu. Was geschah historisch mit Magnificent-Seven-Aktien danach?",
 "s": "n",
-"r": 2
-},
-{
-"id": "531c508e-45dc-31e4-b6bc-e7b7aa2b5a7f",
-"t": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/technology/ai/articles/three-ai-models-were-reportedly-070520663.html",
-"ts": 1798441520,
-"de": "Drei neue KI-Modelle pro Tag im vierten Quartal, doch Anthropic, OpenAI, Google und xAI waren nicht die Größten",
-"s": "o",
-"r": 2
-},
-{
-"id": "a8a20599-df76-3540-87ee-7682bfaf8159",
-"t": "SPCX, GOOGL, AMZN, META, INTC— Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/spcx-googl-amzn-meta-intc-021345081.html",
-"ts": 1798424025,
-"de": "SPCX, GOOGL, AMZN, META, INTC: Warum Kleinanleger letzte Woche nicht von diesen Aktien lassen konnten",
-"s": "o",
-"r": 2
+"r": 3
 },
 {
 "id": "fh144900313",
@@ -1873,19 +1892,9 @@
 "de": "Barclays erwartet, dass Anthropics Wachstum auf etwa 14 % sinkt.",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144898166",
-"t": "Lenders Fear Anthropic “Negative YoY Revenues Growth,” X User Says. TeraWulf’s $19.29 Billion of Projected Rent Has One Tenant",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=857e251b4b12b33dde6f1641dcaf385b67aa25c5e58e6c47d7a23991d11da047",
-"ts": 1798396349,
-"de": "Kreditgeber fürchten negatives Umsatzwachstum bei Anthropic; TeraWulf hat 19,29 Mrd. Dollar Mieteinnahmen von einem Mieter.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-28T10:33+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1961,18 +1970,18 @@
 "asOf": "2026-12-28"
 },
 "pc": {
-"vol": 0.46,
-"oi": 0.4,
-"pv": 26069,
-"cv": 56383,
-"po": 37118,
-"co": 93537,
+"vol": 1.23,
+"oi": 0.42,
+"pv": 18754,
+"cv": 15225,
+"po": 42010,
+"co": 101205,
 "exp": 4,
 "asOf": "2026-12-28"
 },
 "yfund": {
 "pf": 18.9385,
-"pe": 15.2956,
+"pe": 15.3116,
 "mc": 3601035427840.0,
 "nm": 50.031,
 "gm": 60.857,
@@ -1987,17 +1996,17 @@
 "mean": 1.4098,
 "n": 56
 },
-"at": "2026-12-28T10:33+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "TSLA": {
 "rd": {
-"rank": 8,
+"rank": 9,
 "m": 12,
 "m24": 7,
 "up": 12,
-"r24": 9,
+"r24": 15,
 "name": "Tesla",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "TSLA",
 "news": [
@@ -2201,13 +2210,13 @@
 },
 "NFLX": {
 "rd": {
-"rank": 99,
+"rank": 98,
 "m": 1,
 "m24": 2,
 "up": 0,
-"r24": 42,
+"r24": 44,
 "name": "Netflix",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "NFLX",
 "news": [
@@ -2432,13 +2441,13 @@
 },
 "ORCL": {
 "rd": {
-"rank": 98,
+"rank": 97,
 "m": 1,
 "m24": 1,
 "up": 3,
 "r24": 69,
 "name": "Oracle",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "ORCL",
 "news": [
@@ -2628,13 +2637,13 @@
 },
 "CSCO": {
 "rd": {
-"rank": 95,
+"rank": 94,
 "m": 1,
 "m24": 1,
 "up": 1,
 "r24": 67,
 "name": "Cisco",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "CSCO",
 "news": [
@@ -2859,13 +2868,13 @@
 },
 "INTC": {
 "rd": {
-"rank": 53,
+"rank": 55,
 "m": 3,
 "m24": 2,
 "up": 8,
-"r24": 64,
+"r24": 43,
 "name": "Intel",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "INTC",
 "news": [
@@ -3055,16 +3064,26 @@
 },
 "UNH": {
 "rd": {
-"rank": 144,
+"rank": 141,
 "m": 1,
 "m24": 1,
-"up": 14,
-"r24": 128,
+"up": 17,
+"r24": 127,
 "name": "UnitedHealth",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "UNH",
 "news": [
+{
+"id": "4f4c92a7-9d38-322b-894f-81d7ad87ffd4",
+"t": "Surgery Partners’ Special Committee of the Board of Directors Determines Unsolicited Proposal from UnitedHealth Group Reasonably Likely to Result in a \"Superior Proposal\"",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/stocks/articles/surgery-partners-special-committee-board-123000204.html",
+"ts": 1798461000,
+"de": "Sonderausschuss von Surgery Partners hält UnitedHealth-Angebot für wahrscheinlich ein „überlegenes Angebot“.",
+"s": "p",
+"r": 5
+},
 {
 "id": "fh144877208",
 "t": "‘At Least Pretend That You Care’: Mark Cuban Dares Bernie Sanders to Give Medicare for All a ‘Fraction of the Detail’ Election Campaigns Get",
@@ -3154,19 +3173,9 @@
 "de": "Cuban: US-Krankenversicherer machen Krankenhäuser zu Subprime-Kreditgebern, wenn Patienten Selbstbeteiligung nicht zahlen.",
 "s": "n",
 "r": 2
-},
-{
-"id": "13396752-2d66-387a-b55f-ba3d82196c57",
-"t": "25% Upside for UnitedHealth? Raymond James Thinks So, and Here’s How",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/25-upside-unitedhealth-raymond-james-063210559.html",
-"ts": 1798007530,
-"de": "25% Kurspotenzial für UnitedHealth laut Raymond James: Begründung.",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-28T10:33+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 20,
@@ -3217,8 +3226,8 @@
 "oi": 0.86,
 "pv": 8395,
 "cv": 8755,
-"po": 177774,
-"co": 207488,
+"po": 178137,
+"co": 207743,
 "exp": 4,
 "asOf": "2026-12-28"
 },
@@ -3239,7 +3248,7 @@
 "mean": 1.5185,
 "n": 26
 },
-"at": "2026-12-28T10:33+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "ALV": {
 "tk": "ALV",
@@ -3305,7 +3314,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T10:33+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "tgt": {
 "a": 462.1731,
 "md": 467.0,
@@ -3316,9 +3325,9 @@
 "asOf": "2026-12-28"
 },
 "yfund": {
-"pf": 14.4548,
-"pe": 15.8191,
-"mc": 180102889472.0,
+"pf": 14.4668,
+"pe": 15.8322,
+"mc": 180252114944.0,
 "nm": 9.812,
 "gm": 23.734,
 "rg": 8.2,
@@ -3332,7 +3341,7 @@
 "mean": 2.9412,
 "n": 17
 },
-"at": "2026-12-28T10:33+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "RHM": {
 "tk": "RHM",
@@ -3453,9 +3462,9 @@
 "m": 8,
 "m24": 1,
 "up": 31,
-"r24": 480,
+"r24": 474,
 "name": "Sandisk",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "SNDK",
 "news": [
@@ -3683,7 +3692,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "FROG",
 "news": [
@@ -3901,7 +3910,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "TTD",
 "news": [
@@ -4098,13 +4107,13 @@
 },
 "S": {
 "rd": {
-"rank": 361,
+"rank": 360,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 372,
+"r24": 367,
 "name": "SentinelOne",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "S",
 "news": [
@@ -4332,7 +4341,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "AFRM",
 "news": [
@@ -4550,13 +4559,13 @@
 },
 "NET": {
 "rd": {
-"rank": 225,
+"rank": 224,
 "m": 1,
 "m24": 1,
 "up": 7,
-"r24": 227,
+"r24": 226,
 "name": "Cloudflare",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "NET",
 "news": [
@@ -4784,7 +4793,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "DDOG",
 "news": [
@@ -5009,13 +5018,13 @@
 },
 "HOOD": {
 "rd": {
-"rank": 360,
+"rank": 359,
 "m": 1,
 "m24": 1,
 "up": 3,
-"r24": 367,
+"r24": 363,
 "name": "Robinhood",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "HOOD",
 "news": [
@@ -5243,7 +5252,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "PTC",
 "news": [
@@ -5414,13 +5423,13 @@
 },
 "LRCX": {
 "rd": {
-"rank": 129,
+"rank": 127,
 "m": 1,
 "m24": 0,
-"up": 1,
+"up": 3,
 "r24": 0,
 "name": "Lam Research",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "LRCX",
 "news": [
@@ -5624,13 +5633,13 @@
 },
 "COIN": {
 "rd": {
-"rank": 357,
+"rank": 356,
 "m": 1,
 "m24": 0,
 "up": 1,
 "r24": 0,
 "name": "Coinbase",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "COIN",
 "news": [
@@ -5735,7 +5744,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T10:03+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -5808,8 +5817,8 @@
 "oi": 0.49,
 "pv": 41883,
 "cv": 40676,
-"po": 123013,
-"co": 251289,
+"po": 124508,
+"co": 251984,
 "exp": 4,
 "asOf": "2026-12-28"
 },
@@ -5830,17 +5839,17 @@
 "mean": 1.8461,
 "n": 35
 },
-"at": "2026-12-28T10:03+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "RDDT": {
 "rd": {
-"rank": 41,
+"rank": 42,
 "m": 5,
 "m24": 1,
-"up": 9,
-"r24": 453,
+"up": 11,
+"r24": 447,
 "name": "Reddit",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "RDDT",
 "news": [
@@ -6068,7 +6077,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "FTNT",
 "news": [
@@ -6296,7 +6305,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "SOFI",
 "news": [
@@ -6496,7 +6505,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "AXON",
 "news": [
@@ -6693,13 +6702,13 @@
 },
 "IREN": {
 "rd": {
-"rank": 63,
+"rank": 69,
 "m": 3,
 "m24": 1,
 "up": 2,
-"r24": 398,
+"r24": 394,
 "name": "Iris Energy",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "IREN",
 "news": [
@@ -6881,13 +6890,13 @@
 },
 "MRVL": {
 "rd": {
-"rank": 176,
+"rank": 171,
 "m": 1,
 "m24": 1,
 "up": 4,
 "r24": 161,
 "name": "Marvell Technology Group",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "MRVL",
 "news": [
@@ -7115,7 +7124,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "DELL",
 "news": [
@@ -7343,7 +7352,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "AKAM",
 "news": [
@@ -7550,7 +7559,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "SNOW",
 "news": [
@@ -7778,7 +7787,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "ALAB",
 "news": [
@@ -8006,7 +8015,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "STRL",
 "news": [
@@ -8188,13 +8197,13 @@
 },
 "IBM": {
 "rd": {
-"rank": 103,
+"rank": 102,
 "m": 1,
 "m24": 2,
 "up": 2,
 "r24": 26,
 "name": "IBM",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "IBM",
 "news": [
@@ -8376,13 +8385,13 @@
 },
 "BE": {
 "rd": {
-"rank": 232,
+"rank": 230,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 233,
+"r24": 232,
 "name": "Bloom Energy",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "BE",
 "news": [
@@ -8607,13 +8616,13 @@
 },
 "IONQ": {
 "rd": {
-"rank": 386,
+"rank": 385,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 394,
+"r24": 390,
 "name": "IonQ",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "IONQ",
 "news": [
@@ -8806,7 +8815,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "GLXY",
 "news": [
@@ -9034,7 +9043,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "DOCN",
 "news": [
@@ -9252,13 +9261,13 @@
 },
 "RKLB": {
 "rd": {
-"rank": 62,
+"rank": 68,
 "m": 3,
 "m24": 1,
 "up": 10,
-"r24": 393,
+"r24": 388,
 "name": "Rocket Lab USA",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "RKLB",
 "news": [
@@ -9483,13 +9492,13 @@
 },
 "CRWV": {
 "rd": {
-"rank": 51,
+"rank": 53,
 "m": 4,
 "m24": 1,
 "up": 9,
-"r24": 471,
+"r24": 465,
 "name": "CoreWeave",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "CRWV",
 "news": [
@@ -9717,7 +9726,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "APLD",
 "news": [
@@ -9942,13 +9951,13 @@
 },
 "AMAT": {
 "rd": {
-"rank": 107,
+"rank": 106,
 "m": 1,
 "m24": 0,
-"up": 1,
+"up": 3,
 "r24": 0,
 "name": "Applied Materials",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "AMAT",
 "news": [
@@ -10141,7 +10150,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "ULTA",
 "news": [
@@ -10369,7 +10378,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "MARA",
 "news": [
@@ -10580,13 +10589,13 @@
 },
 "CLSK": {
 "rd": {
-"rank": 202,
+"rank": 197,
 "m": 1,
 "m24": 1,
 "up": 0,
 "r24": 189,
 "name": "CleanSpark",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "CLSK",
 "news": [
@@ -10800,7 +10809,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "RIOT",
 "news": [
@@ -10993,7 +11002,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "HIVE",
 "news": [
@@ -11186,7 +11195,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "CORZ",
 "news": [
@@ -11414,7 +11423,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "ECHO",
 "news": [
@@ -11635,7 +11644,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "BABA",
 "news": [
@@ -11961,7 +11970,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "LNVGY",
 "news": [
@@ -12066,7 +12075,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-28T10:03+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -12120,7 +12129,7 @@
 "mean": null,
 "n": 1
 },
-"at": "2026-12-28T10:03+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -12186,7 +12195,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T10:03+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "tgt": {
 "a": 6.9308,
 "md": 7.15,
@@ -12213,14 +12222,14 @@
 "mean": 3.0,
 "n": 13
 },
-"at": "2026-12-28T10:03+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "KTOS": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "KTOS",
 "news": [
@@ -12325,7 +12334,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T10:03+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12416,11 +12425,11 @@
 },
 "pc": {
 "vol": 0.63,
-"oi": 0.22,
+"oi": 0.23,
 "pv": 2187,
 "cv": 3490,
-"po": 8551,
-"co": 39621,
+"po": 9059,
+"co": 39646,
 "exp": 4,
 "asOf": "2026-12-28"
 },
@@ -12441,17 +12450,17 @@
 "mean": 1.32,
 "n": 25
 },
-"at": "2026-12-28T10:03+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "NBIS": {
 "rd": {
-"rank": 17,
-"m": 10,
+"rank": 12,
+"m": 12,
 "m24": 1,
-"up": 24,
-"r24": 469,
+"up": 30,
+"r24": 463,
 "name": "Nebius Group",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "NBIS",
 "news": [
@@ -12556,7 +12565,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T10:03+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12647,11 +12656,11 @@
 },
 "pc": {
 "vol": 1.19,
-"oi": 0.81,
+"oi": 0.8,
 "pv": 32017,
 "cv": 26923,
-"po": 274204,
-"co": 338635,
+"po": 275248,
+"co": 342211,
 "exp": 4,
 "asOf": "2026-12-28"
 },
@@ -12672,14 +12681,14 @@
 "mean": 1.9167,
 "n": 22
 },
-"at": "2026-12-28T10:03+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "AIR.DE": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "AIR.DE",
 "news": [
@@ -12764,11 +12773,11 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T10:03+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "yfund": {
-"pf": 43.8205,
-"pe": 26.9103,
-"mc": 165640732672.0,
+"pf": 43.8309,
+"pe": 26.9167,
+"mc": 165680185344.0,
 "nm": 8.048,
 "gm": 16.653,
 "rg": -2.0,
@@ -12782,14 +12791,14 @@
 "mean": null,
 "n": null
 },
-"at": "2026-12-28T10:03+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "VRSK": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "VRSK",
 "news": [
@@ -12864,7 +12873,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T10:03+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 8,
@@ -12980,14 +12989,14 @@
 "mean": 2.05,
 "n": 18
 },
-"at": "2026-12-28T10:03+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "TKO": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "TKO",
 "news": [
@@ -13092,7 +13101,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-28T10:03+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -13208,17 +13217,17 @@
 "mean": 1.5,
 "n": 18
 },
-"at": "2026-12-28T10:03+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "CVNA": {
 "rd": {
-"rank": 228,
+"rank": 227,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 228,
+"r24": 227,
 "name": "Carvana",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "CVNA",
 "news": [
@@ -13443,13 +13452,13 @@
 },
 "DIS": {
 "rd": {
-"rank": 94,
+"rank": 93,
 "m": 1,
 "m24": 0,
 "up": 5,
 "r24": 66,
 "name": "Walt Disney",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "DIS",
 "news": [
@@ -13674,13 +13683,10 @@
 },
 "HPQ": {
 "rd": {
-"rank": 126,
-"m": 1,
-"m24": 1,
-"up": 1,
-"r24": 107,
-"name": "HP",
-"asOf": "2026-12-28T12:03+00:00"
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "HPQ",
 "news": [
@@ -13884,13 +13890,13 @@
 },
 "GD": {
 "rd": {
-"rank": 54,
+"rank": 57,
 "m": 3,
 "m24": 1,
 "up": 6,
 "r24": 100,
 "name": "General Dynamics",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "GD",
 "news": [
@@ -14115,13 +14121,13 @@
 },
 "GE": {
 "rd": {
-"rank": 120,
+"rank": 119,
 "m": 1,
 "m24": 1,
 "up": -7,
 "r24": 101,
 "name": "General Electric",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "GE",
 "news": [
@@ -14349,7 +14355,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "BR",
 "news": [
@@ -14556,7 +14562,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "P911.DE",
 "news": [],
@@ -14591,13 +14597,13 @@
 },
 "CCL": {
 "rd": {
-"rank": 149,
+"rank": 146,
 "m": 1,
 "m24": 1,
-"up": 1,
-"r24": 134,
+"up": 2,
+"r24": 133,
 "name": "Carnival Cruise Line",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "CCL",
 "news": [
@@ -14794,13 +14800,13 @@
 },
 "GM": {
 "rd": {
-"rank": 122,
+"rank": 121,
 "m": 1,
 "m24": 1,
-"up": 1,
+"up": 2,
 "r24": 103,
 "name": "General Motors",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "GM",
 "news": [
@@ -15018,13 +15024,13 @@
 },
 "AMT": {
 "rd": {
-"rank": 104,
+"rank": 103,
 "m": 1,
 "m24": 1,
 "up": 2,
 "r24": 82,
 "name": "American Tower",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "AMT",
 "news": [
@@ -15238,7 +15244,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "CDW",
 "news": [
@@ -15373,7 +15379,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "GEN",
 "news": [
@@ -15574,7 +15580,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "CON.DE",
 "news": [
@@ -15589,7 +15595,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T10:03+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "tgt": {
 "a": 81.6667,
 "md": 81.0,
@@ -15600,9 +15606,9 @@
 "asOf": "2026-12-28"
 },
 "yfund": {
-"pf": 11.5915,
-"pe": 20.0665,
-"mc": 15692469248.0,
+"pf": 11.6062,
+"pe": 20.0921,
+"mc": 15712470016.0,
 "nm": 4.572,
 "gm": 28.327,
 "rg": -11.4,
@@ -15612,24 +15618,74 @@
 "asOf": "2026-12-28"
 },
 "yrec": {
-"key": "buy",
-"mean": 1.6923,
+"key": "none",
+"mean": null,
 "n": 12
 },
-"at": "2026-12-28T10:03+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "AVGO": {
 "rd": {
-"rank": 32,
+"rank": 34,
 "m": 5,
 "m24": 1,
 "up": 5,
 "r24": 76,
 "name": "Broadcom",
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "AVGO",
 "news": [
+{
+"id": "49a2a394-d3f7-39e9-a161-0233d7e8dc78",
+"t": "Mizuho’s Klein shares his top tech stock picks and avoids for 2027",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-jordan-klein-shares-top-122404632.html",
+"ts": 1798460644,
+"de": "Mizuhos Klein nennt seine Tech-Favoriten und Meidungen für 2027.",
+"s": "o",
+"r": 2
+},
+{
+"id": "5355f31c-707a-3cb8-9b8f-49db9accc76a",
+"t": "“Over 20% Improved Power Efficiency,” Says SK Hynix of Its HBM4E. Micron’s Low-Power Pitch Now Has Company",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/over-20-improved-power-efficiency-120625130.html",
+"ts": 1798459585,
+"de": "SK Hynix: „Über 20 % bessere Energieeffizienz“ bei HBM4E. Micron bekommt Konkurrenz beim Niedrigverbrauch.",
+"s": "o",
+"r": 2
+},
+{
+"id": "a2cb5517-ad1e-3892-bac9-65707d83b1a2",
+"t": "Chip shares fall as strict new U.S. chip export curbs loom",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html",
+"ts": 1798459179,
+"de": "Chipaktien fallen, da strengere neue US-Exportbeschränkungen für Chips drohen.",
+"s": "n",
+"r": 3
+},
+{
+"id": "7787ff8d-ea83-3a46-9525-566511e43c40",
+"t": "AI Chips Update - Omantel and Dyna.Ai Propel Oman's AI Transformation",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-omantel-dyna-ai-113716280.html",
+"ts": 1798457836,
+"de": "KI-Chips-Update: Omantel und Dyna.Ai treiben Omans KI-Transformation voran.",
+"s": "p",
+"r": 2
+},
+{
+"id": "e4ac6e65-3d50-393d-ab47-0045716080f9",
+"t": "Shares of US Chipmakers Fall Premarket as Trump Rejects Export Controls Modernization Act",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/shares-us-chipmakers-fall-premarket-104431217.html",
+"ts": 1798454671,
+"de": "US-Chipwerte fallen vorbörslich, nachdem Trump das Gesetz zur Modernisierung von Exportkontrollen abgelehnt hat.",
+"s": "n",
+"r": 2
+},
 {
 "id": "a6661f5f-dcc9-3527-b4b3-ab13488c8bc0",
 "t": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
@@ -15661,16 +15717,6 @@
 "r": 2
 },
 {
-"id": "8d4ea684-41c0-355c-8b5a-809816c84bf2",
-"t": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/not-apple-not-nvidia-could-163312562.html",
-"ts": 1798389192,
-"de": "Nicht Apple, nicht Nvidia: Das könnte 2027 der größte Aktiengewinner sein.",
-"s": "p",
-"r": 2
-},
-{
 "id": "5dc431d9-b51a-3eb9-932c-cd217a2c28f6",
 "t": "Microsoft, Nvidia And 4 Giants Earn $470 Billion More",
 "src": "Trefis",
@@ -15689,49 +15735,9 @@
 "de": "Broadcom-Aktie und 2 KI-Chip-Favoriten im nächsten Hardware-Ausbau.",
 "s": "p",
 "r": 2
-},
-{
-"id": "ffa74781-7c50-3642-8d74-e463928c4804",
-"t": "Burry Just Bought Broadcom, Calling It a “Natural Winner.” Its $43 Billion Backstop Is the Catch",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/burry-just-bought-broadcom-calling-150648972.html",
-"ts": 1798384008,
-"de": "Burry kauft Broadcom als ‚natürlichen Gewinner‘; 43-Mrd.-Dollar-Backstop ist der Haken.",
-"s": "o",
-"r": 3
-},
-{
-"id": "c53a8df6-e38e-323c-9304-55c910b7545d",
-"t": "Alphabet Burned $9.1 Billion in Q3. February’s Report Has to Show What the 2027 Bill Buys",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-burned-9-1-billion-145009229.html",
-"ts": 1798383009,
-"de": "Alphabet verbrannte 9,1 Mrd. Dollar im Q3; Februar-Bericht muss zeigen, was die Ausgaben bringen.",
-"s": "o",
-"r": 2
-},
-{
-"id": "f85cccb7-c937-3e1f-92bc-9c131c29ef7a",
-"t": "Barclays Sees Anthropic’s Growth Slowing. That’s Bad News for Broadcom, Which Backstops Its Racks",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/barclays-sees-anthropic-growth-slowing-122019610.html",
-"ts": 1798374019,
-"de": "Barclays sieht Wachstum von Anthropic sinken: schlecht für Broadcom, das seine Racks absichert.",
-"s": "n",
-"r": 4
-},
-{
-"id": "b567a777-b4d6-3c65-93bf-0f1c3a8e901d",
-"t": "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/barclays-sees-anthropic-quarterly-growth-111204869.html",
-"ts": 1798369924,
-"de": "Barclays sieht Anthropic-Quartalswachstum auf etwa 14% sinken: Zeit zum Kauf?",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-28T10:03+00:00",
+"newsAsOf": "2026-12-28T13:03+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 36,
@@ -15821,12 +15827,12 @@
 "asOf": "2026-12-28"
 },
 "pc": {
-"vol": 0.51,
-"oi": 0.61,
-"pv": 16264,
-"cv": 32086,
-"po": 36386,
-"co": 60093,
+"vol": 0.91,
+"oi": 0.58,
+"pv": 13746,
+"cv": 15099,
+"po": 40174,
+"co": 68760,
 "exp": 4,
 "asOf": "2026-12-28"
 },
@@ -15847,14 +15853,14 @@
 "mean": 1.2941,
 "n": 47
 },
-"at": "2026-12-28T10:03+00:00"
+"at": "2026-12-28T13:03+00:00"
 },
 "FOXA": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "FOXA",
 "news": [
@@ -16039,7 +16045,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "LYV",
 "news": [
@@ -16197,7 +16203,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-28T12:03+00:00"
+"asOf": "2026-12-28T13:03+00:00"
 },
 "tk": "VLTO",
 "news": [
