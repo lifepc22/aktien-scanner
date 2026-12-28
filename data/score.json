@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T13:06+00:00",
+"updated": "2026-12-28T13:36+00:00",
 "weights": {
 "tech": 25,
 "fund": 20,
@@ -36,16 +36,16 @@
 "IBM",
 "AMZN",
 "PTC",
+"VRSK",
 "TKO",
 "SNOW",
-"VRSK",
 "AMT",
 "AVGO",
 "FOXA",
+"GM",
 "EZJ",
 "BR",
-"P911.DE",
-"GM"
+"P911.DE"
 ],
 "near": [
 "CSCO",
@@ -80,7 +80,7 @@
 ],
 "stocks": {
 "MU": {
-"t": 60,
+"t": 59,
 "lbl": "positiv",
 "parts": {
 "tech": 56,
@@ -88,12 +88,12 @@
 "ana": 67,
 "sect": 53,
 "ins": 54,
-"pos": 58,
-"sent": 52,
+"pos": 44,
+"sent": 49,
 "mkt": 69
 },
 "cov": 100,
-"chg": 1,
+"chg": 0,
 "why": [
 "Branche Halbleiter: neutral, dreht ins Minus",
 "Technik: Minervini 4/8, rel. Stärke 86/99, RSI 50",
@@ -145,7 +145,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 60.0,
+"pts": 59.0,
 "tags": []
 }
 },
@@ -158,8 +158,8 @@
 "ana": 58,
 "sect": 53,
 "ins": 40,
-"pos": 66,
-"sent": 44,
+"pos": 56,
+"sent": 40,
 "mkt": 69
 },
 "cov": 100,
@@ -664,7 +664,7 @@
 }
 },
 "TSLA": {
-"t": 53,
+"t": 52,
 "lbl": "neutral",
 "parts": {
 "tech": 56,
@@ -672,12 +672,12 @@
 "ana": 45,
 "sect": 60,
 "ins": 54,
-"pos": 60,
-"sent": 68,
+"pos": 54,
+"sent": 58,
 "mkt": 69
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
 "Branche Zyklischer Konsum: Zufluss, nimmt zu",
 "Technik: Minervini 5/8, rel. Stärke 57/99, RSI 55",
@@ -726,7 +726,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 58.6,
+"pts": 57.6,
 "tags": [
 [
 "b",
@@ -4586,7 +4586,7 @@
 }
 },
 "VRSK": {
-"t": 60,
+"t": 61,
 "lbl": "positiv",
 "parts": {
 "tech": 81,
@@ -4595,15 +4595,16 @@
 "sect": null,
 "ins": 50,
 "pos": 50,
-"sent": 50,
+"sent": 62,
 "mkt": 69
 },
 "cov": 90,
-"chg": 0,
+"chg": 1,
 "why": [
 "Technik: Minervini 8/8, nahe 52W-Hoch, RSI 63",
 "Bewertung: ambitioniert",
-"Kursziel +9 %"
+"Kursziel +9 %",
+"News überwiegend positiv"
 ],
 "risk": {
 "s": 28,
@@ -4636,7 +4637,7 @@
 "sec": null,
 "hot": {
 "h": 1,
-"pts": 68,
+"pts": 69,
 "tags": [
 [
 "g",
@@ -5236,7 +5237,7 @@
 }
 },
 "GM": {
-"t": 61,
+"t": 62,
 "lbl": "positiv",
 "parts": {
 "tech": 71,
@@ -5245,11 +5246,11 @@
 "sect": null,
 "ins": 50,
 "pos": 60,
-"sent": 56,
+"sent": 60,
 "mkt": 69
 },
 "cov": 90,
-"chg": 0,
+"chg": 1,
 "why": [
 "Technik: Minervini 7/8, nahe 52W-Hoch, RSI 63",
 "Bewertung: fair",
@@ -5286,7 +5287,7 @@
 "sec": null,
 "hot": {
 "h": 1,
-"pts": 66,
+"pts": 67,
 "tags": [
 [
 "b",
@@ -5439,7 +5440,7 @@
 "sect": null,
 "ins": 50,
 "pos": 32,
-"sent": 62,
+"sent": 68,
 "mkt": 69
 },
 "cov": 90,
@@ -5855,7 +5856,7 @@
 "2026-12-25": 61,
 "2026-12-26": 62,
 "2026-12-27": 59,
-"2026-12-28": 60
+"2026-12-28": 59
 },
 "NVDA": {
 "2026-12-07": 44,
@@ -6047,7 +6048,7 @@
 "2026-12-25": 51,
 "2026-12-26": 53,
 "2026-12-27": 53,
-"2026-12-28": 53
+"2026-12-28": 52
 },
 "NFLX": {
 "2026-12-07": 45,
@@ -7311,7 +7312,7 @@
 "2026-12-25": 61,
 "2026-12-26": 61,
 "2026-12-27": 61,
-"2026-12-28": 61
+"2026-12-28": 62
 },
 "DIS": {
 "2026-12-21": 64,
@@ -7378,7 +7379,7 @@
 "2026-12-25": 60,
 "2026-12-26": 60,
 "2026-12-27": 60,
-"2026-12-28": 60
+"2026-12-28": 61
 },
 "GE": {
 "2026-12-23": 56,
