@@ -38,12 +38,21 @@ def get(url, timeout=25):
         return r.read().decode("utf-8", "replace")
 
 
+def fred_get(sid):
+    """FRED lässt von Rechenzentren aus (GitHub) Anfragen mit Browser- oder eigener Kennung ins Leere laufen
+    (Timeout); mit der Standard-Kennung von requests antwortet es. Deshalb hier keinen User-Agent setzen."""
+    import requests                       # kommt mit yfinance
+    r = requests.get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": sid}, timeout=25)
+    r.raise_for_status()
+    return r.text
+
+
 def fred_csv(sid):
     if FRED_DOWN:
         raise RuntimeError("FRED antwortet gerade nicht")
     for i in range(2):
         try:
-            rows = list(csv.reader(io.StringIO(get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}"))))[1:]
+            rows = list(csv.reader(io.StringIO(fred_get(sid))))[1:]
             break
         except Exception:  # noqa: BLE001
             if i == 1:
