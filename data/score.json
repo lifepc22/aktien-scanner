@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T20:35+00:00",
+"updated": "2026-12-29T21:04+00:00",
 "weights": {
 "tech": 25,
 "fund": 20,
@@ -26,9 +26,9 @@
 "S",
 "AIR.DE",
 "CON.DE",
+"FROG",
 "FTNT",
 "G1A.DE",
-"FROG",
 "DIS",
 "VLTO",
 "AKAM",
@@ -537,7 +537,7 @@
 "tech": 75,
 "fund": 54,
 "ana": 58,
-"sect": 54,
+"sect": 55,
 "ins": 40,
 "pos": 62,
 "sent": 48,
@@ -591,7 +591,7 @@
 "q": "führend",
 "sk": "XLY",
 "sn": "Zyklischer Konsum",
-"ss": 20
+"ss": 21
 },
 "hot": {
 "h": 1,
@@ -670,7 +670,7 @@
 "q": "führend",
 "sk": "XLC",
 "sn": "Kommunikation & Medien",
-"ss": 55
+"ss": 53
 },
 "hot": {
 "h": 0,
@@ -732,18 +732,18 @@
 "sec": {
 "k": "XLY",
 "n": "Zyklischer Konsum",
-"s": 20,
+"s": 21,
 "lbl": "Zufluss",
 "tr": null,
 "q": "schwächer werdend"
 },
 "hot": {
 "h": 0,
-"pts": 45.0,
+"pts": 45.1,
 "tags": [
 [
 "g",
-"💸 Zyklischer Konsum +20 Zufluss"
+"💸 Zyklischer Konsum +21 Zufluss"
 ]
 ]
 }
@@ -755,9 +755,9 @@
 "tech": 40,
 "fund": 59,
 "ana": 61,
-"sect": 72,
+"sect": 71,
 "ins": 46,
-"pos": 62,
+"pos": 64,
 "sent": 33,
 "mkt": 60
 },
@@ -804,7 +804,7 @@
 "sec": {
 "k": "XLC",
 "n": "Kommunikation & Medien",
-"s": 55,
+"s": 53,
 "lbl": "starker Zufluss",
 "tr": "nimmt ab",
 "q": "schwächer werdend"
@@ -815,7 +815,7 @@
 "tags": [
 [
 "g",
-"💸 Kommunikation & Medien +55 Zufluss"
+"💸 Kommunikation & Medien +53 Zufluss"
 ]
 ]
 }
@@ -827,10 +827,10 @@
 "tech": 23,
 "fund": 55,
 "ana": 69,
-"sect": 58,
+"sect": 59,
 "ins": 50,
-"pos": 58,
-"sent": 33,
+"pos": 60,
+"sent": 34,
 "mkt": 60
 },
 "cov": 100,
@@ -876,7 +876,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 28,
+"s": 31,
 "lbl": "Zufluss",
 "tr": "nimmt ab",
 "q": "führend",
@@ -886,11 +886,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 45.8,
+"pts": 46.1,
 "tags": [
 [
 "g",
-"💸 Software +28 Zufluss"
+"💸 Software +31 Zufluss"
 ]
 ]
 }
@@ -1161,17 +1161,17 @@
 "sec": {
 "k": "KIE",
 "n": "Versicherungen",
-"s": -28,
+"s": -27,
 "lbl": "Abfluss",
 "tr": "nimmt zu",
 "q": "Nachzügler",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -12
+"ss": -13
 },
 "hot": {
 "h": 0,
-"pts": 60.2,
+"pts": 60.3,
 "tags": [
 [
 "g",
@@ -1183,7 +1183,7 @@
 ],
 [
 "r",
-"💸 Versicherungen -28 Abfluss"
+"💸 Versicherungen -27 Abfluss"
 ]
 ]
 }
@@ -1239,13 +1239,13 @@
 "sec": {
 "k": "ITA",
 "n": "Luftfahrt & Rüstung",
-"s": 61,
+"s": 60,
 "lbl": "starker Zufluss",
 "tr": null,
 "q": "schwächer werdend",
 "sk": "XLI",
 "sn": "Industrie",
-"ss": 36
+"ss": 35
 },
 "hot": {
 "h": 0,
@@ -1253,7 +1253,7 @@
 "tags": [
 [
 "g",
-"💸 Luftfahrt & Rüstung +61 Zufluss"
+"💸 Luftfahrt & Rüstung +60 Zufluss"
 ]
 ]
 }
@@ -1333,26 +1333,27 @@
 }
 },
 "FROG": {
-"t": 60,
+"t": 61,
 "lbl": "positiv",
 "parts": {
 "tech": 85,
 "fund": 57,
 "ana": 49,
-"sect": 58,
+"sect": 59,
 "ins": 42,
-"pos": 28,
-"sent": 60,
+"pos": 30,
+"sent": 64,
 "mkt": 60
 },
 "cov": 100,
-"chg": 0,
+"chg": 1,
 "why": [
 "Branche Software: Zufluss, nimmt ab",
 "Technik: Minervini 8/8, rel. Stärke 96/99, nahe 52W-Hoch, RSI 58",
 "Bewertung: teuer",
 "SEC: Umsatz +31 %, FCF-Marge 32 %",
-"Kursziel -1 %"
+"Kursziel -0 %",
+"News überwiegend positiv"
 ],
 "risk": {
 "s": 54,
@@ -1387,7 +1388,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 28,
+"s": 31,
 "lbl": "Zufluss",
 "tr": "nimmt ab",
 "q": "führend",
@@ -1397,7 +1398,7 @@
 },
 "hot": {
 "h": 2,
-"pts": 71.8,
+"pts": 73.1,
 "tags": [
 [
 "b",
@@ -1413,26 +1414,26 @@
 ],
 [
 "g",
-"💸 Software +28 Zufluss"
+"💸 Software +31 Zufluss"
 ]
 ]
 }
 },
 "TTD": {
-"t": 46,
+"t": 45,
 "lbl": "neutral",
 "parts": {
 "tech": 37,
 "fund": 51,
 "ana": 32,
-"sect": 72,
+"sect": 71,
 "ins": 46,
 "pos": 44,
 "sent": 43,
 "mkt": 60
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
 "Branche Kommunikation & Medien: starker Zufluss, nimmt ab",
 "Technik: Minervini 1/8, rel. Stärke 40/99, RSI 50",
@@ -1474,18 +1475,18 @@
 "sec": {
 "k": "XLC",
 "n": "Kommunikation & Medien",
-"s": 55,
+"s": 53,
 "lbl": "starker Zufluss",
 "tr": "nimmt ab",
 "q": "schwächer werdend"
 },
 "hot": {
 "h": 0,
-"pts": 51,
+"pts": 50,
 "tags": [
 [
 "g",
-"💸 Kommunikation & Medien +55 Zufluss"
+"💸 Kommunikation & Medien +53 Zufluss"
 ]
 ]
 }
@@ -1634,7 +1635,7 @@
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -12
+"ss": -13
 },
 "hot": {
 "h": 0,
@@ -1745,7 +1746,7 @@
 "tech": 51,
 "fund": 62,
 "ana": 67,
-"sect": 58,
+"sect": 59,
 "ins": 42,
 "pos": 28,
 "sent": 46,
@@ -1794,7 +1795,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 28,
+"s": 31,
 "lbl": "Zufluss",
 "tr": "nimmt ab",
 "q": "führend",
@@ -1804,11 +1805,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 56.8,
+"pts": 57.1,
 "tags": [
 [
 "g",
-"💸 Software +28 Zufluss"
+"💸 Software +31 Zufluss"
 ]
 ]
 }
@@ -1875,7 +1876,7 @@
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -12
+"ss": -13
 },
 "hot": {
 "h": 0,
@@ -1895,7 +1896,7 @@
 "tech": 71,
 "fund": 44,
 "ana": 36,
-"sect": 58,
+"sect": 59,
 "ins": 46,
 "pos": 66,
 "sent": 85,
@@ -1944,7 +1945,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 28,
+"s": 31,
 "lbl": "Zufluss",
 "tr": "nimmt ab",
 "q": "führend",
@@ -1954,7 +1955,7 @@
 },
 "hot": {
 "h": 1,
-"pts": 67.8,
+"pts": 68.1,
 "tags": [
 [
 "g",
@@ -1966,7 +1967,7 @@
 ],
 [
 "g",
-"💸 Software +28 Zufluss"
+"💸 Software +31 Zufluss"
 ]
 ]
 }
@@ -2100,13 +2101,13 @@
 "sec": {
 "k": "BITQ",
 "n": "Krypto-Firmen",
-"s": -56,
+"s": -55,
 "lbl": "starker Abfluss",
 "tr": null,
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -12
+"ss": -13
 },
 "hot": {
 "h": 0,
@@ -2114,7 +2115,7 @@
 "tags": [
 [
 "r",
-"💸 Krypto-Firmen -56 Abfluss"
+"💸 Krypto-Firmen -55 Abfluss"
 ]
 ]
 }
@@ -2180,7 +2181,7 @@
 "q": "führend",
 "sk": "XLC",
 "sn": "Kommunikation & Medien",
-"ss": 55
+"ss": 53
 },
 "hot": {
 "h": 0,
@@ -2333,7 +2334,7 @@
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -12
+"ss": -13
 },
 "hot": {
 "h": 0,
@@ -2401,13 +2402,13 @@
 "sec": {
 "k": "ITA",
 "n": "Luftfahrt & Rüstung",
-"s": 61,
+"s": 60,
 "lbl": "starker Zufluss",
 "tr": null,
 "q": "schwächer werdend",
 "sk": "XLI",
 "sn": "Industrie",
-"ss": 36
+"ss": 35
 },
 "hot": {
 "h": 0,
@@ -2423,7 +2424,7 @@
 ],
 [
 "g",
-"💸 Luftfahrt & Rüstung +61 Zufluss"
+"💸 Luftfahrt & Rüstung +60 Zufluss"
 ]
 ]
 }
@@ -2435,7 +2436,7 @@
 "tech": 17,
 "fund": 39,
 "ana": 64,
-"sect": 41,
+"sect": 40,
 "ins": 50,
 "pos": 48,
 "sent": 60,
@@ -2484,21 +2485,21 @@
 "sec": {
 "k": "WGMI",
 "n": "Bitcoin-Miner",
-"s": -28,
+"s": -31,
 "lbl": "Abfluss",
 "tr": null,
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -12
+"ss": -13
 },
 "hot": {
 "h": 0,
-"pts": 39.2,
+"pts": 38.9,
 "tags": [
 [
 "r",
-"💸 Bitcoin-Miner -28 Abfluss"
+"💸 Bitcoin-Miner -31 Abfluss"
 ]
 ]
 }
@@ -2733,7 +2734,7 @@
 "tech": 69,
 "fund": 56,
 "ana": 66,
-"sect": 58,
+"sect": 59,
 "ins": 38,
 "pos": 58,
 "sent": 50,
@@ -2781,7 +2782,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 28,
+"s": 31,
 "lbl": "Zufluss",
 "tr": "nimmt ab",
 "q": "führend",
@@ -2791,7 +2792,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 61.8,
+"pts": 62.1,
 "tags": [
 [
 "g",
@@ -2799,7 +2800,7 @@
 ],
 [
 "g",
-"💸 Software +28 Zufluss"
+"💸 Software +31 Zufluss"
 ]
 ]
 }
@@ -2940,7 +2941,7 @@
 "q": "schwächer werdend",
 "sk": "XLI",
 "sn": "Industrie",
-"ss": 36
+"ss": 35
 },
 "hot": {
 "h": 0,
@@ -3086,18 +3087,18 @@
 "sec": {
 "k": "XLI",
 "n": "Industrie",
-"s": 36,
+"s": 35,
 "lbl": "starker Zufluss",
 "tr": null,
 "q": "schwächer werdend"
 },
 "hot": {
 "h": 0,
-"pts": 64.6,
+"pts": 64.5,
 "tags": [
 [
 "g",
-"💸 Industrie +36 Zufluss"
+"💸 Industrie +35 Zufluss"
 ]
 ]
 }
@@ -3181,7 +3182,7 @@
 "ana": 68,
 "sect": 35,
 "ins": 75,
-"pos": 48,
+"pos": 46,
 "sent": 44,
 "mkt": 60
 },
@@ -3226,13 +3227,13 @@
 "sec": {
 "k": "BITQ",
 "n": "Krypto-Firmen",
-"s": -56,
+"s": -55,
 "lbl": "starker Abfluss",
 "tr": null,
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -12
+"ss": -13
 },
 "hot": {
 "h": 0,
@@ -3240,7 +3241,7 @@
 "tags": [
 [
 "r",
-"💸 Krypto-Firmen -56 Abfluss"
+"💸 Krypto-Firmen -55 Abfluss"
 ]
 ]
 }
@@ -3252,9 +3253,9 @@
 "tech": 40,
 "fund": 55,
 "ana": 68,
-"sect": 58,
+"sect": 59,
 "ins": 65,
-"pos": 44,
+"pos": 50,
 "sent": 62,
 "mkt": 60
 },
@@ -3301,7 +3302,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 28,
+"s": 31,
 "lbl": "Zufluss",
 "tr": "nimmt ab",
 "q": "führend",
@@ -3311,11 +3312,11 @@
 },
 "hot": {
 "h": 0,
-"pts": 57.8,
+"pts": 58.1,
 "tags": [
 [
 "g",
-"💸 Software +28 Zufluss"
+"💸 Software +31 Zufluss"
 ]
 ]
 }
@@ -3329,8 +3330,8 @@
 "ana": 63,
 "sect": 70,
 "ins": 50,
-"pos": 52,
-"sent": 58,
+"pos": 54,
+"sent": 56,
 "mkt": 60
 },
 "cov": 100,
@@ -3375,13 +3376,13 @@
 "sec": {
 "k": "ITA",
 "n": "Luftfahrt & Rüstung",
-"s": 61,
+"s": 60,
 "lbl": "starker Zufluss",
 "tr": null,
 "q": "schwächer werdend",
 "sk": "XLI",
 "sn": "Industrie",
-"ss": 36
+"ss": 35
 },
 "hot": {
 "h": 0,
@@ -3389,7 +3390,7 @@
 "tags": [
 [
 "g",
-"💸 Luftfahrt & Rüstung +61 Zufluss"
+"💸 Luftfahrt & Rüstung +60 Zufluss"
 ]
 ]
 }
@@ -3401,10 +3402,10 @@
 "tech": 40,
 "fund": 51,
 "ana": 63,
-"sect": 58,
+"sect": 59,
 "ins": 50,
-"pos": 46,
-"sent": 36,
+"pos": 38,
+"sent": 34,
 "mkt": 60
 },
 "cov": 100,
@@ -3449,7 +3450,7 @@
 "sec": {
 "k": "IGV",
 "n": "Software",
-"s": 28,
+"s": 31,
 "lbl": "Zufluss",
 "tr": "nimmt ab",
 "q": "führend",
@@ -3459,17 +3460,17 @@
 },
 "hot": {
 "h": 0,
-"pts": 51.8,
+"pts": 52.1,
 "tags": [
 [
 "g",
-"💸 Software +28 Zufluss"
+"💸 Software +31 Zufluss"
 ]
 ]
 }
 },
 "APLD": {
-"t": 48,
+"t": 49,
 "lbl": "neutral",
 "parts": {
 "tech": 16,
@@ -3478,11 +3479,11 @@
 "sect": 54,
 "ins": 75,
 "pos": 48,
-"sent": 38,
+"sent": 47,
 "mkt": 60
 },
 "cov": 100,
-"chg": 0,
+"chg": 1,
 "why": [
 "Branche Technologie: neutral, nimmt ab",
 "Technik: Minervini 0/8, rel. Stärke 7/99, RSI 44",
@@ -3530,7 +3531,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 49.1,
+"pts": 50.1,
 "tags": [
 [
 "a",
@@ -3548,7 +3549,7 @@
 "ana": 67,
 "sect": 49,
 "ins": 42,
-"pos": 30,
+"pos": 38,
 "sent": 49,
 "mkt": 60
 },
@@ -3623,7 +3624,7 @@
 "ana": 54,
 "sect": 46,
 "ins": 50,
-"pos": 44,
+"pos": 42,
 "sent": 68,
 "mkt": 60
 },
@@ -3668,17 +3669,17 @@
 "sec": {
 "k": "XRT",
 "n": "Einzelhandel",
-"s": -32,
+"s": -30,
 "lbl": "Abfluss",
 "tr": null,
 "q": "Nachzügler",
 "sk": "XLY",
 "sn": "Zyklischer Konsum",
-"ss": 20
+"ss": 21
 },
 "hot": {
 "h": 0,
-"pts": 51.8,
+"pts": 52.0,
 "tags": [
 [
 "g",
@@ -3686,7 +3687,7 @@
 ],
 [
 "r",
-"💸 Einzelhandel -32 Abfluss"
+"💸 Einzelhandel -30 Abfluss"
 ]
 ]
 }
@@ -3698,9 +3699,9 @@
 "tech": 15,
 "fund": 42,
 "ana": 66,
-"sect": 41,
+"sect": 40,
 "ins": 50,
-"pos": 43,
+"pos": 44,
 "sent": 30,
 "mkt": 60
 },
@@ -3746,21 +3747,21 @@
 "sec": {
 "k": "WGMI",
 "n": "Bitcoin-Miner",
-"s": -28,
+"s": -31,
 "lbl": "Abfluss",
 "tr": null,
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -12
+"ss": -13
 },
 "hot": {
 "h": 0,
-"pts": 36.2,
+"pts": 35.9,
 "tags": [
 [
 "r",
-"💸 Bitcoin-Miner -28 Abfluss"
+"💸 Bitcoin-Miner -31 Abfluss"
 ]
 ]
 }
@@ -3772,7 +3773,7 @@
 "tech": 19,
 "fund": 40,
 "ana": 65,
-"sect": 41,
+"sect": 40,
 "ins": 50,
 "pos": 52,
 "sent": 60,
@@ -3819,21 +3820,21 @@
 "sec": {
 "k": "WGMI",
 "n": "Bitcoin-Miner",
-"s": -28,
+"s": -31,
 "lbl": "Abfluss",
 "tr": null,
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -12
+"ss": -13
 },
 "hot": {
 "h": 0,
-"pts": 40.2,
+"pts": 39.9,
 "tags": [
 [
 "r",
-"💸 Bitcoin-Miner -28 Abfluss"
+"💸 Bitcoin-Miner -31 Abfluss"
 ]
 ]
 }
@@ -3845,7 +3846,7 @@
 "tech": 51,
 "fund": 38,
 "ana": 69,
-"sect": 41,
+"sect": 40,
 "ins": 50,
 "pos": 52,
 "sent": 50,
@@ -3894,21 +3895,21 @@
 "sec": {
 "k": "WGMI",
 "n": "Bitcoin-Miner",
-"s": -28,
+"s": -31,
 "lbl": "Abfluss",
 "tr": null,
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -12
+"ss": -13
 },
 "hot": {
 "h": 0,
-"pts": 47.2,
+"pts": 46.9,
 "tags": [
 [
 "r",
-"💸 Bitcoin-Miner -28 Abfluss"
+"💸 Bitcoin-Miner -31 Abfluss"
 ]
 ]
 }
@@ -3920,7 +3921,7 @@
 "tech": 27,
 "fund": 49,
 "ana": 66,
-"sect": 41,
+"sect": 40,
 "ins": 50,
 "pos": 74,
 "sent": 32,
@@ -3965,21 +3966,21 @@
 "sec": {
 "k": "WGMI",
 "n": "Bitcoin-Miner",
-"s": -28,
+"s": -31,
 "lbl": "Abfluss",
 "tr": null,
 "q": "erholend",
 "sk": "XLF",
 "sn": "Finanzen",
-"ss": -12
+"ss": -13
 },
 "hot": {
 "h": 0,
-"pts": 38.2,
+"pts": 37.9,
 "tags": [
 [
 "r",
-"💸 Bitcoin-Miner -28 Abfluss"
+"💸 Bitcoin-Miner -31 Abfluss"
 ]
 ]
 }
@@ -3991,7 +3992,7 @@
 "tech": 20,
 "fund": 48,
 "ana": 67,
-"sect": 45,
+"sect": 44,
 "ins": 50,
 "pos": 52,
 "sent": 41,
@@ -4038,7 +4039,7 @@
 "sec": {
 "k": "WGMI",
 "n": "Bitcoin-Miner",
-"s": -28,
+"s": -31,
 "lbl": "Abfluss",
 "tr": null,
 "q": "erholend",
@@ -4048,30 +4049,30 @@
 },
 "hot": {
 "h": 0,
-"pts": 41.2,
+"pts": 40.9,
 "tags": [
 [
 "r",
-"💸 Bitcoin-Miner -28 Abfluss"
+"💸 Bitcoin-Miner -31 Abfluss"
 ]
 ]
 }
 },
 "ECHO": {
-"t": 53,
+"t": 52,
 "lbl": "neutral",
 "parts": {
 "tech": 46,
 "fund": 48,
 "ana": 68,
-"sect": 72,
+"sect": 71,
 "ins": 65,
 "pos": 20,
 "sent": 36,
 "mkt": 60
 },
 "cov": 100,
-"chg": -1,
+"chg": -2,
 "why": [
 "Branche Kommunikation & Medien: starker Zufluss, nimmt ab",
 "Technik: Minervini 1/8, rel. Stärke 59/99, RSI 58",
@@ -4113,14 +4114,14 @@
 "sec": {
 "k": "XLC",
 "n": "Kommunikation & Medien",
-"s": 55,
+"s": 53,
 "lbl": "starker Zufluss",
 "tr": "nimmt ab",
 "q": "schwächer werdend"
 },
 "hot": {
 "h": 0,
-"pts": 65,
+"pts": 64,
 "tags": [
 [
 "b",
@@ -4132,7 +4133,7 @@
 ],
 [
 "g",
-"💸 Kommunikation & Medien +55 Zufluss"
+"💸 Kommunikation & Medien +53 Zufluss"
 ]
 ]
 }
@@ -4144,7 +4145,7 @@
 "tech": 22,
 "fund": 63,
 "ana": 69,
-"sect": 54,
+"sect": 55,
 "ins": 50,
 "pos": 48,
 "sent": 56,
@@ -4197,7 +4198,7 @@
 "q": "führend",
 "sk": "XLY",
 "sn": "Zyklischer Konsum",
-"ss": 20
+"ss": 21
 },
 "hot": {
 "h": 0,
@@ -4354,7 +4355,7 @@
 "cov": 65,
 "chg": -2,
 "why": [
-"Branche Fluggesellschaften: Abfluss, nimmt ab",
+"Branche Fluggesellschaften: Abfluss",
 "Technik: Minervini 8/8, rel. Stärke 84/99, nahe 52W-Hoch, RSI 58",
 "Kursziel -0 %"
 ],
@@ -4388,17 +4389,17 @@
 "sec": {
 "k": "JETS",
 "n": "Fluggesellschaften",
-"s": -26,
+"s": -22,
 "lbl": "Abfluss",
-"tr": "nimmt ab",
+"tr": null,
 "q": "Nachzügler",
 "sk": "XLI",
 "sn": "Industrie",
-"ss": 36
+"ss": 35
 },
 "hot": {
 "h": 0,
-"pts": 61.4,
+"pts": 61.8,
 "tags": [
 [
 "b",
@@ -4410,7 +4411,7 @@
 ],
 [
 "r",
-"💸 Fluggesellschaften -26 Abfluss"
+"💸 Fluggesellschaften -22 Abfluss"
 ]
 ]
 }
@@ -4471,13 +4472,13 @@
 "sec": {
 "k": "ITA",
 "n": "Luftfahrt & Rüstung",
-"s": 61,
+"s": 60,
 "lbl": "starker Zufluss",
 "tr": null,
 "q": "schwächer werdend",
 "sk": "XLI",
 "sn": "Industrie",
-"ss": 36
+"ss": 35
 },
 "hot": {
 "h": 0,
@@ -4485,7 +4486,7 @@
 "tags": [
 [
 "g",
-"💸 Luftfahrt & Rüstung +61 Zufluss"
+"💸 Luftfahrt & Rüstung +60 Zufluss"
 ]
 ]
 }
@@ -4552,7 +4553,7 @@
 "q": "führend",
 "sk": "XLC",
 "sn": "Kommunikation & Medien",
-"ss": 55
+"ss": 53
 },
 "hot": {
 "h": 0,
@@ -5718,7 +5719,7 @@
 "q": "führend",
 "sk": "XLC",
 "sn": "Kommunikation & Medien",
-"ss": 55
+"ss": 53
 },
 "hot": {
 "h": 1,
@@ -6322,7 +6323,7 @@
 "2026-12-26": 60,
 "2026-12-27": 61,
 "2026-12-28": 60,
-"2026-12-29": 60
+"2026-12-29": 61
 },
 "TTD": {
 "2026-12-07": 45,
@@ -6347,7 +6348,7 @@
 "2026-12-26": 48,
 "2026-12-27": 48,
 "2026-12-28": 46,
-"2026-12-29": 46
+"2026-12-29": 45
 },
 "S": {
 "2026-12-07": 53,
@@ -7022,7 +7023,7 @@
 "2026-12-26": 50,
 "2026-12-27": 49,
 "2026-12-28": 48,
-"2026-12-29": 48
+"2026-12-29": 49
 },
 "AMAT": {
 "2026-12-07": 48,
@@ -7360,7 +7361,7 @@
 "2026-12-26": 58,
 "2026-12-27": 57,
 "2026-12-28": 54,
-"2026-12-29": 53
+"2026-12-29": 52
 },
 "CON.DE": {
 "2026-12-21": 70,
