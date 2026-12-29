@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-29T13:52:07+00:00",
- "count": 14,
+ "updated": "2026-12-29T15:01:46+00:00",
+ "count": 12,
  "signals": [
+  {
+   "tk": "AMD",
+   "name": "AMD",
+   "type": "trendbruch",
+   "text": "Trendbruch: Schluss unter SMA 50 (482.90)"
+  },
   {
    "tk": "AMZN",
    "name": "Amazon",
@@ -9,16 +15,10 @@
    "text": "Setup: -3.5 % zum 52W-Hoch, über SMA 50/200"
   },
   {
-   "tk": "GOOGL",
-   "name": "Alphabet",
-   "type": "trendbruch",
-   "text": "Trendbruch: Schluss unter SMA 50 (291.44)"
-  },
-  {
    "tk": "CSCO",
    "name": "Cisco",
    "type": "setup",
-   "text": "Setup: -0.8 % zum 52W-Hoch, über SMA 50/200"
+   "text": "Setup: +0.0 % zum 52W-Hoch, über SMA 50/200"
   },
   {
    "tk": "ALV",
@@ -30,7 +30,7 @@
    "tk": "FROG",
    "name": "JFrog",
    "type": "setup",
-   "text": "Setup: -3.7 % zum 52W-Hoch, über SMA 50/200"
+   "text": "Setup: -1.8 % zum 52W-Hoch, über SMA 50/200"
   },
   {
    "tk": "S",
@@ -39,10 +39,16 @@
    "text": "Setup: +0.0 % zum 52W-Hoch, über SMA 50/200"
   },
   {
+   "tk": "AFRM",
+   "name": "Affirm Holdings",
+   "type": "trendbruch",
+   "text": "Trendbruch: Schluss unter SMA 200 (68.16)"
+  },
+  {
    "tk": "NET",
    "name": "Cloudflare",
    "type": "setup",
-   "text": "Setup: -1.1 % zum 52W-Hoch, über SMA 50/200"
+   "text": "Setup: -0.0 % zum 52W-Hoch, über SMA 50/200"
   },
   {
    "tk": "PTC",
@@ -57,24 +63,6 @@
    "text": "Setup: +0.0 % zum 52W-Hoch, über SMA 50/200"
   },
   {
-   "tk": "DELL",
-   "name": "Dell Technologies",
-   "type": "trendbruch",
-   "text": "Trendbruch: Schluss unter SMA 50 (367.08)"
-  },
-  {
-   "tk": "IONQ",
-   "name": "IonQ",
-   "type": "trendbruch",
-   "text": "Trendbruch: Schluss unter SMA 50 (29.80)"
-  },
-  {
-   "tk": "RKLB",
-   "name": "Rocket Lab",
-   "type": "trendbruch",
-   "text": "Trendbruch: Schluss unter SMA 50 (55.22)"
-  },
-  {
    "tk": "APLD",
    "name": "Applied Digital",
    "type": "earnings",
@@ -84,23 +72,23 @@
    "tk": "EZJ",
    "name": "easyJet plc",
    "type": "setup",
-   "text": "Setup: -0.8 % zum 52W-Hoch, über SMA 50/200"
+   "text": "Setup: -0.5 % zum 52W-Hoch, über SMA 50/200"
   }
  ],
  "actions": [
   {
-   "tk": "UNH",
-   "name": "UnitedHealth",
+   "tk": "AFRM",
+   "name": "Affirm Holdings",
    "lvl": "danger",
    "label": "🚨 Dringend: Verkauf / Stop prüfen",
    "why": [
-    "Death Cross: SMA 50 fällt unter SMA 200"
+    "Schluss unter SMA 200 – langfristiger Trend gebrochen"
    ],
    "idea": "Verkauf oder engen Stop prüfen, keine Nachkäufe",
    "stop": null,
    "new": true,
-   "val": "fair",
-   "rvol": 0.6
+   "val": "guenstig",
+   "rvol": 0.02
   },
   {
    "tk": "MU",
@@ -108,13 +96,13 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Abwärtstrend, 39 % unter 52W-Hoch"
+    "Abwärtstrend, 40 % unter 52W-Hoch"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": "guenstig",
-   "rvol": 0.68
+   "rvol": 0.14
   },
   {
    "tk": "NVDA",
@@ -128,7 +116,21 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.53
+   "rvol": 0.1
+  },
+  {
+   "tk": "AMD",
+   "name": "AMD",
+   "lvl": "warn",
+   "label": "⚠️ Warnung: absichern",
+   "why": [
+    "Schluss unter SMA 50 – kurzfristiger Trend gebrochen"
+   ],
+   "idea": "Stop nachziehen, nächste Unterstützung SMA 200 (460,94)",
+   "stop": null,
+   "new": true,
+   "val": "ambitioniert",
+   "rvol": 0.06
   },
   {
    "tk": "TSM",
@@ -142,7 +144,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.54
+   "rvol": 0.06
   },
   {
    "tk": "ASML",
@@ -156,7 +158,7 @@
    "stop": null,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.91
+   "rvol": 0.07
   },
   {
    "tk": "GOOGL",
@@ -164,14 +166,13 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Schluss unter SMA 50 – kurzfristiger Trend gebrochen",
     "Unter SMA 200 im Abwärtstrend"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.45
+   "rvol": 0.07
   },
   {
    "tk": "NFLX",
@@ -185,7 +186,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.62
+   "rvol": 0.07
   },
   {
    "tk": "ORCL",
@@ -199,7 +200,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.41
+   "rvol": 0.05
   },
   {
    "tk": "INTC",
@@ -213,7 +214,21 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.58
+   "rvol": 0.09
+  },
+  {
+   "tk": "UNH",
+   "name": "UnitedHealth",
+   "lvl": "warn",
+   "label": "⚠️ Warnung: absichern",
+   "why": [
+    "Unter SMA 200 im Abwärtstrend"
+   ],
+   "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
+   "stop": null,
+   "new": false,
+   "val": "fair",
+   "rvol": 0.04
   },
   {
    "tk": "RHM",
@@ -227,7 +242,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.32
+   "rvol": 0.38
   },
   {
    "tk": "SNDK",
@@ -241,7 +256,7 @@
    "stop": null,
    "new": false,
    "val": "guenstig",
-   "rvol": 0.7
+   "rvol": 0.16
   },
   {
    "tk": "TTD",
@@ -255,7 +270,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.35
+   "rvol": 0.04
   },
   {
    "tk": "DDOG",
@@ -270,7 +285,7 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.36
+   "rvol": 0.03
   },
   {
    "tk": "HOOD",
@@ -284,7 +299,7 @@
    "stop": null,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.58
+   "rvol": 0.09
   },
   {
    "tk": "LRCX",
@@ -292,13 +307,13 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Abwärtstrend, 57 % unter 52W-Hoch"
+    "Abwärtstrend, 58 % unter 52W-Hoch"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.71
+   "rvol": 0.05
   },
   {
    "tk": "COIN",
@@ -312,7 +327,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.72
+   "rvol": 0.09
   },
   {
    "tk": "RDDT",
@@ -320,13 +335,13 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Abwärtstrend, 57 % unter 52W-Hoch"
+    "Abwärtstrend, 58 % unter 52W-Hoch"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.77
+   "rvol": 0.08
   },
   {
    "tk": "SOFI",
@@ -340,7 +355,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.95
+   "rvol": 0.06
   },
   {
    "tk": "AXON",
@@ -355,7 +370,7 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.57
+   "rvol": 0.05
   },
   {
    "tk": "IREN",
@@ -369,7 +384,7 @@
    "stop": null,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.91
+   "rvol": 0.28
   },
   {
    "tk": "MRVL",
@@ -384,7 +399,7 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.37
+   "rvol": 0.07
   },
   {
    "tk": "DELL",
@@ -392,14 +407,13 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Schluss unter SMA 50 – kurzfristiger Trend gebrochen",
     "Abwärtstrend, 39 % unter 52W-Hoch"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": "guenstig",
-   "rvol": 0.51
+   "rvol": 0.08
   },
   {
    "tk": "ALAB",
@@ -407,13 +421,13 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Abwärtstrend, 57 % unter 52W-Hoch"
+    "Abwärtstrend, 58 % unter 52W-Hoch"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.44
+   "rvol": 0.09
   },
   {
    "tk": "STRL",
@@ -427,7 +441,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.6
+   "rvol": 0.09
   },
   {
    "tk": "BE",
@@ -435,13 +449,13 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Abwärtstrend, 38 % unter 52W-Hoch"
+    "Abwärtstrend, 37 % unter 52W-Hoch"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.36
+   "rvol": 0.08
   },
   {
    "tk": "IONQ",
@@ -449,14 +463,13 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Schluss unter SMA 50 – kurzfristiger Trend gebrochen",
-    "Abwärtstrend, 59 % unter 52W-Hoch"
+    "Abwärtstrend, 52 % unter 52W-Hoch"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.82
+   "rvol": 0.85
   },
   {
    "tk": "GLXY",
@@ -471,7 +484,7 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.68
+   "rvol": 0.07
   },
   {
    "tk": "DOCN",
@@ -486,7 +499,7 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.43
+   "rvol": 0.02
   },
   {
    "tk": "RKLB",
@@ -494,15 +507,14 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Schluss unter SMA 50 – kurzfristiger Trend gebrochen",
-    "Abwärtstrend, 64 % unter 52W-Hoch",
+    "Abwärtstrend, 63 % unter 52W-Hoch",
     "Dazu: hoch bewertet"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.69
+   "rvol": 0.18
   },
   {
    "tk": "CRWV",
@@ -510,13 +522,13 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Abwärtstrend, 58 % unter 52W-Hoch"
+    "Abwärtstrend, 57 % unter 52W-Hoch"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.51
+   "rvol": 0.14
   },
   {
    "tk": "APLD",
@@ -525,13 +537,13 @@
    "label": "⚠️ Warnung: absichern",
    "why": [
     "Quartalszahlen in 7 Tagen – große Kurssprünge möglich",
-    "Abwärtstrend, 76 % unter 52W-Hoch"
+    "Abwärtstrend, 75 % unter 52W-Hoch"
    ],
    "idea": "Vor den Zahlen Positionsgröße prüfen bzw. absichern",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.71
+   "rvol": 0.19
   },
   {
    "tk": "AMAT",
@@ -545,7 +557,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.76
+   "rvol": 0.06
   },
   {
    "tk": "MARA",
@@ -559,7 +571,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.53
+   "rvol": 0.12
   },
   {
    "tk": "CLSK",
@@ -573,7 +585,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.86
+   "rvol": 0.08
   },
   {
    "tk": "RIOT",
@@ -581,13 +593,13 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Abwärtstrend, 37 % unter 52W-Hoch"
+    "Abwärtstrend, 36 % unter 52W-Hoch"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.51
+   "rvol": 0.05
   },
   {
    "tk": "HIVE",
@@ -601,7 +613,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 1.0
+   "rvol": 0.09
   },
   {
    "tk": "CORZ",
@@ -615,7 +627,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.68
+   "rvol": 0.06
   },
   {
    "tk": "ECHO",
@@ -629,7 +641,7 @@
    "stop": null,
    "new": false,
    "val": "fair",
-   "rvol": 0.48
+   "rvol": 0.05
   },
   {
    "tk": "BABA",
@@ -643,7 +655,7 @@
    "stop": null,
    "new": false,
    "val": "guenstig",
-   "rvol": 0.84
+   "rvol": 0.17
   },
   {
    "tk": "HYNIX",
@@ -665,13 +677,13 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Abwärtstrend, 51 % unter 52W-Hoch"
+    "Abwärtstrend, 48 % unter 52W-Hoch"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.94
+   "rvol": 0.0
   },
   {
    "tk": "KTOS",
@@ -679,14 +691,14 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Abwärtstrend, 75 % unter 52W-Hoch",
+    "Abwärtstrend, 74 % unter 52W-Hoch",
     "Dazu: hoch bewertet"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.86
+   "rvol": 0.11
   },
   {
    "tk": "NBIS",
@@ -701,7 +713,7 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.46
+   "rvol": 0.1
   },
   {
    "tk": "AMZN",
@@ -711,11 +723,11 @@
    "why": [
     "Aufwärtstrend, 3,5 % unter 52W-Hoch"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 258,08 (-5,8 %)",
-   "stop": 258.0838,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 258,56 (-5,6 %)",
+   "stop": 258.5634,
    "new": false,
    "val": "fair",
-   "rvol": 0.47
+   "rvol": 0.05
   },
   {
    "tk": "CSCO",
@@ -723,13 +735,13 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 0,8 % unter 52W-Hoch"
+    "Neues 52W-Hoch – Ausbruch"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 121,62 (-8,0 %)",
-   "stop": 121.624,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 123,68 (-8,0 %)",
+   "stop": 123.6756,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.99
+   "rvol": 0.06
   },
   {
    "tk": "ALV",
@@ -739,11 +751,11 @@
    "why": [
     "Aufwärtstrend, 0,1 % unter 52W-Hoch"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 457,09 (-5,9 %)",
-   "stop": 457.094,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 457,10 (-5,9 %)",
+   "stop": 457.096,
    "new": false,
    "val": "fair",
-   "rvol": 0.11
+   "rvol": 0.14
   },
   {
    "tk": "FROG",
@@ -751,14 +763,14 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 3,7 % unter 52W-Hoch",
+    "Aufwärtstrend, 1,8 % unter 52W-Hoch",
     "Achtung: hoch bewertet – Rückschlagrisiko größer"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 106,99 (-8,0 %)",
-   "stop": 106.9868,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 109,12 (-8,0 %)",
+   "stop": 109.1212,
    "new": false,
    "val": "teuer",
-   "rvol": 0.31
+   "rvol": 0.06
   },
   {
    "tk": "S",
@@ -769,11 +781,11 @@
     "Neues 52W-Hoch – Ausbruch",
     "Achtung: hoch bewertet – Rückschlagrisiko größer"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 32,04 (-8,0 %)",
-   "stop": 32.0436,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 32,58 (-8,0 %)",
+   "stop": 32.5818,
    "new": false,
    "val": "teuer",
-   "rvol": 0.61
+   "rvol": 0.1
   },
   {
    "tk": "NET",
@@ -781,14 +793,14 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 1,1 % unter 52W-Hoch",
+    "Neues 52W-Hoch – Ausbruch",
     "Achtung: hoch bewertet – Rückschlagrisiko größer"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 362,31 (-8,0 %)",
-   "stop": 362.3144,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 366,01 (-8,0 %)",
+   "stop": 366.0128,
    "new": false,
    "val": "teuer",
-   "rvol": 0.35
+   "rvol": 0.05
   },
   {
    "tk": "PTC",
@@ -799,11 +811,11 @@
     "Neues 52W-Hoch – Ausbruch",
     "Rücksetzer an SMA 50 im Aufwärtstrend"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 195,67 (-0,7 %)",
-   "stop": 195.6662,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 195,75 (-0,6 %)",
+   "stop": 195.7461,
    "new": false,
    "val": "ambitioniert",
-   "rvol": 0.24
+   "rvol": 0.02
   },
   {
    "tk": "FTNT",
@@ -814,11 +826,11 @@
     "Neues 52W-Hoch – Ausbruch",
     "Achtung: hoch bewertet – Rückschlagrisiko größer"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 186,57 (-8,0 %)",
-   "stop": 186.5668,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 189,76 (-8,0 %)",
+   "stop": 189.7592,
    "new": false,
    "val": "teuer",
-   "rvol": 0.44
+   "rvol": 0.08
   },
   {
    "tk": "EZJ",
@@ -826,28 +838,14 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 0,8 % unter 52W-Hoch",
+    "Aufwärtstrend, 0,5 % unter 52W-Hoch",
     "Rücksetzer an SMA 50 im Aufwärtstrend"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,89 (-0,8 %)",
-   "stop": 6.8915,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,89 (-1,0 %)",
+   "stop": 6.8918,
    "new": false,
    "val": null,
-   "rvol": 0.19
-  },
-  {
-   "tk": "AMD",
-   "name": "AMD",
-   "lvl": "watch",
-   "label": "👀 Beobachten",
-   "why": [
-    "Rücksetzer an SMA 50 im Aufwärtstrend"
-   ],
-   "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
-   "stop": null,
-   "new": true,
-   "val": "ambitioniert",
-   "rvol": 0.45
+   "rvol": 0.26
   },
   {
    "tk": "AAPL",
@@ -861,7 +859,7 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.5
+   "rvol": 0.05
   },
   {
    "tk": "TSLA",
@@ -875,21 +873,7 @@
    "stop": null,
    "new": false,
    "val": "teuer",
-   "rvol": 0.6
-  },
-  {
-   "tk": "SNOW",
-   "name": "Snowflake",
-   "lvl": "watch",
-   "label": "👀 Beobachten",
-   "why": [
-    "Rücksetzer an SMA 50 im Aufwärtstrend"
-   ],
-   "idea": "Auf Drehen nach oben achten – möglicher Einstieg",
-   "stop": null,
-   "new": false,
-   "val": "teuer",
-   "rvol": 0.51
+   "rvol": 0.1
   }
  ],
  "note": "Regelbasierte Signale aus Kursdaten, keine Anlageberatung.",
