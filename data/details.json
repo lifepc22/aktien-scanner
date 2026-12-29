@@ -1,15 +1,16 @@
 {
-"updated": "2026-12-29T00:33:01+00:00",
+"updated": "2026-12-29T01:02:30+00:00",
 "av": {
 "date": "2026-12-29",
-"used": 1,
+"used": 2,
 "ok": [],
 "key": true,
-"last": "2026-12-29T00:04+00:00",
+"last": "2026-12-29T01:04+00:00",
 "premium": [
-"NEWS_SENTIMENT"
+"NEWS_SENTIMENT",
+"OVERVIEW"
 ],
-"msg": "NEWS_SENTIMENT: nur mit Bezahl-Zugang"
+"msg": "OVERVIEW: nur mit Bezahl-Zugang"
 },
 "reddit": {
 "asOf": "2026-12-29T00:33+00:00",
@@ -246,20 +247,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"ASML",
-"BABA",
-"CDW",
-"CLSK",
-"CORZ",
-"ECHO",
-"HIVE",
-"HYNIX",
-"LRCX",
-"PTC",
-"RIOT",
-"TSM",
-"TTD"
+"AFRM",
+"AIR.DE",
+"COIN",
+"CON.DE",
+"CVNA",
+"EZJ",
+"HPQ",
+"KTOS",
+"LNVGY",
+"NBIS",
+"NFLX",
+"ORCL",
+"TKO",
+"VRSK"
 ],
 "stocks": {
 "MU": {
@@ -2276,6 +2277,16 @@
 "tk": "NFLX",
 "news": [
 {
+"id": "fh144932030",
+"t": "Netflix: It Makes Sense To Stay Bearish",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=94ab68ea662a13655181b79dae795b585ca405d0ca8ea8e39ec6be783b45b09b",
+"ts": 1798486530,
+"de": "Netflix: Es ergibt Sinn, bärisch eingestellt zu bleiben",
+"s": "n",
+"r": 3
+},
+{
 "id": "0e78a5e8-25a5-3a52-9a91-e0c107bff73a",
 "t": "Is Netflix Stock Cheap Enough To Buy Yet?",
 "src": "Trefis",
@@ -2364,19 +2375,9 @@
 "de": "Netflix-Kunden wollen nach dem NFL-Weihnachtschaos Antworten.",
 "s": "n",
 "r": 3
-},
-{
-"id": "83ad23f1-97d8-371a-98be-b09b70ea37a3",
-"t": "Michael Burry Warns Netflix Could Make a “Big Dumb Deal.” Its Easy Subscriber Growth Is Over, He Says",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-132537595.html",
-"ts": 1798377937,
-"de": "Michael Burry warnt vor einem großen dummen Deal; einfaches Abonnentenwachstum sei vorbei.",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-28T22:03+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "rec": {
 "strongBuy": 13,
 "buy": 26,
@@ -2391,7 +2392,7 @@
 "sell": 2,
 "strongSell": 0
 },
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "tgt": {
 "a": 83.2409,
@@ -2400,7 +2401,7 @@
 "l": 57.0,
 "n": 44,
 "src": "Yahoo",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "ins": {
 "bN": 0,
@@ -2454,7 +2455,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "short": {
 "pf": 2.24,
@@ -2463,17 +2464,17 @@
 "prev": 90259198,
 "ins": 0.628,
 "date": "2026-12-15",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "pc": {
 "vol": 0.83,
 "oi": 0.8,
 "pv": 74904,
-"cv": 90260,
+"cv": 90256,
 "po": 934071,
-"co": 1161079,
+"co": 1162236,
 "exp": 4,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yfund": {
 "pf": 17.1882,
@@ -2485,14 +2486,14 @@
 "beta": 1.59,
 "de": 59.857,
 "cur": "USD",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.9615,
 "n": 44
 },
-"at": "2026-12-28T22:03+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "ORCL": {
 "rd": {
@@ -2607,7 +2608,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-28T22:33+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 25,
@@ -2622,7 +2623,7 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "tgt": {
 "a": 204.2527,
@@ -2631,26 +2632,18 @@
 "l": 100.0,
 "n": 41,
 "src": "Yahoo",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "ins": {
-"bN": 1,
-"bP": 1,
-"bV": 3483800,
+"bN": 0,
+"bP": 0,
+"bV": 0,
 "sN": 0,
 "sP": 0,
 "sV": 0,
-"last": [
-{
-"n": "Rusckowski Stephen H",
-"d": "2026-09-29",
-"c": "P",
-"sh": 25000,
-"p": 139.352
-}
-],
+"last": [],
 "days": 90,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "short": {
 "pf": 2.8,
@@ -2659,7 +2652,7 @@
 "prev": 52367533,
 "ins": 37.087,
 "date": "2026-12-15",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "pc": {
 "vol": 0.81,
@@ -2669,7 +2662,7 @@
 "po": 358832,
 "co": 553840,
 "exp": 4,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yfund": {
 "pf": 10.8305,
@@ -2681,14 +2674,14 @@
 "beta": 1.813,
 "de": 229.895,
 "cur": "USD",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4884,
 "n": 41
 },
-"at": "2026-12-28T22:33+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "CSCO": {
 "rd": {
@@ -4491,7 +4484,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T22:33+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4506,7 +4499,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "tgt": {
 "a": 95.8376,
@@ -4515,7 +4508,7 @@
 "l": 66.0,
 "n": 33,
 "src": "Yahoo",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "ins": {
 "bN": 0,
@@ -4562,7 +4555,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "short": {
 "pf": 5.84,
@@ -4571,17 +4564,17 @@
 "prev": 16918018,
 "ins": 4.469,
 "date": "2026-12-15",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "pc": {
 "vol": 0.78,
 "oi": 1.07,
-"pv": 2434,
+"pv": 2439,
 "cv": 3140,
 "po": 44108,
 "co": 41333,
 "exp": 4,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yfund": {
 "pf": 13.9998,
@@ -4593,14 +4586,14 @@
 "beta": 3.718,
 "de": 181.69,
 "cur": "USD",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4286,
 "n": 33
 },
-"at": "2026-12-28T22:33+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "NET": {
 "rd": {
@@ -5689,6 +5682,26 @@
 "tk": "COIN",
 "news": [
 {
+"id": "d2967541-d755-3074-9d0f-a27a941fb912",
+"t": "Holiday Glitch Reportedly Cost Coinbase Nearly $86M In Corporate Funds",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/crypto/articles/holiday-glitch-reportedly-cost-coinbase-002445514.html",
+"ts": 1798503885,
+"de": "Ein Holiday-Fehler soll Coinbase fast 86 Millionen Dollar an Firmengeldern gekostet haben",
+"s": "n",
+"r": 4
+},
+{
+"id": "5980293c-0117-34e4-8012-ce010291a43e",
+"t": "He Rolls His $900,000 401(k) Into an App at 66 and Hands the Trading to an AI Agent. The Fine Print Says Nobody Answers for Its Losses",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/options/articles/rolls-900-000-401-k-223931078.html",
+"ts": 1798497571,
+"de": "Er rollt sein 900.000-Dollar-401(k) mit 66 in eine App um und überlässt das Handeln einer KI, Verluste trägt niemand",
+"s": "n",
+"r": 2
+},
+{
 "id": "af642669-abfb-3141-8357-ac52ae17893e",
 "t": "Coinbase downplays Christmas Day theft as crypto sleuths peg haul at $86M",
 "src": "NY Post",
@@ -5767,29 +5780,9 @@
 "de": "Sektorupdate: Finanzwerte vorbörslich am Montag überwiegend schwächer",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144925691",
-"t": "Cuba strikes and a China chip export ban are threatening to crush the year-end rally",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=7b68f309933cc684d308237b86bff0d127399a7411109d19f9917909adc27cf7",
-"ts": 1798466377,
-"de": "Cuba-Angriffe und Chip-Exportverbot nach China drohen die Jahresendrally zu zerschlagen",
-"s": "n",
-"r": 2
-},
-{
-"id": "60f1b2f0-2863-3fce-add1-d7a5f7cc80f0",
-"t": "Crypto stocks slide premarket as Bitcoin drops on chip-curb jitters",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-slide-premarket-bitcoin-131200744.html",
-"ts": 1798463520,
-"de": "Krypto-Aktien geben vorbörslich nach, da Bitcoin wegen Sorgen über Chip-Beschränkungen fällt",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-28T22:03+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -5804,7 +5797,7 @@
 "sell": 1,
 "strongSell": 1
 },
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "tgt": {
 "a": 169.0189,
@@ -5813,7 +5806,7 @@
 "l": 85.0,
 "n": 35,
 "src": "Yahoo",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "ins": {
 "bN": 0,
@@ -5846,7 +5839,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "short": {
 "pf": 12.54,
@@ -5855,17 +5848,17 @@
 "prev": 24531708,
 "ins": 1.334,
 "date": "2026-12-15",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "pc": {
 "vol": 1.13,
 "oi": 0.49,
-"pv": 24793,
+"pv": 24794,
 "cv": 21912,
 "po": 124508,
 "co": 251984,
 "exp": 4,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yfund": {
 "pf": 39.3801,
@@ -5877,14 +5870,14 @@
 "beta": 3.407,
 "de": 49.395,
 "cur": "USD",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.8461,
 "n": 35
 },
-"at": "2026-12-28T22:03+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "RDDT": {
 "rd": {
@@ -12096,7 +12089,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-28T22:03+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -12111,7 +12104,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "tgt": {
 "a": 64.0,
@@ -12120,7 +12113,7 @@
 "l": 64.0,
 "n": 1,
 "src": "Yahoo",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "ins": {
 "bN": 0,
@@ -12131,7 +12124,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yfund": {
 "pf": 6.6394,
@@ -12143,14 +12136,14 @@
 "beta": 1.137,
 "de": 84.502,
 "cur": "USD",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": 1
 },
-"at": "2026-12-28T22:03+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -12256,7 +12249,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T22:03+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "tgt": {
 "a": 6.9308,
 "md": 7.15,
@@ -12264,7 +12257,7 @@
 "l": 5.4,
 "n": 13,
 "src": "Yahoo",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yfund": {
 "pf": 12.3978,
@@ -12276,14 +12269,14 @@
 "beta": 1.599,
 "de": 72.151,
 "cur": "GBP",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "hold",
 "mean": 3.0,
 "n": 13
 },
-"at": "2026-12-28T22:03+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "KTOS": {
 "rd": {
@@ -12398,7 +12391,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T22:03+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12413,7 +12406,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "tgt": {
 "a": 70.88,
@@ -12422,7 +12415,7 @@
 "l": 45.0,
 "n": 25,
 "src": "Yahoo",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "ins": {
 "bN": 1,
@@ -12476,7 +12469,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "short": {
 "pf": 6.68,
@@ -12485,17 +12478,17 @@
 "prev": 9474420,
 "ins": 1.279,
 "date": "2026-12-15",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "pc": {
 "vol": 0.41,
 "oi": 0.23,
-"pv": 1471,
+"pv": 1478,
 "cv": 3607,
-"po": 9040,
+"po": 9059,
 "co": 39646,
 "exp": 4,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yfund": {
 "pf": 29.4904,
@@ -12507,14 +12500,14 @@
 "beta": 1.243,
 "de": 7.128,
 "cur": "USD",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.32,
 "n": 25
 },
-"at": "2026-12-28T22:03+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "NBIS": {
 "rd": {
@@ -12629,7 +12622,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T22:03+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12644,7 +12637,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "tgt": {
 "a": 218.2727,
@@ -12653,15 +12646,15 @@
 "l": 84.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "ins": {
 "bN": 11,
 "bP": 1,
 "bV": 330440,
-"sN": 48,
+"sN": 47,
 "sP": 7,
-"sV": 142094761,
+"sV": 142083011,
 "last": [
 {
 "n": "Alonso Sanchez Maria Del Dado",
@@ -12707,7 +12700,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "short": {
 "pf": 22.37,
@@ -12716,7 +12709,7 @@
 "prev": 54721089,
 "ins": 3.127,
 "date": "2026-12-15",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "pc": {
 "vol": 0.64,
@@ -12726,10 +12719,10 @@
 "po": 275248,
 "co": 342211,
 "exp": 4,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yfund": {
-"pf": -32.2949,
+"pf": -32.1642,
 "pe": null,
 "mc": 27491819520.0,
 "nm": 5.685,
@@ -12738,14 +12731,14 @@
 "beta": 1.659,
 "de": 130.875,
 "cur": "USD",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.9167,
 "n": 22
 },
-"at": "2026-12-28T22:03+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "AIR.DE": {
 "rd": {
@@ -12837,7 +12830,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T22:03+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "yfund": {
 "pf": 43.737,
 "pe": 26.859,
@@ -12848,14 +12841,14 @@
 "beta": 0.853,
 "de": 51.538,
 "cur": "EUR",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": null
 },
-"at": "2026-12-28T22:03+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "VRSK": {
 "rd": {
@@ -12917,7 +12910,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T22:03+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 8,
@@ -12932,7 +12925,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "tgt": {
 "a": 235.6356,
@@ -12941,7 +12934,7 @@
 "l": 195.0,
 "n": 18,
 "src": "Yahoo",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "ins": {
 "bN": 0,
@@ -12995,7 +12988,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "short": {
 "pf": 5.37,
@@ -13004,7 +12997,7 @@
 "prev": 4096900,
 "ins": 0.273,
 "date": "2026-12-15",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "pc": {
 "vol": 0.01,
@@ -13014,7 +13007,7 @@
 "po": 675,
 "co": 916,
 "exp": 1,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yfund": {
 "pf": 24.7085,
@@ -13026,14 +13019,14 @@
 "beta": 0.649,
 "de": null,
 "cur": "USD",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.05,
 "n": 18
 },
-"at": "2026-12-28T22:03+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "TKO": {
 "rd": {
@@ -13145,7 +13138,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-28T22:03+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -13160,7 +13153,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "tgt": {
 "a": 233.6667,
@@ -13169,7 +13162,7 @@
 "l": 208.0,
 "n": 18,
 "src": "Yahoo",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "ins": {
 "bN": 0,
@@ -13223,7 +13216,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "short": {
 "pf": 11.22,
@@ -13232,7 +13225,7 @@
 "prev": 6966536,
 "ins": 18.464,
 "date": "2026-12-15",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "pc": {
 "vol": 0.55,
@@ -13242,11 +13235,11 @@
 "po": 2671,
 "co": 3357,
 "exp": 1,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yfund": {
 "pf": 51.4797,
-"pe": 60.2594,
+"pe": 59.9388,
 "mc": 42504519680.0,
 "nm": 5.183,
 "gm": 60.322,
@@ -13254,14 +13247,14 @@
 "beta": 0.619,
 "de": 59.727,
 "cur": "USD",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.5,
 "n": 18
 },
-"at": "2026-12-28T22:03+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "CVNA": {
 "rd": {
@@ -13376,7 +13369,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-28T22:33+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -13391,7 +13384,7 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "tgt": {
 "a": 82.4545,
@@ -13400,7 +13393,7 @@
 "l": 63.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "ins": {
 "bN": 0,
@@ -13454,7 +13447,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "short": {
 "pf": 13.66,
@@ -13463,7 +13456,7 @@
 "prev": 73566410,
 "ins": 2.034,
 "date": "2026-12-15",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "pc": {
 "vol": 1.51,
@@ -13471,13 +13464,13 @@
 "pv": 11769,
 "cv": 7801,
 "po": 151518,
-"co": 161620,
+"co": 161665,
 "exp": 4,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yfund": {
-"pf": 37.309,
-"pe": 37.5211,
+"pf": 37.174,
+"pe": 38.4231,
 "mc": 88172617728.0,
 "nm": 6.215,
 "gm": 19.041,
@@ -13485,14 +13478,14 @@
 "beta": 3.607,
 "de": 100.778,
 "cur": "USD",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.0,
 "n": 22
 },
-"at": "2026-12-28T22:33+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "HPQ": {
 "rd": {
@@ -13607,7 +13600,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T22:33+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 0,
@@ -13622,7 +13615,7 @@
 "sell": 11,
 "strongSell": 1
 },
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "tgt": {
 "a": 27.8471,
@@ -13631,7 +13624,7 @@
 "l": 20.0,
 "n": 17,
 "src": "Yahoo",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "ins": {
 "bN": 0,
@@ -13664,7 +13657,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "short": {
 "pf": 10.31,
@@ -13673,7 +13666,7 @@
 "prev": 83280627,
 "ins": 0.33,
 "date": "2026-12-15",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "pc": {
 "vol": 0.19,
@@ -13683,7 +13676,7 @@
 "po": 71476,
 "co": 73362,
 "exp": 4,
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yfund": {
 "pf": 9.2776,
@@ -13695,14 +13688,14 @@
 "beta": 1.174,
 "de": 1975.901,
 "cur": "USD",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "underperform",
 "mean": 3.5556,
 "n": 17
 },
-"at": "2026-12-28T22:33+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "DIS": {
 "rd": {
@@ -15331,7 +15324,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-28T22:03+00:00",
+"newsAsOf": "2026-12-29T01:02+00:00",
 "tgt": {
 "a": 81.6667,
 "md": 81.0,
@@ -15339,26 +15332,26 @@
 "l": 74.0,
 "n": 12,
 "src": "Yahoo",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yfund": {
-"pf": 11.7039,
-"pe": 19.8633,
-"mc": null,
+"pf": 11.5915,
+"pe": 20.0665,
+"mc": 15692469248.0,
 "nm": 4.572,
 "gm": 28.327,
 "rg": -11.4,
 "beta": 1.241,
 "de": 141.733,
 "cur": "EUR",
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": 12
 },
-"at": "2026-12-28T22:03+00:00"
+"at": "2026-12-29T01:02+00:00"
 },
 "FOXA": {
 "rd": {
