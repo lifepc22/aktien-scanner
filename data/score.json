@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T04:06+00:00",
+"updated": "2026-12-29T04:35+00:00",
 "weights": {
 "tech": 25,
 "fund": 20,
@@ -27,21 +27,21 @@
 "AIR.DE",
 "CON.DE",
 "DIS",
-"G1A.DE",
 "FTNT",
-"META",
+"G1A.DE",
 "VLTO",
 "AMZN",
 "CDW",
 "CSCO",
 "IBM",
 "FROG",
+"GEN",
 "FOXA",
+"META",
 "VRSK",
 "TKO",
 "PTC",
-"GM",
-"DHR"
+"GM"
 ],
 "near": [
 "FTNT",
@@ -59,13 +59,13 @@
 "CSCO",
 "DHR",
 "COR",
-"CVNA",
 "GD",
 "BR",
 "P911.DE",
 "PTC",
 "AIR.DE",
 "G1A.DE",
+"GEN",
 "IBM",
 "GM",
 "VLTO",
@@ -74,7 +74,7 @@
 ],
 "stocks": {
 "MU": {
-"t": 59,
+"t": 61,
 "lbl": "positiv",
 "parts": {
 "tech": 55,
@@ -83,11 +83,11 @@
 "sect": 55,
 "ins": 54,
 "pos": 58,
-"sent": 47,
+"sent": 59,
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": 1,
 "why": [
 "Branche Halbleiter: neutral, nimmt ab",
 "Technik: Minervini 4/8, rel. Stärke 86/99, RSI 48",
@@ -139,7 +139,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 59.8,
+"pts": 61.8,
 "tags": []
 }
 },
@@ -153,7 +153,7 @@
 "sect": 55,
 "ins": 40,
 "pos": 63,
-"sent": 32,
+"sent": 33,
 "mkt": 62
 },
 "cov": 100,
@@ -378,14 +378,14 @@
 "lbl": "erhöht",
 "parts": {
 "vola": 40,
-"beta": 60,
+"beta": 58,
 "dd": 49,
 "bil": 15,
 "val": 60
 },
 "info": {
 "vola": 49,
-"beta": 2.01,
+"beta": 1.95,
 "dd": -29.5,
 "bil": "Netto-Cash"
 }
@@ -398,7 +398,7 @@
 "rng10": 12.8,
 "dry": true,
 "depth": 49.7,
-"rv": 0.87,
+"rv": 0.91,
 "days": null
 },
 "sec": {
@@ -468,7 +468,7 @@
 "rng10": 5.8,
 "dry": true,
 "depth": 9.8,
-"rv": 0.49,
+"rv": 0.5,
 "days": null
 },
 "sec": {
@@ -547,7 +547,7 @@
 "rng10": 9.6,
 "dry": true,
 "depth": 12.7,
-"rv": 0.46,
+"rv": 0.47,
 "days": 4
 },
 "sec": {
@@ -625,7 +625,7 @@
 "rng10": 11.6,
 "dry": true,
 "depth": 35.2,
-"rv": 0.44,
+"rv": 0.45,
 "days": null
 },
 "sec": {
@@ -655,14 +655,14 @@
 "sect": 56,
 "ins": 54,
 "pos": 62,
-"sent": 52,
+"sent": 53,
 "mkt": 62
 },
 "cov": 100,
 "chg": 1,
 "why": [
 "Branche Zyklischer Konsum: Zufluss",
-"Technik: Minervini 4/8, rel. Stärke 55/99, RSI 52",
+"Technik: Minervini 4/8, rel. Stärke 54/99, RSI 52",
 "Bewertung: teuer",
 "SEC: Umsatz -0 %, FCF-Marge 3 %",
 "Kursziel +6 %",
@@ -912,7 +912,7 @@
 "rng10": 12.5,
 "dry": false,
 "depth": 44.5,
-"rv": 0.85,
+"rv": 0.99,
 "days": 3
 },
 "sec": {
@@ -1059,7 +1059,7 @@
 "rng10": 5.2,
 "dry": true,
 "depth": 28.6,
-"rv": 0.55,
+"rv": 0.6,
 "days": null
 },
 "sec": {
@@ -1233,7 +1233,7 @@
 }
 },
 "SNDK": {
-"t": 54,
+"t": 55,
 "lbl": "neutral",
 "parts": {
 "tech": 43,
@@ -1242,11 +1242,11 @@
 "sect": 55,
 "ins": 46,
 "pos": 50,
-"sent": 27,
+"sent": 42,
 "mkt": 62
 },
 "cov": 100,
-"chg": -1,
+"chg": 0,
 "why": [
 "Branche Halbleiter: neutral, nimmt ab",
 "Technik: Minervini 3/8, rel. Stärke 60/99, RSI 43",
@@ -1268,7 +1268,7 @@
 },
 "info": {
 "vola": 115,
-"beta": 3.39,
+"beta": 3.3,
 "dd": -70.0,
 "bil": "Netto-Cash",
 "earnD": 29
@@ -1298,7 +1298,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 54.8,
+"pts": 55.8,
 "tags": []
 }
 },
@@ -1762,7 +1762,7 @@
 "rng10": 16.0,
 "dry": true,
 "depth": 86.4,
-"rv": 0.35,
+"rv": 0.36,
 "days": null
 },
 "sec": {
@@ -1969,22 +1969,20 @@
 "Abgeordnete: 3 Käufe/1 Verkäufe"
 ],
 "risk": {
-"s": 56,
+"s": 59,
 "lbl": "erhöht",
 "parts": {
 "vola": 75,
 "beta": 61,
 "dd": 95,
 "bil": 15,
-"val": 35,
-"earn": 0
+"val": 35
 },
 "info": {
 "vola": 78,
 "beta": 2.02,
 "dd": -57.1,
-"bil": "Netto-Cash",
-"earnD": 28
+"bil": "Netto-Cash"
 }
 },
 "bo": {
@@ -2065,7 +2063,7 @@
 "rng10": 17.5,
 "dry": true,
 "depth": 132.3,
-"rv": 0.71,
+"rv": 0.72,
 "days": null
 },
 "sec": {
@@ -2292,7 +2290,7 @@
 "rng10": 11.5,
 "dry": true,
 "depth": 47.0,
-"rv": 0.83,
+"rv": 0.95,
 "days": null
 },
 "sec": {
@@ -2449,7 +2447,7 @@
 "rng10": 22.9,
 "dry": true,
 "depth": 320.7,
-"rv": 0.9,
+"rv": 0.91,
 "days": null
 },
 "sec": {
@@ -2741,7 +2739,7 @@
 "rng10": 8.7,
 "dry": true,
 "depth": 44.8,
-"rv": 0.49,
+"rv": 0.51,
 "days": null
 },
 "sec": {
@@ -2937,22 +2935,20 @@
 "Kursziel -2 %"
 ],
 "risk": {
-"s": 35,
+"s": 37,
 "lbl": "moderat",
 "parts": {
 "vola": 45,
 "beta": 10,
 "dd": 24,
 "bil": 40,
-"val": 60,
-"earn": 0
+"val": 60
 },
 "info": {
 "vola": 54,
 "beta": 0.76,
 "dd": -14.4,
-"bil": "gemischt",
-"earnD": 28
+"bil": "gemischt"
 }
 },
 "bo": {
@@ -3119,7 +3115,7 @@
 "rng10": 29.3,
 "dry": true,
 "depth": 119.5,
-"rv": 0.8,
+"rv": 0.82,
 "days": null
 },
 "sec": {
@@ -3397,7 +3393,7 @@
 },
 "info": {
 "vola": 111,
-"beta": 3.69,
+"beta": 3.67,
 "dd": -58.1,
 "bil": "Verlust",
 "earnD": 59
@@ -3629,7 +3625,7 @@
 "rng10": 6.0,
 "dry": false,
 "depth": 25.3,
-"rv": 0.94,
+"rv": 0.95,
 "days": null
 },
 "sec": {
@@ -3775,7 +3771,7 @@
 "rng10": 29.4,
 "dry": true,
 "depth": 256.2,
-"rv": 0.85,
+"rv": 0.86,
 "days": null
 },
 "sec": {
@@ -3796,10 +3792,10 @@
 }
 },
 "RIOT": {
-"t": 52,
+"t": 51,
 "lbl": "neutral",
 "parts": {
-"tech": 53,
+"tech": 52,
 "fund": 38,
 "ana": 69,
 "sect": 45,
@@ -3809,10 +3805,10 @@
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -1,
 "why": [
 "Branche Bitcoin-Miner: neutral, nimmt zu",
-"Technik: Minervini 4/8, rel. Stärke 59/99, RSI 53",
+"Technik: Minervini 4/8, rel. Stärke 57/99, RSI 53",
 "Bewertung: ambitioniert",
 "SEC: Umsatz +1 %, FCF-Marge -133 %",
 "Kursziel +78 %",
@@ -3845,7 +3841,7 @@
 "rng10": 13.7,
 "dry": true,
 "depth": 110.6,
-"rv": 0.48,
+"rv": 0.51,
 "days": null
 },
 "sec": {
@@ -3861,7 +3857,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 51.4,
+"pts": 50.4,
 "tags": []
 }
 },
@@ -3979,7 +3975,7 @@
 "rng10": 16.6,
 "dry": true,
 "depth": 83.1,
-"rv": 0.6,
+"rv": 0.68,
 "days": null
 },
 "sec": {
@@ -4016,7 +4012,7 @@
 "chg": 0,
 "why": [
 "Branche Kommunikation & Medien: starker Zufluss",
-"Technik: Minervini 1/8, rel. Stärke 57/99, RSI 56",
+"Technik: Minervini 1/8, rel. Stärke 55/99, RSI 56",
 "Bewertung: fair",
 "SEC: Umsatz -69 %, FCF-Marge -4 %",
 "Kursziel +41 %",
@@ -4148,10 +4144,10 @@
 }
 },
 "HYNIX": {
-"t": 53,
+"t": 52,
 "lbl": "neutral",
 "parts": {
-"tech": 42,
+"tech": 41,
 "fund": null,
 "ana": 73,
 "sect": 55,
@@ -4161,11 +4157,11 @@
 "mkt": 62
 },
 "cov": 65,
-"chg": 0,
+"chg": -1,
 "why": [
 "Branche Halbleiter: neutral, nimmt ab",
-"Technik: Minervini 3/8, rel. Stärke 54/99, RSI 43",
-"Kursziel +140 %"
+"Technik: Minervini 3/8, rel. Stärke 59/99, RSI 46",
+"Kursziel +134 %"
 ],
 "risk": {
 "s": 77,
@@ -4179,19 +4175,19 @@
 "info": {
 "vola": 98,
 "beta": 2.48,
-"dd": -61.2,
+"dd": -60.1,
 "bil": "solide"
 }
 },
 "bo": {
 "st": null,
 "piv": 1868000.0,
-"dist": 64.73,
+"dist": 60.48,
 "tight": true,
 "rng10": 10.0,
 "dry": true,
 "depth": 81.4,
-"rv": 0.76,
+"rv": 0.38,
 "days": null
 },
 "sec": {
@@ -4207,7 +4203,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 53.8,
+"pts": 52.8,
 "tags": []
 }
 },
@@ -4407,7 +4403,7 @@
 "rng10": 10.3,
 "dry": true,
 "depth": 80.7,
-"rv": 0.79,
+"rv": 0.86,
 "days": null
 },
 "sec": {
@@ -4610,7 +4606,7 @@
 "rng10": 5.2,
 "dry": true,
 "depth": 30.3,
-"rv": 0.34,
+"rv": 0.35,
 "days": 2
 },
 "sec": null,
@@ -4676,7 +4672,7 @@
 "rng10": 7.8,
 "dry": true,
 "depth": 29.2,
-"rv": 0.64,
+"rv": 0.79,
 "days": 4
 },
 "sec": null,
@@ -4691,72 +4687,6 @@
 [
 "g",
 "✅ Minervini 8/8"
-]
-]
-}
-},
-"CVNA": {
-"t": 54,
-"lbl": "neutral",
-"parts": {
-"tech": 77,
-"fund": 47,
-"ana": 49,
-"sect": null,
-"ins": 42,
-"pos": 30,
-"sent": 34,
-"mkt": 62
-},
-"cov": 90,
-"chg": 0,
-"why": [
-"Technik: Minervini 7/8, RSI 61",
-"Bewertung: fair",
-"Kursziel +3 %",
-"Leerverkauf 14 %",
-"News überwiegend negativ"
-],
-"risk": {
-"s": 53,
-"lbl": "erhöht",
-"parts": {
-"vola": 50,
-"beta": 100,
-"dd": 27,
-"bil": 53,
-"val": 35
-},
-"info": {
-"vola": 57,
-"beta": 3.63,
-"dd": -16.5,
-"bil": "gemischt"
-}
-},
-"bo": {
-"st": "aus",
-"piv": 79.66,
-"dist": -0.33,
-"tight": true,
-"rng10": 6.7,
-"dry": true,
-"depth": 40.7,
-"rv": 0.47,
-"days": 5
-},
-"sec": null,
-"hot": {
-"h": 0,
-"pts": 60,
-"tags": [
-[
-"g",
-"🚀 Ausbruch über 79,66"
-],
-[
-"g",
-"✅ Minervini 7/8"
 ]
 ]
 }
@@ -4840,7 +4770,7 @@
 "sect": null,
 "ins": 40,
 "pos": 62,
-"sent": 57,
+"sent": 54,
 "mkt": 62
 },
 "cov": 90,
@@ -4875,7 +4805,7 @@
 "rng10": 7.9,
 "dry": true,
 "depth": 31.4,
-"rv": 0.7,
+"rv": 0.72,
 "days": 3
 },
 "sec": null,
@@ -4895,7 +4825,7 @@
 }
 },
 "GD": {
-"t": 57,
+"t": 58,
 "lbl": "positiv",
 "parts": {
 "tech": 69,
@@ -4904,15 +4834,16 @@
 "sect": null,
 "ins": 50,
 "pos": 54,
-"sent": 58,
+"sent": 63,
 "mkt": 62
 },
 "cov": 90,
-"chg": 1,
+"chg": 2,
 "why": [
 "Technik: Minervini 7/8, nahe 52W-Hoch, RSI 62",
 "Bewertung: ambitioniert",
-"Kursziel +9 %"
+"Kursziel +9 %",
+"News überwiegend positiv"
 ],
 "risk": {
 "s": 17,
@@ -4939,13 +4870,13 @@
 "rng10": 6.2,
 "dry": true,
 "depth": 16.2,
-"rv": 0.5,
+"rv": 0.51,
 "days": 2
 },
 "sec": null,
 "hot": {
 "h": 0,
-"pts": 63,
+"pts": 64,
 "tags": [
 [
 "g",
@@ -5003,7 +4934,7 @@
 "rng10": 12.5,
 "dry": true,
 "depth": 21.2,
-"rv": 0.58,
+"rv": 0.61,
 "days": 5
 },
 "sec": null,
@@ -5295,7 +5226,7 @@
 "why": [
 "Technik: Minervini 7/8, nahe 52W-Hoch, RSI 62",
 "Bewertung: fair",
-"Kursziel +7 %"
+"Kursziel +8 %"
 ],
 "risk": {
 "s": 25,
@@ -5322,7 +5253,7 @@
 "rng10": 11.0,
 "dry": true,
 "depth": 16.1,
-"rv": 0.62,
+"rv": 0.66,
 "days": null
 },
 "sec": null,
@@ -5342,12 +5273,12 @@
 }
 },
 "G1A.DE": {
-"t": 63,
+"t": 62,
 "lbl": "positiv",
 "parts": {
 "tech": 75,
 "fund": null,
-"ana": 44,
+"ana": 41,
 "sect": null,
 "ins": null,
 "pos": null,
@@ -5355,7 +5286,7 @@
 "mkt": 62
 },
 "cov": 45,
-"chg": 0,
+"chg": -1,
 "why": [
 "Technik: Minervini 8/8, nahe 52W-Hoch, RSI 64",
 "Kursziel +3 %"
@@ -5390,7 +5321,7 @@
 "sec": null,
 "hot": {
 "h": 2,
-"pts": 72,
+"pts": 71,
 "tags": [
 [
 "b",
@@ -5453,7 +5384,7 @@
 "rng10": 4.6,
 "dry": true,
 "depth": 21.0,
-"rv": 0.42,
+"rv": 0.44,
 "days": 1
 },
 "sec": null,
@@ -5468,6 +5399,74 @@
 [
 "g",
 "✅ Minervini 7/8"
+]
+]
+}
+},
+"GEN": {
+"t": 60,
+"lbl": "positiv",
+"parts": {
+"tech": 78,
+"fund": 64,
+"ana": 45,
+"sect": null,
+"ins": 50,
+"pos": 22,
+"sent": null,
+"mkt": 62
+},
+"cov": 80,
+"chg": null,
+"why": [
+"Technik: Minervini 8/8, nahe 52W-Hoch, RSI 61",
+"Bewertung: fair",
+"Kursziel +4 %"
+],
+"risk": {
+"s": 33,
+"lbl": "moderat",
+"parts": {
+"vola": 36,
+"beta": 32,
+"dd": 1,
+"bil": 50,
+"val": 35
+},
+"info": {
+"vola": 45,
+"beta": 1.29,
+"dd": -0.8,
+"bil": "hoch verschuldet"
+}
+},
+"bo": {
+"st": "nah",
+"piv": 32.81,
+"dist": 0.77,
+"tight": true,
+"rng10": 8.1,
+"dry": true,
+"depth": 57.4,
+"rv": 0.44,
+"days": null
+},
+"sec": null,
+"hot": {
+"h": 1,
+"pts": 69,
+"tags": [
+[
+"b",
+"⏳ 0,8 % bis zur Ausbruchsmarke"
+],
+[
+"b",
+"🎯 enge Spanne"
+],
+[
+"g",
+"✅ Minervini 8/8"
 ]
 ]
 }
@@ -5600,7 +5599,7 @@
 }
 },
 "META": {
-"t": 65,
+"t": 63,
 "lbl": "positiv",
 "parts": {
 "tech": 79,
@@ -5609,17 +5608,16 @@
 "sect": 64,
 "ins": 65,
 "pos": 58,
-"sent": 68,
+"sent": 50,
 "mkt": 62
 },
 "cov": 100,
-"chg": 0,
+"chg": -2,
 "why": [
 "Technik: Minervini 8/8, RSI 66",
 "Bewertung: ambitioniert",
 "Kursziel +15 %",
-"Abgeordnete: 6 Käufe/0 Verkäufe",
-"News überwiegend positiv"
+"Abgeordnete: 6 Käufe/0 Verkäufe"
 ],
 "risk": {
 "s": 32,
@@ -5661,8 +5659,8 @@
 "ss": 70
 },
 "hot": {
-"h": 2,
-"pts": 71.0,
+"h": 1,
+"pts": 69.0,
 "tags": [
 [
 "b",
@@ -5725,7 +5723,7 @@
 "rng10": 3.8,
 "dry": true,
 "depth": 27.6,
-"rv": 0.37,
+"rv": 0.44,
 "days": null
 },
 "sec": null,
@@ -5749,7 +5747,7 @@
 }
 },
 "DHR": {
-"t": 58,
+"t": 57,
 "lbl": "positiv",
 "parts": {
 "tech": 74,
@@ -5758,11 +5756,11 @@
 "sect": null,
 "ins": 46,
 "pos": 31,
-"sent": 57,
+"sent": 52,
 "mkt": 62
 },
 "cov": 90,
-"chg": -2,
+"chg": -3,
 "why": [
 "Technik: Minervini 8/8, nahe 52W-Hoch, RSI 60",
 "Bewertung: teuer",
@@ -5793,13 +5791,13 @@
 "rng10": 7.9,
 "dry": true,
 "depth": 11.9,
-"rv": 0.41,
+"rv": 0.6,
 "days": 2
 },
 "sec": null,
 "hot": {
-"h": 1,
-"pts": 66,
+"h": 0,
+"pts": 65,
 "tags": [
 [
 "g",
@@ -5837,7 +5835,7 @@
 "2026-12-26": 62,
 "2026-12-27": 59,
 "2026-12-28": 60,
-"2026-12-29": 59
+"2026-12-29": 61
 },
 "NVDA": {
 "2026-12-07": 44,
@@ -6237,7 +6235,7 @@
 "2026-12-26": 59,
 "2026-12-27": 59,
 "2026-12-28": 55,
-"2026-12-29": 54
+"2026-12-29": 55
 },
 "FROG": {
 "2026-12-07": 61,
@@ -7087,7 +7085,7 @@
 "2026-12-26": 52,
 "2026-12-27": 52,
 "2026-12-28": 52,
-"2026-12-29": 52
+"2026-12-29": 51
 },
 "HIVE": {
 "2026-12-07": 41,
@@ -7187,7 +7185,7 @@
 "2026-12-26": 53,
 "2026-12-27": 57,
 "2026-12-28": 53,
-"2026-12-29": 53
+"2026-12-29": 52
 },
 "LNVGY": {
 "2026-12-07": 56,
@@ -7313,17 +7311,6 @@
 "2026-12-28": 67,
 "2026-12-29": 67
 },
-"CVNA": {
-"2026-12-21": 55,
-"2026-12-22": 56,
-"2026-12-23": 54,
-"2026-12-24": 56,
-"2026-12-25": 54,
-"2026-12-26": 55,
-"2026-12-27": 55,
-"2026-12-28": 54,
-"2026-12-29": 54
-},
 "GM": {
 "2026-12-21": 65,
 "2026-12-22": 62,
@@ -7435,7 +7422,7 @@
 "2026-12-26": 56,
 "2026-12-27": 57,
 "2026-12-28": 56,
-"2026-12-29": 57
+"2026-12-29": 58
 },
 "VLTO": {
 "2026-12-26": 61,
@@ -7449,7 +7436,7 @@
 },
 "G1A.DE": {
 "2026-12-28": 63,
-"2026-12-29": 63
+"2026-12-29": 62
 },
 "COR": {
 "2026-12-28": 59,
@@ -7457,11 +7444,14 @@
 },
 "META": {
 "2026-12-28": 65,
-"2026-12-29": 65
+"2026-12-29": 63
 },
 "DHR": {
 "2026-12-28": 60,
-"2026-12-29": 58
+"2026-12-29": 57
+},
+"GEN": {
+"2026-12-29": 60
 }
 }
 }
