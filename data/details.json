@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T22:03:19+00:00",
+"updated": "2026-12-29T22:33:18+00:00",
 "av": {
 "date": "2026-12-29",
 "used": 2,
@@ -13,69 +13,69 @@
 "msg": "OVERVIEW: nur mit Bezahl-Zugang"
 },
 "reddit": {
-"asOf": "2026-12-29T21:33+00:00",
+"asOf": "2026-12-29T22:33+00:00",
 "src": "ApeWisdom (Reddit)",
-"n": 632,
+"n": 642,
 "top": [
 {
 "tk": "SPY",
 "rank": 1,
-"m": 298,
-"m24": 213,
-"up": 1001,
+"m": 296,
+"m24": 223,
+"up": 983,
 "r24": 1,
 "name": "SPDR S&amp;P 500 ETF Trust"
 },
 {
 "tk": "MU",
 "rank": 2,
-"m": 180,
-"m24": 89,
-"up": 444,
+"m": 189,
+"m24": 91,
+"up": 457,
 "r24": 3,
 "name": "Micron Technology"
 },
 {
 "tk": "NVDA",
 "rank": 3,
-"m": 135,
-"m24": 186,
-"up": 328,
+"m": 131,
+"m24": 184,
+"up": 324,
 "r24": 2,
 "name": "NVIDIA"
 },
 {
-"tk": "XRX",
+"tk": "QQQ",
 "rank": 4,
 "m": 65,
-"m24": 27,
-"up": 108,
-"r24": 18,
-"name": "Xerox"
-},
-{
-"tk": "QQQ",
-"rank": 5,
-"m": 62,
-"m24": 46,
-"up": 140,
+"m24": 44,
+"up": 146,
 "r24": 4,
 "name": "Invesco QQQ ETF"
 },
 {
+"tk": "XRX",
+"rank": 5,
+"m": 64,
+"m24": 31,
+"up": 104,
+"r24": 11,
+"name": "Xerox"
+},
+{
 "tk": "GOOGL",
 "rank": 6,
-"m": 60,
+"m": 64,
 "m24": 19,
-"up": 123,
-"r24": 29,
+"up": 134,
+"r24": 31,
 "name": "Alphabet (Google)"
 },
 {
 "tk": "GOOG",
 "rank": 7,
 "m": 52,
-"m24": 21,
+"m24": 20,
 "up": 172,
 "r24": 7,
 "name": "Alphabet (Google)"
@@ -85,17 +85,17 @@
 "rank": 8,
 "m": 36,
 "m24": 15,
-"up": 194,
-"r24": 14,
+"up": 225,
+"r24": 15,
 "name": "SpaceX"
 },
 {
 "tk": "DTE",
 "rank": 9,
-"m": 34,
-"m24": 25,
-"up": 276,
-"r24": 9,
+"m": 33,
+"m24": 24,
+"up": 281,
+"r24": 8,
 "name": "DTE Energy"
 },
 {
@@ -103,53 +103,53 @@
 "rank": 10,
 "m": 33,
 "m24": 10,
-"up": 114,
-"r24": 24,
+"up": 132,
+"r24": 30,
 "name": "Vanguard S&amp;P 500 ETF"
 },
 {
 "tk": "CD",
 "rank": 11,
-"m": 28,
+"m": 29,
 "m24": 3,
-"up": 83,
-"r24": 108,
+"up": 95,
+"r24": 109,
 "name": "Chindata"
 },
 {
 "tk": "PLTR",
 "rank": 12,
 "m": 24,
-"m24": 4,
-"up": 44,
-"r24": 70,
+"m24": 3,
+"up": 43,
+"r24": 73,
 "name": "Palantir"
 },
 {
 "tk": "AMD",
 "rank": 13,
-"m": 22,
-"m24": 23,
-"up": 33,
-"r24": 12,
+"m": 23,
+"m24": 22,
+"up": 35,
+"r24": 10,
 "name": "AMD"
 },
 {
 "tk": "IT",
 "rank": 14,
-"m": 19,
+"m": 21,
 "m24": 13,
-"up": 39,
-"r24": 27,
+"up": 42,
+"r24": 16,
 "name": "Gartner"
 },
 {
 "tk": "ET",
 "rank": 15,
-"m": 17,
-"m24": 14,
-"up": 161,
-"r24": 21,
+"m": 18,
+"m24": 15,
+"up": 173,
+"r24": 20,
 "name": "Energy Transfer Partners"
 }
 ],
@@ -158,34 +158,25 @@
 "tk": "PLTR",
 "rank": 12,
 "m": 24,
-"m24": 4,
-"up": 44,
-"r24": 70,
+"m24": 3,
+"up": 43,
+"r24": 73,
 "name": "Palantir"
 },
 {
 "tk": "GOOGL",
 "rank": 6,
-"m": 60,
+"m": 64,
 "m24": 19,
-"up": 123,
-"r24": 29,
+"up": 134,
+"r24": 31,
 "name": "Alphabet (Google)"
-},
-{
-"tk": "KO",
-"rank": 18,
-"m": 15,
-"m24": 2,
-"up": 135,
-"r24": 89,
-"name": "Coca-Cola"
 },
 {
 "tk": "GOOG",
 "rank": 7,
 "m": 52,
-"m24": 21,
+"m24": 20,
 "up": 172,
 "r24": 7,
 "name": "Alphabet (Google)"
@@ -195,56 +186,65 @@
 "rank": 8,
 "m": 36,
 "m24": 15,
-"up": 194,
-"r24": 14,
+"up": 225,
+"r24": 15,
 "name": "SpaceX"
+},
+{
+"tk": "KO",
+"rank": 19,
+"m": 14,
+"m24": 6,
+"up": 42,
+"r24": 88,
+"name": "Coca-Cola"
 },
 {
 "tk": "MU",
 "rank": 2,
-"m": 180,
-"m24": 89,
-"up": 444,
+"m": 189,
+"m24": 91,
+"up": 457,
 "r24": 3,
 "name": "Micron Technology"
 },
 {
 "tk": "IONQ",
-"rank": 26,
+"rank": 27,
 "m": 10,
 "m24": 1,
 "up": 4,
-"r24": 433,
+"r24": 435,
 "name": "IonQ"
 }
 ]
 },
 "batch": [
-"AIR.DE",
-"CON.DE",
-"DIS",
-"EZJ",
-"HPQ",
-"INTC",
-"KTOS",
-"LNVGY",
-"MU",
-"NBIS",
-"NVDA",
-"TKO",
-"TSLA",
-"VRSK"
+"AMD",
+"COR",
+"DHR",
+"G1A.DE",
+"GD",
+"GE",
+"GEN",
+"GM",
+"OKE",
+"P911.DE",
+"RSG",
+"TRGP",
+"UNH",
+"WELL"
 ],
 "stocks": {
 "MU": {
 "rd": {
 "rank": 2,
-"m": 180,
-"m24": 89,
-"up": 444,
+"m": 189,
+"m24": 91,
+"up": 457,
 "r24": 3,
 "name": "Micron Technology",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "MU",
 "news": [
@@ -470,12 +470,12 @@
 "NVDA": {
 "rd": {
 "rank": 3,
-"m": 135,
-"m24": 186,
-"up": 328,
+"m": 131,
+"m24": 184,
+"up": 324,
 "r24": 2,
 "name": "NVIDIA",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "NVDA",
 "news": [
@@ -701,15 +701,45 @@
 "AMD": {
 "rd": {
 "rank": 13,
-"m": 22,
-"m24": 23,
-"up": 33,
-"r24": 12,
+"m": 23,
+"m24": 22,
+"up": 35,
+"r24": 10,
 "name": "AMD",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "AMD",
 "news": [
+{
+"id": "c2013d37-0756-348d-a582-dcb054859ec4",
+"t": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
+"ts": 1798579803,
+"de": "Nvidia sieht wachsende Chip-Konkurrenz, da Kunden Google und AMD prüfen (Reuters).",
+"s": "p",
+"r": 3
+},
+{
+"id": "fh144944893",
+"t": "Google’s reported hack raises risk in the AI race",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=81ada8b4c282c91e45da9f4850e21f590684106ff2cde339d1235b5c02aace81",
+"ts": 1798578767,
+"de": "Ein mutmaßlicher Hackerangriff auf Google erhöht das Risiko im KI-Wettrennen.",
+"s": "n",
+"r": 2
+},
+{
+"id": "e5718ffb-0370-3df7-951a-45a9515f49cf",
+"t": "OpenAI's Warrant on AMD Stock Is Worth $77 Billion. What Does AMD Get?",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/openais-warrant-amd-stock-worth-205533263.html",
+"ts": 1798577733,
+"de": "OpenAI-Optionsschein auf AMD-Aktie ist 77 Milliarden Dollar wert: Was erhält AMD?",
+"s": "o",
+"r": 3
+},
 {
 "id": "cc231e1f-8324-3c08-ad6f-ad64d7095019",
 "t": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
@@ -779,39 +809,9 @@
 "de": "Exportbeschränkungen nach China: Ändern sie die Bull-Story für die AMD-Aktie?",
 "s": "o",
 "r": 4
-},
-{
-"id": "534167ab-44a9-3455-b91a-dbe17c527a50",
-"t": "OpenAI Reportedly Burned $13.5 Billion and “They Need the Money.” Arm Is SoftBank’s Collateral",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-burned-13-5-153705064.html",
-"ts": 1798558625,
-"de": "OpenAI soll 13,5 Mrd. USD verbrannt haben; Arm dient SoftBank als Sicherheit.",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144942065",
-"t": "Jim Cramer: “Robots Use a Huge Amount of CPUs, Not GPUs.” Is AMD the Robotics Winner Instead of Nvidia?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=2b9712fd66c70cfe7ccfb41040325f846da9cf9b001e75b1798ec7f38893515b",
-"ts": 1798557683,
-"de": "Jim Cramer: „Roboter nutzen enorm viele CPUs, nicht GPUs.“ Ist AMD statt Nvidia der Robotik-Gewinner?",
-"s": "p",
-"r": 2
-},
-{
-"id": "691b2875-9f50-3154-8c85-08e326e89569",
-"t": "OpenAI Could Own $77 Billion of AMD for Almost Nothing",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/openai-could-own-77-billion-135234353.html",
-"ts": 1798552354,
-"de": "OpenAI könnte AMD-Anteile im Wert von 77 Mrd. USD fast umsonst besitzen",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-29T20:03+00:00",
+"newsAsOf": "2026-12-29T22:33+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 34,
@@ -901,19 +901,19 @@
 "asOf": "2026-12-29"
 },
 "pc": {
-"vol": 0.61,
+"vol": 0.6,
 "oi": 0.76,
-"pv": 45397,
-"cv": 74580,
+"pv": 53249,
+"cv": 89230,
 "po": 64481,
 "co": 85387,
 "exp": 4,
 "asOf": "2026-12-29"
 },
 "yfund": {
-"pf": 27.014,
-"pe": 101.8259,
-"mc": 788713242624.0,
+"pf": 27.0183,
+"pe": 101.9124,
+"mc": 789383544832.0,
 "nm": 16.769,
 "gm": 56.0,
 "rg": 44.7,
@@ -927,17 +927,17 @@
 "mean": 1.3518,
 "n": 49
 },
-"at": "2026-12-29T20:03+00:00"
+"at": "2026-12-29T22:33+00:00"
 },
 "TSM": {
 "rd": {
-"rank": 135,
+"rank": 137,
 "m": 1,
 "m24": 9,
 "up": 3,
-"r24": 26,
+"r24": 27,
 "name": "TSMC",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "TSM",
 "news": [
@@ -1162,13 +1162,13 @@
 },
 "ASML": {
 "rd": {
-"rank": 225,
+"rank": 230,
 "m": 1,
-"m24": 7,
+"m24": 8,
 "up": 1,
-"r24": 43,
+"r24": 45,
 "name": "ASML",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "ASML",
 "news": [
@@ -1350,13 +1350,13 @@
 },
 "AAPL": {
 "rd": {
-"rank": 36,
-"m": 7,
+"rank": 32,
+"m": 8,
 "m24": 14,
-"up": 39,
-"r24": 23,
+"up": 46,
+"r24": 26,
 "name": "Apple",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "AAPL",
 "news": [
@@ -1571,13 +1571,13 @@
 },
 "AMZN": {
 "rd": {
-"rank": 52,
+"rank": 49,
 "m": 5,
 "m24": 32,
 "up": 62,
 "r24": 5,
 "name": "Amazon",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "AMZN",
 "news": [
@@ -1803,12 +1803,12 @@
 "GOOGL": {
 "rd": {
 "rank": 6,
-"m": 60,
+"m": 64,
 "m24": 19,
-"up": 123,
-"r24": 29,
+"up": 134,
+"r24": 31,
 "name": "Alphabet (Google)",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "GOOGL",
 "news": [
@@ -2019,13 +2019,13 @@
 },
 "TSLA": {
 "rd": {
-"rank": 28,
-"m": 9,
-"m24": 11,
-"up": 16,
-"r24": 20,
+"rank": 24,
+"m": 10,
+"m24": 10,
+"up": 17,
+"r24": 22,
 "name": "Tesla",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "TSLA",
 "news": [
@@ -2229,13 +2229,13 @@
 },
 "NFLX": {
 "rd": {
-"rank": 142,
+"rank": 144,
 "m": 1,
 "m24": 3,
 "up": 1,
-"r24": 77,
+"r24": 79,
 "name": "Netflix",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "NFLX",
 "news": [
@@ -2460,13 +2460,13 @@
 },
 "ORCL": {
 "rd": {
-"rank": 83,
+"rank": 81,
 "m": 3,
 "m24": 1,
 "up": -2,
-"r24": 122,
+"r24": 124,
 "name": "Oracle",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "ORCL",
 "news": [
@@ -2648,13 +2648,13 @@
 },
 "CSCO": {
 "rd": {
-"rank": 139,
+"rank": 141,
 "m": 1,
 "m24": 1,
-"up": 5,
-"r24": 118,
+"up": 3,
+"r24": 120,
 "name": "Cisco",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "CSCO",
 "news": [
@@ -2879,13 +2879,13 @@
 },
 "INTC": {
 "rd": {
-"rank": 54,
+"rank": 50,
 "m": 5,
-"m24": 5,
+"m24": 4,
 "up": 15,
-"r24": 76,
+"r24": 78,
 "name": "Intel",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "INTC",
 "news": [
@@ -3075,16 +3075,46 @@
 },
 "UNH": {
 "rd": {
-"rank": 203,
+"rank": 207,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 173,
+"r24": 176,
 "name": "UnitedHealth",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "UNH",
 "news": [
+{
+"id": "916d26e6-ba20-3f6c-8f7f-21e0f10e5b0c",
+"t": "Mark Cuban: “Where You at, FTC?” as He Criticizes UnitedHealth Surgery Partners Bid",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/healthcare/articles/mark-cuban-where-ftc-criticizes-213033236.html",
+"ts": 1798579833,
+"de": "Mark Cuban kritisiert die FTC wegen UnitedHealths Gebot für Surgery Partners.",
+"s": "o",
+"r": 3
+},
+{
+"id": "ef711586-8d96-3544-a869-86d7a1f3397a",
+"t": "UnitedHealth Bids $28 For Surgery Partners. The Stock Is Already $27.53. Too Late To Buy?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-bids-28-surgery-partners-200519434.html",
+"ts": 1798574719,
+"de": "UnitedHealth bietet 28 Dollar je Aktie für Surgery Partners; Aktie notiert bei 27,53 Dollar.",
+"s": "o",
+"r": 3
+},
+{
+"id": "8d0b8fb5-9efb-3c34-8529-fb754fabc0fe",
+"t": "UnitedHealth's $28 Bid Is Small Change For Its Owners",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealths-28-bid-small-change-195004110.html",
+"ts": 1798573804,
+"de": "UnitedHealths 28-Dollar-Gebot ist für seine Eigentümer nur eine kleine Summe.",
+"s": "o",
+"r": 2
+},
 {
 "id": "5b3c5642-3114-35bc-bfa2-ab7f94239d3a",
 "t": "ELV's Medicaid Business Faces a Policy Test: What Lies Ahead in 2027?",
@@ -3154,39 +3184,9 @@
 "de": "UnitedHealth Group hat einem Versorger ein unaufgefordertes Übernahmeangebot gemacht",
 "s": "o",
 "r": 4
-},
-{
-"id": "75071255-3a14-31cf-8a7d-2210bb503e28",
-"t": "Sector Update: Healthcare Stocks Advance Monday Afternoon",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-monday-184741768.html",
-"ts": 1798483661,
-"de": "Sektor-Update: Gesundheitsaktien am Montagnachmittag im Aufwind",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144930514",
-"t": "UnitedHealth And Surgery Partners: The Surgery That May Heal UnitedHealth (Upgrade)",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=b87c46400d4e5b8317d47fb4e09dab16f08424b17deae3e477f5bdae6f00cfee",
-"ts": 1798482557,
-"de": "UnitedHealth und Surgery Partners: Die Operation, die UnitedHealth heilen könnte (Hochstufung).",
-"s": "p",
-"r": 4
-},
-{
-"id": "e24596da-1f5c-38b0-ac50-c0ab5613a34b",
-"t": "UnitedHealth Stock in Focus as Company Makes $30-Per-Share Play for Surgery Partners",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-stock-focus-company-makes-174402411.html",
-"ts": 1798479842,
-"de": "UnitedHealth-Aktie im Fokus, da das Unternehmen 30 Dollar je Aktie für Surgery Partners bietet",
-"s": "o",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-29T20:03+00:00",
+"newsAsOf": "2026-12-29T22:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 20,
@@ -3233,19 +3233,19 @@
 "asOf": "2026-12-29"
 },
 "pc": {
-"vol": 0.74,
+"vol": 0.75,
 "oi": 0.86,
-"pv": 7506,
-"cv": 10088,
+"pv": 8731,
+"cv": 11635,
 "po": 179010,
 "co": 207735,
 "exp": 4,
 "asOf": "2026-12-29"
 },
 "yfund": {
-"pf": 15.002,
-"pe": 20.2374,
-"mc": 317693755392.0,
+"pf": 14.972,
+"pe": 20.1969,
+"mc": 317057597440.0,
 "nm": 3.529,
 "gm": 20.048,
 "rg": -0.4,
@@ -3259,7 +3259,7 @@
 "mean": 1.5185,
 "n": 26
 },
-"at": "2026-12-29T20:03+00:00"
+"at": "2026-12-29T22:33+00:00"
 },
 "ALV": {
 "tk": "ALV",
@@ -3459,13 +3459,13 @@
 },
 "SNDK": {
 "rd": {
-"rank": 17,
-"m": 16,
-"m24": 13,
-"up": 36,
-"r24": 22,
+"rank": 16,
+"m": 17,
+"m24": 15,
+"up": 38,
+"r24": 25,
 "name": "Sandisk",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "SNDK",
 "news": [
@@ -3693,7 +3693,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "FROG",
 "news": [
@@ -3881,7 +3881,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "TTD",
 "news": [
@@ -4068,13 +4068,13 @@
 },
 "S": {
 "rd": {
-"rank": 491,
+"rank": 501,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 408,
+"r24": 412,
 "name": "SentinelOne",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "S",
 "news": [
@@ -4302,7 +4302,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "AFRM",
 "news": [
@@ -4520,13 +4520,13 @@
 },
 "NET": {
 "rd": {
-"rank": 67,
+"rank": 69,
 "m": 4,
 "m24": 1,
 "up": 7,
-"r24": 269,
+"r24": 273,
 "name": "Cloudflare",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "NET",
 "news": [
@@ -4751,13 +4751,13 @@
 },
 "DDOG": {
 "rd": {
-"rank": 258,
+"rank": 262,
 "m": 1,
 "m24": 0,
 "up": 2,
 "r24": 0,
 "name": "Datadog",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "DDOG",
 "news": [
@@ -4982,13 +4982,13 @@
 },
 "HOOD": {
 "rd": {
-"rank": 76,
+"rank": 73,
 "m": 4,
 "m24": 1,
 "up": 8,
-"r24": 406,
+"r24": 410,
 "name": "Robinhood",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "HOOD",
 "news": [
@@ -5216,7 +5216,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "PTC",
 "news": [
@@ -5377,13 +5377,13 @@
 },
 "LRCX": {
 "rd": {
-"rank": 180,
+"rank": 182,
 "m": 1,
 "m24": 1,
 "up": 0,
-"r24": 156,
+"r24": 158,
 "name": "Lam Research",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "LRCX",
 "news": [
@@ -5587,13 +5587,13 @@
 },
 "COIN": {
 "rd": {
-"rank": 480,
+"rank": 490,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 403,
+"r24": 407,
 "name": "Coinbase",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "COIN",
 "news": [
@@ -5797,13 +5797,13 @@
 },
 "RDDT": {
 "rd": {
-"rank": 19,
-"m": 15,
-"m24": 15,
-"up": 101,
-"r24": 19,
+"rank": 17,
+"m": 16,
+"m24": 13,
+"up": 102,
+"r24": 21,
 "name": "Reddit",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "RDDT",
 "news": [
@@ -6028,13 +6028,13 @@
 },
 "FTNT": {
 "rd": {
-"rank": 168,
+"rank": 170,
 "m": 1,
 "m24": 0,
 "up": 3,
 "r24": 0,
 "name": "Fortinet",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "FTNT",
 "news": [
@@ -6265,7 +6265,7 @@
 "up": 57,
 "r24": 0,
 "name": "SoFi",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "SOFI",
 "news": [
@@ -6465,7 +6465,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "AXON",
 "news": [
@@ -6662,13 +6662,13 @@
 },
 "IREN": {
 "rd": {
-"rank": 51,
+"rank": 48,
 "m": 6,
 "m24": 2,
 "up": 11,
-"r24": 73,
+"r24": 108,
 "name": "Iris Energy",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "IREN",
 "news": [
@@ -6850,13 +6850,13 @@
 },
 "MRVL": {
 "rd": {
-"rank": 246,
+"rank": 250,
 "m": 1,
 "m24": 1,
-"up": 2,
-"r24": 93,
+"up": 4,
+"r24": 94,
 "name": "Marvell Technology Group",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "MRVL",
 "news": [
@@ -7081,13 +7081,13 @@
 },
 "DELL": {
 "rd": {
-"rank": 269,
+"rank": 274,
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 220,
+"r24": 222,
 "name": "Dell",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "DELL",
 "news": [
@@ -7315,7 +7315,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "AKAM",
 "news": [
@@ -7519,13 +7519,13 @@
 },
 "SNOW": {
 "rd": {
-"rank": 358,
+"rank": 366,
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 283,
+"r24": 286,
 "name": "Snowflake",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "SNOW",
 "news": [
@@ -7753,7 +7753,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "ALAB",
 "news": [
@@ -7981,7 +7981,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "STRL",
 "news": [
@@ -8163,13 +8163,13 @@
 },
 "IBM": {
 "rd": {
-"rank": 149,
+"rank": 151,
 "m": 1,
 "m24": 1,
 "up": 3,
-"r24": 128,
+"r24": 130,
 "name": "IBM",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "IBM",
 "news": [
@@ -8351,13 +8351,13 @@
 },
 "BE": {
 "rd": {
-"rank": 92,
+"rank": 88,
 "m": 3,
 "m24": 7,
 "up": 4,
-"r24": 46,
+"r24": 47,
 "name": "Bloom Energy",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "BE",
 "news": [
@@ -8582,13 +8582,13 @@
 },
 "IONQ": {
 "rd": {
-"rank": 26,
+"rank": 27,
 "m": 10,
 "m24": 1,
 "up": 4,
-"r24": 433,
+"r24": 435,
 "name": "IonQ",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "IONQ",
 "news": [
@@ -8781,7 +8781,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "GLXY",
 "news": [
@@ -9009,7 +9009,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "DOCN",
 "news": [
@@ -9227,13 +9227,13 @@
 },
 "RKLB": {
 "rd": {
-"rank": 99,
+"rank": 97,
 "m": 3,
 "m24": 4,
 "up": 60,
-"r24": 63,
+"r24": 64,
 "name": "Rocket Lab USA",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "RKLB",
 "news": [
@@ -9448,13 +9448,13 @@
 },
 "CRWV": {
 "rd": {
-"rank": 59,
+"rank": 62,
 "m": 5,
 "m24": 14,
 "up": 9,
-"r24": 16,
+"r24": 18,
 "name": "CoreWeave",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "CRWV",
 "news": [
@@ -9679,13 +9679,13 @@
 },
 "APLD": {
 "rd": {
-"rank": 549,
-"m": 1,
+"rank": 128,
+"m": 2,
 "m24": 0,
-"up": 3,
+"up": 5,
 "r24": 0,
 "name": "Applied Blockchain",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "APLD",
 "news": [
@@ -9910,13 +9910,13 @@
 },
 "AMAT": {
 "rd": {
-"rank": 155,
+"rank": 157,
 "m": 1,
 "m24": 1,
 "up": 0,
-"r24": 131,
+"r24": 133,
 "name": "Applied Materials",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "AMAT",
 "news": [
@@ -10109,7 +10109,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "ULTA",
 "news": [
@@ -10337,7 +10337,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "MARA",
 "news": [
@@ -10548,13 +10548,13 @@
 },
 "CLSK": {
 "rd": {
-"rank": 297,
+"rank": 304,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 239,
+"r24": 241,
 "name": "CleanSpark",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "CLSK",
 "news": [
@@ -10768,7 +10768,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "RIOT",
 "news": [
@@ -10961,7 +10961,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "HIVE",
 "news": [
@@ -11154,7 +11154,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "CORZ",
 "news": [
@@ -11382,7 +11382,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "ECHO",
 "news": [
@@ -11593,7 +11593,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "BABA",
 "news": [
@@ -11919,7 +11919,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "LNVGY",
 "news": [
@@ -12205,13 +12205,13 @@
 },
 "KTOS": {
 "rd": {
-"rank": 252,
+"rank": 256,
 "m": 1,
-"m24": 5,
-"up": 3,
+"m24": 6,
+"up": 1,
 "r24": 209,
 "name": "Kratos Defense &amp; Security Solutions",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "KTOS",
 "news": [
@@ -12426,13 +12426,13 @@
 },
 "NBIS": {
 "rd": {
-"rank": 27,
+"rank": 28,
 "m": 10,
 "m24": 14,
-"up": 71,
-"r24": 15,
+"up": 72,
+"r24": 17,
 "name": "Nebius Group",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "NBIS",
 "news": [
@@ -12655,122 +12655,12 @@
 },
 "at": "2026-12-29T22:03+00:00"
 },
-"AIR.DE": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-29T21:33+00:00"
-},
-"tk": "AIR.DE",
-"news": [
-{
-"id": "f5c1b9b6-bea3-3106-9454-173208807745",
-"t": "Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/safran-stock-airbus-shares-dollar-080630037.html",
-"ts": 1798272390,
-"de": "Safran- und Airbus-Aktien mit Dollar-Exposure: Was Eurozonen-Anleger beachten sollten",
-"s": "o",
-"r": 2
-},
-{
-"id": "ac34ce60-c9d4-34f3-b583-597d8846408b",
-"t": "Military Vertical Take-Off and Landing Aircraft Market Forecast to Grow from $51.0 Billion (2025) to $89.1 Billion by 2034, Profiling Boeing, Lockheed Martin, Airbus & 7 Other Key Players",
-"src": "GlobeNewswire",
-"url": "https://finance.yahoo.com/technology/articles/military-vertical-off-landing-aircraft-155500899.html",
-"ts": 1798041300,
-"de": "Markt für militärische Senkrechtstarter soll bis 2034 von 51,0 auf 89,1 Mrd. Dollar wachsen; Airbus zählt dazu.",
-"s": "p",
-"r": 2
-},
-{
-"id": "40faeac9-33a2-311b-a6ad-ce7bde0f32e5",
-"t": "Aviation Capital Group Supports Etihad's Fleet Expansion with Lease of Two Airbus A320neo Aircraft",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/small-business/articles/aviation-capital-group-supports-etihads-153400397.html",
-"ts": 1798040040,
-"de": "Aviation Capital Group unterstützt Etihads Flottenausbau mit dem Leasing zweier Airbus A320neo.",
-"s": "p",
-"r": 3
-},
-{
-"id": "142584a1-15c7-3fa8-9d89-c3a9446a20cd",
-"t": "Airbus (ENXTPA:AIR) Has The Market Looking Closer, But What Is Behind It?",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/airbus-enxtpa-air-market-looking-031012885.html",
-"ts": 1797995412,
-"de": "Airbus: Der Markt blickt genauer hin; was steckt dahinter?",
-"s": "o",
-"r": 2
-},
-{
-"id": "ca54c9a7-4f0b-3709-971a-40126e06de85",
-"t": "UAL Debuts New Coastliner Aircraft to Elevate Transcontinental Travel",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/ual-debuts-coastliner-aircraft-elevate-153700253.html",
-"ts": 1797953820,
-"de": "UAL stellt neues Coastliner-Flugzeug für Transkontinentalreisen vor.",
-"s": "o",
-"r": 2
-},
-{
-"id": "38887c00-b317-32ce-9da3-f63565c46c16",
-"t": "Blackstone Co-Leads $1.2 Billion Funding Round in Quantum Systems",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/articles/blackstone-co-leads-1-2-094123070.html",
-"ts": 1797932483,
-"de": "Blackstone führt mit Co-Lead eine Finanzierungsrunde über 1,2 Milliarden Dollar für Quantum Systems mit.",
-"s": "o",
-"r": 2
-},
-{
-"id": "2baf984c-bbf5-346c-b593-c804edd8d2a5",
-"t": "ATSG Expands European Leasing Presence with Second A321 Freighter Delivery to Warsaw Cargo",
-"src": "Business Wire",
-"url": "https://finance.yahoo.com/small-business/articles/atsg-expands-european-leasing-presence-160100973.html",
-"ts": 1797868860,
-"de": "ATSG erweitert europäische Leasingpräsenz mit zweiter A321-Frachtmaschine für Warsaw Cargo.",
-"s": "o",
-"r": 2
-},
-{
-"id": "3a89d2ab-e4b0-3432-9366-4e2e65bc1297",
-"t": "AIP Capital and JetSMART Complete Financing Agreement to Support Fleet Expansion",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/small-business/articles/aip-capital-jetsmart-complete-financing-130000103.html",
-"ts": 1797858000,
-"de": "AIP Capital und JetSMART schließen Finanzierungsvereinbarung zur Flottenerweiterung ab",
-"s": "o",
-"r": 2
-}
-],
-"newsAsOf": "2026-12-29T22:03+00:00",
-"yfund": {
-"pf": 43.643,
-"pe": 26.8013,
-"mc": 164969971712.0,
-"nm": 8.048,
-"gm": 16.653,
-"rg": -2.0,
-"beta": 0.853,
-"de": 51.538,
-"cur": "EUR",
-"asOf": "2026-12-29"
-},
-"yrec": {
-"key": "none",
-"mean": null,
-"n": null
-},
-"at": "2026-12-29T22:03+00:00"
-},
 "VRSK": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "VRSK",
 "news": [
@@ -12953,231 +12843,113 @@
 },
 "at": "2026-12-29T22:03+00:00"
 },
-"TKO": {
+"AIR.DE": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
-"tk": "TKO",
+"tk": "AIR.DE",
 "news": [
 {
-"id": "3aee3a12-aa34-3af7-87f3-eeab8dba081d",
-"t": "Skydance Stock At $9 Is No Bargain Yet",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/skydance-stock-9-no-bargain-154504725.html",
-"ts": 1798559104,
-"de": "Skydance-Aktie bei 9 $ ist noch kein Schnäppchen.",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144942884",
-"t": "TKO Group: Looking To Get WWE Off The Mat In 2027",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=78a1f24e40b9e2da9d9807a0b3a06151cbf85fb2021485888afcc47bc97f5226",
-"ts": 1798546616,
-"de": "TKO Group: Will WWE 2027 aus der Defensive holen?",
-"s": "o",
-"r": 2
-},
-{
-"id": "df04a773-f751-3ea5-a6d4-d351331b7ea0",
-"t": "4 Film & Television Production Stocks to Watch on Solid Industry Trends",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/media-advertising/articles/4-film-television-production-stocks-141100088.html",
-"ts": 1798467060,
-"de": "4 Film- und TV-Produktionsaktien im Blick bei soliden Branchentrends",
-"s": "o",
-"r": 2
-},
-{
-"id": "a0eb64cb-3ff3-3222-a2ac-3e4406654f97",
-"t": "A $9.3 Billion Fund Has 44% of Its Stock Portfolio in 3 Stocks. TKO Has Jumped 23% Since Sept. 30",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/9-3-billion-fund-44-110717079.html",
-"ts": 1798456037,
-"de": "Ein Fonds mit 9,3 Mrd. $ hat 44 % seines Aktienportfolios in 3 Aktien; TKO ist seit 30. Sept. um 23 % gestiegen",
-"s": "p",
-"r": 2
-},
-{
-"id": "abd5ffec-ecfe-3516-a7a4-7eaa70c12686",
-"t": "How Is TKO Group's Stock Performance Compared to Other Communication Services Stocks?",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tko-groups-stock-performance-compared-082147174.html",
-"ts": 1798446107,
-"de": "TKO: Wie entwickelt sich die TKO-Aktie im Vergleich zu anderen Kommunikationsdienst-Aktien?",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144862757",
-"t": "'Sports Streamer DAZN Expects $6.3 Billion in 2026 Revenue; The comments came after reports the company was exploring options including a sale of the business' - WSJ Exclusive",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=32ff66c55d99db872092b2699c9090d70529df4d9ddac894d1d6d531d8bde4e4",
-"ts": 1798099960,
-"de": "Sport-Streamer DAZN erwartet 6,3 Mrd. Dollar Umsatz 2026; Verkauf wird geprüft (WSJ)",
-"s": "o",
-"r": 2
-},
-{
-"id": "1de0b30b-6e16-3fdc-943f-3bfd906a0417",
-"t": "Why Are Investors Paying A Premium For TKO Stock?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/why-investors-paying-premium-tko-230727663.html",
-"ts": 1797980847,
-"de": "Warum zahlen Anleger einen Aufschlag für TKO-Aktien?",
-"s": "o",
-"r": 2
-},
-{
-"id": "8f8256b7-2fdb-30d3-ae4c-eafb38eb5c36",
-"t": "Fund Initiates Position in TKO Group Holdings (TKO), Citing Scarcity of Live Sports Assets",
-"src": "Insider Monkey",
-"url": "https://finance.yahoo.com/markets/stocks/articles/fund-initiates-position-tko-group-144818534.html",
-"ts": 1797950898,
-"de": "Fonds baut Position in TKO auf, begründet mit knappen Live-Sport-Assets",
-"s": "p",
-"r": 2
-},
-{
-"id": "18df3e59-90f8-30c7-8e0b-0d0c915d2677",
-"t": "Is Formula One Group (FWON.K) Undervalued After TKO Takeover Talks Surfaced?",
+"id": "f5c1b9b6-bea3-3106-9454-173208807745",
+"t": "Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch",
 "src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/formula-one-group-fwon-k-180747615.html",
-"ts": 1797790067,
-"de": "Ist Formula One Group nach aufgetauchten TKO-Übernahmegesprächen unterbewertet?",
+"url": "https://finance.yahoo.com/markets/stocks/articles/safran-stock-airbus-shares-dollar-080630037.html",
+"ts": 1798272390,
+"de": "Safran- und Airbus-Aktien mit Dollar-Exposure: Was Eurozonen-Anleger beachten sollten",
 "s": "o",
 "r": 2
 },
 {
-"id": "df031bcb-ed32-32c6-b900-ec4cb2138eb7",
-"t": "Top Premarket Decliners",
+"id": "ac34ce60-c9d4-34f3-b583-597d8846408b",
+"t": "Military Vertical Take-Off and Landing Aircraft Market Forecast to Grow from $51.0 Billion (2025) to $89.1 Billion by 2034, Profiling Boeing, Lockheed Martin, Airbus & 7 Other Key Players",
+"src": "GlobeNewswire",
+"url": "https://finance.yahoo.com/technology/articles/military-vertical-off-landing-aircraft-155500899.html",
+"ts": 1798041300,
+"de": "Markt für militärische Senkrechtstarter soll bis 2034 von 51,0 auf 89,1 Mrd. Dollar wachsen; Airbus zählt dazu.",
+"s": "p",
+"r": 2
+},
+{
+"id": "40faeac9-33a2-311b-a6ad-ce7bde0f32e5",
+"t": "Aviation Capital Group Supports Etihad's Fleet Expansion with Lease of Two Airbus A320neo Aircraft",
+"src": "PR Newswire",
+"url": "https://finance.yahoo.com/small-business/articles/aviation-capital-group-supports-etihads-153400397.html",
+"ts": 1798040040,
+"de": "Aviation Capital Group unterstützt Etihads Flottenausbau mit dem Leasing zweier Airbus A320neo.",
+"s": "p",
+"r": 3
+},
+{
+"id": "142584a1-15c7-3fa8-9d89-c3a9446a20cd",
+"t": "Airbus (ENXTPA:AIR) Has The Market Looking Closer, But What Is Behind It?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/airbus-enxtpa-air-market-looking-031012885.html",
+"ts": 1797995412,
+"de": "Airbus: Der Markt blickt genauer hin; was steckt dahinter?",
+"s": "o",
+"r": 2
+},
+{
+"id": "ca54c9a7-4f0b-3709-971a-40126e06de85",
+"t": "UAL Debuts New Coastliner Aircraft to Elevate Transcontinental Travel",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ual-debuts-coastliner-aircraft-elevate-153700253.html",
+"ts": 1797953820,
+"de": "UAL stellt neues Coastliner-Flugzeug für Transkontinentalreisen vor.",
+"s": "o",
+"r": 2
+},
+{
+"id": "38887c00-b317-32ce-9da3-f63565c46c16",
+"t": "Blackstone Co-Leads $1.2 Billion Funding Round in Quantum Systems",
 "src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-decliners-122448175.html",
-"ts": 1797510288,
-"de": "TKO Group: Größte Verlierer im vorbörslichen Handel",
-"s": "n",
+"url": "https://finance.yahoo.com/technology/articles/blackstone-co-leads-1-2-094123070.html",
+"ts": 1797932483,
+"de": "Blackstone führt mit Co-Lead eine Finanzierungsrunde über 1,2 Milliarden Dollar für Quantum Systems mit.",
+"s": "o",
+"r": 2
+},
+{
+"id": "2baf984c-bbf5-346c-b593-c804edd8d2a5",
+"t": "ATSG Expands European Leasing Presence with Second A321 Freighter Delivery to Warsaw Cargo",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/small-business/articles/atsg-expands-european-leasing-presence-160100973.html",
+"ts": 1797868860,
+"de": "ATSG erweitert europäische Leasingpräsenz mit zweiter A321-Frachtmaschine für Warsaw Cargo.",
+"s": "o",
+"r": 2
+},
+{
+"id": "3a89d2ab-e4b0-3432-9366-4e2e65bc1297",
+"t": "AIP Capital and JetSMART Complete Financing Agreement to Support Fleet Expansion",
+"src": "PR Newswire",
+"url": "https://finance.yahoo.com/small-business/articles/aip-capital-jetsmart-complete-financing-130000103.html",
+"ts": 1797858000,
+"de": "AIP Capital und JetSMART schließen Finanzierungsvereinbarung zur Flottenerweiterung ab",
+"s": "o",
 "r": 2
 }
 ],
 "newsAsOf": "2026-12-29T22:03+00:00",
-"rec": {
-"strongBuy": 10,
-"buy": 13,
-"hold": 5,
-"sell": 0,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 10,
-"buy": 12,
-"hold": 5,
-"sell": 0,
-"strongSell": 0
-},
-"asOf": "2026-12-29"
-},
-"tgt": {
-"a": 233.6667,
-"md": 233.5,
-"h": 255.0,
-"l": 208.0,
-"n": 18,
-"src": "Yahoo",
-"asOf": "2026-12-29"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 11,
-"sP": 1,
-"sV": 5636917,
-"last": [
-{
-"n": "Khan Nick",
-"d": "2026-12-14",
-"c": "S",
-"sh": -3893,
-"p": 219.16
-},
-{
-"n": "Khan Nick",
-"d": "2026-12-14",
-"c": "S",
-"sh": -600,
-"p": 217.95
-},
-{
-"n": "Khan Nick",
-"d": "2026-12-14",
-"c": "S",
-"sh": -400,
-"p": 216.71
-},
-{
-"n": "Khan Nick",
-"d": "2026-12-14",
-"c": "S",
-"sh": -800,
-"p": 215.44
-},
-{
-"n": "Khan Nick",
-"d": "2026-12-14",
-"c": "S",
-"sh": -2400,
-"p": 214.34
-},
-{
-"n": "Khan Nick",
-"d": "2026-12-14",
-"c": "S",
-"sh": -1500,
-"p": 213.38
-}
-],
-"days": 90,
-"asOf": "2026-12-29"
-},
-"short": {
-"pf": 11.22,
-"ratio": 6.23,
-"sh": 7365088,
-"prev": 6966536,
-"ins": 18.464,
-"date": "2026-12-15",
-"asOf": "2026-12-29"
-},
-"pc": {
-"vol": 0.98,
-"oi": 0.8,
-"pv": 219,
-"cv": 224,
-"po": 2670,
-"co": 3357,
-"exp": 1,
-"asOf": "2026-12-29"
-},
 "yfund": {
-"pf": 50.7488,
-"pe": 59.0878,
-"mc": 41901006848.0,
-"nm": 5.183,
-"gm": 60.322,
-"rg": 21.5,
-"beta": 0.619,
-"de": 59.727,
-"cur": "USD",
+"pf": 43.643,
+"pe": 26.8013,
+"mc": 164969971712.0,
+"nm": 8.048,
+"gm": 16.653,
+"rg": -2.0,
+"beta": 0.853,
+"de": 51.538,
+"cur": "EUR",
 "asOf": "2026-12-29"
 },
 "yrec": {
-"key": "strong_buy",
-"mean": 1.5,
-"n": 18
+"key": "none",
+"mean": null,
+"n": null
 },
 "at": "2026-12-29T22:03+00:00"
 },
@@ -13186,11 +12958,11 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "P911.DE",
 "news": [],
-"newsAsOf": "2026-12-29T19:33+00:00",
+"newsAsOf": "2026-12-29T22:33+00:00",
 "tgt": {
 "a": 48.4056,
 "md": 46.5,
@@ -13217,17 +12989,17 @@
 "mean": 2.5789,
 "n": 18
 },
-"at": "2026-12-29T19:33+00:00"
+"at": "2026-12-29T22:33+00:00"
 },
 "HPQ": {
 "rd": {
-"rank": 178,
+"rank": 180,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 151,
+"r24": 154,
 "name": "HP",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "HPQ",
 "news": [
@@ -13429,15 +13201,453 @@
 },
 "at": "2026-12-29T22:03+00:00"
 },
-"DIS": {
+"GD": {
 "rd": {
-"rank": 137,
+"rank": 172,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 117,
+"r24": 147,
+"name": "General Dynamics",
+"asOf": "2026-12-29T22:33+00:00"
+},
+"tk": "GD",
+"news": [
+{
+"id": "b91afabc-2c88-438e-b154-12f90a1e97dd",
+"t": "Defense stocks little changed after US strikes Havana",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/stocks/article/defense-stocks-little-changed-after-us-strikes-havana-175020293.html",
+"ts": 1798480220,
+"de": "Rüstungsaktien kaum verändert nach US-Angriffen auf Havanna.",
+"s": "o",
+"r": 2
+},
+{
+"id": "e553b6e5-84a8-3c39-bc4a-4dc2ef780096",
+"t": "Electric boat smashing records, driving economy as federal watchdog pushes for faster sub production",
+"src": "Hartford Courant",
+"url": "https://finance.yahoo.com/economy/articles/electric-boat-smashing-records-driving-100000342.html",
+"ts": 1798365600,
+"de": "Electric Boat bricht Rekorde und treibt die Wirtschaft, während Aufsicht auf schnellere U-Boot-Produktion drängt.",
+"s": "p",
+"r": 4
+},
+{
+"id": "93bffb1a-c7a0-3956-80c4-a461dbb031c0",
+"t": "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/pay-9x-sales-defense-stock-122701448.html",
+"ts": 1798288021,
+"de": "Würden Sie das 9-Fache des Umsatzes für eine Rüstungsaktie zahlen? Eine Private-Equity-Firma hat es getan",
+"s": "o",
+"r": 2
+},
+{
+"id": "3ff927b3-1992-322a-ac63-73ac22cb2701",
+"t": "Why Boeing's $7.7 Billion Profit Isn't Turning Into Cash",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-boeings-7-7-billion-170006953.html",
+"ts": 1798131606,
+"de": "Warum Boeings Gewinn von 7,7 Milliarden Dollar nicht in Cash umgewandelt wird",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144866107",
+"t": "Industrial's AI Drag",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=0521f7e440e0f41bd0242b12806b3558ed0a6008db646b6531b41923bd587727",
+"ts": 1798119900,
+"de": "General Dynamics (GD): Die KI-Belastung der Industrie",
+"s": "n",
+"r": 2
+},
+{
+"id": "7cd76fb9-5782-34a8-9957-9fc078350083",
+"t": "Are Aerospace Stocks Lagging  General Dynamics (GD) This Year?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/aerospace-stocks-lagging-general-dynamics-134004387.html",
+"ts": 1798119604,
+"de": "Hinken Luft- und Raumfahrtaktien General Dynamics (GD) in diesem Jahr hinterher?",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144849140",
+"t": "Bombardier: Production Setbacks Test An Expensive Stock",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=5b589a77071cae06ff2128376a8eb9e65ac4fcf6183bf4ff4ad6c694148d6607",
+"ts": 1798023241,
+"de": "Bombardier: Produktionsrückschläge stellen eine teure Aktie auf die Probe",
+"s": "o",
+"r": 2
+},
+{
+"id": "581b31dd-54f5-32f0-aa38-d90611e17ece",
+"t": "These 3 Blue Chip Stocks Have Different Growth Drivers – But Morningstar Thinks They Are Undervalued Heading Into 2027",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/3-blue-chip-stocks-different-021334542.html",
+"ts": 1797992014,
+"de": "3 Blue-Chip-Aktien mit unterschiedlichen Wachstumstreibern: Morningstar hält sie für unterbewertet",
+"s": "p",
+"r": 2
+},
+{
+"id": "5865154f-03c4-37ef-8cd8-92ad6fde1b2f",
+"t": "RTX vs. GD: Which Defense Stock Offers Better Growth Potential?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/rtx-vs-gd-defense-stock-143300599.html",
+"ts": 1797949980,
+"de": "RTX vs. GD: Welche Rüstungsaktie bietet besseres Wachstumspotenzial?",
+"s": "o",
+"r": 2
+},
+{
+"id": "a7a21f29-070e-3e3b-8515-67ff91310a73",
+"t": "General Dynamics (GD) Just Flashed Golden Cross Signal: Do You Buy?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/general-dynamics-gd-just-flashed-133502299.html",
+"ts": 1797946502,
+"de": "GD zeigt ein Golden-Cross-Signal: Kaufen?",
+"s": "p",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-29T22:33+00:00",
+"rec": {
+"strongBuy": 7,
+"buy": 15,
+"hold": 12,
+"sell": 1,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 7,
+"buy": 15,
+"hold": 10,
+"sell": 1,
+"strongSell": 0
+},
+"asOf": "2026-12-29"
+},
+"tgt": {
+"a": 413.2354,
+"md": 415.5,
+"h": 457.0,
+"l": 320.0,
+"n": 22,
+"src": "Yahoo",
+"asOf": "2026-12-29"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 8,
+"sP": 2,
+"sV": 21233733,
+"last": [
+{
+"n": "Novakovic Phebe N",
+"d": "2026-11-05",
+"c": "S",
+"sh": -8935,
+"p": 365.605
+},
+{
+"n": "Novakovic Phebe N",
+"d": "2026-11-05",
+"c": "S",
+"sh": -795,
+"p": 364.546
+},
+{
+"n": "Novakovic Phebe N",
+"d": "2026-11-05",
+"c": "S",
+"sh": -669,
+"p": 363.703
+},
+{
+"n": "Novakovic Phebe N",
+"d": "2026-11-05",
+"c": "S",
+"sh": -1146,
+"p": 362.5
+},
+{
+"n": "Novakovic Phebe N",
+"d": "2026-11-05",
+"c": "S",
+"sh": -2529,
+"p": 361.445
+},
+{
+"n": "Novakovic Phebe N",
+"d": "2026-11-05",
+"c": "S",
+"sh": -31279,
+"p": 360.052
+}
+],
+"days": 90,
+"asOf": "2026-12-29"
+},
+"short": {
+"pf": 1.04,
+"ratio": 2.55,
+"sh": 2502330,
+"prev": 2461872,
+"ins": 0.592,
+"date": "2026-12-15",
+"asOf": "2026-12-29"
+},
+"pc": {
+"vol": 1.06,
+"oi": 0.77,
+"pv": 246,
+"cv": 233,
+"po": 4234,
+"co": 5473,
+"exp": 4,
+"asOf": "2026-12-29"
+},
+"yfund": {
+"pf": 20.0409,
+"pe": 21.9039,
+"mc": 102812016640.0,
+"nm": 8.24,
+"gm": 15.421,
+"rg": 12.9,
+"beta": 0.305,
+"de": 33.087,
+"cur": "USD",
+"asOf": "2026-12-29"
+},
+"yrec": {
+"key": "buy",
+"mean": 2.24,
+"n": 22
+},
+"at": "2026-12-29T22:33+00:00"
+},
+"BR": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-29T22:33+00:00"
+},
+"tk": "BR",
+"news": [
+{
+"id": "3f260a14-d935-3ff0-b53d-e12a5f717cb9",
+"t": "BR or BRZE: Which Is the Better Value Stock Right Now?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/br-brze-better-value-stock-154002465.html",
+"ts": 1798558802,
+"de": "BR oder BRZE: Welche Aktie ist derzeit der bessere Value-Wert?",
+"s": "o",
+"r": 2
+},
+{
+"id": "af574e45-0c12-3176-acb8-c35840f70028",
+"t": "Raymond James Adjusts Price Target on Broadridge Financial Solutions to $260 From $230",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/raymond-james-adjusts-price-target-100953536.html",
+"ts": 1798538993,
+"de": "Raymond James hebt das Kursziel für Broadridge Financial Solutions von 230 auf 260 US-Dollar an.",
+"s": "p",
+"r": 5
+},
+{
+"id": "2df9738f-a96d-4349-9251-91d754398286",
+"t": "Crypto had a terrible year. Wall Street is pushing ahead anyway.",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/crypto/article/crypto-had-a-terrible-year-wall-street-is-pushing-ahead-anyway-164756022.html",
+"ts": 1798476476,
+"de": "Broadridge Financial Solutions: Krypto hatte ein schlechtes Jahr, Wall Street treibt die Entwicklung dennoch voran.",
+"s": "o",
+"r": 2
+},
+{
+"id": "8c060be1-7f6c-3321-8202-ea023e1d6ade",
+"t": "Broadridge Financial Solutions (BR) Expands Onchain Proxy Voting And 24 7 Settlement",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/broadridge-financial-solutions-br-expands-041211398.html",
+"ts": 1797739931,
+"de": "Broadridge Financial Solutions baut Onchain-Stimmrechtsausübung und 24/7-Abwicklung aus.",
+"s": "p",
+"r": 4
+},
+{
+"id": "c111d21f-d029-3408-b559-360521c4b0de",
+"t": "Better Dividend Stock for Retirees: Broadridge Financial Solutions vs. Avnet",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-broadridge-173816206.html",
+"ts": 1797701896,
+"de": "Bessere Dividendenaktie für Rentner: Broadridge Financial Solutions vs. Avnet.",
+"s": "o",
+"r": 2
+},
+{
+"id": "de2f9847-fd7e-357d-97ba-925895741ac7",
+"t": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/technology/ai/articles/spacex-buying-only-nvidia-chips-125301815.html",
+"ts": 1797598381,
+"de": "SpaceX kauft für seine Rechenzentren ausschließlich Nvidia-Chips: Was das für die Nvidia-Aktie bedeutet.",
+"s": "p",
+"r": 3
+},
+{
+"id": "6fed62ec-3a24-3e31-8f08-bbe14cd1c62f",
+"t": "Broadridge and Superstate partner on tokenised share proxy voting",
+"src": "The Paypers",
+"url": "https://finance.yahoo.com/markets/crypto/articles/broadridge-superstate-partner-tokenised-share-121124455.html",
+"ts": 1797595884,
+"de": "Broadridge und Superstate kooperieren bei tokenisierter Aktien-Stimmrechtsausübung.",
+"s": "p",
+"r": 4
+},
+{
+"id": "2c1e42eb-568e-3436-9965-04018342b954",
+"t": "Vail Resorts Board of Directors Issues Update on its 2026 Annual Shareholder Meeting Vote",
+"src": "PR Newswire",
+"url": "https://finance.yahoo.com/markets/stocks/articles/vail-resorts-board-directors-issues-193000484.html",
+"ts": 1797535800,
+"de": "Vail Resorts-Verwaltungsrat gibt Update zur Hauptversammlung 2026 bekannt.",
+"s": "o",
+"r": 2
+},
+{
+"id": "6c39b1c6-8bc2-3868-82f8-92c9c645d90d",
+"t": "Vail Resorts Board of Directors Issues Update on its 2026 Annual Shareholder Meeting Vote",
+"src": "CNW Group",
+"url": "https://finance.yahoo.com/news/vail-resorts-board-directors-issues-193000485.html",
+"ts": 1797535800,
+"de": "Vail Resorts-Verwaltungsrat gibt Update zur Hauptversammlung 2026 bekannt.",
+"s": "o",
+"r": 2
+},
+{
+"id": "5faee73d-6ad8-3bda-b98f-9b4d7f35bb82",
+"t": "Is Broadridge Financial Stock Underperforming the Nasdaq?",
+"src": "Barchart",
+"url": "https://finance.yahoo.com/markets/stocks/articles/broadridge-financial-stock-underperforming-nasdaq-115216802.html",
+"ts": 1797421936,
+"de": "Schneidet die Broadridge Financial-Aktie schlechter ab als die Nasdaq?",
+"s": "n",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-29T20:03+00:00",
+"rec": {
+"strongBuy": 3,
+"buy": 9,
+"hold": 6,
+"sell": 0,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 4,
+"buy": 9,
+"hold": 5,
+"sell": 0,
+"strongSell": 0
+},
+"asOf": "2026-12-29"
+},
+"tgt": {
+"a": 213.7,
+"md": 213.0,
+"h": 256.0,
+"l": 180.0,
+"n": 10,
+"src": "Yahoo",
+"asOf": "2026-12-29"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 3,
+"sP": 2,
+"sV": 1566323,
+"last": [
+{
+"n": "Markus Maura A.",
+"d": "2026-11-23",
+"c": "S",
+"sh": -3060,
+"p": 181.88
+},
+{
+"n": "Markus Maura A.",
+"d": "2026-11-12",
+"c": "S",
+"sh": -3180,
+"p": 191.89
+},
+{
+"n": "Carey Thomas P",
+"d": "2026-10-01",
+"c": "S",
+"sh": -2501,
+"p": 159.76
+}
+],
+"days": 90,
+"asOf": "2026-12-29"
+},
+"short": {
+"pf": 4.34,
+"ratio": 3.21,
+"sh": 4237323,
+"prev": 3574950,
+"ins": 0.341,
+"date": "2026-12-15",
+"asOf": "2026-12-29"
+},
+"pc": {
+"vol": null,
+"oi": 0.45,
+"pv": 28,
+"cv": 13,
+"po": 172,
+"co": 380,
+"exp": 1,
+"asOf": "2026-12-29"
+},
+"yfund": {
+"pf": 16.8364,
+"pe": 21.8472,
+"mc": 22313598976.0,
+"nm": 13.945,
+"gm": 31.523,
+"rg": 5.0,
+"beta": 0.876,
+"de": 139.132,
+"cur": "USD",
+"asOf": "2026-12-29"
+},
+"yrec": {
+"key": "buy",
+"mean": 2.3636,
+"n": 10
+},
+"at": "2026-12-29T20:03+00:00"
+},
+"DIS": {
+"rd": {
+"rank": 139,
+"m": 1,
+"m24": 1,
+"up": 1,
+"r24": 119,
 "name": "Walt Disney",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "DIS",
 "news": [
@@ -13660,681 +13870,15 @@
 },
 "at": "2026-12-29T22:03+00:00"
 },
-"GD": {
-"rd": {
-"rank": 170,
-"m": 1,
-"m24": 1,
-"up": 1,
-"r24": 79,
-"name": "General Dynamics",
-"asOf": "2026-12-29T21:33+00:00"
-},
-"tk": "GD",
-"news": [
-{
-"id": "b91afabc-2c88-438e-b154-12f90a1e97dd",
-"t": "Defense stocks little changed after US strikes Havana",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/stocks/article/defense-stocks-little-changed-after-us-strikes-havana-175020293.html",
-"ts": 1798480220,
-"de": "Rüstungsaktien kaum verändert nach US-Angriffen auf Havanna.",
-"s": "o",
-"r": 2
-},
-{
-"id": "e553b6e5-84a8-3c39-bc4a-4dc2ef780096",
-"t": "Electric boat smashing records, driving economy as federal watchdog pushes for faster sub production",
-"src": "Hartford Courant",
-"url": "https://finance.yahoo.com/economy/articles/electric-boat-smashing-records-driving-100000342.html",
-"ts": 1798365600,
-"de": "Electric Boat bricht Rekorde und treibt die Wirtschaft, während Aufsicht auf schnellere U-Boot-Produktion drängt.",
-"s": "p",
-"r": 4
-},
-{
-"id": "93bffb1a-c7a0-3956-80c4-a461dbb031c0",
-"t": "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/pay-9x-sales-defense-stock-122701448.html",
-"ts": 1798288021,
-"de": "Würden Sie das 9-Fache des Umsatzes für eine Rüstungsaktie zahlen? Eine Private-Equity-Firma hat es getan",
-"s": "o",
-"r": 2
-},
-{
-"id": "3ff927b3-1992-322a-ac63-73ac22cb2701",
-"t": "Why Boeing's $7.7 Billion Profit Isn't Turning Into Cash",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/why-boeings-7-7-billion-170006953.html",
-"ts": 1798131606,
-"de": "Warum Boeings Gewinn von 7,7 Milliarden Dollar nicht in Cash umgewandelt wird",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144866107",
-"t": "Industrial's AI Drag",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=0521f7e440e0f41bd0242b12806b3558ed0a6008db646b6531b41923bd587727",
-"ts": 1798119900,
-"de": "General Dynamics (GD): Die KI-Belastung der Industrie",
-"s": "n",
-"r": 2
-},
-{
-"id": "7cd76fb9-5782-34a8-9957-9fc078350083",
-"t": "Are Aerospace Stocks Lagging  General Dynamics (GD) This Year?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/aerospace-stocks-lagging-general-dynamics-134004387.html",
-"ts": 1798119604,
-"de": "Hinken Luft- und Raumfahrtaktien General Dynamics (GD) in diesem Jahr hinterher?",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144849140",
-"t": "Bombardier: Production Setbacks Test An Expensive Stock",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=5b589a77071cae06ff2128376a8eb9e65ac4fcf6183bf4ff4ad6c694148d6607",
-"ts": 1798023241,
-"de": "Bombardier: Produktionsrückschläge stellen eine teure Aktie auf die Probe",
-"s": "o",
-"r": 2
-},
-{
-"id": "581b31dd-54f5-32f0-aa38-d90611e17ece",
-"t": "These 3 Blue Chip Stocks Have Different Growth Drivers – But Morningstar Thinks They Are Undervalued Heading Into 2027",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/3-blue-chip-stocks-different-021334542.html",
-"ts": 1797992014,
-"de": "3 Blue-Chip-Aktien mit unterschiedlichen Wachstumstreibern: Morningstar hält sie für unterbewertet",
-"s": "p",
-"r": 2
-},
-{
-"id": "5865154f-03c4-37ef-8cd8-92ad6fde1b2f",
-"t": "RTX vs. GD: Which Defense Stock Offers Better Growth Potential?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/rtx-vs-gd-defense-stock-143300599.html",
-"ts": 1797949980,
-"de": "RTX vs. GD: Welche Rüstungsaktie bietet besseres Wachstumspotenzial?",
-"s": "o",
-"r": 2
-},
-{
-"id": "a7a21f29-070e-3e3b-8515-67ff91310a73",
-"t": "General Dynamics (GD) Just Flashed Golden Cross Signal: Do You Buy?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/general-dynamics-gd-just-flashed-133502299.html",
-"ts": 1797946502,
-"de": "GD zeigt ein Golden-Cross-Signal: Kaufen?",
-"s": "p",
-"r": 2
-}
-],
-"newsAsOf": "2026-12-29T19:33+00:00",
-"rec": {
-"strongBuy": 7,
-"buy": 15,
-"hold": 12,
-"sell": 1,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 7,
-"buy": 15,
-"hold": 10,
-"sell": 1,
-"strongSell": 0
-},
-"asOf": "2026-12-29"
-},
-"tgt": {
-"a": 413.2354,
-"md": 415.5,
-"h": 457.0,
-"l": 320.0,
-"n": 22,
-"src": "Yahoo",
-"asOf": "2026-12-29"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 8,
-"sP": 2,
-"sV": 21233733,
-"last": [
-{
-"n": "Novakovic Phebe N",
-"d": "2026-11-05",
-"c": "S",
-"sh": -8935,
-"p": 365.605
-},
-{
-"n": "Novakovic Phebe N",
-"d": "2026-11-05",
-"c": "S",
-"sh": -795,
-"p": 364.546
-},
-{
-"n": "Novakovic Phebe N",
-"d": "2026-11-05",
-"c": "S",
-"sh": -669,
-"p": 363.703
-},
-{
-"n": "Novakovic Phebe N",
-"d": "2026-11-05",
-"c": "S",
-"sh": -1146,
-"p": 362.5
-},
-{
-"n": "Novakovic Phebe N",
-"d": "2026-11-05",
-"c": "S",
-"sh": -2529,
-"p": 361.445
-},
-{
-"n": "Novakovic Phebe N",
-"d": "2026-11-05",
-"c": "S",
-"sh": -31279,
-"p": 360.052
-}
-],
-"days": 90,
-"asOf": "2026-12-29"
-},
-"short": {
-"pf": 1.04,
-"ratio": 2.55,
-"sh": 2502330,
-"prev": 2461872,
-"ins": 0.592,
-"date": "2026-12-15",
-"asOf": "2026-12-29"
-},
-"pc": {
-"vol": 1.19,
-"oi": 0.77,
-"pv": 246,
-"cv": 207,
-"po": 4234,
-"co": 5473,
-"exp": 4,
-"asOf": "2026-12-29"
-},
-"yfund": {
-"pf": 20.0096,
-"pe": 21.8696,
-"mc": 102651232256.0,
-"nm": 8.24,
-"gm": 15.421,
-"rg": 12.9,
-"beta": 0.305,
-"de": 33.087,
-"cur": "USD",
-"asOf": "2026-12-29"
-},
-"yrec": {
-"key": "buy",
-"mean": 2.24,
-"n": 22
-},
-"at": "2026-12-29T19:33+00:00"
-},
-"GE": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-29T21:33+00:00"
-},
-"tk": "GE",
-"news": [
-{
-"id": "177bd15d-a70d-3fde-828c-10bfa4be7e9b",
-"t": "Wall Street Analysts Think GE (GE) Is a Good Investment: Is It?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-ge-133004035.html",
-"ts": 1798551004,
-"de": "Wall-Street-Analysten halten GE für eine gute Investition: Stimmt das?",
-"s": "p",
-"r": 2
-},
-{
-"id": "7218cc24-962b-3634-bdd7-82f9333b8a41",
-"t": "Veteran Bank Warns GE Aerospace Stock Could Fall 18% With Rare 'Sell' Rating",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/veteran-bank-warns-ge-aerospace-165828473.html",
-"ts": 1798477108,
-"de": "Vorsichtige Bank warnt: GE Aerospace könnte mit seltenem Verkaufsrating um 18 % fallen.",
-"s": "n",
-"r": 5
-},
-{
-"id": "ae2c03e7-6071-3f1f-88f9-1e8c2cce41de",
-"t": "GE Aerospace's Best Growth Is In Engines Already Flying",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospaces-best-growth-engines-131027462.html",
-"ts": 1798463427,
-"de": "GE Aerospace: Das beste Wachstum kommt von bereits fliegenden Triebwerken.",
-"s": "p",
-"r": 2
-},
-{
-"id": "693e8366-8051-37e5-a957-f7e7b9ae5225",
-"t": "3 Aerospace Stocks to Watch as Aircraft Deliveries Face Tests in 2027",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/3-aerospace-stocks-watch-aircraft-130500125.html",
-"ts": 1798463100,
-"de": "3 Luftfahrtaktien im Blick, da Flugzeugauslieferungen 2027 vor Herausforderungen stehen",
-"s": "o",
-"r": 2
-},
-{
-"id": "f94f8b84-b22f-3d2b-b4cd-6a0925eb1a77",
-"t": "Can F100 Engine Component Demand Support RTX's Growth?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/f100-engine-component-demand-support-125900375.html",
-"ts": 1798462740,
-"de": "Kann die Nachfrage nach F100-Triebwerkskomponenten das Wachstum von RTX stützen?",
-"s": "o",
-"r": 2
-},
-{
-"id": "a20969cb-9825-3fd1-b463-2eff748e5e39",
-"t": "Zacks Industry Outlook Highlights GE Aerospace, RTX and Lockheed",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-ge-061200569.html",
-"ts": 1798438320,
-"de": "Zacks-Branchenausblick hebt GE Aerospace, RTX und Lockheed hervor",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144889910",
-"t": "Will Ohio Engine Expansion Change GE Stock's Narrative",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=97e674873a2170eb8731a394a258090f334226b827184c988ba84f5f706db8e7",
-"ts": 1798315667,
-"de": "Wird die Triebwerkserweiterung in Ohio die Erzählung der GE-Aktie verändern?",
-"s": "o",
-"r": 3
-},
-{
-"id": "c25f61e7-86dd-325c-91e0-a99f6724f6f4",
-"t": "A $50 Billion Hedge Fund Holds 10 Stocks, but 65% Is in 3. Visa Is Up 24% Since Sept. 30",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/50-billion-hedge-fund-holds-130731540.html",
-"ts": 1798204051,
-"de": "Ein 50-Milliarden-Hedgefonds hält 10 Aktien, 65 % davon in 3; Visa seit 30. Sept. 24 % im Plus",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144866426",
-"t": "Boeing Stock Is Down 26% in 2026 Despite Another Dreamliner Win",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=8921d32a89421830612708fa99aad8f6a8c4dc2a7492b0622ec4e6c52ed3e896",
-"ts": 1798138956,
-"de": "Boeing-Aktie liegt 2026 trotz eines weiteren Dreamliner-Auftrags 26% im Minus",
-"s": "o",
-"r": 2
-},
-{
-"id": "7cd76fb9-5782-34a8-9957-9fc078350083",
-"t": "Are Aerospace Stocks Lagging  General Dynamics (GD) This Year?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/aerospace-stocks-lagging-general-dynamics-134004387.html",
-"ts": 1798119604,
-"de": "GE Aerospace: Liegen Luftfahrtaktien dieses Jahr hinter General Dynamics zurück?",
-"s": "o",
-"r": 2
-}
-],
-"newsAsOf": "2026-12-29T19:33+00:00",
-"rec": {
-"strongBuy": 9,
-"buy": 18,
-"hold": 4,
-"sell": 1,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 9,
-"buy": 18,
-"hold": 4,
-"sell": 1,
-"strongSell": 0
-},
-"asOf": "2026-12-29"
-},
-"tgt": {
-"a": 379.2727,
-"md": 380.0,
-"h": 431.0,
-"l": 245.0,
-"n": 22,
-"src": "Yahoo",
-"asOf": "2026-12-29"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 6,
-"sP": 3,
-"sV": 11795490,
-"last": [
-{
-"n": "Culp H Lawrence Jr",
-"d": "2026-12-09",
-"c": "S",
-"sh": -10200,
-"p": 345.03
-},
-{
-"n": "Procacci Riccardo",
-"d": "2026-11-17",
-"c": "S",
-"sh": -2023,
-"p": 324.84
-},
-{
-"n": "Culp H Lawrence Jr",
-"d": "2026-11-11",
-"c": "S",
-"sh": -7321,
-"p": 337.25
-},
-{
-"n": "Culp H Lawrence Jr",
-"d": "2026-11-11",
-"c": "S",
-"sh": -679,
-"p": 338.29
-},
-{
-"n": "Giglietti Robert M.",
-"d": "2026-11-04",
-"c": "S",
-"sh": -11016,
-"p": 332.69
-},
-{
-"n": "Giglietti Robert M.",
-"d": "2026-11-04",
-"c": "S",
-"sh": -3780,
-"p": 332.12
-}
-],
-"days": 90,
-"asOf": "2026-12-29"
-},
-"short": {
-"pf": 1.37,
-"ratio": 3.41,
-"sh": 14134677,
-"prev": 12314281,
-"ins": 0.321,
-"date": "2026-12-15",
-"asOf": "2026-12-29"
-},
-"pc": {
-"vol": 0.12,
-"oi": 0.76,
-"pv": 1799,
-"cv": 15295,
-"po": 52570,
-"co": 68722,
-"exp": 4,
-"asOf": "2026-12-29"
-},
-"yfund": {
-"pf": 37.8127,
-"pe": 40.3812,
-"mc": 365119537152.0,
-"nm": 17.314,
-"gm": 30.065,
-"rg": 15.9,
-"beta": 1.365,
-"de": 115.989,
-"cur": "USD",
-"asOf": "2026-12-29"
-},
-"yrec": {
-"key": "strong_buy",
-"mean": 1.5,
-"n": 22
-},
-"at": "2026-12-29T19:33+00:00"
-},
-"BR": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-29T21:33+00:00"
-},
-"tk": "BR",
-"news": [
-{
-"id": "3f260a14-d935-3ff0-b53d-e12a5f717cb9",
-"t": "BR or BRZE: Which Is the Better Value Stock Right Now?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/br-brze-better-value-stock-154002465.html",
-"ts": 1798558802,
-"de": "BR oder BRZE: Welche Aktie ist derzeit der bessere Value-Wert?",
-"s": "o",
-"r": 2
-},
-{
-"id": "af574e45-0c12-3176-acb8-c35840f70028",
-"t": "Raymond James Adjusts Price Target on Broadridge Financial Solutions to $260 From $230",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/raymond-james-adjusts-price-target-100953536.html",
-"ts": 1798538993,
-"de": "Raymond James hebt das Kursziel für Broadridge Financial Solutions von 230 auf 260 US-Dollar an.",
-"s": "p",
-"r": 5
-},
-{
-"id": "2df9738f-a96d-4349-9251-91d754398286",
-"t": "Crypto had a terrible year. Wall Street is pushing ahead anyway.",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/crypto/article/crypto-had-a-terrible-year-wall-street-is-pushing-ahead-anyway-164756022.html",
-"ts": 1798476476,
-"de": "Broadridge Financial Solutions: Krypto hatte ein schlechtes Jahr, Wall Street treibt die Entwicklung dennoch voran.",
-"s": "o",
-"r": 2
-},
-{
-"id": "8c060be1-7f6c-3321-8202-ea023e1d6ade",
-"t": "Broadridge Financial Solutions (BR) Expands Onchain Proxy Voting And 24 7 Settlement",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/broadridge-financial-solutions-br-expands-041211398.html",
-"ts": 1797739931,
-"de": "Broadridge Financial Solutions baut Onchain-Stimmrechtsausübung und 24/7-Abwicklung aus.",
-"s": "p",
-"r": 4
-},
-{
-"id": "c111d21f-d029-3408-b559-360521c4b0de",
-"t": "Better Dividend Stock for Retirees: Broadridge Financial Solutions vs. Avnet",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-broadridge-173816206.html",
-"ts": 1797701896,
-"de": "Bessere Dividendenaktie für Rentner: Broadridge Financial Solutions vs. Avnet.",
-"s": "o",
-"r": 2
-},
-{
-"id": "de2f9847-fd7e-357d-97ba-925895741ac7",
-"t": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/technology/ai/articles/spacex-buying-only-nvidia-chips-125301815.html",
-"ts": 1797598381,
-"de": "SpaceX kauft für seine Rechenzentren ausschließlich Nvidia-Chips: Was das für die Nvidia-Aktie bedeutet.",
-"s": "p",
-"r": 3
-},
-{
-"id": "6fed62ec-3a24-3e31-8f08-bbe14cd1c62f",
-"t": "Broadridge and Superstate partner on tokenised share proxy voting",
-"src": "The Paypers",
-"url": "https://finance.yahoo.com/markets/crypto/articles/broadridge-superstate-partner-tokenised-share-121124455.html",
-"ts": 1797595884,
-"de": "Broadridge und Superstate kooperieren bei tokenisierter Aktien-Stimmrechtsausübung.",
-"s": "p",
-"r": 4
-},
-{
-"id": "2c1e42eb-568e-3436-9965-04018342b954",
-"t": "Vail Resorts Board of Directors Issues Update on its 2026 Annual Shareholder Meeting Vote",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/markets/stocks/articles/vail-resorts-board-directors-issues-193000484.html",
-"ts": 1797535800,
-"de": "Vail Resorts-Verwaltungsrat gibt Update zur Hauptversammlung 2026 bekannt.",
-"s": "o",
-"r": 2
-},
-{
-"id": "6c39b1c6-8bc2-3868-82f8-92c9c645d90d",
-"t": "Vail Resorts Board of Directors Issues Update on its 2026 Annual Shareholder Meeting Vote",
-"src": "CNW Group",
-"url": "https://finance.yahoo.com/news/vail-resorts-board-directors-issues-193000485.html",
-"ts": 1797535800,
-"de": "Vail Resorts-Verwaltungsrat gibt Update zur Hauptversammlung 2026 bekannt.",
-"s": "o",
-"r": 2
-},
-{
-"id": "5faee73d-6ad8-3bda-b98f-9b4d7f35bb82",
-"t": "Is Broadridge Financial Stock Underperforming the Nasdaq?",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/markets/stocks/articles/broadridge-financial-stock-underperforming-nasdaq-115216802.html",
-"ts": 1797421936,
-"de": "Schneidet die Broadridge Financial-Aktie schlechter ab als die Nasdaq?",
-"s": "n",
-"r": 2
-}
-],
-"newsAsOf": "2026-12-29T20:03+00:00",
-"rec": {
-"strongBuy": 3,
-"buy": 9,
-"hold": 6,
-"sell": 0,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 4,
-"buy": 9,
-"hold": 5,
-"sell": 0,
-"strongSell": 0
-},
-"asOf": "2026-12-29"
-},
-"tgt": {
-"a": 213.7,
-"md": 213.0,
-"h": 256.0,
-"l": 180.0,
-"n": 10,
-"src": "Yahoo",
-"asOf": "2026-12-29"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 3,
-"sP": 2,
-"sV": 1566323,
-"last": [
-{
-"n": "Markus Maura A.",
-"d": "2026-11-23",
-"c": "S",
-"sh": -3060,
-"p": 181.88
-},
-{
-"n": "Markus Maura A.",
-"d": "2026-11-12",
-"c": "S",
-"sh": -3180,
-"p": 191.89
-},
-{
-"n": "Carey Thomas P",
-"d": "2026-10-01",
-"c": "S",
-"sh": -2501,
-"p": 159.76
-}
-],
-"days": 90,
-"asOf": "2026-12-29"
-},
-"short": {
-"pf": 4.34,
-"ratio": 3.21,
-"sh": 4237323,
-"prev": 3574950,
-"ins": 0.341,
-"date": "2026-12-15",
-"asOf": "2026-12-29"
-},
-"pc": {
-"vol": null,
-"oi": 0.45,
-"pv": 28,
-"cv": 13,
-"po": 172,
-"co": 380,
-"exp": 1,
-"asOf": "2026-12-29"
-},
-"yfund": {
-"pf": 16.8364,
-"pe": 21.8472,
-"mc": 22313598976.0,
-"nm": 13.945,
-"gm": 31.523,
-"rg": 5.0,
-"beta": 0.876,
-"de": 139.132,
-"cur": "USD",
-"asOf": "2026-12-29"
-},
-"yrec": {
-"key": "buy",
-"mean": 2.3636,
-"n": 10
-},
-"at": "2026-12-29T20:03+00:00"
-},
 "GM": {
 "rd": {
-"rank": 172,
+"rank": 174,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 147,
+"r24": 150,
 "name": "General Motors",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "GM",
 "news": [
@@ -14439,7 +13983,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T19:33+00:00",
+"newsAsOf": "2026-12-29T22:33+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 20,
@@ -14522,19 +14066,19 @@
 "asOf": "2026-12-29"
 },
 "pc": {
-"vol": 0.6,
+"vol": 0.63,
 "oi": 0.86,
-"pv": 2159,
-"cv": 3581,
+"pv": 2711,
+"cv": 4281,
 "po": 56009,
 "co": 64950,
 "exp": 4,
 "asOf": "2026-12-29"
 },
 "yfund": {
-"pf": 6.1311,
-"pe": 19.8228,
-"mc": 76417138688.0,
+"pf": 6.1331,
+"pe": 19.8293,
+"mc": 76442451968.0,
 "nm": 2.117,
 "gm": 11.444,
 "rg": 2.9,
@@ -14548,14 +14092,692 @@
 "mean": 1.52,
 "n": 24
 },
-"at": "2026-12-29T19:33+00:00"
+"at": "2026-12-29T22:33+00:00"
+},
+"OKE": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-29T22:33+00:00"
+},
+"tk": "OKE",
+"news": [
+{
+"id": "c6cafbed-416a-3802-841e-3c057d220406",
+"t": "ONEOK (OKE) Stock May Trade At A 32% Discount To Cash Flow",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/oneok-oke-stock-may-trade-090823118.html",
+"ts": 1798535303,
+"de": "ONEOK-Aktie könnte mit 32% Abschlag auf den Cashflow gehandelt werden.",
+"s": "p",
+"r": 2
+},
+{
+"id": "b0257f03-eeb8-3da6-826f-3f2cb29b3d66",
+"t": "ONEOK (OKE) On Midstream Growth Narrative That Still Looks Undervalued",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/oneok-oke-midstream-growth-narrative-080545046.html",
+"ts": 1798531545,
+"de": "ONEOK: Midstream-Wachstumsstory, die noch unterbewertet wirkt.",
+"s": "p",
+"r": 2
+},
+{
+"id": "27437e8f-6ad4-3e0f-ab09-b9f8d173dd18",
+"t": "ONEOK Is Down 11% From Its High. Is Its Dividend Yield a Bargain Now?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/oneok-down-11-high-dividend-145911912.html",
+"ts": 1797605951,
+"de": "ONEOK ist 11 % unter Hoch: Ist die Dividendenrendite jetzt ein Schnäppchen?",
+"s": "o",
+"r": 2
+},
+{
+"id": "304542b2-9382-3810-bb86-f657289b86b3",
+"t": "Wells Fargo Downgrades ONEOK to Equalweight From Overweight, Price Target is $96",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-downgrades-oneok-equalweight-104813867.html",
+"ts": 1797590893,
+"de": "Wells Fargo stuft ONEOK von Overweight auf Equalweight ab, Kursziel 96 $.",
+"s": "n",
+"r": 5
+},
+{
+"id": "f7eae305-89e8-3809-8f8a-afb3d80af487",
+"t": "Meet Wall Street’s Safest High-Yield Dividend Stocks: 4 Pipeline Giants That Cover Payouts With Cash Flow",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/meet-wall-street-safest-high-133214847.html",
+"ts": 1797514334,
+"de": "Wall Streets sicherste Hochzins-Dividendenaktien: 4 Pipeline-Riesen, deren Ausschüttungen durch Cashflow gedeckt sind.",
+"s": "p",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-29T22:33+00:00",
+"rec": {
+"strongBuy": 4,
+"buy": 8,
+"hold": 16,
+"sell": 0,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 4,
+"buy": 8,
+"hold": 15,
+"sell": 0,
+"strongSell": 0
+},
+"asOf": "2026-12-29"
+},
+"tgt": {
+"a": 101.6667,
+"md": 100.0,
+"h": 116.0,
+"l": 93.0,
+"n": 21,
+"src": "Yahoo",
+"asOf": "2026-12-29"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 0,
+"sP": 0,
+"sV": 0,
+"last": [],
+"days": 90,
+"asOf": "2026-12-29"
+},
+"short": {
+"pf": 4.74,
+"ratio": 8.65,
+"sh": 26539548,
+"prev": 25118061,
+"ins": 0.154,
+"date": "2026-12-15",
+"asOf": "2026-12-29"
+},
+"pc": {
+"vol": 0.25,
+"oi": 0.22,
+"pv": 325,
+"cv": 1277,
+"po": 8225,
+"co": 37347,
+"exp": 1,
+"asOf": "2026-12-29"
+},
+"yfund": {
+"pf": 15.5858,
+"pe": 14.8137,
+"mc": 60144971776.0,
+"nm": 9.417,
+"gm": 25.202,
+"rg": 44.3,
+"beta": 0.771,
+"de": 87.727,
+"cur": "USD",
+"asOf": "2026-12-29"
+},
+"yrec": {
+"key": "buy",
+"mean": 2.3478,
+"n": 21
+},
+"at": "2026-12-29T22:33+00:00"
+},
+"TKO": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-29T22:33+00:00"
+},
+"tk": "TKO",
+"news": [
+{
+"id": "3aee3a12-aa34-3af7-87f3-eeab8dba081d",
+"t": "Skydance Stock At $9 Is No Bargain Yet",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/skydance-stock-9-no-bargain-154504725.html",
+"ts": 1798559104,
+"de": "Skydance-Aktie bei 9 $ ist noch kein Schnäppchen.",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144942884",
+"t": "TKO Group: Looking To Get WWE Off The Mat In 2027",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=78a1f24e40b9e2da9d9807a0b3a06151cbf85fb2021485888afcc47bc97f5226",
+"ts": 1798546616,
+"de": "TKO Group: Will WWE 2027 aus der Defensive holen?",
+"s": "o",
+"r": 2
+},
+{
+"id": "df04a773-f751-3ea5-a6d4-d351331b7ea0",
+"t": "4 Film & Television Production Stocks to Watch on Solid Industry Trends",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/media-advertising/articles/4-film-television-production-stocks-141100088.html",
+"ts": 1798467060,
+"de": "4 Film- und TV-Produktionsaktien im Blick bei soliden Branchentrends",
+"s": "o",
+"r": 2
+},
+{
+"id": "a0eb64cb-3ff3-3222-a2ac-3e4406654f97",
+"t": "A $9.3 Billion Fund Has 44% of Its Stock Portfolio in 3 Stocks. TKO Has Jumped 23% Since Sept. 30",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/9-3-billion-fund-44-110717079.html",
+"ts": 1798456037,
+"de": "Ein Fonds mit 9,3 Mrd. $ hat 44 % seines Aktienportfolios in 3 Aktien; TKO ist seit 30. Sept. um 23 % gestiegen",
+"s": "p",
+"r": 2
+},
+{
+"id": "abd5ffec-ecfe-3516-a7a4-7eaa70c12686",
+"t": "How Is TKO Group's Stock Performance Compared to Other Communication Services Stocks?",
+"src": "Barchart",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tko-groups-stock-performance-compared-082147174.html",
+"ts": 1798446107,
+"de": "TKO: Wie entwickelt sich die TKO-Aktie im Vergleich zu anderen Kommunikationsdienst-Aktien?",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144862757",
+"t": "'Sports Streamer DAZN Expects $6.3 Billion in 2026 Revenue; The comments came after reports the company was exploring options including a sale of the business' - WSJ Exclusive",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=32ff66c55d99db872092b2699c9090d70529df4d9ddac894d1d6d531d8bde4e4",
+"ts": 1798099960,
+"de": "Sport-Streamer DAZN erwartet 6,3 Mrd. Dollar Umsatz 2026; Verkauf wird geprüft (WSJ)",
+"s": "o",
+"r": 2
+},
+{
+"id": "1de0b30b-6e16-3fdc-943f-3bfd906a0417",
+"t": "Why Are Investors Paying A Premium For TKO Stock?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-investors-paying-premium-tko-230727663.html",
+"ts": 1797980847,
+"de": "Warum zahlen Anleger einen Aufschlag für TKO-Aktien?",
+"s": "o",
+"r": 2
+},
+{
+"id": "8f8256b7-2fdb-30d3-ae4c-eafb38eb5c36",
+"t": "Fund Initiates Position in TKO Group Holdings (TKO), Citing Scarcity of Live Sports Assets",
+"src": "Insider Monkey",
+"url": "https://finance.yahoo.com/markets/stocks/articles/fund-initiates-position-tko-group-144818534.html",
+"ts": 1797950898,
+"de": "Fonds baut Position in TKO auf, begründet mit knappen Live-Sport-Assets",
+"s": "p",
+"r": 2
+},
+{
+"id": "18df3e59-90f8-30c7-8e0b-0d0c915d2677",
+"t": "Is Formula One Group (FWON.K) Undervalued After TKO Takeover Talks Surfaced?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/formula-one-group-fwon-k-180747615.html",
+"ts": 1797790067,
+"de": "Ist Formula One Group nach aufgetauchten TKO-Übernahmegesprächen unterbewertet?",
+"s": "o",
+"r": 2
+},
+{
+"id": "df031bcb-ed32-32c6-b900-ec4cb2138eb7",
+"t": "Top Premarket Decliners",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-decliners-122448175.html",
+"ts": 1797510288,
+"de": "TKO Group: Größte Verlierer im vorbörslichen Handel",
+"s": "n",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-29T22:03+00:00",
+"rec": {
+"strongBuy": 10,
+"buy": 13,
+"hold": 5,
+"sell": 0,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 10,
+"buy": 12,
+"hold": 5,
+"sell": 0,
+"strongSell": 0
+},
+"asOf": "2026-12-29"
+},
+"tgt": {
+"a": 233.6667,
+"md": 233.5,
+"h": 255.0,
+"l": 208.0,
+"n": 18,
+"src": "Yahoo",
+"asOf": "2026-12-29"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 11,
+"sP": 1,
+"sV": 5636917,
+"last": [
+{
+"n": "Khan Nick",
+"d": "2026-12-14",
+"c": "S",
+"sh": -3893,
+"p": 219.16
+},
+{
+"n": "Khan Nick",
+"d": "2026-12-14",
+"c": "S",
+"sh": -600,
+"p": 217.95
+},
+{
+"n": "Khan Nick",
+"d": "2026-12-14",
+"c": "S",
+"sh": -400,
+"p": 216.71
+},
+{
+"n": "Khan Nick",
+"d": "2026-12-14",
+"c": "S",
+"sh": -800,
+"p": 215.44
+},
+{
+"n": "Khan Nick",
+"d": "2026-12-14",
+"c": "S",
+"sh": -2400,
+"p": 214.34
+},
+{
+"n": "Khan Nick",
+"d": "2026-12-14",
+"c": "S",
+"sh": -1500,
+"p": 213.38
+}
+],
+"days": 90,
+"asOf": "2026-12-29"
+},
+"short": {
+"pf": 11.22,
+"ratio": 6.23,
+"sh": 7365088,
+"prev": 6966536,
+"ins": 18.464,
+"date": "2026-12-15",
+"asOf": "2026-12-29"
+},
+"pc": {
+"vol": 0.98,
+"oi": 0.8,
+"pv": 219,
+"cv": 224,
+"po": 2670,
+"co": 3357,
+"exp": 1,
+"asOf": "2026-12-29"
+},
+"yfund": {
+"pf": 50.7488,
+"pe": 59.0878,
+"mc": 41901006848.0,
+"nm": 5.183,
+"gm": 60.322,
+"rg": 21.5,
+"beta": 0.619,
+"de": 59.727,
+"cur": "USD",
+"asOf": "2026-12-29"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.5,
+"n": 18
+},
+"at": "2026-12-29T22:03+00:00"
+},
+"TRGP": {
+"tk": "TRGP",
+"news": [
+{
+"id": "e32c0f35-7dd8-3efb-89fc-913d67ff0999",
+"t": "Why Speedway Project Is Central to Targa Resources' Long-Term Growth",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/energy/articles/why-speedway-project-central-targa-132000313.html",
+"ts": 1798550400,
+"de": "Warum das Speedway-Projekt zentral für das langfristige Wachstum von Targa Resources ist.",
+"s": "p",
+"r": 2
+},
+{
+"id": "8cff23ae-76e4-3b98-87f9-22ed70262d57",
+"t": "Is Targa Resources (TRGP) Fully Priced After The Kinetik Deal?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/targa-resources-trgp-fully-priced-070547983.html",
+"ts": 1798527947,
+"de": "Ist Targa Resources nach dem Kinetik-Deal voll bewertet?",
+"s": "o",
+"r": 3
+},
+{
+"id": "fh144844750",
+"t": "Targa Resources: A Dividend Raise And A Gassier Permian Bode Well For Investors",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=8f47d47f817b2d287d8125db2ebfd272bf634ddb1ca8cd04d825d94b0e53f75f",
+"ts": 1798008368,
+"de": "Targa Resources: Dividendenerhöhung und gasreicheres Permian-Geschäft sind gut für Anleger.",
+"s": "p",
+"r": 4
+},
+{
+"id": "4acae603-1aa6-335d-846c-fd77aa3b0387",
+"t": "Targa Resources Raises Revolving Credit Agreement Commitments to $4 Billion; Signs New $7 Billion Term Loan Facility",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/targa-resources-raises-revolving-credit-122144359.html",
+"ts": 1797855704,
+"de": "Targa erhöht Kreditrahmen auf 4 Milliarden Dollar und schließt neues 7-Milliarden-Darlehen ab.",
+"s": "o",
+"r": 3
+}
+],
+"newsAsOf": "2026-12-29T22:33+00:00",
+"rec": {
+"strongBuy": 8,
+"buy": 17,
+"hold": 2,
+"sell": 0,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 9,
+"buy": 18,
+"hold": 3,
+"sell": 0,
+"strongSell": 0
+},
+"asOf": "2026-12-29"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 0,
+"sP": 0,
+"sV": 0,
+"last": [],
+"days": 90,
+"asOf": "2026-12-29"
+},
+"tgt": {
+"a": 341.4444,
+"md": 337.5,
+"h": 372.0,
+"l": 320.0,
+"n": 18,
+"src": "Yahoo",
+"asOf": "2026-12-29"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.2632,
+"n": 18
+},
+"yfund": {
+"pf": 25.9374,
+"pe": 28.331,
+"mc": 68658642944.0,
+"nm": 13.455,
+"gm": 41.818,
+"rg": 34.9,
+"beta": 0.773,
+"de": 501.048,
+"cur": "USD",
+"asOf": "2026-12-29"
+},
+"short": {
+"pf": 3.14,
+"ratio": 4.01,
+"sh": 5748279,
+"prev": 5962390,
+"ins": 1.381,
+"date": "2026-12-15",
+"asOf": "2026-12-29"
+},
+"pc": {
+"vol": 0.82,
+"oi": 0.38,
+"pv": 150,
+"cv": 182,
+"po": 1732,
+"co": 4542,
+"exp": 1,
+"asOf": "2026-12-29"
+},
+"at": "2026-12-29T22:33+00:00",
+"rd": {
+"rank": 316,
+"m": 1,
+"m24": 1,
+"up": 1,
+"r24": 248,
+"name": "Targa Resources",
+"asOf": "2026-12-29T22:33+00:00"
+}
+},
+"COR": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-29T22:33+00:00"
+},
+"tk": "COR",
+"news": [
+{
+"id": "4db56347-67f7-3bd5-8450-ea25e8f8ef9c",
+"t": "3 Opportunities Cencora Highlighted on Its Latest Earnings Call",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/3-opportunities-cencora-highlighted-latest-193502628.html",
+"ts": 1798486502,
+"de": "Cencora (COR): Drei Chancen, die Cencora in der jüngsten Ergebnispräsentation hervorhob",
+"s": "p",
+"r": 3
+},
+{
+"id": "14280387-6b7c-3e83-bd34-6ba86dc25ae7",
+"t": "CAH Renews CVS Deal Through 2032: A Boost to Long-Term Stability?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/healthcare/articles/cah-renews-cvs-deal-2032-131300007.html",
+"ts": 1798463580,
+"de": "Cencora (COR): CAH verlängert CVS-Vertrag bis 2032 – ein Plus für langfristige Stabilität?",
+"s": "o",
+"r": 2
+},
+{
+"id": "e35e8aff-6f16-3f50-95a9-8e7fd1f60735",
+"t": "Argus Adjusts Price Target on Cencora to $410 From $380",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/argus-adjusts-price-target-cencora-144000837.html",
+"ts": 1798123200,
+"de": "Cencora (COR): Argus hebt Kursziel auf 410 US-Dollar von 380 US-Dollar an",
+"s": "p",
+"r": 5
+},
+{
+"id": "ef697c70-53b3-3169-97dd-dd526f05e784",
+"t": "How Investors May Respond To Cardinal Health (CAH) Raised 2027 Earnings Guidance",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/healthcare/articles/investors-may-respond-cardinal-health-031236300.html",
+"ts": 1798081956,
+"de": "Cencora (COR): Wie Anleger auf die angehobene Gewinnprognose von Cardinal Health (CAH) für 2027 reagieren könnten",
+"s": "o",
+"r": 2
+},
+{
+"id": "b54fbc36-1376-3c72-be2c-2e9bd711cfa4",
+"t": "Cardinal Health vs. Cencora: Which Drug Distributor Is a Better Buy?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/healthcare/articles/cardinal-health-vs-cencora-drug-144300796.html",
+"ts": 1798036980,
+"de": "Cencora (COR): Cardinal Health vs. Cencora: Welcher Arzneimittelgroßhändler ist der bessere Kauf?",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144838530",
+"t": "S&P 500 Top Movers for the Session: Energy and Healthcare Gainers Lead as Semiconductor and Optical Stocks Slide",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=64feda6fa1dfe70314f43542d9278ea2bfb0daf085d062bf4ef1b897fa0b2dc1",
+"ts": 1797969960,
+"de": "Cencora: S&P-500-Top-Bewegungen: Energie- und Gesundheitswerte steigen, Halbleiter und Optikwerte fallen.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144816288",
+"t": "Cencora: Beyond Drug Distribution, But Risks Remain",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=b0e3eb45c58c1dc27ec876b96b4eaae856d104ea852ed047d516f7df934fc044",
+"ts": 1797934282,
+"de": "Cencora (COR): Cencora: Mehr als Arzneimittelgroßhandel, aber Risiken bleiben",
+"s": "o",
+"r": 2
+},
+{
+"id": "0da80a61-ae85-35b0-a177-6721bcfd6ad5",
+"t": "Baird Adjusts Price Target on Cencora to $408 From $405",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/baird-adjusts-price-target-cencora-142728845.html",
+"ts": 1797431248,
+"de": "Cencora (COR): Baird hebt Kursziel auf 408 US-Dollar von 405 US-Dollar an",
+"s": "p",
+"r": 5
+}
+],
+"newsAsOf": "2026-12-29T22:33+00:00",
+"rec": {
+"strongBuy": 4,
+"buy": 10,
+"hold": 6,
+"sell": 0,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 4,
+"buy": 10,
+"hold": 6,
+"sell": 0,
+"strongSell": 0
+},
+"asOf": "2026-12-29"
+},
+"tgt": {
+"a": 392.0833,
+"md": 402.5,
+"h": 425.0,
+"l": 330.0,
+"n": 12,
+"src": "Yahoo",
+"asOf": "2026-12-29"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 3,
+"sP": 2,
+"sV": 1156262,
+"last": [
+{
+"n": "Mauch Robert P.",
+"d": "2026-12-22",
+"c": "S",
+"sh": -1500,
+"p": 354
+},
+{
+"n": "Krikorian Lazarus",
+"d": "2026-11-02",
+"c": "S",
+"sh": -986,
+"p": 330.96
+},
+{
+"n": "Krikorian Lazarus",
+"d": "2026-10-01",
+"c": "S",
+"sh": -986,
+"p": 303.18
+}
+],
+"days": 90,
+"asOf": "2026-12-29"
+},
+"short": {
+"pf": 2.38,
+"ratio": 3.0,
+"sh": 3976377,
+"prev": 3625255,
+"ins": 4.371,
+"date": "2026-12-15",
+"asOf": "2026-12-29"
+},
+"pc": {
+"vol": 0.82,
+"oi": 0.39,
+"pv": 351,
+"cv": 430,
+"po": 1522,
+"co": 3918,
+"exp": 1,
+"asOf": "2026-12-29"
+},
+"yfund": {
+"pf": 16.9078,
+"pe": 20.4323,
+"mc": 69823684608.0,
+"nm": 1.033,
+"gm": 4.089,
+"rg": 5.5,
+"beta": 0.552,
+"de": 365.664,
+"cur": "USD",
+"asOf": "2026-12-29"
+},
+"yrec": {
+"key": "buy",
+"mean": 1.7857,
+"n": 12
+},
+"at": "2026-12-29T22:33+00:00"
 },
 "CDW": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "CDW",
 "news": [
@@ -14695,386 +14917,15 @@
 },
 "at": "2026-12-29T21:33+00:00"
 },
-"OKE": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-29T21:33+00:00"
-},
-"tk": "OKE",
-"news": [
-{
-"id": "c6cafbed-416a-3802-841e-3c057d220406",
-"t": "ONEOK (OKE) Stock May Trade At A 32% Discount To Cash Flow",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/oneok-oke-stock-may-trade-090823118.html",
-"ts": 1798535303,
-"de": "ONEOK-Aktie könnte mit 32% Abschlag auf den Cashflow gehandelt werden.",
-"s": "p",
-"r": 2
-},
-{
-"id": "b0257f03-eeb8-3da6-826f-3f2cb29b3d66",
-"t": "ONEOK (OKE) On Midstream Growth Narrative That Still Looks Undervalued",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/oneok-oke-midstream-growth-narrative-080545046.html",
-"ts": 1798531545,
-"de": "ONEOK: Midstream-Wachstumsstory, die noch unterbewertet wirkt.",
-"s": "p",
-"r": 2
-},
-{
-"id": "27437e8f-6ad4-3e0f-ab09-b9f8d173dd18",
-"t": "ONEOK Is Down 11% From Its High. Is Its Dividend Yield a Bargain Now?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/oneok-down-11-high-dividend-145911912.html",
-"ts": 1797605951,
-"de": "ONEOK ist 11 % unter Hoch: Ist die Dividendenrendite jetzt ein Schnäppchen?",
-"s": "o",
-"r": 2
-},
-{
-"id": "304542b2-9382-3810-bb86-f657289b86b3",
-"t": "Wells Fargo Downgrades ONEOK to Equalweight From Overweight, Price Target is $96",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-downgrades-oneok-equalweight-104813867.html",
-"ts": 1797590893,
-"de": "Wells Fargo stuft ONEOK von Overweight auf Equalweight ab, Kursziel 96 $.",
-"s": "n",
-"r": 5
-},
-{
-"id": "f7eae305-89e8-3809-8f8a-afb3d80af487",
-"t": "Meet Wall Street’s Safest High-Yield Dividend Stocks: 4 Pipeline Giants That Cover Payouts With Cash Flow",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/meet-wall-street-safest-high-133214847.html",
-"ts": 1797514334,
-"de": "Wall Streets sicherste Hochzins-Dividendenaktien: 4 Pipeline-Riesen, deren Ausschüttungen durch Cashflow gedeckt sind.",
-"s": "p",
-"r": 2
-}
-],
-"newsAsOf": "2026-12-29T19:33+00:00",
-"rec": {
-"strongBuy": 4,
-"buy": 8,
-"hold": 16,
-"sell": 0,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 4,
-"buy": 8,
-"hold": 15,
-"sell": 0,
-"strongSell": 0
-},
-"asOf": "2026-12-29"
-},
-"tgt": {
-"a": 101.6667,
-"md": 100.0,
-"h": 116.0,
-"l": 93.0,
-"n": 21,
-"src": "Yahoo",
-"asOf": "2026-12-29"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 0,
-"sP": 0,
-"sV": 0,
-"last": [],
-"days": 90,
-"asOf": "2026-12-29"
-},
-"short": {
-"pf": 4.74,
-"ratio": 8.65,
-"sh": 26539548,
-"prev": 25118061,
-"ins": 0.154,
-"date": "2026-12-15",
-"asOf": "2026-12-29"
-},
-"pc": {
-"vol": 0.28,
-"oi": 0.22,
-"pv": 345,
-"cv": 1212,
-"po": 8225,
-"co": 37347,
-"exp": 1,
-"asOf": "2026-12-29"
-},
-"yfund": {
-"pf": 15.6152,
-"pe": 14.8416,
-"mc": 60258451456.0,
-"nm": 9.417,
-"gm": 25.202,
-"rg": 44.3,
-"beta": 0.771,
-"de": 87.727,
-"cur": "USD",
-"asOf": "2026-12-29"
-},
-"yrec": {
-"key": "buy",
-"mean": 2.3478,
-"n": 21
-},
-"at": "2026-12-29T19:33+00:00"
-},
-"G1A.DE": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-29T21:33+00:00"
-},
-"tk": "G1A.DE",
-"news": [
-{
-"id": "c19aaaec-59b2-3399-9b88-41a425c10be4",
-"t": "Aseptic Processing Line Market Forecast to Grow from $108.33 Billion (2026) to $147.40 Billion by 2032, Profiling Tetra Pak, GEA Group, Krones & Other Key Players",
-"src": "GlobeNewswire",
-"url": "https://finance.yahoo.com/healthcare/articles/aseptic-processing-line-market-forecast-141200788.html",
-"ts": 1797948720,
-"de": "Markt für aseptische Verarbeitungslinien soll von 108,33 Mrd. (2026) auf 147,40 Mrd. Dollar (2032) wachsen",
-"s": "p",
-"r": 2
-}
-],
-"newsAsOf": "2026-12-29T19:33+00:00",
-"tgt": {
-"a": 74.5882,
-"md": 74.0,
-"h": 83.0,
-"l": 60.0,
-"n": 17,
-"src": "Yahoo",
-"asOf": "2026-12-29"
-},
-"yfund": {
-"pf": 18.836,
-"pe": 26.5441,
-"mc": 11747861504.0,
-"nm": 7.704,
-"gm": 37.496,
-"rg": 7.0,
-"beta": 0.769,
-"de": 10.692,
-"cur": "EUR",
-"asOf": "2026-12-29"
-},
-"yrec": {
-"key": "none",
-"mean": null,
-"n": 17
-},
-"at": "2026-12-29T19:33+00:00"
-},
-"COR": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-29T21:33+00:00"
-},
-"tk": "COR",
-"news": [
-{
-"id": "4db56347-67f7-3bd5-8450-ea25e8f8ef9c",
-"t": "3 Opportunities Cencora Highlighted on Its Latest Earnings Call",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/3-opportunities-cencora-highlighted-latest-193502628.html",
-"ts": 1798486502,
-"de": "Cencora (COR): Drei Chancen, die Cencora in der jüngsten Ergebnispräsentation hervorhob",
-"s": "p",
-"r": 3
-},
-{
-"id": "14280387-6b7c-3e83-bd34-6ba86dc25ae7",
-"t": "CAH Renews CVS Deal Through 2032: A Boost to Long-Term Stability?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/healthcare/articles/cah-renews-cvs-deal-2032-131300007.html",
-"ts": 1798463580,
-"de": "Cencora (COR): CAH verlängert CVS-Vertrag bis 2032 – ein Plus für langfristige Stabilität?",
-"s": "o",
-"r": 2
-},
-{
-"id": "e35e8aff-6f16-3f50-95a9-8e7fd1f60735",
-"t": "Argus Adjusts Price Target on Cencora to $410 From $380",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/argus-adjusts-price-target-cencora-144000837.html",
-"ts": 1798123200,
-"de": "Cencora (COR): Argus hebt Kursziel auf 410 US-Dollar von 380 US-Dollar an",
-"s": "p",
-"r": 5
-},
-{
-"id": "ef697c70-53b3-3169-97dd-dd526f05e784",
-"t": "How Investors May Respond To Cardinal Health (CAH) Raised 2027 Earnings Guidance",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/healthcare/articles/investors-may-respond-cardinal-health-031236300.html",
-"ts": 1798081956,
-"de": "Cencora (COR): Wie Anleger auf die angehobene Gewinnprognose von Cardinal Health (CAH) für 2027 reagieren könnten",
-"s": "o",
-"r": 2
-},
-{
-"id": "b54fbc36-1376-3c72-be2c-2e9bd711cfa4",
-"t": "Cardinal Health vs. Cencora: Which Drug Distributor Is a Better Buy?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/healthcare/articles/cardinal-health-vs-cencora-drug-144300796.html",
-"ts": 1798036980,
-"de": "Cencora (COR): Cardinal Health vs. Cencora: Welcher Arzneimittelgroßhändler ist der bessere Kauf?",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144838530",
-"t": "S&P 500 Top Movers for the Session: Energy and Healthcare Gainers Lead as Semiconductor and Optical Stocks Slide",
-"src": "ChartMill",
-"url": "https://finnhub.io/api/news?id=64feda6fa1dfe70314f43542d9278ea2bfb0daf085d062bf4ef1b897fa0b2dc1",
-"ts": 1797969960,
-"de": "Cencora: S&P-500-Top-Bewegungen: Energie- und Gesundheitswerte steigen, Halbleiter und Optikwerte fallen.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144816288",
-"t": "Cencora: Beyond Drug Distribution, But Risks Remain",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=b0e3eb45c58c1dc27ec876b96b4eaae856d104ea852ed047d516f7df934fc044",
-"ts": 1797934282,
-"de": "Cencora (COR): Cencora: Mehr als Arzneimittelgroßhandel, aber Risiken bleiben",
-"s": "o",
-"r": 2
-},
-{
-"id": "0da80a61-ae85-35b0-a177-6721bcfd6ad5",
-"t": "Baird Adjusts Price Target on Cencora to $408 From $405",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/baird-adjusts-price-target-cencora-142728845.html",
-"ts": 1797431248,
-"de": "Cencora (COR): Baird hebt Kursziel auf 408 US-Dollar von 405 US-Dollar an",
-"s": "p",
-"r": 5
-}
-],
-"newsAsOf": "2026-12-29T19:33+00:00",
-"rec": {
-"strongBuy": 4,
-"buy": 10,
-"hold": 6,
-"sell": 0,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 4,
-"buy": 10,
-"hold": 6,
-"sell": 0,
-"strongSell": 0
-},
-"asOf": "2026-12-29"
-},
-"tgt": {
-"a": 392.0833,
-"md": 402.5,
-"h": 425.0,
-"l": 330.0,
-"n": 12,
-"src": "Yahoo",
-"asOf": "2026-12-29"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 3,
-"sP": 2,
-"sV": 1156262,
-"last": [
-{
-"n": "Mauch Robert P.",
-"d": "2026-12-22",
-"c": "S",
-"sh": -1500,
-"p": 354
-},
-{
-"n": "Krikorian Lazarus",
-"d": "2026-11-02",
-"c": "S",
-"sh": -986,
-"p": 330.96
-},
-{
-"n": "Krikorian Lazarus",
-"d": "2026-10-01",
-"c": "S",
-"sh": -986,
-"p": 303.18
-}
-],
-"days": 90,
-"asOf": "2026-12-29"
-},
-"short": {
-"pf": 2.38,
-"ratio": 3.0,
-"sh": 3976377,
-"prev": 3625255,
-"ins": 4.371,
-"date": "2026-12-15",
-"asOf": "2026-12-29"
-},
-"pc": {
-"vol": null,
-"oi": 0.39,
-"pv": 337,
-"cv": 62,
-"po": 1522,
-"co": 3918,
-"exp": 1,
-"asOf": "2026-12-29"
-},
-"yfund": {
-"pf": 16.9073,
-"pe": 20.4318,
-"mc": 69821784064.0,
-"nm": 1.033,
-"gm": 4.089,
-"rg": 5.5,
-"beta": 0.552,
-"de": 365.664,
-"cur": "USD",
-"asOf": "2026-12-29"
-},
-"yrec": {
-"key": "buy",
-"mean": 1.7857,
-"n": 12
-},
-"at": "2026-12-29T19:33+00:00"
-},
 "GEN": {
 "rd": {
-"rank": 330,
+"rank": 338,
 "m": 1,
 "m24": 0,
 "up": 1,
 "r24": 0,
 "name": "Genesis HealthCare",
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "GEN",
 "news": [
@@ -15099,6 +14950,16 @@
 "r": 2
 },
 {
+"id": "49bbab67-f99e-3f96-9df6-167e48be911d",
+"t": "What Changed For Netskope, And What Did Not?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/changed-netskope-did-not-132108581.html",
+"ts": 1797859268,
+"de": "Gen Digital (GEN): Was sich für Netskope geändert hat und was nicht.",
+"s": "o",
+"r": 2
+},
+{
 "id": "9b602694-2041-3d96-a33d-31aed417944f",
 "t": "Evercore ISI Adjusts Price Target on Gen Digital to $39 From $38",
 "src": "MT Newswires",
@@ -15119,7 +14980,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T19:33+00:00",
+"newsAsOf": "2026-12-29T22:33+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -15202,19 +15063,19 @@
 "asOf": "2026-12-29"
 },
 "pc": {
-"vol": 0.31,
+"vol": 0.29,
 "oi": 0.66,
 "pv": 722,
-"cv": 2334,
+"cv": 2528,
 "po": 9522,
 "co": 14414,
 "exp": 1,
 "asOf": "2026-12-29"
 },
 "yfund": {
-"pf": 9.9046,
-"pe": 16.7563,
-"mc": 19584043008.0,
+"pf": 10.0006,
+"pe": 16.9188,
+"mc": 19773892608.0,
 "nm": 23.068,
 "gm": 77.41,
 "rg": 12.2,
@@ -15228,687 +15089,147 @@
 "mean": 2.1818,
 "n": 10
 },
-"at": "2026-12-29T19:33+00:00"
+"at": "2026-12-29T22:33+00:00"
 },
-"CON.DE": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-29T21:33+00:00"
-},
-"tk": "CON.DE",
+"RSG": {
+"tk": "RSG",
 "news": [
 {
-"id": "5f86b2ef-1026-3ef0-bd52-8ff4837f8953",
-"t": "Arca Continental (BMV:AC) Stock Sees Modest Fair Value Lift As Analysts Weigh Upside",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/arca-continental-bmv-ac-stock-200821723.html",
-"ts": 1797970101,
-"de": "Arca Continental (BMV:AC) erfährt leichte Anhebung des fairen Werts, da Analysten Aufwärtspotenzial abwägen.",
-"s": "p",
-"r": 2
-},
-{
-"id": "ac4cf86e-b1ee-3231-aee1-cbb81058d19f",
-"t": "Tri-Continental Corporation Announces Increase in Size of Board of Directors by One, Corresponding Addition of a New Independent Director, and Change in Interested Director",
-"src": "Business Wire",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tri-continental-corporation-announces-increase-213000823.html",
-"ts": 1797543000,
-"de": "Tri-Continental vergrößert Verwaltungsrat um ein Mitglied und ändert Interessenvertreter",
-"s": "o",
-"r": 2
-}
-],
-"newsAsOf": "2026-12-29T22:03+00:00",
-"tgt": {
-"a": 81.6667,
-"md": 81.0,
-"h": 90.0,
-"l": 74.0,
-"n": 12,
-"src": "Yahoo",
-"asOf": "2026-12-29"
-},
-"yfund": {
-"pf": 11.5501,
-"pe": 19.9949,
-"mc": 15636467712.0,
-"nm": 4.572,
-"gm": 28.327,
-"rg": -11.4,
-"beta": 1.241,
-"de": 141.733,
-"cur": "EUR",
-"asOf": "2026-12-29"
-},
-"yrec": {
-"key": "none",
-"mean": null,
-"n": 12
-},
-"at": "2026-12-29T22:03+00:00"
-},
-"FOXA": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-29T21:33+00:00"
-},
-"tk": "FOXA",
-"news": [
-{
-"id": "fh144942441",
-"t": "Skydance Stock At $9 Is No Bargain Yet",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=5505ff9094b360018c61c332875988ea4f40875c81b0a03c1fddda8042170322",
-"ts": 1798559104,
-"de": "Skydance-Aktie bei 9 $ ist noch kein Schnäppchen",
-"s": "o",
-"r": 2
-},
-{
-"id": "efc7e538-6cac-3c88-8783-89c1cf0b4feb",
-"t": "Netflix Fell 27.9% in 2026. Its Reported $4 Billion World Cup Bet Has to Pay Off",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/netflix-fell-27-9-2026-083626907.html",
-"ts": 1798446986,
-"de": "Netflix fiel 2026 um 27,9%. Die angebliche 4-Mrd.-$-WM-Wette muss sich auszahlen.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144863033",
-"t": "Citi’s Top US Interactive Media & Entertainment Stock Picks",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=6dca989ea2a8eea2376b84d24d58d695fe67a75392565a4aad6afb80553cfbca",
-"ts": 1798114766,
-"de": "Citis Top-Auswahl an US-Aktien aus Interactive Media & Entertainment.",
-"s": "o",
-"r": 2
-},
-{
-"id": "490a6056-31f2-310f-8881-37c0be6a3f80",
-"t": "Fox Stock: Was It The Industry Or The Company?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/fox-stock-industry-company-182004664.html",
-"ts": 1798050004,
-"de": "Fox-Aktie: Lag es an der Branche oder am Unternehmen?",
-"s": "o",
-"r": 2
-},
-{
-"id": "981afa6c-6b2b-3e7d-b7dd-32acbce1b6ee",
-"t": "Fox Corporation (FOXA) Detracted on $22B Roku Purchase Despite Strong World Cup Broadcasts",
-"src": "Insider Monkey",
-"url": "https://finance.yahoo.com/markets/stocks/articles/fox-corporation-foxa-detracted-22b-164944062.html",
-"ts": 1798044584,
-"de": "Fox Corporation belastet durch 22-Mrd.-Dollar-Kauf von Roku trotz starker WM-Übertragungen",
-"s": "n",
-"r": 4
-},
-{
-"id": "120d88b1-8652-36d3-a6da-934cd7750621",
-"t": "Seaport Adjusts Price Target on Fox to $83 From $76",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/seaport-adjusts-price-target-fox-102108433.html",
-"ts": 1798021268,
-"de": "Seaport erhöht Kursziel für Fox auf 83 $ von zuvor 76 $.",
+"id": "fh144863454",
+"t": "UBS Maintains Neutral on Republic Services, Raises Price Target to $255",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=512db9fe73b0f843a41063f38a139548495eb56d777d3f179ec84af7d85fef48",
+"ts": 1798103795,
+"de": "Republic Services (RSG): UBS bleibt bei Neutral und hebt Kursziel auf 255 $ an.",
 "s": "p",
 "r": 5
 },
 {
-"id": "fh144821438",
-"t": "Why Are Investors Paying A Premium For TKO Stock?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=d612ca47554dfa4d8cee5b850c5e15448dfbf1d905625b56213b66f59207e9e5",
-"ts": 1797980847,
-"de": "Warum zahlen Investoren eine Prämie für die TKO-Aktie?",
+"id": "3d9da71a-7004-35ed-b646-85900fac4cea",
+"t": "By the numbers: Recycling trends from 2026",
+"src": "Waste Dive",
+"url": "https://finance.yahoo.com/economy/policy/articles/numbers-recycling-trends-2026-170453698.html",
+"ts": 1798045493,
+"de": "Republic Services (RSG): In Zahlen: Recycling-Trends aus 2026.",
 "s": "o",
 "r": 2
 },
 {
-"id": "76c300e3-48f9-30da-889e-ef225664230f",
-"t": "Fox Corporation to Host an Investor Event on May 18, 2027",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/media-advertising/articles/fox-corporation-host-investor-event-181500135.html",
-"ts": 1797876900,
-"de": "Fox Corporation lädt am 18. Mai 2027 zu einem Investorenevent ein",
-"s": "o",
-"r": 3
-},
-{
-"id": "fh144806630",
-"t": "S&P 500 Top Movers Today: Vistra Leads Gainers, KLA Leads Losers",
-"src": "ChartMill",
-"url": "https://finnhub.io/api/news?id=fbb8cbbe052ff16096c499b373a948154116a7cea4295c44c744c81e2aa2c39e",
-"ts": 1797874546,
-"de": "S&P 500 Top-Bewegungen heute: Vistra führt bei Gewinnern, KLA bei Verlierern.",
+"id": "25260b52-42ab-394a-8f6e-7ceaad26c6d5",
+"t": "Republic Services (RSG) Stock Still Looks Like A Bargain Despite Its 91% Run",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/republic-services-rsg-stock-still-041735869.html",
+"ts": 1797653855,
+"de": "Republic Services (RSG): Aktie wirkt trotz 91 % Kursanstieg immer noch wie ein Schnäppchen.",
 "s": "o",
 "r": 2
 },
 {
-"id": "96eca4d5-287e-3775-baf8-cf9c6f231dbf",
-"t": "Is Fox Corporation Stock Underperforming the Nasdaq?",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/markets/stocks/articles/fox-corporation-stock-underperforming-nasdaq-125530959.html",
-"ts": 1797857730,
-"de": "Fox Corporation: Entwickelt sich die Fox-Aktie schwächer als der Nasdaq?",
-"s": "n",
-"r": 2
+"id": "04b03e5a-e136-39bd-bc03-ba2dc0642732",
+"t": "Barclays Upgrades Republic Services to Overweight From Equalweight, Price Target is $274",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/barclays-upgrades-republic-services-overweight-103157330.html",
+"ts": 1797417117,
+"de": "Republic Services (RSG): Barclays stuft Republic Services von Equalweight auf Overweight hoch, Kursziel 274 $.",
+"s": "p",
+"r": 5
 }
 ],
-"newsAsOf": "2026-12-29T20:03+00:00",
+"newsAsOf": "2026-12-29T22:33+00:00",
 "rec": {
-"strongBuy": 6,
-"buy": 14,
-"hold": 9,
-"sell": 0,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 6,
+"strongBuy": 8,
 "buy": 12,
-"hold": 10,
+"hold": 12,
+"sell": 0,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 7,
+"buy": 11,
+"hold": 14,
 "sell": 0,
 "strongSell": 0
 },
 "asOf": "2026-12-29"
 },
-"tgt": {
-"a": 81.4757,
-"md": 80.0,
-"h": 125.0,
-"l": 60.0,
-"n": 21,
-"src": "Yahoo",
-"asOf": "2026-12-29"
-},
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 0,
-"sP": 0,
-"sV": 0,
-"last": [],
+"sN": 1,
+"sP": 1,
+"sV": 829600,
+"last": [
+{
+"n": "Bales Brian A",
+"d": "2026-11-02",
+"c": "S",
+"sh": -3400,
+"p": 244
+}
+],
 "days": 90,
 "asOf": "2026-12-29"
 },
-"short": {
-"pf": 6.42,
-"ratio": 3.87,
-"sh": 22136975,
-"prev": 26114727,
-"ins": 1.012,
-"date": "2026-12-15",
-"asOf": "2026-12-29"
-},
-"pc": {
-"vol": null,
-"oi": 1.01,
-"pv": 555,
-"cv": 98,
-"po": 14351,
-"co": 14210,
-"exp": 1,
-"asOf": "2026-12-29"
-},
-"yfund": {
-"pf": 14.4622,
-"pe": 15.6515,
-"mc": 41954041856.0,
-"nm": 11.298,
-"gm": 38.22,
-"rg": 22.3,
-"beta": 0.601,
-"de": 59.88,
-"cur": "USD",
+"tgt": {
+"a": 260.76,
+"md": 267.0,
+"h": 295.0,
+"l": 215.0,
+"n": 25,
+"src": "Yahoo",
 "asOf": "2026-12-29"
 },
 "yrec": {
 "key": "buy",
-"mean": 1.6818,
-"n": 21
+"mean": 1.9286,
+"n": 25
 },
-"at": "2026-12-29T20:03+00:00"
-},
-"META": {
-"rd": {
-"rank": 40,
-"m": 7,
-"m24": 7,
-"up": 22,
-"r24": 34,
-"name": "Meta Platforms (Facebook)",
-"asOf": "2026-12-29T21:33+00:00"
-},
-"tk": "META",
-"news": [
-{
-"id": "968ce73d-42aa-3396-88c5-98cbff6540cf",
-"t": "Opinion: The AI Trade “Looks Awfully Bubbly,” per Former CEA Chair Jared Bernstein. Meta’s Lenders Are Already Nervous",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/opinion-ai-trade-looks-awfully-185025919.html",
-"ts": 1798570225,
-"de": "Meta Platforms: Meinung: KI-Trend wirkt sehr blasenartig, laut Jared Bernstein; Metas Kreditgeber sind bereits nervös.",
-"s": "n",
-"r": 2
-},
-{
-"id": "f9b0d2d7-c908-33ec-9463-a4bf74aba955",
-"t": "Saudi Prince Alwaleed Sells $2 Billion in Global Stocks",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/saudi-prince-alwaleed-sells-2-184414789.html",
-"ts": 1798569854,
-"de": "Meta Platforms: Saudi-Prinz Alwaleed verkauft globale Aktien im Wert von 2 Milliarden Dollar.",
-"s": "o",
-"r": 2
-},
-{
-"id": "12581a16-8633-3b74-b8a5-80e3030e952d",
-"t": "Sector Update: Tech Stocks Fall Tuesday Afternoon",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-tuesday-183924949.html",
-"ts": 1798569564,
-"de": "Meta Platforms: Sektorupdate: Techaktien fallen am Dienstagnachmittag.",
-"s": "o",
-"r": 2
-},
-{
-"id": "dd77637b-6c7b-30c8-a529-7d8d880a4fc1",
-"t": "Opinion: Expect “a Trillion and a Half of Capex Spending Next Year.” Nvidia’s Bears Are Fighting the Budget",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/opinion-expect-trillion-half-capex-173652161.html",
-"ts": 1798565812,
-"de": "Meta Platforms: Meinung: Investitionsausgaben von rund 1,5 Billionen im nächsten Jahr; Nvidias Bären kämpfen gegen das Budget.",
-"s": "o",
-"r": 2
-},
-{
-"id": "74d2c794-dd57-3a45-ab87-03510454be8b",
-"t": "Top Midday Stories: CEOs of AI Giants to Testify Feb. 9 Before House Panel; Google Says Cyber Attacker Breached Gemini Cloud Testing Environment",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-ceos-ai-163840035.html",
-"ts": 1798562320,
-"de": "Meta Platforms: Top-Meldungen am Mittag: KI-Chefs sollen am 9. Feb. vor dem Hausausschuss aussagen; Google meldet Cyberangriff auf Gemini.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fd8f3296-8d7b-3922-86ea-cca34ba785ca",
-"t": "Update: Market Chatter: CEOs of AI Giants to Testify Feb. 9 Before House Panel",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-ceos-ai-giants-163551258.html",
-"ts": 1798562151,
-"de": "Meta Platforms: Update: KI-Chefs sollen am 9. Februar vor einem Ausschuss des Repräsentantenhauses aussagen.",
-"s": "o",
-"r": 2
-},
-{
-"id": "e907edf9-7994-3e5d-b7c7-9896e8e9d038",
-"t": "OpenAI Is Reportedly Missing Its Targets, and CoreWeave Stock Shrugged It Off",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/openai-reportedly-missing-targets-coreweave-162738088.html",
-"ts": 1798561658,
-"de": "Meta Platforms: OpenAI verfehlt angeblich Ziele, CoreWeave-Aktie ließ sich davon kaum beeindrucken.",
-"s": "o",
-"r": 2
-},
-{
-"id": "7fe717c7-1804-4ecf-8f49-e696569ddf03",
-"t": "5 of the most prominent AI CEOs are set to testify before Congress",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/5-of-the-most-prominent-ai-ceos-are-set-to-testify-before-congress-162518843.html",
-"ts": 1798561518,
-"de": "Meta Platforms: Fünf der bekanntesten KI-Chefs sollen vor dem Kongress aussagen",
-"s": "o",
-"r": 2
-},
-{
-"id": "9cab7956-f44f-3b73-a0f9-482c7f903e5a",
-"t": "Market Chatter: CEOs of AI Giants to Testify Feb. 9 Before House Panel",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-ceos-ai-giants-155714154.html",
-"ts": 1798559834,
-"de": "Meta Platforms: Marktgerücht: KI-Konzernchefs sollen am 9. Feb. vor einem Ausschuss des Repräsentantenhauses aussagen",
-"s": "o",
-"r": 2
-},
-{
-"id": "10eeec2d-698e-3281-858b-57bcd3d26edb",
-"t": "Meta’s 2026 Legal Bill Could Reach $45.8 Billion",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/meta-2026-legal-bill-could-140736443.html",
-"ts": 1798553256,
-"de": "Meta Platforms: Meta's Rechtskosten 2026 könnten 45,8 Milliarden Dollar erreichen",
-"s": "n",
-"r": 3
-}
-],
-"newsAsOf": "2026-12-29T19:33+00:00",
-"rec": {
-"strongBuy": 20,
-"buy": 40,
-"hold": 7,
-"sell": 1,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 20,
-"buy": 41,
-"hold": 7,
-"sell": 1,
-"strongSell": 0
-},
-"asOf": "2026-12-29"
-},
-"tgt": {
-"a": 840.8834,
-"md": 850.0,
-"h": 1050.0,
-"l": 685.0,
-"n": 59,
-"src": "Yahoo",
-"asOf": "2026-12-29"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 67,
-"sP": 6,
-"sV": 37525694,
-"last": [
-{
-"n": "Olivan Javier",
-"d": "2026-12-21",
-"c": "S",
-"sh": -408,
-"p": 725
-},
-{
-"n": "Olivan Javier",
-"d": "2026-12-21",
-"c": "S",
-"sh": -82,
-"p": 725
-},
-{
-"n": "Olivan Javier",
-"d": "2026-12-21",
-"c": "S",
-"sh": -57,
-"p": 725
-},
-{
-"n": "Olivan Javier",
-"d": "2026-12-21",
-"c": "S",
-"sh": -837,
-"p": 725
-},
-{
-"n": "Olivan Javier",
-"d": "2026-12-14",
-"c": "S",
-"sh": -408,
-"p": 686.82
-},
-{
-"n": "Olivan Javier",
-"d": "2026-12-14",
-"c": "S",
-"sh": -82,
-"p": 686.82
-}
-],
-"days": 90,
+"yfund": {
+"pf": 31.4785,
+"pe": 34.8809,
+"mc": 76720447488.0,
+"nm": 12.919,
+"gm": 43.015,
+"rg": 8.2,
+"beta": 0.313,
+"de": 116.609,
+"cur": "USD",
 "asOf": "2026-12-29"
 },
 "short": {
-"pf": 2.55,
-"ratio": 3.72,
-"sh": 56445257,
-"prev": 59889736,
-"ins": 0.166,
+"pf": 2.43,
+"ratio": 3.56,
+"sh": 4721699,
+"prev": 4735707,
+"ins": 0.189,
 "date": "2026-12-15",
 "asOf": "2026-12-29"
 },
 "pc": {
-"vol": 0.92,
-"oi": 0.77,
-"pv": 47555,
-"cv": 51574,
-"po": 45597,
-"co": 59016,
-"exp": 4,
+"vol": 0.07,
+"oi": 0.64,
+"pv": 46,
+"cv": 651,
+"po": 1204,
+"co": 1878,
+"exp": 1,
 "asOf": "2026-12-29"
 },
-"yfund": {
-"pf": 20.2753,
-"pe": 24.5969,
-"mc": 1842883723264.0,
-"nm": 31.145,
-"gm": 81.034,
-"rg": 26.1,
-"beta": 1.258,
-"de": 42.161,
-"cur": "USD",
-"asOf": "2026-12-29"
-},
-"yrec": {
-"key": "strong_buy",
-"mean": 1.3968,
-"n": 59
-},
-"at": "2026-12-29T19:33+00:00"
-},
-"VLTO": {
+"at": "2026-12-29T22:33+00:00",
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
-},
-"tk": "VLTO",
-"news": [
-{
-"id": "fh144901041",
-"t": "Dividend Announcements: December 12-25, 2026",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=ff9ab3bb201236320a9e370e92e841393633d5d013806f6dedca493789a9e482",
-"ts": 1798404918,
-"de": "Veralto (VLTO): Dividendenankündigungen vom 12. bis 25. Dezember 2026",
-"s": "o",
-"r": 2
-},
-{
-"id": "5a2c6a65-99ac-30a7-b2b0-01f8ffce2457",
-"t": "Learn Why The Bull Case For Veralto Stock Could Change Following Dividend Increase",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-veralto-130659863.html",
-"ts": 1798376819,
-"de": "Warum sich die Bull-Story für Veralto nach der Dividendenerhöhung ändern könnte.",
-"s": "p",
-"r": 3
-},
-{
-"id": "f8488590-2dd3-371e-8537-bc248d12344a",
-"t": "Should Investors Buy Veralto Stock Following its 40% Jump in 6 Months?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/investors-buy-veralto-stock-following-154400290.html",
-"ts": 1797867840,
-"de": "Sollten Anleger Veralto-Aktie nach 40-Prozent-Anstieg in sechs Monaten kaufen?",
-"s": "o",
-"r": 2
-},
-{
-"id": "ab21b2fe-2b40-3112-801c-5688cabd9b09",
-"t": "How Is Veralto’s Stock Performance Compared to Other Industrial Stocks",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/markets/stocks/articles/veralto-stock-performance-compared-other-103007513.html",
-"ts": 1797589807,
-"de": "Wie entwickelt sich die Veralto-Aktie im Vergleich zu anderen Industrieaktien?",
-"s": "o",
-"r": 2
-},
-{
-"id": "beb71f99-0726-3230-8e3f-17ca7a78e426",
-"t": "BNP Paribas Adjusts Price Target on Veralto to $145 From $130",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-adjusts-price-target-125715318.html",
-"ts": 1797512235,
-"de": "BNP Paribas hebt Kursziel für Veralto von 130 auf 145 US-Dollar an.",
-"s": "p",
-"r": 5
-},
-{
-"id": "5d74bece-2bfe-3356-b3b4-8e0f55197ed4",
-"t": "Veralto Announces Increase in Quarterly Dividend",
-"src": "PR Newswire",
-"url": "https://finance.yahoo.com/markets/stocks/articles/veralto-announces-increase-quarterly-dividend-130000028.html",
-"ts": 1797426000,
-"de": "Veralto kündigt Erhöhung der Quartalsdividende an.",
-"s": "p",
-"r": 4
-},
-{
-"id": "1bec34c9-0ee9-3e18-8408-97ac73a6ccad",
-"t": "How New COO Appointment Will Impact ESAB (ESAB) Investors",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/coo-appointment-impact-esab-esab-020830405.html",
-"ts": 1797386910,
-"de": "Veralto (VLTO): Wie die Ernennung eines neuen COO Investoren von ESAB (ESAB) beeinflusst",
-"s": "o",
-"r": 2
+"asOf": "2026-12-29T22:33+00:00"
 }
-],
-"newsAsOf": "2026-12-29T21:03+00:00",
-"rec": {
-"strongBuy": 7,
-"buy": 9,
-"hold": 8,
-"sell": 0,
-"strongSell": 0,
-"period": "2026-12-01",
-"prev": {
-"strongBuy": 7,
-"buy": 9,
-"hold": 8,
-"sell": 0,
-"strongSell": 0
-},
-"asOf": "2026-12-29"
-},
-"tgt": {
-"a": 126.5333,
-"md": 125.0,
-"h": 145.0,
-"l": 100.0,
-"n": 15,
-"src": "Yahoo",
-"asOf": "2026-12-29"
-},
-"ins": {
-"bN": 0,
-"bP": 0,
-"bV": 0,
-"sN": 16,
-"sP": 6,
-"sV": 8392463,
-"last": [
-{
-"n": "Bystrom Mattias",
-"d": "2026-12-07",
-"c": "S",
-"sh": -9069,
-"p": 119.35
-},
-{
-"n": "Beneteau Lesley",
-"d": "2026-12-07",
-"c": "S",
-"sh": -6405,
-"p": 119.53
-},
-{
-"n": "Kapity Melissa",
-"d": "2026-11-10",
-"c": "S",
-"sh": -5146,
-"p": 118.06
-},
-{
-"n": "Bystrom Mattias",
-"d": "2026-11-03",
-"c": "S",
-"sh": -346,
-"p": 116.34
-},
-{
-"n": "Bystrom Mattias",
-"d": "2026-11-03",
-"c": "S",
-"sh": -124,
-"p": 116.33
-},
-{
-"n": "Bystrom Mattias",
-"d": "2026-11-03",
-"c": "S",
-"sh": -600,
-"p": 116.32
-}
-],
-"days": 90,
-"asOf": "2026-12-29"
-},
-"short": {
-"pf": 2.18,
-"ratio": 2.22,
-"sh": 4646111,
-"prev": 4333186,
-"ins": 0.198,
-"date": "2026-12-15",
-"asOf": "2026-12-29"
-},
-"pc": {
-"vol": 0.29,
-"oi": 0.29,
-"pv": 32,
-"cv": 111,
-"po": 396,
-"co": 1345,
-"exp": 1,
-"asOf": "2026-12-29"
-},
-"yfund": {
-"pf": 24.2904,
-"pe": 29.3284,
-"mc": 28666421248.0,
-"nm": 17.273,
-"gm": 59.835,
-"rg": 7.5,
-"beta": 0.575,
-"de": 96.689,
-"cur": "USD",
-"asOf": "2026-12-29"
-},
-"yrec": {
-"key": "buy",
-"mean": 1.9412,
-"n": 15
-},
-"at": "2026-12-29T21:03+00:00"
 },
 "DHR": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-29T21:33+00:00"
+"asOf": "2026-12-29T22:33+00:00"
 },
 "tk": "DHR",
 "news": [
@@ -16013,7 +15334,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T19:33+00:00",
+"newsAsOf": "2026-12-29T22:33+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 15,
@@ -16103,19 +15424,19 @@
 "asOf": "2026-12-29"
 },
 "pc": {
-"vol": 1.75,
+"vol": 1.5,
 "oi": 0.84,
-"pv": 1487,
-"cv": 852,
+"pv": 1507,
+"cv": 1004,
 "po": 19379,
 "co": 23032,
 "exp": 4,
 "asOf": "2026-12-29"
 },
 "yfund": {
-"pf": 25.6937,
-"pe": 39.63,
-"mc": 168400650240.0,
+"pf": 25.7275,
+"pe": 39.6821,
+"mc": 168622260224.0,
 "nm": 16.913,
 "gm": 59.36,
 "rg": 8.3,
@@ -16129,7 +15450,519 @@
 "mean": 1.4231,
 "n": 23
 },
-"at": "2026-12-29T19:33+00:00"
+"at": "2026-12-29T22:33+00:00"
+},
+"CON.DE": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-29T22:33+00:00"
+},
+"tk": "CON.DE",
+"news": [
+{
+"id": "5f86b2ef-1026-3ef0-bd52-8ff4837f8953",
+"t": "Arca Continental (BMV:AC) Stock Sees Modest Fair Value Lift As Analysts Weigh Upside",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/arca-continental-bmv-ac-stock-200821723.html",
+"ts": 1797970101,
+"de": "Arca Continental (BMV:AC) erfährt leichte Anhebung des fairen Werts, da Analysten Aufwärtspotenzial abwägen.",
+"s": "p",
+"r": 2
+},
+{
+"id": "ac4cf86e-b1ee-3231-aee1-cbb81058d19f",
+"t": "Tri-Continental Corporation Announces Increase in Size of Board of Directors by One, Corresponding Addition of a New Independent Director, and Change in Interested Director",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tri-continental-corporation-announces-increase-213000823.html",
+"ts": 1797543000,
+"de": "Tri-Continental vergrößert Verwaltungsrat um ein Mitglied und ändert Interessenvertreter",
+"s": "o",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-29T22:03+00:00",
+"tgt": {
+"a": 81.6667,
+"md": 81.0,
+"h": 90.0,
+"l": 74.0,
+"n": 12,
+"src": "Yahoo",
+"asOf": "2026-12-29"
+},
+"yfund": {
+"pf": 11.5501,
+"pe": 19.9949,
+"mc": 15636467712.0,
+"nm": 4.572,
+"gm": 28.327,
+"rg": -11.4,
+"beta": 1.241,
+"de": 141.733,
+"cur": "EUR",
+"asOf": "2026-12-29"
+},
+"yrec": {
+"key": "none",
+"mean": null,
+"n": 12
+},
+"at": "2026-12-29T22:03+00:00"
+},
+"GE": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-29T22:33+00:00"
+},
+"tk": "GE",
+"news": [
+{
+"id": "b2aaf042-c6f1-3253-bc5b-7f9c656aa816",
+"t": "Forget Nvidia: Boeing Has More to Lose From China’s Answer to the Chip Law",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-boeing-more-lose-183621350.html",
+"ts": 1798569381,
+"de": "GE Aerospace (GE): Vergiss Nvidia: Boeing hat mehr zu verlieren durch Chinas Antwort auf das Chipgesetz.",
+"s": "n",
+"r": 2
+},
+{
+"id": "e8bab12e-8c10-3b6b-a3ca-ea72a0f4c609",
+"t": "A $14.46 Million Reason Why GE Aerospace Stock In Focus Tuesday",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/14-46-million-reason-why-182400857.html",
+"ts": 1798568640,
+"de": "GE Aerospace (GE): Ein Grund von 14,46 Mio. $: GE-Aerospace-Aktie am Dienstag im Fokus.",
+"s": "o",
+"r": 2
+},
+{
+"id": "177bd15d-a70d-3fde-828c-10bfa4be7e9b",
+"t": "Wall Street Analysts Think GE (GE) Is a Good Investment: Is It?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-ge-133004035.html",
+"ts": 1798551004,
+"de": "Wall-Street-Analysten halten GE für eine gute Investition: Stimmt das?",
+"s": "p",
+"r": 2
+},
+{
+"id": "6cf80659-ddb2-3906-8e0e-f8d4157d67d5",
+"t": "Boeing's Cheap P/E Leans On One $8 Billion Quarter",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/boeings-cheap-p-e-leans-130519501.html",
+"ts": 1798549519,
+"de": "GE Aerospace (GE): Boeings günstiges KGV stützt sich auf ein Quartal mit 8 Mrd. $.",
+"s": "o",
+"r": 2
+},
+{
+"id": "7218cc24-962b-3634-bdd7-82f9333b8a41",
+"t": "Veteran Bank Warns GE Aerospace Stock Could Fall 18% With Rare 'Sell' Rating",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/veteran-bank-warns-ge-aerospace-165828473.html",
+"ts": 1798477108,
+"de": "Vorsichtige Bank warnt: GE Aerospace könnte mit seltenem Verkaufsrating um 18 % fallen.",
+"s": "n",
+"r": 5
+},
+{
+"id": "ae2c03e7-6071-3f1f-88f9-1e8c2cce41de",
+"t": "GE Aerospace's Best Growth Is In Engines Already Flying",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospaces-best-growth-engines-131027462.html",
+"ts": 1798463427,
+"de": "GE Aerospace: Das beste Wachstum kommt von bereits fliegenden Triebwerken.",
+"s": "p",
+"r": 2
+},
+{
+"id": "693e8366-8051-37e5-a957-f7e7b9ae5225",
+"t": "3 Aerospace Stocks to Watch as Aircraft Deliveries Face Tests in 2027",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/3-aerospace-stocks-watch-aircraft-130500125.html",
+"ts": 1798463100,
+"de": "3 Luftfahrtaktien im Blick, da Flugzeugauslieferungen 2027 vor Herausforderungen stehen",
+"s": "o",
+"r": 2
+},
+{
+"id": "f94f8b84-b22f-3d2b-b4cd-6a0925eb1a77",
+"t": "Can F100 Engine Component Demand Support RTX's Growth?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/f100-engine-component-demand-support-125900375.html",
+"ts": 1798462740,
+"de": "Kann die Nachfrage nach F100-Triebwerkskomponenten das Wachstum von RTX stützen?",
+"s": "o",
+"r": 2
+},
+{
+"id": "a20969cb-9825-3fd1-b463-2eff748e5e39",
+"t": "Zacks Industry Outlook Highlights GE Aerospace, RTX and Lockheed",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-ge-061200569.html",
+"ts": 1798438320,
+"de": "Zacks-Branchenausblick hebt GE Aerospace, RTX und Lockheed hervor",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144926000",
+"t": "Boeing Stock Drops 30% in 2026: What Next in 2027?",
+"src": "Benzinga",
+"url": "https://finnhub.io/api/news?id=5be0db265aa3e7d050d69e4ea7d85619aba0b94a2e12a91a4e916601b0706bc1",
+"ts": 1798395538,
+"de": "GE Aerospace (GE): Boeing-Aktie fällt 2026 um 30 %: Was kommt 2027?",
+"s": "n",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-29T22:33+00:00",
+"rec": {
+"strongBuy": 9,
+"buy": 18,
+"hold": 4,
+"sell": 1,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 9,
+"buy": 18,
+"hold": 4,
+"sell": 1,
+"strongSell": 0
+},
+"asOf": "2026-12-29"
+},
+"tgt": {
+"a": 379.2727,
+"md": 380.0,
+"h": 431.0,
+"l": 245.0,
+"n": 22,
+"src": "Yahoo",
+"asOf": "2026-12-29"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 6,
+"sP": 3,
+"sV": 11795490,
+"last": [
+{
+"n": "Culp H Lawrence Jr",
+"d": "2026-12-09",
+"c": "S",
+"sh": -10200,
+"p": 345.03
+},
+{
+"n": "Procacci Riccardo",
+"d": "2026-11-17",
+"c": "S",
+"sh": -2023,
+"p": 324.84
+},
+{
+"n": "Culp H Lawrence Jr",
+"d": "2026-11-11",
+"c": "S",
+"sh": -7321,
+"p": 337.25
+},
+{
+"n": "Culp H Lawrence Jr",
+"d": "2026-11-11",
+"c": "S",
+"sh": -679,
+"p": 338.29
+},
+{
+"n": "Giglietti Robert M.",
+"d": "2026-11-04",
+"c": "S",
+"sh": -11016,
+"p": 332.69
+},
+{
+"n": "Giglietti Robert M.",
+"d": "2026-11-04",
+"c": "S",
+"sh": -3780,
+"p": 332.12
+}
+],
+"days": 90,
+"asOf": "2026-12-29"
+},
+"short": {
+"pf": 1.37,
+"ratio": 3.41,
+"sh": 14134677,
+"prev": 12314281,
+"ins": 0.321,
+"date": "2026-12-15",
+"asOf": "2026-12-29"
+},
+"pc": {
+"vol": 0.13,
+"oi": 0.76,
+"pv": 2084,
+"cv": 15728,
+"po": 52570,
+"co": 68722,
+"exp": 4,
+"asOf": "2026-12-29"
+},
+"yfund": {
+"pf": 37.9342,
+"pe": 40.5109,
+"mc": 366292271104.0,
+"nm": 17.314,
+"gm": 30.065,
+"rg": 15.9,
+"beta": 1.365,
+"de": 115.989,
+"cur": "USD",
+"asOf": "2026-12-29"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.5,
+"n": 22
+},
+"at": "2026-12-29T22:33+00:00"
+},
+"WELL": {
+"tk": "WELL",
+"news": [
+{
+"id": "fh144925492",
+"t": "Welltower: Citi's Top REIT Expects Big Growth",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=b484724075172ff897c533045982285039f10aa976b443e3060f7917952b3c5a",
+"ts": 1798444771,
+"de": "Welltower (WELL): Welltower: Citis Top-REIT erwartet großes Wachstum.",
+"s": "p",
+"r": 3
+},
+{
+"id": "fh144862411",
+"t": "Ventas: The Senior Housing Boom Is Just Getting Started",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=7413671a8ec43883231c99b27a17b214580bcc1cfb422e0e2be7ead2d926ae85",
+"ts": 1798097400,
+"de": "Welltower (WELL): Ventas: Der Boom im Seniorenwohnen fängt gerade erst an.",
+"s": "p",
+"r": 2
+},
+{
+"id": "79c98854-8336-3565-8005-20bf8fffe59a",
+"t": "Citi Reveals Its Top REIT Stocks for 2027",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/real-estate/articles/citi-reveals-top-reit-stocks-205734138.html",
+"ts": 1798059454,
+"de": "Welltower (WELL): Citi nennt seine Top-REIT-Aktien für 2027.",
+"s": "p",
+"r": 4
+},
+{
+"id": "68bdf55e-331e-39a6-9795-c275657dee1d",
+"t": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-welltower-stock-rents-200237645.html",
+"ts": 1798056157,
+"de": "Welltower (WELL): Vergiss Nvidia: Welltower, die Aktie, die an Senioren vermietet, schloss erneut auf Rekordhoch.",
+"s": "p",
+"r": 2
+},
+{
+"id": "67e4fe66-2fb0-3628-bd20-bc38a0d70c58",
+"t": "Mizuho names top healthcare REIT picks for 2027",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/healthcare/articles/mizuho-names-top-healthcare-reit-184648704.html",
+"ts": 1798051608,
+"de": "Welltower (WELL): Mizuho nennt Top-Healthcare-REIT-Favoriten für 2027.",
+"s": "p",
+"r": 4
+},
+{
+"id": "fh144865302",
+"t": "Victoria Greene: McDonald's is what's next; Welltower is a sneaky, amazing stock",
+"src": "CNBC",
+"url": "https://finnhub.io/api/news?id=af68f5e289fff5b0565ea89c0065e4717128f3c30456748faadf3eb6db7b2e5f",
+"ts": 1798038009,
+"de": "Welltower (WELL): Victoria Greene: McDonald's kommt als Nächstes; Welltower ist eine unauffällige, großartige Aktie.",
+"s": "p",
+"r": 2
+},
+{
+"id": "fh144842335",
+"t": "Welltower (NYSE:WELL): High Growth Momentum Meets a Breakout Setup",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=d1b4755d6302775789c0947735e93ebdae0d34b4b62abcf268349da7559c77c2",
+"ts": 1798022483,
+"de": "Welltower (WELL): Welltower (NYSE:WELL): Starkes Wachstumsmomentum trifft auf Ausbruchssetup.",
+"s": "p",
+"r": 2
+},
+{
+"id": "b96db5b7-296c-3584-9510-a47313d1db16",
+"t": "3 Healthcare Stocks Hitting 52-Week Highs: Can the Rally Continue?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/healthcare/articles/3-healthcare-stocks-hitting-52-184400390.html",
+"ts": 1797965040,
+"de": "Welltower (WELL): 3 Gesundheitsaktien auf 52-Wochen-Hoch: Kann die Rally anhalten?",
+"s": "o",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-29T22:33+00:00",
+"rec": {
+"strongBuy": 6,
+"buy": 19,
+"hold": 3,
+"sell": 0,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 6,
+"buy": 19,
+"hold": 3,
+"sell": 0,
+"strongSell": 0
+},
+"asOf": "2026-12-29"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 1,
+"sP": 1,
+"sV": 406288,
+"last": [
+{
+"n": "Bacon Kenneth J",
+"d": "2026-12-15",
+"c": "S",
+"sh": -1600,
+"p": 253.93
+}
+],
+"days": 90,
+"asOf": "2026-12-29"
+},
+"tgt": {
+"a": 270.1818,
+"md": 273.0,
+"h": 300.0,
+"l": 230.0,
+"n": 22,
+"src": "Yahoo",
+"asOf": "2026-12-29"
+},
+"yrec": {
+"key": "buy",
+"mean": 1.5909,
+"n": 22
+},
+"yfund": {
+"pf": 88.4303,
+"pe": 111.4746,
+"mc": 192998064128.0,
+"nm": 12.083,
+"gm": 39.23,
+"rg": 38.4,
+"beta": 0.769,
+"de": 42.494,
+"cur": "USD",
+"asOf": "2026-12-29"
+},
+"short": {
+"pf": 2.42,
+"ratio": 5.22,
+"sh": 15687687,
+"prev": 17302508,
+"ins": 0.076,
+"date": "2026-12-15",
+"asOf": "2026-12-29"
+},
+"pc": {
+"vol": 0.97,
+"oi": 0.91,
+"pv": 338,
+"cv": 349,
+"po": 10317,
+"co": 11343,
+"exp": 1,
+"asOf": "2026-12-29"
+},
+"at": "2026-12-29T22:33+00:00",
+"rd": {
+"rank": 227,
+"m": 1,
+"m24": 1,
+"up": -3,
+"r24": 190,
+"name": "Welltower",
+"asOf": "2026-12-29T22:33+00:00"
+}
+},
+"G1A.DE": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-29T22:33+00:00"
+},
+"tk": "G1A.DE",
+"news": [
+{
+"id": "c19aaaec-59b2-3399-9b88-41a425c10be4",
+"t": "Aseptic Processing Line Market Forecast to Grow from $108.33 Billion (2026) to $147.40 Billion by 2032, Profiling Tetra Pak, GEA Group, Krones & Other Key Players",
+"src": "GlobeNewswire",
+"url": "https://finance.yahoo.com/healthcare/articles/aseptic-processing-line-market-forecast-141200788.html",
+"ts": 1797948720,
+"de": "Markt für aseptische Verarbeitungslinien soll von 108,33 Mrd. (2026) auf 147,40 Mrd. Dollar (2032) wachsen",
+"s": "p",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-29T22:33+00:00",
+"tgt": {
+"a": 74.5882,
+"md": 74.0,
+"h": 83.0,
+"l": 60.0,
+"n": 17,
+"src": "Yahoo",
+"asOf": "2026-12-29"
+},
+"yfund": {
+"pf": 18.836,
+"pe": 26.5441,
+"mc": 11747861504.0,
+"nm": 7.704,
+"gm": 37.496,
+"rg": 7.0,
+"beta": 0.769,
+"de": 10.692,
+"cur": "EUR",
+"asOf": "2026-12-29"
+},
+"yrec": {
+"key": "none",
+"mean": null,
+"n": 17
+},
+"at": "2026-12-29T22:33+00:00"
 }
 }
 }
