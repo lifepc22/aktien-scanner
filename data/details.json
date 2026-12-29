@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T04:32:48+00:00",
+"updated": "2026-12-29T04:58:17+00:00",
 "av": {
 "date": "2026-12-29",
 "used": 2,
@@ -247,20 +247,20 @@
 ]
 },
 "batch": [
-"COR",
-"DHR",
-"DIS",
-"G1A.DE",
-"GD",
-"GE",
-"GEN",
-"GM",
-"META",
-"MU",
-"NVDA",
-"OKE",
-"P911.DE",
-"TSLA"
+"ALV",
+"AMD",
+"AXON",
+"BR",
+"DDOG",
+"FOXA",
+"FTNT",
+"NET",
+"RDDT",
+"RHM",
+"S",
+"SNDK",
+"SOFI",
+"UNH"
 ],
 "stocks": {
 "MU": {
@@ -738,6 +738,26 @@
 "tk": "AMD",
 "news": [
 {
+"id": "3b0828d8-7721-3a75-9f82-7496615bdb6b",
+"t": "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/does-advanced-micro-devices-amd-042122299.html",
+"ts": 1798518082,
+"de": "Was muss Advanced Micro Devices im Unternehmens-KI-Geschäft beweisen?",
+"s": "o",
+"r": 3
+},
+{
+"id": "a4b17be9-6b1c-30ac-9542-dc00cc7f957a",
+"t": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/technology/articles/tsmc-reportedly-eyes-10-hike-035220874.html",
+"ts": 1798516340,
+"de": "TSMC soll Preise für fortschrittliche Chips um bis zu 10% anheben, plus Aufschlag für zusätzliche HPC-Aufträge.",
+"s": "n",
+"r": 4
+},
+{
 "id": "9a2fa408-9764-3b20-ac39-fe3bd4eca26e",
 "t": "“They Need the Money”: OpenAI’s Reported Q4 Miss Tests AMD’s Up-to-6-Gigawatt Deal",
 "src": "TIKR",
@@ -756,6 +776,16 @@
 "de": "AMDs Umsatzprognose von 17 Milliarden Dollar trifft am 1. Januar auf neue Exportregeln für Chips",
 "s": "o",
 "r": 4
+},
+{
+"id": "d7641b83-1399-383f-97a9-8e1f082ace7f",
+"t": "Dear AMD Stock Fans, Mark Your Calendars for January 1",
+"src": "Barchart",
+"url": "https://finance.yahoo.com/markets/stocks/articles/dear-amd-stock-fans-mark-202534335.html",
+"ts": 1798489534,
+"de": "Liebe AMD-Aktionäre, markieren Sie sich den 1. Januar im Kalender.",
+"s": "o",
+"r": 2
 },
 {
 "id": "09c391e3-66fb-3cbe-a16b-cfe0363ae5f6",
@@ -806,39 +836,9 @@
 "de": "AMD-CEO Lisa Su verkaufte diesen Monat Aktien für 16 Mio. Dollar; Aktie trotz Wochenverlust noch 120% im Plus",
 "s": "o",
 "r": 3
-},
-{
-"id": "fh144927925",
-"t": "Nasdaq and S&P 500 Falls as Cuba Strike Sends Shockwaves Through Global Markets",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=7665c3265dc77653f51fcb4dd514b8f9a3c18f426a4029b83f8ad58a1954cb57",
-"ts": 1798477029,
-"de": "Nasdaq und S&P 500 fallen, nachdem der Cuba-Schlag weltweite Märkte erschüttert.",
-"s": "n",
-"r": 2
-},
-{
-"id": "15ec883f-bf8e-3b64-9cc3-a383824e71ab",
-"t": "Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-flagship-ark-fund-160319635.html",
-"ts": 1798473799,
-"de": "Cathie Woods Flaggschiff-Fonds ARK verkaufte in zwei Wochen etwa die Hälfte seiner NVIDIA-Position; Aktie seit Jahresbeginn 25% im Minus",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144926906",
-"t": "Chip stocks fall as Trump lets AI chip export limits on China become law",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=57bc4c2128b68e1f208fdc6837037157917e6d6ae713cf67afb43ae8cd96ffd9",
-"ts": 1798471261,
-"de": "Chipwerte fallen, da Trump Exportbeschränkungen für KI-Chips nach China in Kraft treten lässt",
-"s": "n",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-29T02:33+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 34,
@@ -954,7 +954,7 @@
 "mean": 1.3518,
 "n": 49
 },
-"at": "2026-12-29T02:33+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "TSM": {
 "rd": {
@@ -3133,13 +3133,6 @@
 "r": 3
 },
 {
-"id": "3eb4845e-1dc0-3ae5-8392-d5a7814c2049",
-"t": "Sector Update: Healthcare Stocks Advance Late Afternoon",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-afternoon-210013513.html",
-"ts": 1798491613
-},
-{
 "id": "e017ef09-d435-35e5-8819-1525528a3d32",
 "t": "Surgery Partners Says UnitedHealth Proposal Could Lead to Superior Offer to HealthSpan Deal",
 "src": "MT Newswires",
@@ -3160,18 +3153,14 @@
 "r": 4
 },
 {
-"id": "75071255-3a14-31cf-8a7d-2210bb503e28",
-"t": "Sector Update: Healthcare Stocks Advance Monday Afternoon",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-monday-184741768.html",
-"ts": 1798483661
-},
-{
 "id": "fh144930514",
 "t": "UnitedHealth And Surgery Partners: The Surgery That May Heal UnitedHealth (Upgrade)",
 "src": "SeekingAlpha",
 "url": "https://finnhub.io/api/news?id=b87c46400d4e5b8317d47fb4e09dab16f08424b17deae3e477f5bdae6f00cfee",
-"ts": 1798482557
+"ts": 1798482557,
+"de": "UnitedHealth und Surgery Partners: Die Operation, die UnitedHealth heilen könnte (Hochstufung).",
+"s": "p",
+"r": 4
 },
 {
 "id": "e24596da-1f5c-38b0-ac50-c0ab5613a34b",
@@ -3194,13 +3183,6 @@
 "r": 2
 },
 {
-"id": "a663f636-72a0-3cd0-8e06-c1a477fb5af5",
-"t": "Why CVS Health Stock Costs Less Than Slower-Growing Peers",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/healthcare/articles/why-cvs-health-stock-costs-133522317.html",
-"ts": 1798464922
-},
-{
 "id": "3926aeb1-fd76-37e7-a9e6-0eb5e192d2aa",
 "t": "Surgery Partners Receives Describes UnitedHealth as 'Likely' to be 'Superior' to HealthSpan Offer",
 "src": "MT Newswires",
@@ -3209,9 +3191,29 @@
 "de": "Surgery Partners beschreibt UnitedHealth als 'wahrscheinlich' 'überlegen' gegenüber dem HealthSpan-Angebot.",
 "s": "p",
 "r": 3
+},
+{
+"id": "a5f4fa5c-2933-36b4-8cb7-b67b8905b9f8",
+"t": "UNH Renews Jefferson Health Deal: Can It Boost Membership Growth?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/healthcare/articles/unh-renews-jefferson-health-deal-131400720.html",
+"ts": 1798463640,
+"de": "UNH verlängert Vertrag mit Jefferson Health: Kann das das Mitgliederwachstum fördern?",
+"s": "p",
+"r": 3
+},
+{
+"id": "4f4c92a7-9d38-322b-894f-81d7ad87ffd4",
+"t": "Surgery Partners’ Special Committee of the Board of Directors Determines Unsolicited Proposal from UnitedHealth Group Reasonably Likely to Result in a \"Superior Proposal\"",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/stocks/articles/surgery-partners-special-committee-board-123000204.html",
+"ts": 1798461000,
+"de": "Sonderausschuss von Surgery Partners hält unaufgefordertes Angebot von UnitedHealth für wahrscheinlich ein „überlegenes Angebot“.",
+"s": "p",
+"r": 5
 }
 ],
-"newsAsOf": "2026-12-29T02:03+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 20,
@@ -3269,7 +3271,7 @@
 },
 "yfund": {
 "pf": 15.0295,
-"pe": 20.2745,
+"pe": 20.5561,
 "mc": 318276173824.0,
 "nm": 3.529,
 "gm": 20.048,
@@ -3284,7 +3286,7 @@
 "mean": 1.5185,
 "n": 26
 },
-"at": "2026-12-29T02:03+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "ALV": {
 "tk": "ALV",
@@ -3320,13 +3322,6 @@
 "r": 2
 },
 {
-"id": "a7f47423-d81e-312f-8a76-ac43e12b75bf",
-"t": "Virtus Diversified Income & Convertible Fund Announces Special Year-End Distribution and Discloses Sources of Distribution – Section 19(a) Notice",
-"src": "Business Wire",
-"url": "https://finance.yahoo.com/markets/stocks/articles/virtus-diversified-income-convertible-fund-210500335.html",
-"ts": 1797627900
-},
-{
 "id": "6ffa29aa-0707-3359-96f8-6a94ec69d400",
 "t": "Zurich's Partnership With Sixth Street Expands Reinsurance Capacity",
 "src": "Zacks",
@@ -3357,7 +3352,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T02:03+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "tgt": {
 "a": 462.1731,
 "md": 467.0,
@@ -3369,7 +3364,7 @@
 },
 "yfund": {
 "pf": 14.5506,
-"pe": 15.924,
+"pe": 16.0343,
 "mc": 181296611328.0,
 "nm": 9.812,
 "gm": 23.734,
@@ -3384,7 +3379,7 @@
 "mean": 2.9412,
 "n": 17
 },
-"at": "2026-12-29T02:03+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "RHM": {
 "tk": "RHM",
@@ -3470,7 +3465,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T02:33+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3482,7 +3477,7 @@
 },
 "yfund": {
 "pf": 18.3951,
-"pe": 29.9296,
+"pe": 30.886,
 "mc": 39695855616.0,
 "nm": 7.018,
 "gm": 51.983,
@@ -3497,7 +3492,7 @@
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-29T02:33+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "SNDK": {
 "rd": {
@@ -3552,6 +3547,16 @@
 "r": 2
 },
 {
+"id": "fh144927921",
+"t": "Chip stocks are booming, but are they predictable?",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=5b0d170aec590ab4fa0d57a108e210a944ed1bffa28b3ca7efae76ed5a76a94b",
+"ts": 1798477700,
+"de": "Chipaktien boomen, aber sind sie vorhersagbar?",
+"s": "o",
+"r": 2
+},
+{
 "id": "8e571c5a-c5ef-3939-ab6c-05adf8e30bdc",
 "t": "Why Sandisk Stock Dropped on Monday",
 "src": "Motley Fool",
@@ -3592,27 +3597,17 @@
 "r": 3
 },
 {
-"id": "fh144929493",
-"t": "2027 Outlook: The Market Is Pessimistic On The Wrong Side Of The AI Trade",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=14068047c43ce278e7b9caa9b31cf919daba8686529cbb1d459311052a5f6910",
-"ts": 1798472553,
-"de": "Ausblick 2027: Der Markt ist auf der falschen Seite des KI-Trades pessimistisch",
-"s": "o",
-"r": 2
-},
-{
-"id": "8e1ca229-7752-3134-9603-871b3282825b",
-"t": "Cerebras Sinks 9% as OpenAI’s Reported $13.5 Billion Cash Burn and Chip Export Bill Hit AI Stocks",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-sinks-9-openai-reported-154041051.html",
-"ts": 1798472441,
-"de": "Cerebras fällt 9% wegen OpenAI-Cashburn von 13,5 Mrd. $ und Chip-Exportgesetz",
-"s": "n",
+"id": "b2058184-726d-3cc8-9043-d2c8aac1e077",
+"t": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/technology/ai/articles/prediction-top-performing-ai-semiconductor-160502479.html",
+"ts": 1798473902,
+"de": "Prognose: Dies wird 2027 die bestperformende KI-Halbleiteraktie.",
+"s": "p",
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T02:33+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3728,7 +3723,7 @@
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-29T02:33+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "FROG": {
 "rd": {
@@ -4171,13 +4166,6 @@
 "r": 3
 },
 {
-"id": "fh144926850",
-"t": "Tech Sector Outlook: 2026 Was Merely A Warning",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=0e8037df2fa0cefb7d9a59b01828445501d9f65051fa03207182206cab06dfa6",
-"ts": 1798454328
-},
-{
 "id": "9dfd1f75-fd80-3a47-b3c4-98a2f36087f4",
 "t": "UiPath vs. SentinelOne: Here's What Revenue Trends Over the Last Eight Quarters Reveal for Investors",
 "src": "Motley Fool",
@@ -4256,9 +4244,19 @@
 "de": "Zacks-Analystenblog hebt Okta, CrowdStrike, SentinelOne und Zscaler hervor.",
 "s": "o",
 "r": 2
+},
+{
+"id": "6cb88cc4-f565-4854-9ffc-e0b965cb2e07",
+"t": "As AI creates a cybersecurity nightmare for companies, these stocks could make a fortune: BofA",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/stocks/article/as-ai-creates-a-cybersecurity-nightmare-for-companies-these-stocks-could-make-a-fortune-bofa-192003447.html",
+"ts": 1797880803,
+"de": "KI schafft Cybersicherheits-Albtraum; diese Aktien könnten laut BofA ein Vermögen machen.",
+"s": "p",
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-29T02:03+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4374,7 +4372,7 @@
 "mean": 2.0588,
 "n": 30
 },
-"at": "2026-12-29T02:03+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "AFRM": {
 "rd": {
@@ -4610,27 +4608,6 @@
 "tk": "NET",
 "news": [
 {
-"id": "4da082ba-80b6-3efb-bf8b-607bb80121f1",
-"t": "Vanguard Mid-Cap ETF's Decade Without Giants Cost $990,000",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/vanguard-mid-cap-etfs-decade-222308089.html",
-"ts": 1798496588
-},
-{
-"id": "d9a3fc1c-4c61-3092-9437-fb69b4e93d98",
-"t": "The Single Most Important Metric For Datadog (DDOG) Stock",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/single-most-important-metric-datadog-162505752.html",
-"ts": 1798475105
-},
-{
-"id": "e0eb5025-7504-384f-833a-6eba05092b79",
-"t": "5 Stocks Jim Cramer Prefers Over Their Rivals",
-"src": "Insider Monkey",
-"url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-prefers-191245305.html",
-"ts": 1798398765
-},
-{
 "id": "04e9f6e8-3ae0-3625-8fd9-6031b10a11f8",
 "t": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
 "src": "GlobeNewswire",
@@ -4699,9 +4676,19 @@
 "de": "Microsoft-Aktie führt diesen KI-Trade an, da ausländisches Geld zurück in US-Tech fließt.",
 "s": "p",
 "r": 2
+},
+{
+"id": "09198923-53c3-33ef-accb-d7e93356ae82",
+"t": "Cloudflare (NET) Stock Could Be Overvalued Following Its Record AI Deal",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-stock-could-overvalued-150948978.html",
+"ts": 1798038588,
+"de": "Cloudflare-Aktie könnte nach Rekord-KI-Deal überbewertet sein.",
+"s": "o",
+"r": 3
 }
 ],
-"newsAsOf": "2026-12-29T02:03+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 20,
@@ -4817,7 +4804,7 @@
 "mean": 1.8056,
 "n": 34
 },
-"at": "2026-12-29T02:03+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "DDOG": {
 "rd": {
@@ -4869,13 +4856,6 @@
 "r": 2
 },
 {
-"id": "08359d63-0109-3fce-8a00-98ee2aed2c17",
-"t": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/investor-could-made-money-palo-023651815.html",
-"ts": 1798079811
-},
-{
 "id": "b4f953f4-cbbb-31e0-b6f2-ad60d8875788",
 "t": "Datadog (DDOG) Stock Could Be Undervalued On Future Cash Flow",
 "src": "Simply Wall St.",
@@ -4916,14 +4896,27 @@
 "r": 2
 },
 {
-"id": "fh144852949",
-"t": "I Called The AI Bottlenecks Of 2026, Here Are My 2027 Picks",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=84f5ebe9b97a322674fd227743ace3ce32ce201d4b8352ab84d3397809b68be6",
-"ts": 1798047237
+"id": "81351bd3-96d4-3887-b807-3a1b110b24ae",
+"t": "Datadog Just Gained 25% in a Month: Take Profits, or Buy More?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/datadog-just-gained-25-month-034127342.html",
+"ts": 1797997287,
+"de": "Datadog um 25% in einem Monat gestiegen: Gewinne mitnehmen oder nachkaufen?",
+"s": "o",
+"r": 2
+},
+{
+"id": "1b3eb12e-265c-38de-bf93-dfc82fef7f31",
+"t": "Here's Why Datadog (DDOG) Fell More Than Broader Market",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-datadog-ddog-fell-214503113.html",
+"ts": 1797975903,
+"de": "Warum Datadog stärker als der breite Markt gefallen ist.",
+"s": "n",
+"r": 3
 }
 ],
-"newsAsOf": "2026-12-29T02:03+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "rec": {
 "strongBuy": 16,
 "buy": 36,
@@ -5039,7 +5032,7 @@
 "mean": 1.4082,
 "n": 48
 },
-"at": "2026-12-29T02:03+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "HOOD": {
 "rd": {
@@ -5879,20 +5872,6 @@
 "tk": "RDDT",
 "news": [
 {
-"id": "00bd6a5c-6605-3b8b-8d91-0e936a31c926",
-"t": "Options Trader Quits Their $100K-a-Year Job Cleaning Sewage Pipes After Making $200K in Two Weeks. Now They Want to Start a BBQ Business",
-"src": "Benzinga",
-"url": "https://finance.yahoo.com/markets/options/articles/options-trader-quits-100k-job-000006158.html",
-"ts": 1798502406
-},
-{
-"id": "fh144930116",
-"t": "He solved his own problem by building mac apps which now generate him $10k MRR 😮",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=9016b4470dfed3fc605d1d183238e35bc3eb599a82a0deff3b2f570bd13d0450",
-"ts": 1798493642
-},
-{
 "id": "0483ee1a-ddf4-34ef-8505-7690f71cbe37",
 "t": "Reddit’s US Users Fell 2% While Revenue per User Jumped 53%. So Should the Stock Be Down 51%?",
 "src": "TIKR",
@@ -5911,13 +5890,6 @@
 "de": "Reddit vs. Pinterest Bilanzvergleich: RDDT bei Wachstum vorn, PINS beim Cashflow.",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144886189",
-"t": "What Moved Markets This Week",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=7c13dc8fc69bd9d7163fed8244d0165c5eecf321712d12fc73f4129a5dd337eb",
-"ts": 1798267450
 },
 {
 "id": "832cd794-e559-353a-a1ea-1bca29f374d7",
@@ -5960,14 +5932,37 @@
 "r": 4
 },
 {
-"id": "87cebbad-115b-38d2-bd46-c38915c13c3f",
-"t": "A Trader Lost $2,500 in 3 Weeks Trading Futures, Then Made $3,000 in a Month. Is It Skill or Luck?",
+"id": "dfb25d3f-c2d2-3917-8f56-c727718510d6",
+"t": "Reddit Just Bought Itself 120 More Days. Is Its $60 Million Google Deal at Risk?",
+"src": "Barchart",
+"url": "https://finance.yahoo.com/markets/stocks/articles/reddit-just-bought-itself-120-123457094.html",
+"ts": 1798029297,
+"de": "Reddit hat sich 120 weitere Tage gekauft: Ist der 60-Millionen-Dollar-Google-Deal gefährdet?",
+"s": "o",
+"r": 4
+},
+{
+"id": "dcf95dac-7a1d-3bd2-9cb4-c61116d96f2a",
+"t": "Reddit Stock: Is RDDT Underperforming the Communication Service Sector?",
+"src": "Barchart",
+"url": "https://finance.yahoo.com/markets/stocks/articles/reddit-stock-rddt-underperforming-communication-111027562.html",
+"ts": 1798024227,
+"de": "Reddit-Aktie: Underperformt RDDT den Kommunikationssektor?",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144847267",
+"t": "What's Going On With Reddit Stock?",
 "src": "Benzinga",
-"url": "https://finance.yahoo.com/markets/options/articles/trader-lost-2-500-3-144505063.html",
-"ts": 1798037105
+"url": "https://finnhub.io/api/news?id=c412d4742051b7138daea6f89f6d93ef4dfc1396a8b58031bf067681dc55bf9a",
+"ts": 1797948936,
+"de": "Was ist los mit der Reddit-Aktie?",
+"s": "o",
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-29T02:03+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 12,
@@ -6083,7 +6078,7 @@
 "mean": 2.1818,
 "n": 30
 },
-"at": "2026-12-29T02:03+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "FTNT": {
 "rd": {
@@ -6095,27 +6090,6 @@
 "tk": "FTNT",
 "news": [
 {
-"id": "cb6495b2-849c-3415-9a6b-e60178318a58",
-"t": "Cybersecurity ETFs to Buy Before 2027 as AI Chaos Reshapes Threat Landscape",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-etfs-buy-2027-ai-132100408.html",
-"ts": 1798464060
-},
-{
-"id": "241860ea-8955-3deb-b38d-37d5b996084b",
-"t": "Cisco Stock Rose 42%. Is It Dearer Than Nvidia?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-rose-42-dearer-125629299.html",
-"ts": 1798462589
-},
-{
-"id": "fh144926850",
-"t": "Tech Sector Outlook: 2026 Was Merely A Warning",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=0e8037df2fa0cefb7d9a59b01828445501d9f65051fa03207182206cab06dfa6",
-"ts": 1798454328
-},
-{
 "id": "bbcf968f-c3cc-3ed8-be14-9596ae8c84df",
 "t": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks",
 "src": "24/7 Wall St.",
@@ -6124,13 +6098,6 @@
 "de": "Josh Browns Warnung an Cybersecurity-Aktien: Sie konkurrieren sich gegenseitig in die Steinzeit.",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144886189",
-"t": "What Moved Markets This Week",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=7c13dc8fc69bd9d7163fed8244d0165c5eecf321712d12fc73f4129a5dd337eb",
-"ts": 1798267450
 },
 {
 "id": "a98a2452-9685-3ac6-a8b9-ab59355eaaa9",
@@ -6173,14 +6140,37 @@
 "r": 2
 },
 {
-"id": "88a1a725-091c-3639-93e1-360719ea4156",
-"t": "Palo Alto Stock Closes Above $500 for the First Time, Up 172% in 2026. Buy or Sell?",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-stock-closes-above-123217742.html",
-"ts": 1798201937
+"id": "c9eae8e7-05f7-35c5-aa4d-6cebf77d7fcc",
+"t": "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam — FTNT, PANW Scale New Peaks",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cibr-hack-bug-hit-record-173307628.html",
+"ts": 1798133587,
+"de": "CIBR, HACK und BUG erreichen Rekordhochs; FTNT und PANW markieren neue Höchststände.",
+"s": "p",
+"r": 2
+},
+{
+"id": "635d4301-8d0f-34c7-82ba-8bfb8079ba13",
+"t": "Fortinet (FTNT) Adds Enterprise DLP Capabilities With A UK Security Acquisition",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/articles/fortinet-ftnt-adds-enterprise-dlp-170941667.html",
+"ts": 1798132181,
+"de": "Fortinet ergänzt Enterprise-DLP-Funktionen durch Übernahme eines britischen Sicherheitsunternehmens.",
+"s": "p",
+"r": 4
+},
+{
+"id": "f40f5b30-d235-3e70-945f-e95f52f66adc",
+"t": "AI Hackers Set the Table for Cybersecurity Companies",
+"src": "The Daily Upside",
+"url": "https://finance.yahoo.com/technology/ai/articles/ai-hackers-set-table-cybersecurity-050100500.html",
+"ts": 1798088460,
+"de": "KI-Hacker bereiten den Boden für Cybersecurity-Unternehmen.",
+"s": "p",
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-29T02:03+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "rec": {
 "strongBuy": 3,
 "buy": 9,
@@ -6296,7 +6286,7 @@
 "mean": 2.8864,
 "n": 37
 },
-"at": "2026-12-29T02:03+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "SOFI": {
 "rd": {
@@ -6311,13 +6301,6 @@
 "tk": "SOFI",
 "news": [
 {
-"id": "588265b2-4c6a-3521-a102-c6e66f509e7f",
-"t": "SoFi Technologies vs. Upstart: Which FinTech Stock Is a Better Buy for 2027?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-vs-upstart-fintech-171040887.html",
-"ts": 1798477840
-},
-{
 "id": "9a4f0427-c16c-30f6-828c-e7f6acdd6fb0",
 "t": "SoFi’s CEO Bought $2.25 Million on the Way Down, and He’s Down 23%",
 "src": "24/7 Wall St.",
@@ -6326,41 +6309,6 @@
 "de": "SoFis CEO kaufte für 2,25 Mio. $ beim Kursrückgang; er liegt 23% im Minus.",
 "s": "o",
 "r": 2
-},
-{
-"id": "4dd546cf-d9cc-343d-9429-3e7d1f56f817",
-"t": "3 Fintech Stocks for 2027 as Stablecoins Create Payment Opportunities",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/3-fintech-stocks-2027-stablecoins-142500135.html",
-"ts": 1798467900
-},
-{
-"id": "1c798949-dcd6-3ea1-8b6c-e76898a28466",
-"t": "This Week In Digital Payment - GetOn Launches Revolutionary Global Money App",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/crypto/articles/week-digital-payment-geton-launches-123717326.html",
-"ts": 1798461437
-},
-{
-"id": "3ece3914-b7af-3004-957e-59cc7a6b7e06",
-"t": "Should Investors Hold on to Synchrony Stock Now Amid Loan Growth?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/investors-hold-synchrony-stock-now-123400574.html",
-"ts": 1798461240
-},
-{
-"id": "6e5f705c-b514-44f3-9427-589f1b329bd4",
-"t": "Best high-yield savings interest rates today, Monday, December 28, 2026: Earn up to 4.6% APY with multiple offers",
-"src": "Yahoo Personal Finance",
-"url": "https://finance.yahoo.com/personal-finance/banking/article/best-high-yield-savings-interest-rates-today-monday-december-28-2026-earn-up-to-46-apy-with-multiple-offers-110000844.html",
-"ts": 1798455600
-},
-{
-"id": "eebcf96c-25cb-33c7-9287-34a150e2c4d0",
-"t": "Robinhood's CEO Could Get $17.3 Billion. Buy The Stock?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/robinhoods-ceo-could-17-3-155507312.html",
-"ts": 1798386907
 },
 {
 "id": "a54c1ab4-5c9f-35ac-b14d-0528359b1a28",
@@ -6383,14 +6331,27 @@
 "r": 2
 },
 {
-"id": "8b304011-eb47-31fe-8faa-3a7eadc0c1c2",
-"t": "Here is What to Know Beyond Why SoFi Technologies, Inc. (SOFI) is a Trending Stock",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-sofi-technologies-130005186.html",
-"ts": 1798203605
+"id": "c309e202-e2e4-383a-93ba-ed591e6e449d",
+"t": "Why It’s Time to Buy the Pullback in SoFi Stock",
+"src": "Barchart",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-time-buy-pullback-sofi-123712829.html",
+"ts": 1798115832,
+"de": "Warum jetzt Zeit ist, den Rücksetzer der SoFi-Aktie zum Kauf zu nutzen.",
+"s": "p",
+"r": 2
+},
+{
+"id": "fh144855062",
+"t": "SoFi (SOFI) Stock May Look Fully Priced On Capital Returns",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=98b7268b5a98ed734dce7468975cf5178af07f51bf5ecc4f6073dfedb7eea1ee",
+"ts": 1798035046,
+"de": "SoFi-Aktie wirkt bei den Kapitalrückflüssen möglicherweise voll bewertet.",
+"s": "n",
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-29T02:03+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 10,
@@ -6478,7 +6439,7 @@
 "mean": 2.5,
 "n": 22
 },
-"at": "2026-12-29T02:03+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "AXON": {
 "rd": {
@@ -6590,7 +6551,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T02:03+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 15,
@@ -6678,7 +6639,7 @@
 "mean": 1.7273,
 "n": 20
 },
-"at": "2026-12-29T02:03+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "IREN": {
 "rd": {
@@ -14201,7 +14162,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T02:03+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "rec": {
 "strongBuy": 3,
 "buy": 9,
@@ -14281,7 +14242,7 @@
 },
 "yfund": {
 "pf": 16.8483,
-"pe": 21.8627,
+"pe": 21.7663,
 "mc": 22329434112.0,
 "nm": 13.945,
 "gm": 31.523,
@@ -14296,7 +14257,7 @@
 "mean": 2.3636,
 "n": 10
 },
-"at": "2026-12-29T02:03+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "P911.DE": {
 "rd": {
@@ -15325,7 +15286,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-29T02:03+00:00",
+"newsAsOf": "2026-12-29T04:58+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 14,
@@ -15398,7 +15359,7 @@
 "mean": 1.6818,
 "n": 21
 },
-"at": "2026-12-29T02:03+00:00"
+"at": "2026-12-29T04:58+00:00"
 },
 "META": {
 "rd": {
