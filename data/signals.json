@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T06:10:08+00:00",
- "count": 15,
+ "updated": "2026-12-30T10:00:32+00:00",
+ "count": 12,
  "signals": [
   {
    "tk": "AMD",
@@ -30,7 +30,7 @@
    "tk": "ALV",
    "name": "Allianz",
    "type": "setup",
-   "text": "Setup: -0.1 % zum 52W-Hoch, über SMA 50/200"
+   "text": "Setup: +0.0 % zum 52W-Hoch, über SMA 50/200"
   },
   {
    "tk": "FROG",
@@ -73,24 +73,6 @@
    "name": "IonQ",
    "type": "volumen",
    "text": "Handelsvolumen 2,6× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
-  },
-  {
-   "tk": "APLD",
-   "name": "Applied Digital",
-   "type": "earnings",
-   "text": "Earnings am 05.01.2027 (in 6 Tagen)"
-  },
-  {
-   "tk": "HIVE",
-   "name": "HIVE Digital Technologies",
-   "type": "trendbruch",
-   "text": "Trendbruch: Schluss unter SMA 50 (1.59)"
-  },
-  {
-   "tk": "EZJ",
-   "name": "easyJet plc",
-   "type": "setup",
-   "text": "Setup: -0.6 % zum 52W-Hoch, über SMA 50/200"
   }
  ],
  "actions": [
@@ -255,13 +237,13 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Abwärtstrend, 55 % unter 52W-Hoch"
+    "Abwärtstrend, 56 % unter 52W-Hoch"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.66
+   "rvol": 0.12
   },
   {
    "tk": "SNDK",
@@ -771,13 +753,13 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 0,1 % unter 52W-Hoch"
+    "Neues 52W-Hoch – Ausbruch"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 457,09 (-5,9 %)",
-   "stop": 457.092,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 458,33 (-6,0 %)",
+   "stop": 458.328,
    "new": false,
    "val": "fair",
-   "rvol": 0.58
+   "rvol": 0.08
   },
   {
    "tk": "FROG",
@@ -899,5 +881,24 @@
   }
  ],
  "note": "Regelbasierte Signale aus Kursdaten, keine Anlageberatung.",
- "failed": []
+ "failed": [
+  "GLXY",
+  "DOCN",
+  "RKLB",
+  "CRWV",
+  "APLD",
+  "AMAT",
+  "ULTA",
+  "MARA",
+  "CLSK",
+  "RIOT",
+  "HIVE",
+  "CORZ",
+  "ECHO",
+  "BABA",
+  "HYNIX",
+  "LNVGY",
+  "EZJ",
+  "KTOS"
+ ]
 }
