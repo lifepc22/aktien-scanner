@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T17:04:08+00:00",
+"updated": "2026-12-30T17:33:18+00:00",
 "av": {
 "date": "2026-12-30",
 "used": 2,
@@ -247,20 +247,20 @@
 ]
 },
 "batch": [
-"ALV",
-"AXON",
-"BR",
-"DDOG",
-"FTNT",
-"HOOD",
-"LRCX",
-"NET",
-"NFLX",
-"ORCL",
-"PTC",
-"RDDT",
-"RHM",
-"SOFI"
+"AKAM",
+"ALAB",
+"AMZN",
+"BE",
+"CSCO",
+"DELL",
+"GOOGL",
+"IBM",
+"IONQ",
+"IREN",
+"MRVL",
+"SNDK",
+"SNOW",
+"STRL"
 ],
 "stocks": {
 "MU": {
@@ -1619,6 +1619,46 @@
 "tk": "AMZN",
 "news": [
 {
+"id": "a4eb2f7c-5038-3d8e-821d-bd31a9808e2f",
+"t": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/amazon-keeps-raising-rent-nvidia-165111087.html",
+"ts": 1798649471,
+"de": "Amazon erhöht die Miete für Nvidia-Chips, nicht aber für eigene Chips.",
+"s": "o",
+"r": 2
+},
+{
+"id": "71a8cf74-2c3c-3f71-8a7a-2ce184b3e293",
+"t": "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/apple-amazon-went-worst-first-162002387.html",
+"ts": 1798647602,
+"de": "Apple und Amazon sind in den \"Magnificent Seven\" vom Schlusslicht zum Spitzenreiter aufgestiegen.",
+"s": "p",
+"r": 2
+},
+{
+"id": "0aa91c33-3b0b-3c0e-a3d6-a4326462e30e",
+"t": "Voters Sided Against Data Centers in 40 of 41 Ballot Measures. That’s a Risk to Nvidia’s Buyers",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/articles/voters-sided-against-data-centers-161143462.html",
+"ts": 1798647103,
+"de": "Wähler stimmten in 40 von 41 Volksabstimmungen gegen Rechenzentren, ein Risiko für Nvidia-Kunden.",
+"s": "n",
+"r": 2
+},
+{
+"id": "a19a9a62-6218-3c4e-a71e-22357df91f5e",
+"t": "Tesla Is Down 11% in 2026 While Amazon Is Up 21%: Which Is the Better Buy?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-down-11-2026-while-150902990.html",
+"ts": 1798643342,
+"de": "Tesla im Jahr 2026 minus 11%, Amazon plus 21%: Welche Aktie ist der bessere Kauf?",
+"s": "p",
+"r": 2
+},
+{
 "id": "b096798a-1920-3d07-b48a-936926faded9",
 "t": "‘That Could Be Very Bad for Anthropic,’ Says Ed Yardeni. The Stock Has Soared 67% in a Month. Here’s the New Threat He Sees",
 "src": "24/7 Wall St.",
@@ -1671,37 +1711,9 @@
 "src": "Yahoo",
 "url": "https://finnhub.io/api/news?id=c92410f5d65a0628de8a271fd749f16d00f965e5108e0e11b44cec1a8aaabb2f",
 "ts": 1798632000
-},
-{
-"id": "98556637-9159-3bd4-8dba-0d1d66eaf441",
-"t": "Amazon Faces Potential $12.6 Billion Blow in California Trial",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-faces-potential-12-6-115014913.html",
-"ts": 1798631414
-},
-{
-"id": "0b64700d-fb51-3c6c-b7c7-a87bbd55789d",
-"t": "Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It?",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-amazon-stock-112859565.html",
-"ts": 1798630139
-},
-{
-"id": "02fd0e6e-0437-3825-93b6-fd1042fe9521",
-"t": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-predicted-amazon-breakout-111733921.html",
-"ts": 1798629453
-},
-{
-"id": "0d47915c-5c3d-3adc-81b2-6eb8e9fa1562",
-"t": "The Trade Desk Is Down 63% From Its January High. What Will It Take to Get Back to $40?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/trade-desk-down-63-january-110629450.html",
-"ts": 1798628789
 }
 ],
-"newsAsOf": "2026-12-30T15:03+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1791,19 +1803,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 0.48,
+"vol": 0.46,
 "oi": 0.65,
-"pv": 12007,
-"cv": 25164,
+"pv": 64035,
+"cv": 138056,
 "po": 68157,
 "co": 104556,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 25.0719,
-"pe": 22.156,
-"mc": 2963557842944.0,
+"pf": 24.9987,
+"pe": 22.0735,
+"mc": 2954906042368.0,
 "nm": 16.901,
 "gm": 51.374,
 "rg": 12.1,
@@ -1817,7 +1829,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-30T15:03+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1831,6 +1843,86 @@
 },
 "tk": "GOOGL",
 "news": [
+{
+"id": "5e4d898d-3489-3b1d-a236-036d50a1b424",
+"t": "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes",
+"src": "Reuters",
+"url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
+"ts": 1798651300,
+"de": "Wall Street schwankt, da die KI-Erholung vor den Fed-Protokollen an Schwung verliert.",
+"s": "n",
+"r": 2
+},
+{
+"id": "992aa6d7-f986-3dc8-975a-67abc073a394",
+"t": "Billionaire Investor Stanley Druckenmiller Eliminated His Fund's Position in Alphabet and Piled Into a Stock That Is Positioning Itself Like Shopify But for Videogames",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-investor-stanley-druckenmiller-eliminated-170502148.html",
+"ts": 1798650302,
+"de": "Milliardär Stanley Druckenmiller trennte sich von seiner Alphabet-Position und kaufte eine Videospielaktie.",
+"s": "n",
+"r": 2
+},
+{
+"id": "01b691f4-dbbe-35a3-9387-f8af3cec2088",
+"t": "Update: Market Chatter: FBI to Investigate Cyber Attack Into Google's Gemini AI Testing Environment",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-fbi-investigate-cyber-170449536.html",
+"ts": 1798650289,
+"de": "Update: FBI soll Cyberangriff auf Googles Gemini-KI-Testumgebung untersuchen.",
+"s": "n",
+"r": 4
+},
+{
+"id": "fh144955959",
+"t": "Zscaler Soars 6%, Palo Alto Up 5% as FBI Probes Theft of Google’s Gemini Code",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=fc05d23d61de03ecccf66d547e44ec786a18fc8e243b79bc53507aae373755b3",
+"ts": 1798644465,
+"de": "Zscaler steigt 6%, Palo Alto 5%, da das FBI den Diebstahl von Googles Gemini-Code untersucht.",
+"s": "o",
+"r": 3
+},
+{
+"id": "fh144955911",
+"t": "Google's AI Chip Production Could Catch Nvidia's Next Year",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=d70989da2f4e5e75af8abc908909c63a6a45900a472568c658e10d8ab213e097",
+"ts": 1798644321,
+"de": "Googles KI-Chipproduktion könnte nächstes Jahr die von Nvidia überholen.",
+"s": "p",
+"r": 3
+},
+{
+"id": "fh144955901",
+"t": "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=d85ffade0d137195b96d562f148718fac4de1cc8f1d8429f05bf0eb8c32763ef",
+"ts": 1798643264,
+"de": "Cybersicherheitswerte steigen, nachdem Alphabet einen Einbruch bei Google Gemini gemeldet hat.",
+"s": "n",
+"r": 4
+},
+{
+"id": "fh144955963",
+"t": "Own Alphabet? Watch Its Cash, Not The Gemini Breach",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=33bed2000bf58d8be6196ddaa2c4a6d2ee8e8dafa2116642518e9fa81a13b5a1",
+"ts": 1798642526,
+"de": "Alphabet kaufen? Auf den Cashflow achten, nicht auf den Gemini-Einbruch.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144955921",
+"t": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=3b02e233bbe47259ea4f8950678bdf94a724749b2324c6b9328c0c4b44377540",
+"ts": 1798642359,
+"de": "Google plant nun, 2027 so viele KI-Chips wie Nvidia zu bauen.",
+"s": "p",
+"r": 4
+},
 {
 "id": "fh144954914",
 "t": "Google Confirms Hacker Stole Code From 2 Gemini AI Models",
@@ -1850,74 +1942,9 @@
 "de": "Google und Wyoming von Cyberangriffen getroffen, während TRWD in den Cybersicherheitssektor expandiert.",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144954870",
-"t": "Musk, Altman and Amodei to Face Congress Over AI Regulation",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=5610f7f8a2aff7a0e5b4523b9388356acd304b3c3baed8e25ef50a1c459b8891",
-"ts": 1798637328,
-"de": "Musk, Altman und Amodei sollen vor dem Kongress zur KI-Regulierung aussagen.",
-"s": "o",
-"r": 3
-},
-{
-"id": "fh144954892",
-"t": "Why Broadcom Bankrolling Oracle’s Chip Purchases for OpenAI Would Matter",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=540aa2d9f45beff12ea0b69b446f084a671efe74085bebb0aa041eb60e000980",
-"ts": 1798636261,
-"de": "Warum es wichtig wäre, dass Broadcom Oracles Chipkäufe für OpenAI finanziert.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144954898",
-"t": "About 1 Billion Anthropic Shares Unlock by Feb. 2. Who Buys the Unlocked Shares?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=12425feff9fe1c01786e5b15b3871367d1b4d50ff0d6b7800cc5285b9e6cf905",
-"ts": 1798636017,
-"de": "Etwa 1 Milliarde Anthropic-Aktien werden bis 2. Feb. freigegeben. Wer kauft die freigegebenen Aktien?",
-"s": "n",
-"r": 2
-},
-{
-"id": "a0726050-279a-4b65-87b6-8615cadfd050",
-"t": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/wyomings-cyberattack-emergency-puts-cybersecurity-stocks-in-the-spotlight-122933664.html",
-"ts": 1798633773
-},
-{
-"id": "4bd86cad-5e89-3dc3-bc7b-6332d8e175c4",
-"t": "Cybersecurity stocks rise premarket as AI-driven attacks escalate",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rise-premarket-ai-122451428.html",
-"ts": 1798633491
-},
-{
-"id": "f6cbc2c2-7eed-331e-b5f1-4045c58ec89b",
-"t": "Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-zuckerberg-pichai-amodei-121310835.html",
-"ts": 1798632790
-},
-{
-"id": "b69d2880-a7ec-34e9-9733-a92756aa5495",
-"t": "Big AI Companies Are “Accumulating Power Like No One’s Ever Seen Before.” Alphabet and Meta Holders Should Expect Antitrust Heat",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/big-ai-companies-accumulating-power-120628989.html",
-"ts": 1798632388
-},
-{
-"id": "fh144954076",
-"t": "The Trade Desk Is Down 63% From Its January High. What Will It Take to Get Back to $40?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=057bfe7758538d6260de3f9efde134e29d667d015f255d3e853d2f260ab531c9",
-"ts": 1798628789
 }
 ],
-"newsAsOf": "2026-12-30T15:03+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1986,19 +2013,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 0.6,
+"vol": 0.83,
 "oi": 0.65,
-"pv": 14581,
-"cv": 24326,
+"pv": 53745,
+"cv": 64414,
 "po": 71633,
 "co": 109507,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 18.3501,
-"pe": 14.8204,
-"mc": 3489159970816.0,
+"pf": 18.2421,
+"pe": 14.7486,
+"mc": 3468627804160.0,
 "nm": 50.031,
 "gm": 60.857,
 "rg": 24.7,
@@ -2012,7 +2039,7 @@
 "mean": 1.4098,
 "n": 56
 },
-"at": "2026-12-30T15:03+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "TSLA": {
 "rd": {
@@ -2611,6 +2638,36 @@
 "tk": "CSCO",
 "news": [
 {
+"id": "f257b707-10df-336a-8f41-c9bbe8628755",
+"t": "Arista Stock Prices In Growth Management Expects To Slow",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/arista-stock-prices-growth-management-164008061.html",
+"ts": 1798648808,
+"de": "Arista-Aktien steigen, doch das Management erwartet ein langsameres Wachstum.",
+"s": "n",
+"r": 3
+},
+{
+"id": "c8be7528-1ce4-3b07-ac6a-5fb8bf893022",
+"t": "Cisco Stock Leads a Surprising Wall Street Shift for 2027",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-leads-surprising-wall-153232546.html",
+"ts": 1798644752,
+"de": "Cisco-Aktie führt einen überraschenden Wall-Street-Wechsel für 2027 an.",
+"s": "p",
+"r": 2
+},
+{
+"id": "6394b8bd-3356-3b85-9cef-418264b564da",
+"t": "Cisco Stock Finally Beat Its Dot-Com Peak… Sort Of",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-finally-beat-dot-150820818.html",
+"ts": 1798643300,
+"de": "Cisco-Aktie hat ihren Dotcom-Höchststand endlich übertroffen, wenn auch nur bedingt.",
+"s": "p",
+"r": 2
+},
+{
 "id": "52fde4c6-d385-3244-b589-59d283b8ce62",
 "t": "Cisco Stock Passes HSBC's $133 Target. Where Does Growth Come From Now?",
 "src": "GuruFocus.com",
@@ -2658,7 +2715,7 @@
 "ts": 1798565771
 }
 ],
-"newsAsOf": "2026-12-30T15:03+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -2748,19 +2805,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 0.58,
+"vol": 0.53,
 "oi": 0.77,
-"pv": 3984,
-"cv": 6875,
+"pv": 10554,
+"cv": 20039,
 "po": 155215,
 "co": 200507,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 22.8548,
-"pe": 36.7704,
-"mc": 545070284800.0,
+"pf": 22.9281,
+"pe": 36.8883,
+"mc": 546817540096.0,
 "nm": 22.341,
 "gm": 64.074,
 "rg": 24.4,
@@ -2774,7 +2831,7 @@
 "mean": null,
 "n": 24
 },
-"at": "2026-12-30T15:03+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "INTC": {
 "rd": {
@@ -3353,6 +3410,46 @@
 "tk": "SNDK",
 "news": [
 {
+"id": "d87b9acb-7a25-3adb-97b1-58a4cb5f4cdd",
+"t": "TrendForce Sees NAND Prices Falling 3% to 8% and a 2027 Oversupply. Sandisk Feels It Before Micron’s AI Memory Does",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-nand-prices-falling-161138237.html",
+"ts": 1798647098,
+"de": "TrendForce erwartet NAND-Preise 3% bis 8% fallend und 2027 Überangebot; Sandisk spürt es früher.",
+"s": "n",
+"r": 4
+},
+{
+"id": "31dcde49-636d-3fe8-987a-d328b2433201",
+"t": "‘Its Shares Could Rebound the Most in the Sector,’ Says Shinhan’s Kim Hyung-tae. SK Hynix Has Fallen 30% Since July. Here’s What It Means for a 60-Year-Old With $150,000 in SK Hynix",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/shares-could-rebound-most-sector-155420953.html",
+"ts": 1798646060,
+"de": "Shinhan-Analyst Kim Hyung-tae: Aktien könnten in der Branche am stärksten steigen; SK Hynix seit Juli 30% gefallen.",
+"s": "p",
+"r": 3
+},
+{
+"id": "14fac3c1-0361-3f2a-8536-15b779efd187",
+"t": "Sandisk Was the Second-Best S&P 500 Performer in 2026. Can It Be the Best in 2027?",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-second-best-p-500-153601703.html",
+"ts": 1798644961,
+"de": "Sandisk war 2026 der zweitbeste S&P-500-Wert; kann es 2027 der beste sein?",
+"s": "p",
+"r": 2
+},
+{
+"id": "7aa78d94-7bd0-3d0a-b36b-59cf15bc8839",
+"t": "Micron Director MaryAnn Wright Sold Nearly $4 Million of Stock Last Week. Now the Memory Giant Has Fallen 7% in a Week as a China Chip Deadline Looms",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/micron-director-maryann-wright-sold-150220649.html",
+"ts": 1798642940,
+"de": "Micron-Direktorin verkaufte fast 4 Mio. Dollar Aktien; Chipwert 7% gefallen vor China-Frist.",
+"s": "n",
+"r": 2
+},
+{
 "id": "952dd1a2-c6d6-32c6-b39b-0673416d69c1",
 "t": "Sandisk Stock Is Down 70% As Flash Prices Could Drop 8% Next Quarter",
 "src": "24/7 Wall St.",
@@ -3383,6 +3480,26 @@
 "r": 2
 },
 {
+"id": "fh144956604",
+"t": "Sandisk Is Helping To Scale Inference",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=177e93a4b2600c5855d1b5ee414745c671277f4865b398c589dfffdc5531df91",
+"ts": 1798630539,
+"de": "Sandisk hilft, KI-Inferenz zu skalieren.",
+"s": "p",
+"r": 2
+},
+{
+"id": "fh144955125",
+"t": "From SanDisk’s 192% Surge to SK Hynix’s 30% Slump: The Winners and Losers of 2026's AI Chip Boom",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=fb7caedebf17686fbc1621ae6f42cabcfb9acf39392758a3f73751f9e288f5fe",
+"ts": 1798630205,
+"de": "Von Sandisks 192%-Anstieg zu SK Hynix' 30%-Einbruch: Gewinner und Verlierer des KI-Chip-Booms 2026.",
+"s": "o",
+"r": 2
+},
+{
 "id": "4fbe3b74-36cd-308d-ae62-5f997c24d8fb",
 "t": "Agentic and Physical AI Are “the Biggest Drivers of NAND Consumption,” Says Lam Research. The 2028 NAND Glut Could Vanish",
 "src": "TIKR",
@@ -3391,56 +3508,9 @@
 "de": "Lam Research: Agentische und physische KI sind „die größten Treiber des NAND-Verbrauchs“; 2028-Überangebot könnte verschwinden.",
 "s": "p",
 "r": 3
-},
-{
-"id": "cfb57e01-f038-3262-978e-f631259b4b15",
-"t": "TrendForce Sees Flash Prices Falling Up to 8%. Sandisk Has 56% Exposed",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-flash-prices-falling-211937605.html",
-"ts": 1798579177,
-"de": "TrendForce erwartet Flash-Preisrückgang um bis zu 8 %, Sandisk ist zu 56 % exponiert",
-"s": "n",
-"r": 4
-},
-{
-"id": "d9f4f1c9-730c-394c-a58f-76cc28c84208",
-"t": "5 Memory Stocks Are Down 39% to 70% From Their Highs. Which Is the Best Buy Now?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/5-memory-stocks-down-39-190829792.html",
-"ts": 1798571309,
-"de": "Fünf Speicheraktien liegen 39 bis 70 % unter ihren Hochs: Welche ist jetzt der beste Kauf?",
-"s": "o",
-"r": 2
-},
-{
-"id": "7c161b84-0e25-409a-8dc2-f1b7d1a4d4e0",
-"t": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
-"ts": 1798567135
-},
-{
-"id": "d00f2e0a-6ccc-36db-b636-62130ac71f97",
-"t": "SanDisk Has $10.5B Left in Buybacks—Here’s the Contrarian Math",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-10-5b-left-buybacks-174738143.html",
-"ts": 1798566458,
-"de": "SanDisk hat noch 10,5 Milliarden Dollar für Aktienrückkäufe: Die antizyklische Rechnung",
-"s": "p",
-"r": 3
-},
-{
-"id": "bc0d733c-2ad6-343f-ae2e-7708455c7ba5",
-"t": "Prediction: Sandisk Stock Will Be Worth This Much by Year-end 2027.",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/prediction-sandisk-stock-worth-much-165002173.html",
-"ts": 1798563002,
-"de": "Prognose: So viel wird die Sandisk-Aktie zum Jahresende 2027 wert sein",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T15:03+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3530,19 +3600,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 1.13,
+"vol": 0.99,
 "oi": 0.91,
-"pv": 52363,
-"cv": 46418,
-"po": 1088703,
+"pv": 82467,
+"cv": 83295,
+"po": 1088706,
 "co": 1195776,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 2.4942,
-"pe": 5.8923,
-"mc": 100274151424.0,
+"pf": 2.4396,
+"pe": 5.509,
+"mc": 98077212672.0,
 "nm": 67.039,
 "gm": 79.952,
 "rg": 377.9,
@@ -3556,7 +3626,7 @@
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-30T15:03+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "FROG": {
 "rd": {
@@ -6489,6 +6559,26 @@
 "tk": "IREN",
 "news": [
 {
+"id": "8e577076-19ec-3e7c-be94-86e74d1e5328",
+"t": "Cipher Digital COO Patrick Kelly Sold About $750,000 of Stock Last Week. Today Cipher Is Falling 5% as Its Anthropic Rally Fades",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cipher-digital-coo-patrick-kelly-165215344.html",
+"ts": 1798649535,
+"de": "Cipher-COO Patrick Kelly verkaufte Aktien für etwa 750.000 Dollar; Aktie fällt 5% nach Anthropic-Rally.",
+"s": "n",
+"r": 3
+},
+{
+"id": "09e898d6-e0cb-3cca-9ffd-ab535bfb464e",
+"t": "Is Cantor Fitzgerald Wrong to Give Up on Nebius? Wall Street Still Sees $218",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cantor-fitzgerald-wrong-nebius-wall-155343502.html",
+"ts": 1798646023,
+"de": "Liegt Cantor Fitzgerald bei Nebius falsch? Wall Street sieht weiter 218 Dollar.",
+"s": "o",
+"r": 2
+},
+{
 "id": "d06e9057-9877-385c-a92f-c9c6e66f9632",
 "t": "Why Is IREN (IREN) Building A 1.2 GW AI Campus In Texas?",
 "src": "Simply Wall St.",
@@ -6519,24 +6609,14 @@
 "r": 2
 },
 {
-"id": "66153a1e-f870-3f22-abcb-1899e20c4bbc",
-"t": "Will Iren Ever Return to Its All-Time High?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/iren-ever-return-time-high-025002940.html",
-"ts": 1798512602,
-"de": "Wird IREN jemals wieder sein Allzeithoch erreichen?",
-"s": "o",
-"r": 2
-},
-{
-"id": "552cdeca-fecf-369b-bf7b-fcf7398e0374",
+"id": "fh144936911",
 "t": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future.",
-"src": "Barchart",
-"url": "https://finance.yahoo.com/technology/ai/articles/beaten-down-neocloud-stock-could-220826764.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=db997f8243faefaf896ce1c08e7a0e81e85be27aad240ac53c8c1db6cc2b44a6",
 "ts": 1798495706,
-"de": "Diese angeschlagene NeoCloud-Aktie könnte sich bis 2027 verdreifachen; Microsoft und Nvidia investieren Milliarden in ihre KI-Zukunft.",
+"de": "Dieser am Boden liegende NeoCloud-Wert könnte bis 2027 verdreifachen; Microsoft und Nvidia investieren Milliarden.",
 "s": "p",
-"r": 3
+"r": 2
 },
 {
 "id": "fh144939688",
@@ -6577,19 +6657,9 @@
 "de": "Strategy fällt um 4 %, da Bitcoin unter 50.000 Dollar rutscht; Schiff kritisiert Saylor",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144927422",
-"t": "IREN Builds on Managed AI Services: Can It Scale Further?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=e5d9387f4457d48bfc3f0156e332324a11137e156f12df310e5373fcab7eca70",
-"ts": 1798462800,
-"de": "IREN baut gemanagte KI-Dienste aus: Kann es weiter skalieren?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T14:33+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 15,
@@ -6636,19 +6706,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 0.39,
+"vol": 0.35,
 "oi": 0.46,
-"pv": 41428,
-"cv": 105027,
+"pv": 20825,
+"cv": 60304,
 "po": 418471,
 "co": 912757,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 51.4444,
+"pf": 49.4448,
 "pe": null,
-"mc": 5894324224.0,
+"mc": 5665213440.0,
 "nm": -194.332,
 "gm": 73.424,
 "rg": -5.0,
@@ -6662,7 +6732,7 @@
 "mean": 1.5454,
 "n": 21
 },
-"at": "2026-12-30T14:33+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "MRVL": {
 "rd": {
@@ -6677,6 +6747,26 @@
 "tk": "MRVL",
 "news": [
 {
+"id": "d1f0417c-a87f-3f3b-8db3-8514b3f3dac6",
+"t": "Optical Module Makers Reportedly Raise 1.6T Prices 25% to 30% on a DSP Shortage. That’s Great News for Marvell",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/optical-module-makers-reportedly-raise-152606526.html",
+"ts": 1798644366,
+"de": "Optikmodul-Hersteller sollen 1.6T-Preise wegen DSP-Engpass um 25 bis 30 % erhöhen, gute Nachricht für Marvell",
+"s": "p",
+"r": 3
+},
+{
+"id": "6ae8de60-098b-3d44-9913-d2521e641046",
+"t": "Why Marvell Technology (MRVL) Doubters Were Wrong Before A 84% Gain",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-marvell-technology-mrvl-doubters-120833598.html",
+"ts": 1798632513,
+"de": "Warum Zweifler an Marvell Technology vor einem Kursanstieg von 84 % falsch lagen",
+"s": "p",
+"r": 2
+},
+{
 "id": "a90359a0-e896-3a14-8bfd-e8daecd6b98e",
 "t": "Broadcom CEO Hock Tan Sold $17 Million of Stock Last Week. The Shares Have Surged 29% in a Month. Should Investors Worry?",
 "src": "24/7 Wall St.",
@@ -6687,24 +6777,14 @@
 "r": 2
 },
 {
-"id": "2889b8eb-1f4c-35e9-aa85-8a04825d5a1b",
+"id": "fh144942075",
 "t": "Why Marvell's UALink Retreat Is Not Bad News",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/why-marvells-ualink-retreat-not-153503259.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=72d1109706d40d3be6531f3c5df3e618344a41fd735da7565301e2537d74e6d2",
 "ts": 1798558503,
-"de": "Warum der UALink-Rückzug von Marvell keine schlechte Nachricht ist.",
+"de": "Warum Marvells Rückzug von UALink nicht schlecht ist",
 "s": "p",
 "r": 3
-},
-{
-"id": "8a1b6f34-b82e-32af-a109-361c3fb25b32",
-"t": "Astera Labs Is Down 58% From Its June High. What Will It Take to Get Back to $490?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-down-58-june-151435482.html",
-"ts": 1798557275,
-"de": "Astera Labs 58% unter dem Juni-Hoch: Was braucht es für 490 Dollar?",
-"s": "n",
-"r": 2
 },
 {
 "id": "b2bd2457-14e2-33ef-9620-0d572c88ac1c",
@@ -6765,19 +6845,9 @@
 "de": "Drei Gründe, Ihre Marvell-Position zu überdenken",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144940370",
-"t": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=3b7b39cf024e4195619f18a294607c79af22a6e2ed2cf8856928299732a98503",
-"ts": 1798465638,
-"de": "Broadcom, Marvell oder Google? Michael Burry wählt einen Gewinner bei Nvidias Rückgang",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T14:33+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 33,
@@ -6867,19 +6937,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 2.11,
+"vol": 1.25,
 "oi": 0.99,
-"pv": 19701,
-"cv": 9322,
+"pv": 15346,
+"cv": 12269,
 "po": 239969,
 "co": 243544,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 18.5128,
-"pe": 100.2687,
-"mc": 144272883712.0,
+"pf": 18.3178,
+"pe": 99.2125,
+"mc": 142753103872.0,
 "nm": 13.595,
 "gm": 52.532,
 "rg": 52.1,
@@ -6893,7 +6963,7 @@
 "mean": null,
 "n": 38
 },
-"at": "2026-12-30T14:33+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "DELL": {
 "rd": {
@@ -6908,6 +6978,16 @@
 "tk": "DELL",
 "news": [
 {
+"id": "8b953c82-42c8-3b6b-869e-b34e6ad3b871",
+"t": "SpaceX Is “the Largest Single Customer of NVIDIA,” per David Faber. One Buyer Now Swings Nvidia’s Estimates",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/spacex-largest-single-customer-nvidia-130655153.html",
+"ts": 1798636015,
+"de": "SpaceX ist laut David Faber der größte Einzelkunde von Nvidia und beeinflusst deren Schätzungen",
+"s": "o",
+"r": 2
+},
+{
 "id": "28c4f9de-8c8c-3fae-90b0-debf104e533f",
 "t": "Jim Cramer: “Many Think” DRAM Prices “Are Peaking.” Micron’s Long-Term Contracts Have to Stop Another 2023",
 "src": "TIKR",
@@ -6915,6 +6995,16 @@
 "ts": 1798629399,
 "de": "Cramer: Viele denken, DRAM-Preise erreichen ihren Höhepunkt.",
 "s": "o",
+"r": 2
+},
+{
+"id": "5426c6fc-25fa-34be-9a5e-97b927906dea",
+"t": "How Everpure's Hyperscaler Business Drives Long-Term Revenue Growth",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/technology/articles/everpures-hyperscaler-business-drives-long-111600666.html",
+"ts": 1798629360,
+"de": "Wie das Hyperscaler-Geschäft von Everpure langfristiges Umsatzwachstum antreibt",
+"s": "p",
 "r": 2
 },
 {
@@ -6928,12 +7018,22 @@
 "r": 4
 },
 {
-"id": "88eb9945-30d4-34d8-8d16-5e439cae0564",
+"id": "fh144954030",
+"t": "Nvidia’s $549 RTX 5070 Now Sells for $919 as AI “Servers Reportedly Come First.” Memory Pricing Has Reached Gamers",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=1e1b9957ccf24e50a5c88b769f362b80eef41a45c6a6b8d4157ffc186be7d69e",
+"ts": 1798609383,
+"de": "Nvidias RTX 5070 kostet jetzt 919 $ statt 549 $, da Server laut Berichten zuerst beliefert werden",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144945944",
 "t": "Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/scott-bessent-america-investment-supercycle-234847300.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=335e6819599df5b9cb7a8944de3fd7c205e7248ff4e959a5c8dcfa499513e3e7",
 "ts": 1798588127,
-"de": "Bessent: Amerikas Investitionszyklus läuft auf Hochtouren, Dell und Nvidia profitieren",
+"de": "Scott Bessent: Amerikas Investitionszyklus ist in vollem Gang, Dell und Nvidia profitieren",
 "s": "p",
 "r": 2
 },
@@ -6976,39 +7076,9 @@
 "de": "Micron und Sandisk: Übergewinne spiegeln Hyperscaler-Ausgaben, laut Josh Brown.",
 "s": "o",
 "r": 2
-},
-{
-"id": "1de2b864-b724-38b2-9d42-30e1af99e146",
-"t": "The Zacks Analyst Blog Highlights Dell Technologies, Sandisk, Lattice Semiconductor and CrowdStrike",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-dell-124800726.html",
-"ts": 1798548480,
-"de": "Zacks-Analystenblog hebt Dell Technologies, Sandisk, Lattice und CrowdStrike hervor",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144934557",
-"t": "Why Dell Technologies Stock Got Mashed on Monday",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=4f81d0f452929d3a70cc8c5111e8a341e7916e67fcd3e7fb66db87da84b6008e",
-"ts": 1798503354,
-"de": "Warum die Dell-Aktie am Montag unter die Räder kam",
-"s": "n",
-"r": 3
-},
-{
-"id": "fh144930661",
-"t": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=b99fb996ba92f50735372e9f426c9fa186079c6eeba5ed3fc0e23b84fbd9ae58",
-"ts": 1798498234,
-"de": "US-Chip-Kontrollen am Scheideweg: Ist Washington auf das Kommende vorbereitet?",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-30T14:33+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 17,
@@ -7098,19 +7168,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 0.71,
+"vol": 1.04,
 "oi": 1.31,
-"pv": 17513,
-"cv": 24776,
+"pv": 9946,
+"cv": 9542,
 "po": 151871,
 "co": 115792,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 10.3753,
-"pe": 15.2787,
-"mc": 225974288384.0,
+"pf": 10.3029,
+"pe": 15.172,
+"mc": 224396754944.0,
 "nm": 8.655,
 "gm": 20.131,
 "rg": 103.4,
@@ -7124,7 +7194,7 @@
 "mean": 1.8333,
 "n": 26
 },
-"at": "2026-12-30T14:33+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "AKAM": {
 "rd": {
@@ -7239,7 +7309,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T14:33+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 12,
@@ -7308,19 +7378,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 0.69,
+"vol": 0.31,
 "oi": 0.77,
-"pv": 1246,
-"cv": 1793,
+"pv": 1092,
+"cv": 3509,
 "po": 31837,
 "co": 41493,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 18.4373,
-"pe": 49.5331,
-"mc": 18360373248.0,
+"pf": 18.5988,
+"pe": 49.9669,
+"mc": 18521188352.0,
 "nm": 8.836,
 "gm": 56.393,
 "rg": 6.4,
@@ -7334,7 +7404,7 @@
 "mean": 2.16,
 "n": 22
 },
-"at": "2026-12-30T14:33+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "SNOW": {
 "rd": {
@@ -7348,6 +7418,26 @@
 },
 "tk": "SNOW",
 "news": [
+{
+"id": "fd1dac5e-4e6b-304e-a967-1f994ea896e8",
+"t": "Snowflake's Product Revenues Accelerate: Can It Outpace AVGO & ORCL?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/technology/articles/snowflakes-product-revenues-accelerate-outpace-141800128.html",
+"ts": 1798640280,
+"de": "Snowflakes Produktumsätze beschleunigen sich: Kann es AVGO und ORCL übertreffen?",
+"s": "p",
+"r": 2
+},
+{
+"id": "f6a57901-830e-3549-aef1-a8c8a6f1905b",
+"t": "Snowflake Is Up 40% in 2026. Its February Report Has to Show AI Isn’t Eating Its Margins",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-40-2026-february-report-064841979.html",
+"ts": 1798613321,
+"de": "Snowflake 2026 um 40 % im Plus: Der Februar-Bericht muss zeigen, dass KI die Margen nicht frisst",
+"s": "o",
+"r": 2
+},
 {
 "id": "1461916b-451e-3f14-b77c-223102f7997d",
 "t": "Snowflake (SNOW) Gained from Accelerated Product Revenue Growth",
@@ -7427,29 +7517,9 @@
 "de": "Snowflake: SNOW profitiert von starken agentischen KI-Lösungen: Kann die Aktie AVGO und ORCL schlagen?",
 "s": "p",
 "r": 2
-},
-{
-"id": "15a45456-0ce4-37cc-a8a8-b891d97a144e",
-"t": "Snowflake Stock and Other US Software Names in Focus as Rate Cut Calls Grow",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-other-us-software-151039446.html",
-"ts": 1798470639,
-"de": "Snowflake: Snowflake-Aktie und andere US-Softwarewerte im Fokus, da Zinssenkungserwartungen wachsen",
-"s": "o",
-"r": 2
-},
-{
-"id": "7d0002b3-0a37-31fa-b9eb-275bc2f6005e",
-"t": "The Dates That Matter Most For Snowflake Stock",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dates-matter-most-snowflake-stock-130529894.html",
-"ts": 1798463129,
-"de": "Die wichtigsten Termine für die Snowflake-Aktie.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T14:33+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 35,
@@ -7539,19 +7609,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 0.55,
+"vol": 0.5,
 "oi": 1.02,
-"pv": 4429,
-"cv": 8053,
+"pv": 6679,
+"cv": 13484,
 "po": 103573,
 "co": 101561,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 98.6306,
+"pf": 98.6242,
 "pe": null,
-"mc": 110749712384.0,
+"mc": 110742577152.0,
 "nm": -17.217,
 "gm": 66.551,
 "rg": 43.1,
@@ -7565,7 +7635,7 @@
 "mean": 1.38,
 "n": 47
 },
-"at": "2026-12-30T14:33+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "ALAB": {
 "rd": {
@@ -7579,6 +7649,16 @@
 },
 "tk": "ALAB",
 "news": [
+{
+"id": "89ce2fe1-7626-315d-89cb-eb0001c89951",
+"t": "ALAB Rides on Strong Scorpio Demand: Can It Outpace MRVL and CRDO?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/technology/ai/articles/alab-rides-strong-scorpio-demand-140600153.html",
+"ts": 1798639560,
+"de": "ALAB profitiert von starker Scorpio-Nachfrage: Kann die Aktie MRVL und CRDO übertreffen?",
+"s": "o",
+"r": 2
+},
 {
 "id": "6525dc60-99b5-3fb6-86d2-a9a217610130",
 "t": "Musk: SpaceX Has “Plenty of Excess Compute”; the Bottleneck Is NVLink and Ethernet. That’s Where Nvidia’s Next Edge Is",
@@ -7620,6 +7700,26 @@
 "r": 2
 },
 {
+"id": "af4bfe76-6642-3069-860e-2f9ec5903483",
+"t": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+"src": "Associated Press",
+"url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-despite-losses-041735155.html",
+"ts": 1798517855,
+"de": "Aktien schließen tiefer, da ein erneuter Rückgang bei Big-Tech-Werten den Markt belastet",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144938823",
+"t": "World shares advance despite losses in US technology stocks after strikes on Cuba",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=9052227b1a27c0b50adb403a68d850d8aacc8a1958419712585d871497a5ae01",
+"ts": 1798517855,
+"de": "Weltaktien steigen trotz Verlusten bei US-Techwerten nach Angriffen auf Kuba",
+"s": "o",
+"r": 2
+},
+{
 "id": "fh144896512",
 "t": "Anthropic Stock Has Surged Since Its IPO, but Key Risks Loom in 2027",
 "src": "Benzinga",
@@ -7648,39 +7748,9 @@
 "de": "Starker KI-Ausbau treibt ALABs Umsatzwachstum: Kann die Aktie MRVL und CRDO schlagen?",
 "s": "p",
 "r": 2
-},
-{
-"id": "38bee12b-f450-300b-8d90-c1b39933d5f0",
-"t": "5 Next Generation Stocks to Buy According to Hedge Funds",
-"src": "Insider Monkey",
-"url": "https://finance.yahoo.com/markets/stocks/articles/5-next-generation-stocks-buy-201550816.html",
-"ts": 1798056950,
-"de": "5 Next-Generation-Aktien zum Kauf laut Hedgefonds",
-"s": "p",
-"r": 2
-},
-{
-"id": "f7fc13ed-1522-3b0f-8d9d-af51f0419a08",
-"t": "ALAB vs FORM: Which AI Infrastructure Stock is a Buy Now?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/technology/ai/articles/alab-vs-form-ai-infrastructure-150800720.html",
-"ts": 1798038480,
-"de": "ALAB vs. FORM: Welche KI-Infrastrukturaktie ist jetzt ein Kauf?",
-"s": "o",
-"r": 2
-},
-{
-"id": "94fc1340-b196-301c-9367-25830c1f3535",
-"t": "Should You Buy Astera Labs Stock Now Or Wait?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/buy-astera-labs-stock-now-014309693.html",
-"ts": 1797990189,
-"de": "Sollten Sie Astera-Labs-Aktien jetzt kaufen oder warten?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T14:33+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 15,
@@ -7770,19 +7840,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 0.74,
+"vol": 0.5,
 "oi": 0.89,
-"pv": 8750,
-"cv": 11824,
+"pv": 3846,
+"cv": 7653,
 "po": 43438,
 "co": 48559,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 27.4736,
-"pe": 78.5534,
-"mc": 34736193536.0,
+"pf": 27.2579,
+"pe": 77.9367,
+"mc": 34463514624.0,
 "nm": 29.643,
 "gm": 73.892,
 "rg": 153.7,
@@ -7796,7 +7866,7 @@
 "mean": 1.75,
 "n": 24
 },
-"at": "2026-12-30T14:33+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "STRL": {
 "rd": {
@@ -7908,7 +7978,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T14:33+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 9,
@@ -7955,19 +8025,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 1.24,
+"vol": 1.02,
 "oi": 0.7,
-"pv": 304,
-"cv": 246,
+"pv": 260,
+"cv": 256,
 "po": 2219,
 "co": 3162,
 "exp": 1,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 10.3269,
-"pe": 15.9887,
-"mc": 8656619520.0,
+"pf": 10.0355,
+"pe": 15.5375,
+"mc": 8412294656.0,
 "nm": 12.851,
 "gm": 23.778,
 "rg": 127.0,
@@ -7981,7 +8051,7 @@
 "mean": 1.1111,
 "n": 8
 },
-"at": "2026-12-30T14:33+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "IBM": {
 "rd": {
@@ -7995,6 +8065,16 @@
 },
 "tk": "IBM",
 "news": [
+{
+"id": "d80b5431-68c1-3fc5-b401-72d4a4761057",
+"t": "Can IBM Accelerate Quantum Innovation Through Its California Deal?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/technology/ai/articles/ibm-accelerate-quantum-innovation-california-135400479.html",
+"ts": 1798638840,
+"de": "Kann IBM die Quanteninnovation durch seinen Kalifornien-Deal beschleunigen?",
+"s": "o",
+"r": 2
+},
 {
 "id": "6a370417-9696-375e-a03e-4bf8765ad624",
 "t": "Own IBM? The Price Changed More Than The Company",
@@ -8084,19 +8164,9 @@
 "de": "Jim Cramer nennt einen großen Techwert ein Kaufen-Kaufen-Kaufen.",
 "s": "p",
 "r": 2
-},
-{
-"id": "1fac5fd2-1f15-3501-9217-b84f5da14487",
-"t": "What Could The U.S. Equity Stake Mean For IBM (IBM) Quantum Plans?",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/could-u-equity-stake-mean-231231223.html",
-"ts": 1798499551,
-"de": "Was bedeutet die US-Beteiligung am Unternehmen für IBMs Quantenpläne?",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-30T14:33+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 8,
@@ -8143,19 +8213,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 0.22,
+"vol": 0.16,
 "oi": 0.6,
-"pv": 3888,
-"cv": 18070,
+"pv": 3100,
+"cv": 18939,
 "po": 71237,
 "co": 117956,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 21.5133,
-"pe": 24.338,
-"mc": 269587300352.0,
+"pf": 21.5879,
+"pe": 24.4224,
+"mc": 270521942016.0,
 "nm": 15.989,
 "gm": 57.965,
 "rg": 4.7,
@@ -8169,7 +8239,7 @@
 "mean": 2.2308,
 "n": 24
 },
-"at": "2026-12-30T14:33+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "BE": {
 "rd": {
@@ -8183,6 +8253,16 @@
 },
 "tk": "BE",
 "news": [
+{
+"id": "71289e5d-1d5c-3903-9105-d0970bedf982",
+"t": "Bloom Energy's Cash, Not Its Price, Is The Warning",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energys-cash-not-price-150013426.html",
+"ts": 1798642813,
+"de": "Bloom Energys Barmittel, nicht der Kurs, sind die Warnung",
+"s": "n",
+"r": 3
+},
 {
 "id": "ed286b64-4ef3-3449-98a1-6728658bc547",
 "t": "Bloom Energy’s $4.6 Billion Revenue Target Could Change Its Stock Outlook",
@@ -8272,19 +8352,9 @@
 "de": "Fervo Energy nimmt Cape Station Phase I früher als geplant in Betrieb.",
 "s": "o",
 "r": 2
-},
-{
-"id": "530e92f4-860b-3224-bdbe-30f356016591",
-"t": "What's The Best Case For Bloom Energy Stock Now?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/whats-best-case-bloom-energy-113523721.html",
-"ts": 1798544123,
-"de": "Was spricht im besten Fall für die Bloom-Energy-Aktie?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T14:33+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -8374,19 +8444,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 0.73,
+"vol": 0.62,
 "oi": 0.96,
-"pv": 19794,
-"cv": 27158,
+"pv": 11575,
+"cv": 18543,
 "po": 205684,
 "co": 213362,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 39.6484,
-"pe": 131.7901,
-"mc": 63122706432.0,
+"pf": 38.757,
+"pe": 128.8272,
+"mc": 61703553024.0,
 "nm": 13.533,
 "gm": 31.768,
 "rg": 138.1,
@@ -8400,7 +8470,7 @@
 "mean": 2.1786,
 "n": 25
 },
-"at": "2026-12-30T14:33+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "IONQ": {
 "rd": {
@@ -8414,6 +8484,16 @@
 },
 "tk": "IONQ",
 "news": [
+{
+"id": "2cc6f2cf-cbc4-3cf6-a157-7807637721a4",
+"t": "‘An Important Operational Milestone,’ Says Rigetti CEO Subodh Kulkarni. The Quantum Stock Has Lost 53% This Year Despite Delivering India’s Largest Quantum Computer",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/important-operational-milestone-says-rigetti-150431676.html",
+"ts": 1798643071,
+"de": "Rigetti-CEO: wichtiger operativer Meilenstein; IonQ-Aktie 2026 um 53 % gefallen trotz größtem Quantencomputer Indiens",
+"s": "n",
+"r": 2
+},
 {
 "id": "d1115314-e3ac-39e8-9472-0b835502b275",
 "t": "Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400",
@@ -8503,19 +8583,9 @@
 "de": "Indexfonds müssen IonQ-Aktien bis 4. Januar kaufen; so könnte es danach weitergehen",
 "s": "p",
 "r": 3
-},
-{
-"id": "da90f777-f212-3ac3-bcae-e7ccca23792c",
-"t": "IonQ stock skyrockets 16% after major Wall Street milestone",
-"src": "TheStreet",
-"url": "https://finance.yahoo.com/markets/stocks/articles/ionq-stock-skyrockets-16-major-220300700.html",
-"ts": 1798581780,
-"de": "IonQ-Aktie springt um 16 % nach einem wichtigen Meilenstein an der Wall Street",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-30T14:33+00:00",
+"newsAsOf": "2026-12-30T17:33+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 12,
@@ -8570,19 +8640,19 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 0.35,
+"vol": 0.42,
 "oi": 0.99,
-"pv": 35798,
-"cv": 102946,
+"pv": 16073,
+"cv": 37970,
 "po": 133048,
 "co": 134223,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": -22.1621,
-"pe": 18.4566,
-"mc": 14779819008.0,
+"pf": -23.5329,
+"pe": 19.5983,
+"mc": 15694009344.0,
 "nm": 67.091,
 "gm": 25.29,
 "rg": 336.0,
@@ -8596,7 +8666,7 @@
 "mean": 1.3333,
 "n": 15
 },
-"at": "2026-12-30T14:33+00:00"
+"at": "2026-12-30T17:33+00:00"
 },
 "GLXY": {
 "rd": {
