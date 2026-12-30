@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T01:03:08+00:00",
+"updated": "2026-12-30T01:32:58+00:00",
 "av": {
 "date": "2026-12-30",
 "used": 2,
@@ -229,20 +229,20 @@
 ]
 },
 "batch": [
-"AIR.DE",
-"AMD",
-"CON.DE",
-"DIS",
-"EZJ",
-"GD",
-"HPQ",
-"KTOS",
-"LNVGY",
-"NBIS",
-"P911.DE",
-"TKO",
-"UNH",
-"VRSK"
+"AAPL",
+"ALV",
+"ASML",
+"COR",
+"DHR",
+"G1A.DE",
+"GE",
+"GEN",
+"GM",
+"OKE",
+"RSG",
+"TRGP",
+"TSM",
+"WELL"
 ],
 "stocks": {
 "MU": {
@@ -1051,7 +1051,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T23:03+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -1066,7 +1066,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 592.093,
@@ -1075,16 +1075,23 @@
 "l": 440.0,
 "n": 20,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
-"bN": 100,
+"bN": 101,
 "bP": 32,
-"bV": 1700158,
+"bV": 1764618,
 "sN": 0,
 "sP": 0,
 "sV": 0,
 "last": [
+{
+"n": "Yuan Lipen",
+"d": "2026-12-23",
+"c": "P",
+"sh": 1000,
+"p": 64.46
+},
 {
 "n": "Yuan Lipen",
 "d": "2026-12-22",
@@ -1119,17 +1126,10 @@
 "c": "P",
 "sh": 54,
 "p": 70.14
-},
-{
-"n": "Yeap Choh Fei",
-"d": "2026-12-07",
-"c": "P",
-"sh": 58,
-"p": 70.14
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 0.67,
@@ -1138,7 +1138,7 @@
 "prev": 33382777,
 "ins": 0.022,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 1.02,
@@ -1148,7 +1148,7 @@
 "po": 252559,
 "co": 424728,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 14.6253,
@@ -1160,14 +1160,14 @@
 "beta": 1.236,
 "de": 15.188,
 "cur": "TWD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3809,
 "n": 20
 },
-"at": "2026-12-29T23:03+00:00"
+"at": "2026-12-30T01:32+00:00"
 },
 "ASML": {
 "rd": {
@@ -1210,6 +1210,16 @@
 "de": "Samsung-Aktie und ASML-Aktien stehen vor dem KI-Liquiditätsengpass",
 "s": "n",
 "r": 3
+},
+{
+"id": "fh144939655",
+"t": "Semiconductor Equipment Stocks’ Profit-Price Disconnect Creates a Contrarian Watchlist",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=199e6a0161f6cd6b4a1ccc7bdc9aedd95f23cfee6acfdb0ffbf68c8aff61ee8a",
+"ts": 1798549551,
+"de": "Halbleiterausrüster: Diskrepanz zwischen Gewinn und Kurs schafft Contrarian-Watchlist.",
+"s": "o",
+"r": 2
 },
 {
 "id": "4d68c9be-cad5-3fca-b33d-37f124c37920",
@@ -1262,27 +1272,17 @@
 "r": 3
 },
 {
-"id": "fh144939989",
-"t": "Invesco Global Fund Q3 2026 Portfolio Update",
+"id": "fh144941190",
+"t": "EUV: A Cost- Efficient Way To Play The Photonics And Light-Technologies Theme",
 "src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=5e4be8a3bf3da46b12b9675d19f5b1d1af64e888b64a374a1591d89c9432bbe1",
-"ts": 1798532100,
-"de": "Invesco Global Fund: Portfolio-Update für das dritte Quartal 2026",
-"s": "o",
-"r": 2
-},
-{
-"id": "b21e7003-3648-3aab-929b-4200d9297356",
-"t": "Why ASML Holding Stock Triumphed Today",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/why-asml-holding-stock-triumphed-005558534.html",
-"ts": 1798505758,
-"de": "Warum die ASML-Aktie heute gewonnen hat",
+"url": "https://finnhub.io/api/news?id=606b9fff63ff420688d5aa09f68f613ec5fd9b4c89b492bdbdc971e3ad68ed03",
+"ts": 1798535320,
+"de": "EUV: Kosteneffiziente Möglichkeit, das Photonik- und Lichttechnologie-Thema zu spielen.",
 "s": "p",
-"r": 3
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-29T23:03+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 28,
@@ -1297,16 +1297,16 @@
 "sell": 2,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
-"a": 1953.765,
-"md": 2007.1328,
-"h": 2794.2646,
-"l": 822.4088,
+"a": 1952.9347,
+"md": 2006.2798,
+"h": 2793.0771,
+"l": 822.0593,
 "n": 17,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -1317,7 +1317,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 0.76,
@@ -1326,17 +1326,17 @@
 "prev": 1528745,
 "ins": 0.009,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 1.03,
 "oi": 0.88,
-"pv": 9689,
-"cv": 9439,
-"po": 31777,
-"co": 36180,
+"pv": 9693,
+"cv": 9446,
+"po": 31779,
+"co": 36182,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 21.4669,
@@ -1348,14 +1348,14 @@
 "beta": 1.367,
 "de": 8.897,
 "cur": "EUR",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3659,
 "n": 17
 },
-"at": "2026-12-29T23:03+00:00"
+"at": "2026-12-30T01:32+00:00"
 },
 "AAPL": {
 "rd": {
@@ -1470,7 +1470,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T23:03+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -1485,7 +1485,7 @@
 "sell": 3,
 "strongSell": 1
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 350.3321,
@@ -1494,7 +1494,7 @@
 "l": 250.0,
 "n": 38,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -1548,7 +1548,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 1.03,
@@ -1557,7 +1557,7 @@
 "prev": 143471087,
 "ins": 1.686,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.8,
@@ -1567,7 +1567,7 @@
 "po": 125237,
 "co": 123208,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 32.4791,
@@ -1579,14 +1579,14 @@
 "beta": 1.071,
 "de": 84.286,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.1591,
 "n": 38
 },
-"at": "2026-12-29T23:03+00:00"
+"at": "2026-12-30T01:32+00:00"
 },
 "AMZN": {
 "rd": {
@@ -3327,7 +3327,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T23:03+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "tgt": {
 "a": 462.1731,
 "md": 467.0,
@@ -3335,7 +3335,7 @@
 "l": 375.0,
 "n": 17,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 14.5357,
@@ -3347,14 +3347,14 @@
 "beta": 0.645,
 "de": null,
 "cur": "EUR",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "hold",
 "mean": 2.9412,
 "n": 17
 },
-"at": "2026-12-29T23:03+00:00"
+"at": "2026-12-30T01:32+00:00"
 },
 "RHM": {
 "tk": "RHM",
@@ -13890,6 +13890,16 @@
 "tk": "GM",
 "news": [
 {
+"id": "af5123a8-14b5-3305-93fc-c4eae51f1f1c",
+"t": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/toyota-could-challenge-gm-us-002053444.html",
+"ts": 1798590053,
+"de": "Toyota könnte GM bis 2027 als US-Marktführer herausfordern, Hyundai zielt auf Fords Platz.",
+"s": "n",
+"r": 3
+},
+{
 "id": "4ad14b24-7bd9-3c28-8f1a-7b14ec5defa6",
 "t": "Is It Worth Investing in General Motors (GM) Based on Wall Street's Bullish Views?",
 "src": "Zacks",
@@ -13978,19 +13988,9 @@
 "de": "Ford: Kostensenkung, doch der Gewinn steckt im Leerlauf fest.",
 "s": "n",
 "r": 2
-},
-{
-"id": "95db6964-4fe5-36c4-be9e-62652fb64614",
-"t": "Jeff Bezos-Backed Slate Auto Eyes Pentagon Business as It Pushes $25,000 Electric Truck to Federal Buyers",
-"src": "Benzinga",
-"url": "https://finance.yahoo.com/technology/articles/jeff-bezos-backed-slate-auto-033005252.html",
-"ts": 1798255805,
-"de": "Von Bezos unterstütztes Slate Auto will Pentagon-Geschäft und vermarktet 25.000-Dollar-E-Truck an Bundeskunden.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-29T22:33+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 20,
@@ -14005,7 +14005,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 103.3333,
@@ -14014,7 +14014,7 @@
 "l": 76.0,
 "n": 24,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -14061,7 +14061,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 1.9,
@@ -14070,7 +14070,7 @@
 "prev": 17352848,
 "ins": 0.192,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.63,
@@ -14080,10 +14080,10 @@
 "po": 56009,
 "co": 64950,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 6.1331,
+"pf": 6.0872,
 "pe": 19.8293,
 "mc": 76442451968.0,
 "nm": 2.117,
@@ -14092,14 +14092,14 @@
 "beta": 1.415,
 "de": 202.592,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.52,
 "n": 24
 },
-"at": "2026-12-29T22:33+00:00"
+"at": "2026-12-30T01:32+00:00"
 },
 "OKE": {
 "rd": {
@@ -14161,7 +14161,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T22:33+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 8,
@@ -14176,7 +14176,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 101.6667,
@@ -14185,7 +14185,7 @@
 "l": 93.0,
 "n": 21,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -14196,7 +14196,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 4.74,
@@ -14205,7 +14205,7 @@
 "prev": 25118061,
 "ins": 0.154,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.25,
@@ -14213,13 +14213,13 @@
 "pv": 325,
 "cv": 1277,
 "po": 8225,
-"co": 37347,
+"co": 37353,
 "exp": 1,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 15.5858,
-"pe": 14.8137,
+"pe": 14.5649,
 "mc": 60144971776.0,
 "nm": 9.417,
 "gm": 25.202,
@@ -14227,14 +14227,14 @@
 "beta": 0.771,
 "de": 87.727,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.3478,
 "n": 21
 },
-"at": "2026-12-29T22:33+00:00"
+"at": "2026-12-30T01:32+00:00"
 },
 "TKO": {
 "rd": {
@@ -14465,6 +14465,15 @@
 "at": "2026-12-30T01:03+00:00"
 },
 "TRGP": {
+"rd": {
+"rank": 318,
+"m": 1,
+"m24": 1,
+"up": 1,
+"r24": 252,
+"name": "Targa Resources",
+"asOf": "2026-12-30T01:03+00:00"
+},
 "tk": "TRGP",
 "news": [
 {
@@ -14508,7 +14517,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-29T22:33+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -14523,7 +14532,16 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
+},
+"tgt": {
+"a": 341.4444,
+"md": 337.5,
+"h": 372.0,
+"l": 320.0,
+"n": 18,
+"src": "Yahoo",
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -14534,33 +14552,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-29"
-},
-"tgt": {
-"a": 341.4444,
-"md": 337.5,
-"h": 372.0,
-"l": 320.0,
-"n": 18,
-"src": "Yahoo",
-"asOf": "2026-12-29"
-},
-"yrec": {
-"key": "strong_buy",
-"mean": 1.2632,
-"n": 18
-},
-"yfund": {
-"pf": 25.9374,
-"pe": 28.331,
-"mc": 68658642944.0,
-"nm": 13.455,
-"gm": 41.818,
-"rg": 34.9,
-"beta": 0.773,
-"de": 501.048,
-"cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 3.14,
@@ -14569,7 +14561,7 @@
 "prev": 5962390,
 "ins": 1.381,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.82,
@@ -14579,18 +14571,26 @@
 "po": 1732,
 "co": 4542,
 "exp": 1,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
-"at": "2026-12-29T22:33+00:00",
-"rd": {
-"rank": 318,
-"m": 1,
-"m24": 1,
-"up": 1,
-"r24": 252,
-"name": "Targa Resources",
-"asOf": "2026-12-30T01:03+00:00"
-}
+"yfund": {
+"pf": 26.8383,
+"pe": 28.331,
+"mc": 68658642944.0,
+"nm": 13.455,
+"gm": 41.818,
+"rg": 34.9,
+"beta": 0.773,
+"de": 501.048,
+"cur": "USD",
+"asOf": "2026-12-30"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.2632,
+"n": 18
+},
+"at": "2026-12-30T01:32+00:00"
 },
 "COR": {
 "rd": {
@@ -14682,7 +14682,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-29T22:33+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 10,
@@ -14697,7 +14697,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 392.0833,
@@ -14706,7 +14706,7 @@
 "l": 330.0,
 "n": 12,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -14739,7 +14739,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 2.38,
@@ -14748,17 +14748,17 @@
 "prev": 3625255,
 "ins": 4.371,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.82,
 "oi": 0.39,
 "pv": 351,
 "cv": 430,
-"po": 1522,
-"co": 3918,
+"po": 1523,
+"co": 3920,
 "exp": 1,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 16.9078,
@@ -14770,14 +14770,14 @@
 "beta": 0.552,
 "de": 365.664,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.7857,
 "n": 12
 },
-"at": "2026-12-29T22:33+00:00"
+"at": "2026-12-30T01:32+00:00"
 },
 "CDW": {
 "rd": {
@@ -14987,7 +14987,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T22:33+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -15002,7 +15002,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 33.808,
@@ -15011,7 +15011,7 @@
 "l": 25.0,
 "n": 10,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -15058,7 +15058,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 5.66,
@@ -15067,7 +15067,7 @@
 "prev": 35697263,
 "ins": 9.753,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.29,
@@ -15075,9 +15075,9 @@
 "pv": 722,
 "cv": 2528,
 "po": 9522,
-"co": 14414,
+"co": 14416,
 "exp": 1,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 10.0006,
@@ -15089,18 +15089,44 @@
 "beta": 1.213,
 "de": 296.096,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.1818,
 "n": 10
 },
-"at": "2026-12-29T22:33+00:00"
+"at": "2026-12-30T01:32+00:00"
 },
 "RSG": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-30T01:03+00:00"
+},
 "tk": "RSG",
 "news": [
+{
+"id": "079d20fa-1894-3e8d-8813-f3fd188c4c41",
+"t": "Recessions Don’t Stop Trash Collection and These 3 Dividend Stocks Keep Giving Investors a Raise",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/recessions-don-t-stop-trash-121712977.html",
+"ts": 1798460232,
+"de": "Rezessionen stoppen die Müllabfuhr nicht; drei Dividendenaktien erhöhen weiter ihre Ausschüttungen.",
+"s": "p",
+"r": 2
+},
+{
+"id": "fh144876104",
+"t": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 27",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=f12449888cf1bd62202bb06dac677d511d51ca12e0c5d1b493e9ae603444ddc5",
+"ts": 1798178599,
+"de": "Highlights zu Dividenden-Champions, Contendern und Challengern: Woche vom 27. Dezember.",
+"s": "o",
+"r": 2
+},
 {
 "id": "fh144863454",
 "t": "UBS Maintains Neutral on Republic Services, Raises Price Target to $255",
@@ -15132,6 +15158,26 @@
 "r": 2
 },
 {
+"id": "362ba8a9-d007-3312-8e14-a27b6fb13e44",
+"t": "U.S. Solid Waste Collection, Treatment, Disposal and Recycling Industry Revenue Forecast to Reach $109.38 Billion by 2033, Profiling Republic Services, Casella Waste Systems & Other Key Players",
+"src": "GlobeNewswire",
+"url": "https://finance.yahoo.com/economy/articles/u-solid-waste-collection-treatment-151700108.html",
+"ts": 1797607020,
+"de": "Prognose: US-Industrie für Müllabfuhr und Recycling soll bis 2033 auf 109,38 Mrd. Dollar wachsen.",
+"s": "o",
+"r": 2
+},
+{
+"id": "64193385-f2c6-36cc-9a71-6d1f7238c0c8",
+"t": "U.S. Waste Collection, Disposal and Recycling Industry Revenue Forecast to Reach $121.59 Billion by 2033, Profiling Republic Services, Casella Waste Systems & Other Key Players",
+"src": "GlobeNewswire",
+"url": "https://finance.yahoo.com/small-business/articles/u-waste-collection-disposal-recycling-164100176.html",
+"ts": 1797525660,
+"de": "Republic Services (RSG): Prognose für den US-Markt für Müllabfuhr, Entsorgung und Recycling bis 2033 auf 121,59 Mrd. USD",
+"s": "o",
+"r": 2
+},
+{
 "id": "04b03e5a-e136-39bd-bc03-ba2dc0642732",
 "t": "Barclays Upgrades Republic Services to Overweight From Equalweight, Price Target is $274",
 "src": "MT Newswires",
@@ -15142,7 +15188,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-29T22:33+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 12,
@@ -15157,7 +15203,16 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
+},
+"tgt": {
+"a": 260.76,
+"md": 267.0,
+"h": 295.0,
+"l": 215.0,
+"n": 25,
+"src": "Yahoo",
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -15176,33 +15231,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
-},
-"tgt": {
-"a": 260.76,
-"md": 267.0,
-"h": 295.0,
-"l": 215.0,
-"n": 25,
-"src": "Yahoo",
-"asOf": "2026-12-29"
-},
-"yrec": {
-"key": "buy",
-"mean": 1.9286,
-"n": 25
-},
-"yfund": {
-"pf": 31.4785,
-"pe": 34.8809,
-"mc": 76720447488.0,
-"nm": 12.919,
-"gm": 43.015,
-"rg": 8.2,
-"beta": 0.313,
-"de": 116.609,
-"cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 2.43,
@@ -15211,7 +15240,7 @@
 "prev": 4735707,
 "ins": 0.189,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.07,
@@ -15221,15 +15250,26 @@
 "po": 1204,
 "co": 1878,
 "exp": 1,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
-"at": "2026-12-29T22:33+00:00",
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-30T01:03+00:00"
-}
+"yfund": {
+"pf": 31.469,
+"pe": 34.8809,
+"mc": 76720447488.0,
+"nm": 12.919,
+"gm": 43.015,
+"rg": 8.2,
+"beta": 0.313,
+"de": 116.609,
+"cur": "USD",
+"asOf": "2026-12-30"
+},
+"yrec": {
+"key": "buy",
+"mean": 1.9286,
+"n": 25
+},
+"at": "2026-12-30T01:32+00:00"
 },
 "DHR": {
 "rd": {
@@ -15341,7 +15381,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T22:33+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 15,
@@ -15356,7 +15396,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 263.5652,
@@ -15365,7 +15405,7 @@
 "l": 220.0,
 "n": 23,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -15419,7 +15459,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 1.32,
@@ -15428,7 +15468,7 @@
 "prev": 7158481,
 "ins": 10.833,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 1.5,
@@ -15436,9 +15476,9 @@
 "pv": 1507,
 "cv": 1004,
 "po": 19379,
-"co": 23032,
+"co": 23033,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 25.7275,
@@ -15450,14 +15490,14 @@
 "beta": 0.796,
 "de": 51.8,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4231,
 "n": 23
 },
-"at": "2026-12-29T22:33+00:00"
+"at": "2026-12-30T01:32+00:00"
 },
 "CON.DE": {
 "rd": {
@@ -15527,6 +15567,16 @@
 },
 "tk": "GE",
 "news": [
+{
+"id": "7b3272fa-451b-3849-bbd7-415a547b2141",
+"t": "Here's Why GE Aerospace (GE) Fell More Than Broader Market",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-ge-aerospace-ge-214505769.html",
+"ts": 1798580705,
+"de": "GE Aerospace (GE): Warum GE Aerospace stärker als der breite Markt gefallen ist",
+"s": "n",
+"r": 3
+},
 {
 "id": "b2aaf042-c6f1-3253-bc5b-7f9c656aa816",
 "t": "Forget Nvidia: Boeing Has More to Lose From China’s Answer to the Chip Law",
@@ -15598,26 +15648,6 @@
 "r": 2
 },
 {
-"id": "f94f8b84-b22f-3d2b-b4cd-6a0925eb1a77",
-"t": "Can F100 Engine Component Demand Support RTX's Growth?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/f100-engine-component-demand-support-125900375.html",
-"ts": 1798462740,
-"de": "Kann die Nachfrage nach F100-Triebwerkskomponenten das Wachstum von RTX stützen?",
-"s": "o",
-"r": 2
-},
-{
-"id": "a20969cb-9825-3fd1-b463-2eff748e5e39",
-"t": "Zacks Industry Outlook Highlights GE Aerospace, RTX and Lockheed",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-ge-061200569.html",
-"ts": 1798438320,
-"de": "Zacks-Branchenausblick hebt GE Aerospace, RTX und Lockheed hervor",
-"s": "o",
-"r": 2
-},
-{
 "id": "fh144926000",
 "t": "Boeing Stock Drops 30% in 2026: What Next in 2027?",
 "src": "Benzinga",
@@ -15628,7 +15658,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T22:33+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 18,
@@ -15643,7 +15673,7 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 379.2727,
@@ -15652,7 +15682,7 @@
 "l": 245.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -15706,7 +15736,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 1.37,
@@ -15715,7 +15745,7 @@
 "prev": 12314281,
 "ins": 0.321,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.13,
@@ -15725,7 +15755,7 @@
 "po": 52570,
 "co": 68722,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 37.9342,
@@ -15737,16 +15767,25 @@
 "beta": 1.365,
 "de": 115.989,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.5,
 "n": 22
 },
-"at": "2026-12-29T22:33+00:00"
+"at": "2026-12-30T01:32+00:00"
 },
 "WELL": {
+"rd": {
+"rank": 230,
+"m": 1,
+"m24": 1,
+"up": -3,
+"r24": 190,
+"name": "Welltower",
+"asOf": "2026-12-30T01:03+00:00"
+},
 "tk": "WELL",
 "news": [
 {
@@ -15830,7 +15869,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T22:33+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 19,
@@ -15845,7 +15884,16 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
+},
+"tgt": {
+"a": 270.1818,
+"md": 273.0,
+"h": 300.0,
+"l": 230.0,
+"n": 22,
+"src": "Yahoo",
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -15864,21 +15912,26 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
-"tgt": {
-"a": 270.1818,
-"md": 273.0,
-"h": 300.0,
-"l": 230.0,
-"n": 22,
-"src": "Yahoo",
-"asOf": "2026-12-29"
+"short": {
+"pf": 2.42,
+"ratio": 5.22,
+"sh": 15687687,
+"prev": 17302508,
+"ins": 0.076,
+"date": "2026-12-15",
+"asOf": "2026-12-30"
 },
-"yrec": {
-"key": "buy",
-"mean": 1.5909,
-"n": 22
+"pc": {
+"vol": 0.97,
+"oi": 0.92,
+"pv": 338,
+"cv": 349,
+"po": 10443,
+"co": 11343,
+"exp": 1,
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 88.4303,
@@ -15890,37 +15943,14 @@
 "beta": 0.769,
 "de": 42.494,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
-"short": {
-"pf": 2.42,
-"ratio": 5.22,
-"sh": 15687687,
-"prev": 17302508,
-"ins": 0.076,
-"date": "2026-12-15",
-"asOf": "2026-12-29"
+"yrec": {
+"key": "buy",
+"mean": 1.5909,
+"n": 22
 },
-"pc": {
-"vol": 0.97,
-"oi": 0.91,
-"pv": 338,
-"cv": 349,
-"po": 10317,
-"co": 11343,
-"exp": 1,
-"asOf": "2026-12-29"
-},
-"at": "2026-12-29T22:33+00:00",
-"rd": {
-"rank": 230,
-"m": 1,
-"m24": 1,
-"up": -3,
-"r24": 190,
-"name": "Welltower",
-"asOf": "2026-12-30T01:03+00:00"
-}
+"at": "2026-12-30T01:32+00:00"
 },
 "G1A.DE": {
 "rd": {
@@ -15942,7 +15972,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T22:33+00:00",
+"newsAsOf": "2026-12-30T01:32+00:00",
 "tgt": {
 "a": 74.5882,
 "md": 74.0,
@@ -15950,7 +15980,7 @@
 "l": 60.0,
 "n": 17,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 18.836,
@@ -15962,14 +15992,14 @@
 "beta": 0.769,
 "de": 10.692,
 "cur": "EUR",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": 17
 },
-"at": "2026-12-29T22:33+00:00"
+"at": "2026-12-30T01:32+00:00"
 }
 }
 }
