@@ -75,17 +75,17 @@
   "risiken": "Die Bewertung ist mit PEG 2,4 anspruchsvoll, das Umsatzwachstum liegt bei 6,5 % über zwölf Monate. Die Verschuldung ist mit Schulden/Eigenkapital 0,98 spürbar, die Liquidität eng (current ratio 1,03)."
  },
  "AFRM": {
-  "asOf": "2026-12-29T15:05+00:00",
-  "basis": "2026-12-29",
-  "bilanz": "Hohe Verschuldung, aber sehr profitabel",
+  "asOf": "2026-12-30T15:06+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "Netto-Cash, hohe Bruttomarge",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Letztes Quartal 21,9 % über Erwartung",
+    "text": "Letztes Quartal 4 von 4 Erwartungen übertroffen",
     "typ": "ok"
    },
    {
-    "text": "Kurs unter 200-Tage-Linie, Trend gebrochen",
+    "text": "Kurs unter SMA 50 und SMA 200",
     "typ": "warn"
    },
    {
@@ -93,11 +93,11 @@
     "typ": "bad"
    }
   ],
-  "fazit": "Affirm notiert bei 68,11 USD, rund 20,6 % unter dem 52-Wochen-Hoch, und liegt laut Trend-Signal unter der 200-Tage-Linie, womit der langfristige Trend als gebrochen gilt. Die Bewertung wirkt günstig mit einem KGV von 12, und das letzte Quartal übertraf die Erwartungen um 21,9 %. Analysten sehen im Schnitt ein Kursziel von 95,84 USD, rund 41 % über dem Kurs. Im Fokus der Schlagzeilen stehen Sezzle und Kreditkartenzinsen, die das Umfeld für Anbieter wie Affirm betreffen.",
-  "lvl": "danger",
+  "fazit": "Affirm notiert bei 66,22 USD, rund 23 % unter dem 52-Wochen-Hoch, und liegt unter der 50- und 200-Tage-Linie, der Trend ist also gebrochen. Die Bewertung wirkt mit einem KGV von 12 günstig, und das letzte Quartal übertraf die Erwartungen deutlich (Gewinn je Aktie +21,9 %). Das Analysten-Kursziel von etwa 95,8 USD liegt rund 45 % über dem Kurs, bei 33 Analysten mit überwiegend Kaufempfehlungen. Das wichtigste Thema aus den News ist der Kursrückgang am 29.12., dessen Ursache die Schlagzeile nicht näher nennt.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Schulden zum Eigenkapital liegen bei 1,78 und die Aktie ist mit einem Beta von 3,79 sehr schwankungsanfällig. Der Kurs liegt unter der 200-Tage-Linie, und das Handelsvolumen zuletzt war deutlich unterdurchschnittlich."
+  "risiken": "Der Kurs liegt unter den wichtigen gleitenden Durchschnitten, und die Aktie schwankt mit einem Beta von 3,79 stark. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 1,78 hoch."
  },
  "AIR.DE": {
   "asOf": "2026-12-30T10:35+00:00",
@@ -225,29 +225,29 @@
   "risiken": "Der Kurs ist im Abwärtstrend und die Schlagzeilen zu China und Exportregeln bleiben ein konkretes Risiko. Das Beta von 1,68 bedeutet starke Schwankungen bei Marktbewegungen."
  },
  "AMD": {
-  "asOf": "2026-12-29T15:05+00:00",
-  "basis": "2026-12-29",
+  "asOf": "2026-12-30T15:06+00:00",
+  "basis": "2026-12-30",
   "bilanz": "Netto-Cash, solide Liquidität",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatz und Gewinn je Aktie stark gewachsen",
+    "text": "Umsatz im Quartal plus 44,7 % zum Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "Kurs unter SMA 50, Trend kurzfristig gebrochen",
+    "text": "Bewertung ambitioniert, KGV erwartet 27,0",
     "typ": "warn"
    },
    {
-    "text": "Hohe Bewertung, KGV ttm 103,6",
+    "text": "Insider verkauften für 78,8 Mio. USD",
     "typ": "bad"
    }
   ],
-  "fazit": "AMD notiert bei 479,81 USD, rund 26 % unter dem 52-Wochen-Hoch, und hat den kurzfristigen Trend mit einem Schluss unter der SMA 50 gebrochen, während der langfristige Trend noch aufwärts zeigt. Die Aktie gilt als ambitioniert bewertet (KGV erwartet 27,2, PEG 2,0). Analysten sehen im Schnitt 34 % Potenzial bis 643 USD, und die Quartalszahlen lagen über den Erwartungen. Im Mittelpunkt der Schlagzeilen stehen KI-Kunden, die Alternativen zu Nvidia suchen, sowie die mögliche Beteiligung von OpenAI an AMD.",
-  "lvl": "warn",
+  "fazit": "AMD notiert bei 485,74 USD und liegt 25,2 % unter dem 52-Wochen-Hoch, der Trend ist aufwärts, der Kurs testet aber den SMA 50 als Unterstützung. Die Bewertung gilt als ambitioniert (PEG 2,0, KGV erwartet 27,0). Analysten sehen im Schnitt 643 USD Kursziel, rund 32 % über dem Kurs, und das Quartal wurde über den Erwartungen abgeschlossen. Thematisch dominieren KI-bezogene Berichte und der Vergleich mit Nvidia.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist anspruchsvoll, und das Beta von 2,62 deutet auf starke Kursschwankungen hin. Der Kursbruch unter die SMA 50 und das zuletzt sehr niedrige Handelsvolumen sprechen für Vorsicht."
+  "risiken": "Die Aktie ist hoch bewertet und mit Beta 2,62 stark schwankungsanfällig. Das Rekordtief bei den Handelsumsätzen und das Umfeld mit steigenden US-Zinsen können den Kurs zusätzlich belasten."
  },
  "AMGN": {
   "asOf": "2026-12-17T22:35+00:00",
@@ -800,29 +800,29 @@
   "risiken": "Die Leerverkaufsquote liegt bei 31,18 % des Streubesitzes, und die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 11,81 hoch. Der Free-Cashflow ist stark negativ (-206,6 % Marge) bei einem Beta von 3,69."
  },
  "CSCO": {
-  "asOf": "2026-12-29T11:34+00:00",
-  "basis": "2026-12-28",
-  "bilanz": "Solide Marge, hohe Verschuldung",
-  "bilanzKlasse": "a",
+  "asOf": "2026-12-30T15:06+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "Netto-Cash, sehr profitabel",
+  "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatz im Quartal plus 24 % zum Vorjahr",
+    "text": "RSI 78, stark überkauft",
+    "typ": "warn"
+   },
+   {
+    "text": "Gewinn je Aktie 59,75 % über Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "KGV 35,1, PEG 2,8 ambitioniert",
-    "typ": "warn"
-   },
-   {
-    "text": "Kurs über Analysten-Kursziel 129 USD",
+    "text": "Kurs 6,6 % über Analysten-Kursziel",
     "typ": "warn"
    }
   ],
-  "fazit": "Cisco notiert mit 132,20 USD nahe dem 52-Wochen-Hoch von 133,23 USD im Aufwärtstrend, das Signal lautet Einstieg prüfen, der RSI liegt bei 74,1 und damit im überkauften Bereich. Die Bewertung gilt als ambitioniert (KGV 35,1, PEG 2,8), die letzten Zahlen übertrafen die Erwartungen leicht. Analysten sehen ein Kursziel von 129,04 USD, das 2,4 % unter dem Kurs liegt, bei überwiegend positiven Empfehlungen. Das wichtigste Thema sind die starken Quartalszahlen mit 24 % Umsatzwachstum.",
-  "lvl": "buy",
+  "fazit": "Cisco schließt mit 138,16 USD auf einem neuen 52-Wochen-Hoch, nach 2,38 % Tagesgewinn. Der Trend ist stark, der RSI mit 78 aber deutlich überkauft, das Signal lautet entsprechend Absicherung. Bewertet ist die Aktie ambitioniert (KGV 34,8, PEG 2,8), die Analysten-Ø-Kursziel von 129 USD liegt 6,6 % unter dem Kurs. Das wichtigste Thema sind die KI-Umsätze von rund 9 Mrd. USD, die die Rekordjagd antreiben.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Bewertung ist anspruchsvoll, der Kurs liegt über dem Analysten-Kursziel. Der überhitzte RSI und ein Put/Call-Verhältnis von 1,07 deuten auf eine mögliche kurzfristige Korrektur hin."
+  "risiken": "Die Aktie ist kurzfristig überhitzt und das Kursziel der Analysten liegt unter dem aktuellen Kurs. Die hohe Bewertung setzt weiteres Wachstum voraus, zudem ist die Verschuldung im Verhältnis zum Eigenkapital mit 0,58 spürbar."
  },
  "CSX": {
   "asOf": "2026-12-08T22:35+00:00",
@@ -2450,29 +2450,29 @@
   "risiken": "Die Bewertung ist hoch, das Gewinnwachstum (7 %) hinkt dem KGV hinterher. Die Verschuldung ist mit Schulden/Eigenkapital von 1,15 hoch und die Liquidität mit einem current ratio von 0,75 angespannt."
  },
  "S": {
-  "asOf": "2026-12-30T09:34+00:00",
-  "basis": "2026-12-29",
-  "bilanz": "Netto-Cash, Umsatz wächst, aber Verlust",
+  "asOf": "2026-12-30T15:06+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "Netto-Cash, aber Verluste",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Netto-Cash von 1,6 Mrd. USD",
-    "typ": "ok"
-   },
-   {
-    "text": "Hoch bewertet, RSI 77,5 überkauft",
+    "text": "RSI 83, stark überkauft",
     "typ": "warn"
    },
    {
-    "text": "Nettomarge bei -27,8 %",
+    "text": "Kurs-Umsatz-Verhältnis 10,5, teuer",
     "typ": "bad"
+   },
+   {
+    "text": "Umsatz wächst 21,5 %, 4 von 4 Quartalen übertroffen",
+    "typ": "ok"
    }
   ],
-  "fazit": "SentinelOne steht mit einem neuen 52-Wochen-Hoch im Ausbruch, der Trend ist aufwärts, der RSI liegt bei 77,5 und signalisiert eine überkaufte Lage. Die Aktie gilt mit einem Kurs-Umsatz-Verhältnis von 10,5 und einem erwarteten KGV von rund 79 als teuer. Das Analystenkursziel von 32,8 USD liegt rund 10 % unter dem Kurs, die Mehrheit der Analysten rät zu halten oder zu kaufen. Das wichtigste Thema ist die starke Kursentwicklung 2026 mit Hoffnung auf Margenausweitung und agentische KI.",
-  "lvl": "buy",
+  "fazit": "SentinelOne notiert am 52-Wochen-Hoch bei 39,58 USD nach einem Tagesplus von 8,2 %, der RSI liegt bei 83 und gilt als stark überkauft. Die Bewertung ist mit einem Kurs-Umsatz-Verhältnis von 10,5 und einem erwarteten KGV von rund 76 teuer. Analysten sehen im Durchschnitt ein Kursziel von 32,8 USD, also 17,1 % unter dem Kurs. Im Vordergrund steht die Berichterstattung über KI-Sicherheitsthemen nach einem Google-Gemini-Datenleck.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Bewertung ist hoch und der überkaufte RSI erhöht das Rückschlagrisiko. Insider haben in den letzten 90 Tagen Aktien für rund 23 Mio. USD verkauft, ohne Käufe."
+  "risiken": "Der Kurs ist technisch überdehnt, und die Bewertung lässt wenig Spielraum für Enttäuschungen. Die Nettomarge liegt bei minus 27,8 %, und die Verschuldung im Verhältnis zum Eigenkapital ist mit 1,19 erhöht."
  },
  "SATS": {
   "asOf": "2026-12-19T09:40+00:00",
