@@ -225,29 +225,29 @@
   "risiken": "Der Kurs ist im Abwärtstrend und die Schlagzeilen zu China und Exportregeln bleiben ein konkretes Risiko. Das Beta von 1,68 bedeutet starke Schwankungen bei Marktbewegungen."
  },
  "AMD": {
-  "asOf": "2026-12-30T20:06+00:00",
+  "asOf": "2026-12-30T22:35+00:00",
   "basis": "2026-12-30",
   "bilanz": "Netto-Cash, solide Marge",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Gewinn je Aktie 6,1 % über Erwartung",
+    "text": "Umsatz im Quartal plus 44,7 % zum Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "Bewertung ambitioniert, PEG 2,0",
+    "text": "Bewertung ambitioniert, PEG bei 2,0",
     "typ": "warn"
    },
    {
-    "text": "Hohe Schwankung, Beta 2,62",
+    "text": "China-Exportgesetz belastet Chipwerte",
     "typ": "bad"
    }
   ],
-  "fazit": "AMD notiert bei 471,57 USD, rund 27 % unter dem 52-Wochen-Hoch, der Aufwärtstrend gilt laut Scanner weiter als intakt. Die Aktie ist mit einem KGV von 26,8 auf Basis der Erwartungen und einem PEG von 2,0 ambitioniert bewertet. Die letzten vier Quartale wurden übertroffen, das Analystenkursziel von im Schnitt 643 USD liegt rund 36 % über dem Kurs. Aktuelles Thema aus den News ist die wachsende Konkurrenz im KI-Chipmarkt durch Googles eigene Chipproduktion.",
-  "lvl": "hold",
+  "fazit": "AMD notiert bei 473,05 USD und liegt 27,2 % unter dem 52-Wochen-Hoch, der Trend ist aufwärts, es gibt aktuell einen Rücksetzer an der 50-Tage-Linie. Die Bewertung gilt als ambitioniert (KGV erwartet 26,8, PEG 2,0). Die Analysten sehen im Schnitt 36 % Potenzial zum Kursziel von 643 USD. Das wichtigste Thema sind Berichte über AMD, die Nvidia in diesem Jahr übertroffen haben, sowie die China-Exportbeschränkungen für Mikrochips.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist hoch, das KGV auf Basis der letzten zwölf Monate liegt bei 104. Mit einem Beta von 2,6 reagiert die Aktie stark auf Marktschwankungen, und der Markt zeigt sich insgesamt gemischt."
+  "risiken": "Die Aktie ist hoch bewertet mit einem Beta von 2,6, sodass Kursschwankungen überdurchschnittlich ausfallen können. Zudem belasten Exportbeschränkungen für fortschrittliche Chips das Chipumfeld."
  },
  "AMGN": {
   "asOf": "2026-12-17T22:35+00:00",
@@ -625,29 +625,29 @@
   "risiken": "Die Nettomarge liegt bei 4,5 Prozent und die Verschuldung im Verhältnis zum Eigenkapital bei 2,7. Der Kurs ist nach dem starken Anstieg auf dem Hoch, das Handelsvolumen liegt zuletzt deutlich unter dem Schnitt."
  },
  "CLSK": {
-  "asOf": "2026-12-30T20:06+00:00",
+  "asOf": "2026-12-30T22:35+00:00",
   "basis": "2026-12-30",
   "bilanz": "hohe Verschuldung, Verluste",
   "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Umsatz im Quartal etwa minus 46 Prozent",
+    "text": "Kurs 7,1 % unter SMA 50",
     "typ": "bad"
    },
    {
-    "text": "Leerverkaufsquote über 40 Prozent des Streubesitzes",
+    "text": "Leerverkaufsquote über 40 %",
     "typ": "warn"
    },
    {
-    "text": "Analysten mehrheitlich mit Kaufempfehlung",
+    "text": "Analystenkursziel deutlich über Kurs",
     "typ": "ok"
    }
   ],
-  "fazit": "CleanSpark notiert mit 4,74 USD im Abwärtstrend, rund 75 % unter dem 52-Wochen-Hoch, und das Trend-Signal steht auf Warnung. Die Aktie ist mangels Gewinn nicht sinnvoll über das KGV bewertbar, das Kurs-Umsatz-Verhältnis liegt bei 2,4. Analysten sehen ein Kursziel von im Schnitt 17,23 USD, was rund 263 % Potenzial bedeutet, bei überwiegend Kaufempfehlungen. Das wichtigste Thema aus den News ist der Texas-Base-Load-Status, während die Umsatz- und Gewinnentwicklung stark rückläufig ist.",
-  "lvl": "warn",
+  "fazit": "CleanSpark notiert bei 4,74 USD und liegt deutlich unter der 50-Tage-Linie, das Signal ist daher klar negativ mit Verkauf/Stop-Prüfung. Die Aktie ist wegen Verlusten nicht über das KGV bewertbar, das Kurs-Umsatz-Verhältnis liegt bei 2,4. Analysten sehen ein Kursziel von im Schnitt 17,23 USD, die Empfehlungen sind überwiegend positiv. Das wichtigste Thema aus den News ist der Texas-Base-Load-Status, während der Umsatz im Quartalsvergleich stark gesunken ist.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Umsatz ist laut SEC-Zahlen stark gesunken und der Verlust hat sich deutlich ausgeweitet. Die Leerverkaufsquote von 43,8 % des Streubesitzes und ein Beta von 3,88 deuten auf hohe Kursschwankungen hin."
+  "risiken": "Der Umsatz ist stark rückläufig und das Unternehmen schreibt Verluste, bei einer Nettomarge von -171 %. Der hohe Leerverkaufsanteil von 43,8 % des Streubesitzes und das hohe Beta von 3,88 bergen zusätzliche Kursrisiken."
  },
  "COIN": {
   "asOf": "2026-12-30T18:35+00:00",
@@ -974,6 +974,31 @@
   "period": "2026-12-31",
   "risiken": "Die Nettomarge liegt bei rund 4 % und die Verschuldung (Schulden/Eigenkapital 0,5) ist spürbar. Insider haben in den letzten 90 Tagen nur verkauft, und das Put/Call-Verhältnis von 1,0 zeigt neutrale bis vorsichtige Optionspositionierung."
  },
+ "DHL.DE": {
+  "asOf": "2026-12-30T22:35+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "hohe Verschuldung, geringe Marge",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Umsatz im Quartal plus 12,6 %",
+    "typ": "ok"
+   },
+   {
+    "text": "Analysten-Konsens nur hold",
+    "typ": "warn"
+   },
+   {
+    "text": "Schulden/Eigenkapital bei 1,18",
+    "typ": "bad"
+   }
+  ],
+  "fazit": "DHL steht mit 59,36 EUR nur 2,7 % unter dem 52-Wochen-Hoch in einem Aufwärtstrend, das Signal lautet Einstieg prüfen mit Rücksetzer an der SMA 50. Das KGV von 17,9 (erwartet 14,9) wirkt moderat. Analysten sehen die Aktie mit Konsens hold und einem Durchschnittskursziel von 60,4 EUR, also rund 1,8 % über dem Kurs. Der Umsatz im Quartal legte um 12,6 % zu.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": null,
+  "risiken": "Die Verschuldung ist mit einem Verhältnis Schulden zu Eigenkapital von 1,18 hoch. Die Nettomarge von 4,3 % lässt wenig Puffer, und das Marktumfeld ist mit einem 10-Jahres-Zins von 5,06 % gemischt."
+ },
  "DHR": {
   "asOf": "2026-12-28T22:35+00:00",
   "basis": "2026-12-28",
@@ -1225,9 +1250,9 @@
   "risiken": "Der Kurs steht nahe am 52-Wochen-Hoch, die Bewertung ist per KGV ttm nicht niedrig und das Kursziel bietet kaum Spielraum. Die Nettomarge von 7,7 % lässt wenig Puffer bei Margendruck."
  },
  "GD": {
-  "asOf": "2026-12-27T22:35+00:00",
-  "basis": "2026-12-24",
-  "bilanz": "Moderat verschuldet, solide Liquidität",
+  "asOf": "2026-12-30T22:35+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "Moderate Verschuldung, gute Liquidität",
   "bilanzKlasse": "g",
   "chips": [
    {
@@ -1235,19 +1260,19 @@
     "typ": "ok"
    },
    {
-    "text": "Ambitioniert bewertet, PEG 2,1",
+    "text": "Bewertung ambitioniert, PEG 2,1",
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 21,2 Mio. USD",
-    "typ": "bad"
+    "text": "Dividendenrendite 2,13 %",
+    "typ": "ok"
    }
   ],
-  "fazit": "General Dynamics notiert bei 381,32 USD, rund 3,7 % unter dem 52-Wochen-Hoch, mit intaktem Aufwärtstrend und einem Scanner-Signal „Einstieg prüfen“. Die Bewertung ist ambitioniert (PEG 2,1, KGV ttm 22,1). Analysten sehen im Schnitt ein Kursziel von 413 USD, rund 8 % über dem Kurs, bei 22 Analysten überwiegend mit Kaufempfehlungen. Im Fokus der News stehen Rekordzahlen bei Electric Boat und die Frage, ob Gewinne in Cash umgewandelt werden.",
+  "fazit": "General Dynamics schloss bei 382,86 USD, knapp 3,3 % unter dem 52-Wochen-Hoch, mit einem Aufwärtstrend-Signal. Die Bewertung gilt als ambitioniert (PEG 2,1, KGV ttm 22,1). Analysten sehen im Schnitt ein Kursziel von 413,24 USD, etwa 7,9 % über dem Kurs. Das wichtigste Thema sind die Zahlen: Der Gewinn je Aktie lag im letzten Quartal 5,6 % über den Erwartungen.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist anspruchsvoll, falls Wachstum oder Margen nachlassen. Die Nettomarge von 8,2 % lässt wenig Spielraum bei Kostenproblemen; zudem liegt das Put/Call-Verhältnis mit 1,09 leicht im vorsichtigen Bereich."
+  "risiken": "Die Bewertung ist bereits anspruchsvoll, Wachstum scheint eingepreist. Im Marktumfeld belasten ein hoher 10-Jahres-Zins von 5,06 % und ein Nasdaq 100 unter seiner 200-Tage-Linie."
  },
  "GE": {
   "asOf": "2026-12-29T22:35+00:00",
@@ -1425,29 +1450,29 @@
   "risiken": "Der Gewinn je Aktie ging im letzten Quartal um 25 % zurück und verfehlte die Erwartungen deutlich. Die Konkurrenz im KI-Umfeld und der Marktanteilsverlust bei AWS-Themen bleiben offene Fragen, zudem steigen die US-Zinsen."
  },
  "HIVE": {
-  "asOf": "2026-12-30T19:06+00:00",
+  "asOf": "2026-12-30T22:35+00:00",
   "basis": "2026-12-30",
   "bilanz": "Netto-Cash, aber Verluste",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Kurs unter 50-Tage-Linie, Trend negativ",
-    "typ": "bad"
-   },
-   {
-    "text": "Letztes Quartal deutlich unter Erwartung",
+    "text": "Kurs 70 % unter 52-Wochen-Hoch",
     "typ": "warn"
    },
    {
-    "text": "Positiver Free-Cashflow und Netto-Cash",
+    "text": "Analysten mehrheitlich positiv eingestellt",
     "typ": "ok"
+   },
+   {
+    "text": "Letztes Quartal 56 % unter Erwartung",
+    "typ": "bad"
    }
   ],
-  "fazit": "HIVE notiert mit 1,46 USD deutlich unter der 50-Tage-Linie, das Signal ist klar negativ, die Aktie ist 70 Prozent vom 52-Wochen-Hoch entfernt. Wegen Verlusten ist keine klare Bewertung möglich, das Kurs-Umsatz-Verhältnis liegt bei 1,4. Die Analysten sehen im Schnitt ein Kursziel von 4,93 USD, allerdings liegt die untere Spanne bei 2 USD, und KBW hat sein Ziel auf 2 USD gesenkt. Im Vordergrund stehen die Aufnahme in Russell 2000 und 3000 sowie die Warnung des Chairmans vor Abhängigkeit von Bitcoin und Nvidia.",
-  "lvl": "danger",
+  "fazit": "HIVE steht im Abwärtstrend, rund 70 % unter dem 52-Wochen-Hoch, RSI neutral bei 47,5. Die Bewertung ist nicht klar einzuordnen, da das Unternehmen Verluste schreibt; das Kurs-Umsatz-Verhältnis liegt bei 1,4. Die Analysten sehen mit einem Kursziel von im Schnitt 4,93 USD deutliches Aufwärtspotenzial, die Spanne reicht von 2 bis 7 USD. Das wichtigste Thema sind die Aufnahme in Russell 2000 und Russell 3000 sowie die schwachen Quartalszahlen.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die letzten Quartalszahlen verfehlten die Erwartungen deutlich, der Gewinn je Aktie lag 56 Prozent unter Schätzung. Die Bruttomarge ist negativ, und die hohe Beta von 2,49 macht Kursschwankungen wahrscheinlich."
+  "risiken": "Das letzte Quartal verfehlte die Gewinnerwartungen deutlich, der Umsatz sank zum Vorjahr leicht. Die Nettomarge liegt bei -118 %, die Bruttomarge bei -34 %, und das Beta von 2,5 deutet auf starke Kursschwankungen hin."
  },
  "HOOD": {
   "asOf": "2026-12-30T18:35+00:00",
@@ -1475,29 +1500,29 @@
   "risiken": "Die Gewinne schrumpfen, die Verschuldung liegt bei einem Verhältnis von Schulden zu Eigenkapital von 2,21 und die Aktie reagiert mit einem Beta von 2,64 stark auf Marktschwankungen. Zusätzlich hängt das Geschäft an Krypto- und Handelsthemen, deren Umfeld gerade unsicher ist."
  },
  "HPQ": {
-  "asOf": "2026-12-27T22:35+00:00",
-  "basis": "2026-12-24",
-  "bilanz": "hohe Verschuldung, knappe Liquidität",
+  "asOf": "2026-12-30T22:35+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "hohe Verschuldung, niedrige Marge",
   "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Letzte Quartalszahl über Erwartung, 4 von 4 übertroffen",
+    "text": "Gewinn zuletzt 9,8 % über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Kurs deutlich über Analystenkursziel",
+    "text": "Kurs 13 % über Analystenkursziel",
     "typ": "warn"
    },
    {
-    "text": "Hohe Verschuldung, Nettomarge nur 4 %",
+    "text": "Verschuldung hoch, Liquidität unter 1",
     "typ": "bad"
    }
   ],
-  "fazit": "HP notiert bei 32,94 USD, rund 7 % unter dem 52-Wochen-Hoch, und liegt über SMA 50 und SMA 200, was den Aufwärtstrend stützt; das Handelsvolumen ist mit 0,46x des 50-Tage-Schnitts schwach. Die Bewertung gilt als fair (KGV 12), die letzten Zahlen lagen 9,8 % über den Erwartungen. Analysten sehen im Schnitt ein Kursziel von 27,85 USD und damit 15,5 % unter dem Kurs, die Empfehlungen überwiegen zu Halten und Verkaufen. Das wichtigste Thema aus den News ist die Quartalszahl und die Frage, ob die Aktie noch unterbewertet ist.",
+  "fazit": "HP notiert bei 32,01 USD, knapp 10 % unter dem 52-Wochen-Hoch, und liegt über SMA 50 und SMA 200 im Aufwärtstrend auf dem Radar. Die Bewertung gilt als fair (KGV ttm 11,9). Der letzte Quartalsgewinn lag mit 9,8 % über den Erwartungen, und es wurden 4 von 4 Quartalen übertroffen. Das Analystenkursziel von im Schnitt 27,85 USD liegt rund 13 % unter dem Kurs, die Empfehlungen überwiegen mit 13 Halten und 11 Verkaufen. Aktuell dominieren die Schlagzeilen zu Chip- und Handelsthemen sowie Bewertungsfragen rund um HP.",
   "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Nettomarge liegt bei 4 %, der Gewinn je Aktie im Quartal ist gegenüber dem Vorjahr leicht gesunken (-0,3 %). Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 17,6 hoch."
+  "risiken": "Das Analystenkursziel liegt unter dem aktuellen Kurs, und die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 17,6 hoch. Die Nettomarge liegt bei nur 4 % und der Gewinn je Aktie im Quartalsvergleich sank leicht."
  },
  "HYNIX": {
   "asOf": "2026-12-30T19:06+00:00",
@@ -2625,29 +2650,29 @@
   "risiken": "Der Kurs hat sich stark vom Hoch entfernt, und der Abwärtstrend ist klar erkennbar. Die Leerverkaufsquote liegt bei 8,05 % des Streubesitzes, das Put/Call-Verhältnis bei 1,36 deutet auf vorsichtige Anleger hin."
  },
  "TKO": {
-  "asOf": "2026-12-27T22:35+00:00",
-  "basis": "2026-12-24",
-  "bilanz": "Solide Marge, moderate Verschuldung",
+  "asOf": "2026-12-30T22:35+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "hohe Verschuldung, gute Marge",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Neues 52-Wochen-Hoch mit Aufwärtstrend",
+    "text": "Gewinn je Aktie über Erwartung (+14,5 %)",
     "typ": "ok"
    },
    {
-    "text": "KGV 148 bei 4 % Umsatzwachstum",
+    "text": "KGV 148 bei nur 4 % Umsatzwachstum",
     "typ": "bad"
    },
    {
-    "text": "Leerverkaufsquote 11,2 % des Streubesitzes",
+    "text": "Leerverkaufsquote 11,22 % des Streubesitzes",
     "typ": "warn"
    }
   ],
-  "fazit": "TKO notiert auf einem neuen 52-Wochen-Hoch mit Ausbruchssignal und liegt über SMA 50 und 200, das Handelsvolumen ist aber nur 0,31-fach des Schnitts. Mit einem KGV von 148 bei nur 4 % Umsatzwachstum gilt die Aktie als teuer. Analysten sehen das Kursziel von 233,67 USD nur 2,9 % über dem Kurs, die Empfehlungen sind überwiegend positiv. Das wichtigste Thema sind Berichte über einen möglichen Verkauf von DAZN-Anteilen bzw. Übernahmegespräche.",
+  "fazit": "Die TKO-Aktie notiert mit 224,36 USD nur 1,2 % unter dem 52-Wochen-Hoch in einem Aufwärtstrend, das Scanner-Signal meldet Einstiegsprüfung bei zugleich hoher Bewertung. Mit einem KGV von 148 bei nur 4 % Umsatzwachstum gilt sie als teuer. Das Analystenkursziel von 233,67 USD liegt 4,1 % über dem Kurs, die Mehrheit der 18 Analysten empfiehlt zu kaufen. Das wichtigste Thema in den News ist die Frage, ob WWE 2027 die Aktie aus der Defensive holen kann.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist hoch, und das Umsatzwachstum ist schwach, sodass ein Rückschlag bei enttäuschenden Zahlen droht. Die Verschuldung je Eigenkapital liegt bei 1,45, und ein Analyst hat zuletzt auf Neutral abgestuft."
+  "risiken": "Die Bewertung ist mit KGV 148 und Verschuldung (Schulden/Eigenkapital 1,45) hoch, Rückschlagrisiken sind laut Scanner größer. Zudem sind 11,22 % des Streubesitzes leerverkauft, und Insider haben in 90 Tagen Aktien für 5,64 Mio. verkauft."
  },
  "TRGP": {
   "asOf": "2026-12-29T22:35+00:00",
@@ -2825,13 +2850,13 @@
   "risiken": "Die hohe Bewertung lässt wenig Spielraum, falls Wachstum oder Gewinne enttäuschen. Zudem belasten ein Schuldenstand von 0,9 zum Eigenkapital und ein erhöhtes US-Zinsniveau von 5,04 % das Umfeld."
  },
  "VRSK": {
-  "asOf": "2026-12-27T22:35+00:00",
-  "basis": "2026-12-24",
-  "bilanz": "hohe Verschuldung, sehr profitabel",
+  "asOf": "2026-12-30T22:35+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "Hohe Verschuldung, sehr profitabel",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Nettomarge 27,7 %, Bruttomarge 70,2 %",
+    "text": "Nettomarge 27,7 %, Bruttomarge 70 %",
     "typ": "ok"
    },
    {
@@ -2839,15 +2864,15 @@
     "typ": "warn"
    },
    {
-    "text": "Quartal knapp unter Gewinnerwartung",
-    "typ": "warn"
+    "text": "Insider verkauften 4,73 Mio. USD, keine Käufe",
+    "typ": "bad"
    }
   ],
-  "fazit": "Verisk notiert bei 215,45 USD, 4,2 % unter dem 52-Wochen-Hoch, im Aufwärtstrend mit Signal Einstieg prüfen. Die Bewertung gilt als ambitioniert: PEG 2,7 und ein KUV von 9,3 spiegeln bereits viel Wachstum wider. Die 18 Analysten sehen im Mittel 235,64 USD Kursziel, rund 9 % Potenzial, bei überwiegend Halten- bis Kaufempfehlungen. Das Quartal lag mit einem EPS von 1,96 knapp unter Erwartung, die jüngsten Schlagzeilen sind eher neutral.",
+  "fazit": "Die Aktie notiert bei 214,30 USD und damit 4,7 % unter dem 52-Wochen-Hoch, der Trend ist laut Scanner aufwärts, das Signal lautet Einstieg prüfen. Bewertet wird sie als ambitioniert (PEG 2,7, KGV ttm 33,4). Analysten sehen im Schnitt ein Kursziel von 235,64 USD, rund 10 % Potenzial, bei 7 starken Kaufempfehlungen, 8 Käufen und 11 Halteempfehlungen. Das wichtigste Thema ist die Verfehlung der Quartalszahlen um 0,2 % beim Gewinn je Aktie, bei weiterhin leicht steigendem Umsatz.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Umsatzdynamik ist mit rund 5 % moderat, und das letzte Quartal verfehlte die Gewinnerwartung leicht. Zudem liegt die Verschuldung (Schulden/Eigenkapital 15,3) und die Liquidität (current ratio 1,07) im engeren Bereich."
+  "risiken": "Der Quartalsgewinn lag knapp unter den Erwartungen, und die Bewertung lässt wenig Spielraum für Enttäuschungen. Zudem sind 5,37 % des Streubesitzes leerverkauft und die Verschuldung liegt bei einem Verhältnis von 15,3 zu Eigenkapital."
  },
  "WELL": {
   "asOf": "2026-12-29T22:35+00:00",
