@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T02:02:58+00:00",
+"updated": "2026-12-30T02:32:47+00:00",
 "av": {
 "date": "2026-12-30",
 "used": 2,
@@ -229,20 +229,20 @@
 ]
 },
 "batch": [
-"AFRM",
-"AXON",
-"BR",
-"DDOG",
-"FROG",
-"FTNT",
-"HOOD",
-"NET",
-"NFLX",
-"ORCL",
-"RDDT",
-"RHM",
-"SNDK",
-"SOFI"
+"AKAM",
+"ALAB",
+"AMZN",
+"BE",
+"CSCO",
+"DELL",
+"GOOGL",
+"IBM",
+"IONQ",
+"IREN",
+"MRVL",
+"SNOW",
+"STRL",
+"TTD"
 ],
 "stocks": {
 "MU": {
@@ -1601,6 +1601,26 @@
 "tk": "AMZN",
 "news": [
 {
+"id": "f6a9a681-1019-334a-b4bf-ce964bd6432a",
+"t": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/technology/ai/articles/aws-raises-nvidia-b200-rental-020534426.html",
+"ts": 1798596334,
+"de": "AWS erhöht Mietpreise für Nvidia B200 um 10% – das sind die Treiber",
+"s": "p",
+"r": 3
+},
+{
+"id": "e215880c-a110-31fa-a5c9-0eff5e074610",
+"t": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
+"src": "Benzinga",
+"url": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html",
+"ts": 1798590606,
+"de": "Warren kritisiert Amazon und andere Händler, weil sie Milliarden aus Zollrückerstattungen behalten",
+"s": "n",
+"r": 3
+},
+{
 "id": "ca9f3b25-1e92-3815-861a-198b3da1018c",
 "t": "Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast",
 "src": "TipRanks",
@@ -1609,6 +1629,16 @@
 "de": "Amazon-Aktie wirkt für ein so schnell wachsendes Cloud-Geschäft günstig",
 "s": "p",
 "r": 3
+},
+{
+"id": "fh144948415",
+"t": "Tracking Polen Capital Management's 13F Portfolio - Q3 2026 Update",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=75f9f4a13633f515d05a5b1c9e1c7ef6f835cea03a0e910440094bf1d0d065ba",
+"ts": 1798575298,
+"de": "Update zum 13F-Portfolio von Polen Capital Management, Q3 2026",
+"s": "o",
+"r": 2
 },
 {
 "id": "0376fa95-30bc-4812-9e32-d5d6238d3147",
@@ -1669,39 +1699,9 @@
 "de": "Amazons Anthropic-Beteiligung könnte 110 Milliarden Dollar verlieren.",
 "s": "n",
 "r": 4
-},
-{
-"id": "4557159d-9845-371b-822b-00162a18f682",
-"t": "Claude Ultra’s Usage Is Worth “115x the $200 Price” Through Jan. 3, per SemiAnalysis. Anthropic’s Gross Margin Has to Absorb It",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/claude-ultra-usage-worth-115x-135132194.html",
-"ts": 1798552292,
-"de": "Die Nutzung von Claude Ultra ist laut SemiAnalysis bis 3. Januar „115x den Preis von 200 Dollar“ wert.",
-"s": "o",
-"r": 2
-},
-{
-"id": "b01ee9b2-7909-398b-bd11-cea02f5df6c1",
-"t": "Micron’s and Sandisk’s “Excess Profitability” Is Hyperscaler Spending, per Josh Brown. Memory’s Boom Now Rides Big Tech’s Margins",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/micron-sandisk-excess-profitability-hyperscaler-130633889.html",
-"ts": 1798549593,
-"de": "Speicherboom bei Micron und Sandisk spiegelt laut Josh Brown Hyperscaler-Ausgaben wider.",
-"s": "o",
-"r": 2
-},
-{
-"id": "852f4822-2ff2-305a-bf4e-1e5d5cd7be0a",
-"t": "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-fell-10-3-months-121537282.html",
-"ts": 1798546537,
-"de": "Microsoft fiel in drei Monaten um 10 %: Wells Fargo erwartet von hier 60 % Wachstum.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T00:03+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1802,7 +1802,7 @@
 },
 "yfund": {
 "pf": 25.0646,
-"pe": 22.1317,
+"pe": 22.1496,
 "mc": 2962691457024.0,
 "nm": 16.901,
 "gm": 51.374,
@@ -1817,7 +1817,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-30T00:03+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1832,22 +1832,32 @@
 "tk": "GOOGL",
 "news": [
 {
-"id": "634c0553-2a8b-374c-95af-52b5a1a7b281",
+"id": "fh144945736",
 "t": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-most-225325657.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=aa433dac53d0e45b9d02403ef65d020b4866aa189f42e0534dcc08a41b88ee14",
 "ts": 1798584805,
-"de": "S&P 500 und Nasdaq fallen binnen einer Woche am stärksten nach Cyberangriff auf Googles Gemini.",
+"de": "S&P 500 und Nasdaq fallen stark nach Cyberangriff auf Googles Gemini",
 "s": "n",
 "r": 4
 },
 {
-"id": "00b8777e-9443-3edb-9e46-1db4a5e23ebb",
+"id": "fh144945728",
+"t": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=5bc0478365850e0006f2d6648b8a26afc0a7bfaf4ba3c1c171a853a87137bc3b",
+"ts": 1798582471,
+"de": "Gemini-Datenleck bei Google: Können KI-Labore ihr wertvollstes Gut schützen?",
+"s": "n",
+"r": 3
+},
+{
+"id": "fh144945745",
 "t": "Update: US Equities Fall for Second Day as Alphabet Slides After Google Cyberattack",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-second-day-215506467.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=cb50de533d16c8576839b448d157bb216e609e5a8e9fe97eada0fcf7326628e6",
 "ts": 1798581306,
-"de": "Update: US-Aktien fallen am zweiten Tag, Alphabet rutscht nach Google-Cyberangriff ab.",
+"de": "US-Aktien fallen am zweiten Tag, Alphabet verliert nach Google-Cyberangriff",
 "s": "n",
 "r": 4
 },
@@ -1872,13 +1882,23 @@
 "r": 4
 },
 {
-"id": "c2013d37-0756-348d-a582-dcb054859ec4",
+"id": "fh144944888",
 "t": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=81c828b7937c392e74cb8f9b7ce24d0137fd03bb03bc76a6115c0026843f9e4c",
 "ts": 1798579803,
-"de": "Nvidia sieht sich wachsender Chip-Konkurrenz gegenüber, da Kunden Google und AMD prüfen.",
-"s": "o",
+"de": "Nvidia sieht wachsende Chipkonkurrenz, da Kunden Google und AMD prüfen",
+"s": "n",
+"r": 3
+},
+{
+"id": "fh144945746",
+"t": "S&P 500 Sends 'Death Cross' Signal on AI Selloff",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=eafb566997d5661c6343bb4ab25e2ea8e4cf60255b4e97a9adff8ea612c99388",
+"ts": 1798579380,
+"de": "S&P 500 sendet Death-Cross-Signal inmitten des KI-Ausverkaufs",
+"s": "n",
 "r": 3
 },
 {
@@ -1910,29 +1930,9 @@
 "de": "Googles gemeldeter Hack erhöht das Risiko im KI-Wettrennen.",
 "s": "n",
 "r": 3
-},
-{
-"id": "fh144944874",
-"t": "Microsoft Stock: Azure's Lead Over Google Cloud Shrinks to $2.5 Billion",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=7ce1701ab393717d1a1cb9c41cfc082508e3a57d4ed3d209686fd828b8d89739",
-"ts": 1798578512,
-"de": "Microsoft-Aktie: Azures Vorsprung vor Google Cloud schrumpft auf 2,5 Milliarden Dollar.",
-"s": "o",
-"r": 2
-},
-{
-"id": "b1738344-cff5-3167-a63d-d0a7d4251bd4",
-"t": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-"src": "Reuters",
-"url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html",
-"ts": 1798578044,
-"de": "S&P 500 und Nasdaq schließen tiefer wegen KI-Sorgen und steigender Renditen",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T00:03+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -2012,7 +2012,7 @@
 },
 "yfund": {
 "pf": 18.4626,
-"pe": 14.9268,
+"pe": 14.9112,
 "mc": 3510551445504.0,
 "nm": 50.031,
 "gm": 60.857,
@@ -2027,7 +2027,7 @@
 "mean": 1.4098,
 "n": 56
 },
-"at": "2026-12-30T00:03+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "TSLA": {
 "rd": {
@@ -2721,6 +2721,16 @@
 "r": 2
 },
 {
+"id": "fh144928017",
+"t": "3 Top-Ranked AI Networking Stocks to Buy in 2027",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=b4ea54dba11f9abb1a7ef51aa80d6c62b83e23e028ffa993d2f84f595e431685",
+"ts": 1798476780,
+"de": "Drei Top-bewertete KI-Netzwerkaktien zum Kauf 2027",
+"s": "p",
+"r": 2
+},
+{
 "id": "fh144927928",
 "t": "Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA?",
 "src": "Yahoo",
@@ -2759,19 +2769,9 @@
 "de": "Cisco Systems: Wird der beste Dow-Jones-Wert des Jahres weiter steigen?",
 "s": "o",
 "r": 2
-},
-{
-"id": "6dec481b-2d9e-322b-b295-5cc5483bb880",
-"t": "Cisco’s Next Big Move Could Catch Wall Street Off Guard",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cisco-next-big-move-could-170320744.html",
-"ts": 1798391000,
-"de": "Ciscos nächster großer Schritt könnte Wall Street überraschen",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T00:03+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -2887,7 +2887,7 @@
 "mean": 1.8214,
 "n": 24
 },
-"at": "2026-12-30T00:03+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "INTC": {
 "rd": {
@@ -3978,7 +3978,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T00:03+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -4066,7 +4066,7 @@
 "mean": 3.1389,
 "n": 31
 },
-"at": "2026-12-30T00:03+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "S": {
 "rd": {
@@ -6742,6 +6742,16 @@
 "r": 4
 },
 {
+"id": "fh144946570",
+"t": "IREN’s Secret 1.2 GW Site, SpaceX’s $250B NVDA Order, Inside New Era’s $5.2B AI Lease",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=7c7d4ebfae290f1cb100753c1ff49b518b2eba27352ac31198a632820812f219",
+"ts": 1798491471,
+"de": "IRENs geheimes 1,2-GW-Gelände, SpaceX-Nvidia-Auftrag über 250 Milliarden Dollar, 5,2-Milliarden-KI-Leasing",
+"s": "p",
+"r": 4
+},
+{
 "id": "658b53b8-9966-3264-af85-544f7136f38f",
 "t": "“Money Is the New Bottleneck”: SemiAnalysis Sees an AI Cloud Shakeout in 2027",
 "src": "24/7 Wall St.",
@@ -6770,19 +6780,9 @@
 "de": "IREN baut Managed-AI-Services aus: Kann es weiter skalieren?",
 "s": "o",
 "r": 3
-},
-{
-"id": "fh144926114",
-"t": "Citi Says Anthropic Pays SpaceX Nearly 3 Times the Going Rate for Compute",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=a17cc4b10e736c004476eff39dd2b73468f9fed6692c6d1d09bc6ffb0e8f14e5",
-"ts": 1798461790,
-"de": "Citi: Anthropic zahlt SpaceX fast das Dreifache des üblichen Preises für Rechenleistung.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-29T23:29+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 15,
@@ -6797,7 +6797,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 48.1457,
@@ -6806,7 +6806,7 @@
 "l": 20.0,
 "n": 21,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -6817,7 +6817,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 32.39,
@@ -6826,7 +6826,7 @@
 "prev": 115188207,
 "ins": 6.526,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.39,
@@ -6836,7 +6836,7 @@
 "po": 417360,
 "co": 908198,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 31.3778,
@@ -6848,14 +6848,14 @@
 "beta": 4.426,
 "de": 199.668,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.5454,
 "n": 21
 },
-"at": "2026-12-29T23:29+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "MRVL": {
 "rd": {
@@ -6970,7 +6970,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T23:29+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 33,
@@ -6985,7 +6985,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 254.8569,
@@ -6994,7 +6994,7 @@
 "l": 145.0,
 "n": 38,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -7048,7 +7048,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 5.46,
@@ -7057,7 +7057,7 @@
 "prev": 32730872,
 "ins": 0.495,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 1.14,
@@ -7067,7 +7067,7 @@
 "po": 239398,
 "co": 241377,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 18.4461,
@@ -7079,14 +7079,14 @@
 "beta": 2.396,
 "de": 27.78,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": 38
 },
-"at": "2026-12-29T23:29+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "DELL": {
 "rd": {
@@ -7100,6 +7100,26 @@
 },
 "tk": "DELL",
 "news": [
+{
+"id": "88eb9945-30d4-34d8-8d16-5e439cae0564",
+"t": "Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/scott-bessent-america-investment-supercycle-234847300.html",
+"ts": 1798588127,
+"de": "Bessent: Amerikas Investitionszyklus läuft auf Hochtouren, Dell und Nvidia profitieren",
+"s": "p",
+"r": 2
+},
+{
+"id": "971dc346-3276-358c-a6e0-64ebe7ce7277",
+"t": "Top Research Reports for Dell, BHP & Boeing",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-dell-bhp-202100191.html",
+"ts": 1798575660,
+"de": "Top-Research-Berichte zu Dell, BHP und Boeing",
+"s": "o",
+"r": 2
+},
 {
 "id": "b12935db-666d-34e8-bba0-cc6db8339696",
 "t": "Dell Stock Has Surged Nearly 180% in 2026. Can the Rally Continue Through 2027?",
@@ -7179,29 +7199,9 @@
 "de": "Dell-Aktie stieg 2026 stark; das erwarten Analysten für 2027.",
 "s": "p",
 "r": 3
-},
-{
-"id": "fh144937966",
-"t": "S&P 500 Top Movers for Dec. 28: Dollar Tree and Hershey Lead Gainers, Moderna and Dell Lead Declines",
-"src": "ChartMill",
-"url": "https://finnhub.io/api/news?id=d54b207b40eedfb007af238d63bee47ef35f97b40bc4fceefd0811d4f2c3c042",
-"ts": 1798479329,
-"de": "S&P 500 Top-Bewegungen am 28. Dez.: Dollar Tree und Hershey führen Gewinner, Moderna und Dell Verlierer.",
-"s": "n",
-"r": 2
-},
-{
-"id": "278f3307-2420-3d88-a5a6-a28f4470f54b",
-"t": "Dell Technologies Is More Than An AI Server Bet",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/technology/articles/dell-technologies-more-ai-server-163004131.html",
-"ts": 1798475404,
-"de": "Dell Technologies ist mehr als eine Wette auf KI-Server",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-29T23:29+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 17,
@@ -7216,7 +7216,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 474.6538,
@@ -7225,7 +7225,7 @@
 "l": 325.0,
 "n": 26,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -7279,7 +7279,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 5.21,
@@ -7288,7 +7288,7 @@
 "prev": 10225985,
 "ins": 7.948,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.71,
@@ -7298,7 +7298,7 @@
 "po": 150875,
 "co": 112100,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 10.2256,
@@ -7310,14 +7310,14 @@
 "beta": 1.509,
 "de": null,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.8333,
 "n": 26
 },
-"at": "2026-12-29T23:29+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "AKAM": {
 "rd": {
@@ -7432,7 +7432,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T23:29+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 12,
@@ -7447,7 +7447,7 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 130.2823,
@@ -7456,7 +7456,7 @@
 "l": 73.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 1,
@@ -7489,7 +7489,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 22.33,
@@ -7498,7 +7498,7 @@
 "prev": 22092584,
 "ins": 2.129,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.69,
@@ -7508,7 +7508,7 @@
 "po": 31050,
 "co": 41486,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 17.6697,
@@ -7520,14 +7520,14 @@
 "beta": 0.65,
 "de": 183.511,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.16,
 "n": 22
 },
-"at": "2026-12-29T23:29+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "SNOW": {
 "rd": {
@@ -7642,7 +7642,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T23:29+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 35,
@@ -7657,7 +7657,7 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 430.0428,
@@ -7666,16 +7666,37 @@
 "l": 300.0,
 "n": 47,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 112,
-"sP": 8,
-"sV": 348324579,
+"sN": 115,
+"sP": 10,
+"sV": 356260770,
 "last": [
+{
+"n": "Raghunathan Vivek",
+"d": "2026-12-24",
+"c": "S",
+"sh": -5600,
+"p": 294.08
+},
+{
+"n": "Ho Emily",
+"d": "2026-12-24",
+"c": "S",
+"sh": -4616,
+"p": 296.202
+},
+{
+"n": "Beaulier Jonathan Mead",
+"d": "2026-12-23",
+"c": "S",
+"sh": -16797,
+"p": 293.033
+},
 {
 "n": "Kleinerman Christian",
 "d": "2026-12-22",
@@ -7696,31 +7717,10 @@
 "c": "S",
 "sh": -2986,
 "p": 282.55
-},
-{
-"n": "Slootman Frank",
-"d": "2026-12-16",
-"c": "S",
-"sh": -8300,
-"p": 282.55
-},
-{
-"n": "Ramaswamy Sridhar",
-"d": "2026-12-14",
-"c": "S",
-"sh": -94,
-"p": 285.462
-},
-{
-"n": "Ramaswamy Sridhar",
-"d": "2026-12-14",
-"c": "S",
-"sh": -10,
-"p": 280.114
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 4.24,
@@ -7729,7 +7729,7 @@
 "prev": 17558070,
 "ins": 2.783,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.55,
@@ -7739,7 +7739,7 @@
 "po": 103158,
 "co": 100872,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 96.3148,
@@ -7751,14 +7751,14 @@
 "beta": 1.324,
 "de": 486.255,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.38,
 "n": 47
 },
-"at": "2026-12-29T23:29+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "ALAB": {
 "rd": {
@@ -7769,6 +7769,16 @@
 },
 "tk": "ALAB",
 "news": [
+{
+"id": "077e7f7c-8eab-31a0-a83c-0dfe58a6159c",
+"t": "Astera Labs, Inc. (ALAB) Suffers a Larger Drop Than the General Market: Key Insights",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-inc-alab-suffers-221503932.html",
+"ts": 1798582503,
+"de": "Astera Labs fällt stärker als der Gesamtmarkt: Wichtige Erkenntnisse",
+"s": "n",
+"r": 2
+},
 {
 "id": "8a1b6f34-b82e-32af-a109-361c3fb25b32",
 "t": "Astera Labs Is Down 58% From Its June High. What Will It Take to Get Back to $490?",
@@ -7858,19 +7868,9 @@
 "de": "Was steht bei der Astera Labs-Aktie jetzt im Fokus?",
 "s": "o",
 "r": 2
-},
-{
-"id": "e25d648d-56d6-3398-8ab1-c9913f2a2b9e",
-"t": "Nvidia Export Rules Put These US AI Infrastructure Stocks On Watch",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-put-us-211240150.html",
-"ts": 1797973960,
-"de": "Nvidia-Exportregeln setzen diese US-KI-Infrastrukturaktien auf die Beobachtungsliste",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-29T23:29+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 15,
@@ -7885,7 +7885,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 326.3011,
@@ -7894,7 +7894,7 @@
 "l": 200.0,
 "n": 24,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -7948,7 +7948,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 7.36,
@@ -7957,7 +7957,7 @@
 "prev": 8909969,
 "ins": 10.127,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.74,
@@ -7967,7 +7967,7 @@
 "po": 42162,
 "co": 47799,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 27.2346,
@@ -7979,14 +7979,14 @@
 "beta": 3.934,
 "de": 2.25,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.75,
 "n": 24
 },
-"at": "2026-12-29T23:29+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "STRL": {
 "rd": {
@@ -8098,7 +8098,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-29T23:29+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 9,
@@ -8113,7 +8113,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 667.875,
@@ -8122,7 +8122,7 @@
 "l": 481.0,
 "n": 8,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -8133,7 +8133,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 8.05,
@@ -8142,7 +8142,7 @@
 "prev": 1541997,
 "ins": 2.304,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 1.24,
@@ -8152,7 +8152,7 @@
 "po": 2201,
 "co": 3137,
 "exp": 1,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 10.1263,
@@ -8164,14 +8164,14 @@
 "beta": 2.032,
 "de": 10.663,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.1111,
 "n": 8
 },
-"at": "2026-12-29T23:29+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "IBM": {
 "rd": {
@@ -8185,6 +8185,36 @@
 },
 "tk": "IBM",
 "news": [
+{
+"id": "beba08f2-155a-3437-8f89-a82dc4ab1a9a",
+"t": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+"src": "PR Newswire",
+"url": "https://finance.yahoo.com/technology/ai/articles/ibm-collaborate-state-california-advance-001200034.html",
+"ts": 1798589520,
+"de": "IBM arbeitet mit dem Bundesstaat Kalifornien zusammen, um sein Quanten-Ökosystem voranzubringen",
+"s": "p",
+"r": 3
+},
+{
+"id": "0193208a-adbf-3138-9771-b3632e4c2973",
+"t": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+"src": "CNW Group",
+"url": "https://finance.yahoo.com/news/ibm-collaborate-state-california-advance-234300427.html",
+"ts": 1798587780,
+"de": "IBM arbeitet mit dem Bundesstaat Kalifornien zusammen, um sein Quanten-Ökosystem voranzubringen",
+"s": "p",
+"r": 3
+},
+{
+"id": "b996b192-eee6-3c21-8637-6065f3020297",
+"t": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+"src": "PR Newswire",
+"url": "https://finance.yahoo.com/technology/ai/articles/ibm-collaborate-state-california-advance-234300863.html",
+"ts": 1798587780,
+"de": "IBM arbeitet mit dem Bundesstaat Kalifornien zusammen, um sein Quanten-Ökosystem voranzubringen",
+"s": "p",
+"r": 3
+},
 {
 "id": "5fbda462-ce7a-353d-be19-da1d07dc2a42",
 "t": "Banks Are Readying for “a Post-Quantum Future by July of 2027,” per Josh Brown. That’s Great News for IBM",
@@ -8254,39 +8284,9 @@
 "de": "Accenture sagt, allein Währungseffekte haben die Gewinnprognose gesenkt",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144940325",
-"t": "'Software Is More Than Just Software': Steve Eisman Challenges the Idea That AI Will Make Software Companies Obsolete",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=2c24a74fbc0620cd4b0e53cc999ae5c2b66194d1371db51aaf2c825faf882bff",
-"ts": 1798455605,
-"de": "Steve Eisman widerspricht der Idee, KI mache Softwarefirmen überflüssig",
-"s": "p",
-"r": 2
-},
-{
-"id": "7211494f-bc63-45a3-8df7-ac1e7b2266dc",
-"t": "Trump's government portfolio set to end 2026 with stakes in 41 companies after 30 additions this year",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/article/trumps-government-portfolio-set-to-end-2026-with-stakes-in-41-companies-after-30-additions-this-year-140000876.html",
-"ts": 1798293600,
-"de": "Trumps Regierungsportfolio endet 2026 mit Beteiligungen an 41 Unternehmen nach 30 Zugängen in diesem Jahr.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144886637",
-"t": "Cloud Infrastructure’s AI-Linked Rally Broadens Beyond Mega-Caps as Equal-Weighted Returns Outpace Weighted Average",
-"src": "ChartMill",
-"url": "https://finnhub.io/api/news?id=1d324176667c0076b467c46ca4e81626566faa5f1c6a8a846a2fa295d1e627a3",
-"ts": 1798290371,
-"de": "Die KI-getriebene Rally der Cloud-Infrastruktur weitet sich auf Nicht-Mega-Caps aus.",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-29T23:29+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 8,
@@ -8301,7 +8301,7 @@
 "sell": 2,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 276.3538,
@@ -8310,7 +8310,7 @@
 "l": 174.0,
 "n": 24,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -8321,7 +8321,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 2.55,
@@ -8330,7 +8330,7 @@
 "prev": 17998636,
 "ins": 0.162,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.21,
@@ -8340,7 +8340,7 @@
 "po": 70698,
 "co": 116853,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 21.4582,
@@ -8352,14 +8352,14 @@
 "beta": 0.777,
 "de": 185.439,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.2308,
 "n": 24
 },
-"at": "2026-12-29T23:29+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "BE": {
 "rd": {
@@ -8474,7 +8474,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-29T23:29+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -8489,7 +8489,7 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 274.68,
@@ -8498,7 +8498,7 @@
 "l": 102.0,
 "n": 25,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -8552,7 +8552,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 9.17,
@@ -8561,7 +8561,7 @@
 "prev": 20875563,
 "ins": 5.491,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.73,
@@ -8571,7 +8571,7 @@
 "po": 204852,
 "co": 207680,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 38.7217,
@@ -8583,14 +8583,14 @@
 "beta": 3.616,
 "de": 141.948,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.1786,
 "n": 25
 },
-"at": "2026-12-29T23:29+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "IONQ": {
 "rd": {
@@ -8604,6 +8604,16 @@
 },
 "tk": "IONQ",
 "news": [
+{
+"id": "041ab73a-0a34-3487-b0f2-bf41562f2398",
+"t": "IonQ Stock Is Up 8.4% What's Changed After S&P MidCap 400 Addition",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ionq-stock-8-4-whats-010738104.html",
+"ts": 1798592858,
+"de": "IonQ-Aktie steigt um 8,4%: Was hat sich nach Aufnahme in den S&P MidCap 400 geändert?",
+"s": "p",
+"r": 3
+},
 {
 "id": "e3e6ce7b-3d7e-3f09-8395-baf6297e064c",
 "t": "Stock Market Today, Dec. 29: IonQ Jumps on S&P MidCap 400 Inclusion",
@@ -8685,16 +8695,6 @@
 "r": 4
 },
 {
-"id": "56ad81cf-e896-3906-8cdd-20782585bac1",
-"t": "Quantum Computing Stocks Are Rising After a Brutal 2026. Is the Sell-Off Finally Over?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/quantum-computing-stocks-rising-brutal-180907977.html",
-"ts": 1798567747,
-"de": "Quantencomputer-Aktien steigen nach brutalem Jahr 2026: Ist der Ausverkauf vorbei?",
-"s": "o",
-"r": 2
-},
-{
 "id": "87e3d4bf-5ed1-353c-a045-4fd590576018",
 "t": "Why IonQ Stock Jumped Today",
 "src": "Motley Fool",
@@ -8705,7 +8705,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-29T23:29+00:00",
+"newsAsOf": "2026-12-30T02:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 12,
@@ -8720,7 +8720,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "tgt": {
 "a": 53.4567,
@@ -8729,7 +8729,7 @@
 "l": 40.0,
 "n": 15,
 "src": "Yahoo",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "ins": {
 "bN": 0,
@@ -8748,7 +8748,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "short": {
 "pf": 11.89,
@@ -8757,7 +8757,7 @@
 "prev": 52797765,
 "ins": 0.781,
 "date": "2026-12-15",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "pc": {
 "vol": 0.35,
@@ -8767,7 +8767,7 @@
 "po": 132065,
 "co": 130161,
 "exp": 4,
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yfund": {
 "pf": -22.2454,
@@ -8779,14 +8779,14 @@
 "beta": 3.424,
 "de": 3.07,
 "cur": "USD",
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3333,
 "n": 15
 },
-"at": "2026-12-29T23:29+00:00"
+"at": "2026-12-30T02:32+00:00"
 },
 "GLXY": {
 "rd": {
