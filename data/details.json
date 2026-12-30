@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T13:03:56+00:00",
+"updated": "2026-12-30T13:33:10+00:00",
 "av": {
 "date": "2026-12-30",
 "used": 2,
@@ -247,20 +247,20 @@
 ]
 },
 "batch": [
-"AIR.DE",
-"CON.DE",
-"DIS",
-"GD",
-"HPQ",
-"INTC",
-"KTOS",
-"MU",
-"NBIS",
-"NVDA",
-"P911.DE",
-"TKO",
-"TSLA",
-"VRSK"
+"AMD",
+"COR",
+"DHR",
+"FROG",
+"GE",
+"GEN",
+"GM",
+"OKE",
+"RSG",
+"S",
+"TRGP",
+"TTD",
+"UNH",
+"WELL"
 ],
 "stocks": {
 "MU": {
@@ -738,6 +738,26 @@
 "tk": "AMD",
 "news": [
 {
+"id": "fh144954672",
+"t": "AI Earnings Put the Trade's Split Leadership to the Test",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=b9265ca8db6153e02a938184d0618c9eb43d88b8150709fbedfc05e627e6aff6",
+"ts": 1798635943,
+"de": "KI-Zahlen stellen die geteilte Führungsrolle im Handel auf die Probe",
+"s": "o",
+"r": 3
+},
+{
+"id": "586bca96-40c9-3054-81e5-14aefc7e7f68",
+"t": "AMD Is Up 123% This Year While Intel Is Only Up 56%: Which Is the Better Buy?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/amd-123-while-intel-only-120635280.html",
+"ts": 1798632395,
+"de": "AMD ist dieses Jahr um 123% gestiegen, Intel nur um 56%: Welche ist der bessere Kauf?",
+"s": "p",
+"r": 2
+},
+{
 "id": "0b129619-4a93-369f-8d90-060734091a14",
 "t": "NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment",
 "src": "Stocktwits",
@@ -816,29 +836,9 @@
 "de": "Ein mutmaßlicher Hackerangriff auf Google erhöht das Risiko im KI-Wettrennen.",
 "s": "n",
 "r": 2
-},
-{
-"id": "e5718ffb-0370-3df7-951a-45a9515f49cf",
-"t": "OpenAI's Warrant on AMD Stock Is Worth $77 Billion. What Does AMD Get?",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/openais-warrant-amd-stock-worth-205533263.html",
-"ts": 1798577733,
-"de": "OpenAI-Optionsschein auf AMD-Aktie ist 77 Milliarden Dollar wert: Was erhält AMD?",
-"s": "o",
-"r": 3
-},
-{
-"id": "5e304659-c802-37f5-b0e0-de391a38df02",
-"t": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-rigorous-consistent-pricing-says-195544074.html",
-"ts": 1798574144,
-"de": "Musk: Nvidia ist bei Preisen konsequent; Nvidia-Aktie in diesem Jahr 25% im Minus.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T11:03+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 34,
@@ -928,17 +928,17 @@
 "asOf": "2026-12-30"
 },
 "pc": {
-"vol": 0.6,
-"oi": 0.76,
-"pv": 53249,
-"cv": 89230,
-"po": 64481,
-"co": 85387,
+"vol": 0.92,
+"oi": 0.77,
+"pv": 20787,
+"cv": 22651,
+"po": 73379,
+"co": 94778,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 27.0183,
+"pf": 27.037,
 "pe": 101.9124,
 "mc": 789383544832.0,
 "nm": 16.769,
@@ -954,7 +954,7 @@
 "mean": 1.3518,
 "n": 49
 },
-"at": "2026-12-30T11:03+00:00"
+"at": "2026-12-30T13:33+00:00"
 },
 "TSM": {
 "rd": {
@@ -3038,6 +3038,16 @@
 "tk": "UNH",
 "news": [
 {
+"id": "313844ff-e33d-354c-928e-78d8206f45ae",
+"t": "Mark Cuban Makes 10 Demands to Fix Healthcare and No. 1 Says Treat Insurance Giants Like AT&T: 'Break Them Up Fully'",
+"src": "Benzinga",
+"url": "https://finance.yahoo.com/healthcare/articles/mark-cuban-makes-10-demands-120550630.html",
+"ts": 1798632350,
+"de": "Mark Cuban nennt zehn Forderungen zur Reparatur des Gesundheitswesens, darunter Zerschlagung der Versicherungsriesen",
+"s": "o",
+"r": 2
+},
+{
 "id": "604a96c9-7e41-31b2-88f7-1096aea69513",
 "t": "Jim Cramer makes striking call on beaten-down health stock down 44%",
 "src": "TheStreet",
@@ -3126,19 +3136,9 @@
 "de": "Börse heute: Angriff auf Kuba und chinesisches Chipgesetz erschüttern Wall Street nicht.",
 "s": "o",
 "r": 2
-},
-{
-"id": "71204846-620b-3659-b728-28572dce0f43",
-"t": "UnitedHealth (UNH) Stock May Look Reasonable After Higher Bid News",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-stock-may-look-210740027.html",
-"ts": 1798492060,
-"de": "UnitedHealth-Aktie könnte nach höherem Übernahmegebot angemessen wirken",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-30T11:03+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 20,
@@ -3186,11 +3186,11 @@
 },
 "pc": {
 "vol": 0.75,
-"oi": 0.86,
+"oi": 0.88,
 "pv": 8731,
 "cv": 11635,
-"po": 179010,
-"co": 207735,
+"po": 181999,
+"co": 207788,
 "exp": 4,
 "asOf": "2026-12-30"
 },
@@ -3211,7 +3211,7 @@
 "mean": 1.5185,
 "n": 26
 },
-"at": "2026-12-30T11:03+00:00"
+"at": "2026-12-30T13:33+00:00"
 },
 "ALV": {
 "tk": "ALV",
@@ -3675,7 +3675,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-30T10:33+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3770,7 +3770,7 @@
 "pv": 429,
 "cv": 215,
 "po": 4288,
-"co": 7217,
+"co": 7220,
 "exp": 1,
 "asOf": "2026-12-30"
 },
@@ -3791,7 +3791,7 @@
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-30T10:33+00:00"
+"at": "2026-12-30T13:33+00:00"
 },
 "TTD": {
 "rd": {
@@ -3802,6 +3802,16 @@
 },
 "tk": "TTD",
 "news": [
+{
+"id": "0d47915c-5c3d-3adc-81b2-6eb8e9fa1562",
+"t": "The Trade Desk Is Down 63% From Its January High. What Will It Take to Get Back to $40?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/trade-desk-down-63-january-110629450.html",
+"ts": 1798628789,
+"de": "Trade Desk ist seit dem Januarhoch 63% gefallen: Was braucht es für 40 Dollar?",
+"s": "n",
+"r": 2
+},
 {
 "id": "afa5bab6-d749-351a-ae18-4d89996f8264",
 "t": "Could The Trade Desk Stock Get a Buyout Offer in 2027? It Comes Down to 1 Person.",
@@ -3891,19 +3901,9 @@
 "de": "Trade Desk (TTD) zieht Solimar zurück, Kokai übernimmt, Bewertungsfragen kehren zurück.",
 "s": "n",
 "r": 3
-},
-{
-"id": "e2f238d3-1621-3f09-98b9-8aa7937e61df",
-"t": "AppLovin Soars 9%, Trade Desk Up 6% as Zacks Sees AI Stocks Showing “Encouraging Signs of Life”",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/applovin-soars-9-trade-desk-205317127.html",
-"ts": 1797627197,
-"de": "AppLovin steigt 9 %, Trade Desk 6 %, da Zacks KI-Werte „ermutigende Lebenszeichen“ sieht",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T11:03+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -3966,11 +3966,11 @@
 },
 "pc": {
 "vol": 0.86,
-"oi": 0.15,
+"oi": 0.16,
 "pv": 4652,
 "cv": 5430,
-"po": 40778,
-"co": 264287,
+"po": 41691,
+"co": 264631,
 "exp": 4,
 "asOf": "2026-12-30"
 },
@@ -3991,7 +3991,7 @@
 "mean": 3.1389,
 "n": 31
 },
-"at": "2026-12-30T11:03+00:00"
+"at": "2026-12-30T13:33+00:00"
 },
 "S": {
 "rd": {
@@ -4005,6 +4005,16 @@
 },
 "tk": "S",
 "news": [
+{
+"id": "c2d0b6cb-15ff-3dd9-87fc-a39cbf36b0b2",
+"t": "Cybersecurity Stocks Rise Pre-Bell After Google Gemini Breach",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-pre-bell-113201786.html",
+"ts": 1798630321,
+"de": "Cybersecurity-Aktien steigen vorbörslich nach dem Google-Gemini-Datenleck",
+"s": "p",
+"r": 2
+},
 {
 "id": "84a6028b-408a-3334-9527-e327b6d41ac7",
 "t": "3 Cybersecurity Stocks Gaining Attention as AI Security Spending Comes Into Focus",
@@ -4094,19 +4104,9 @@
 "de": "CrowdStrike stieg um 6 %, nachdem sich die Aktie in einem Jahr verdoppelt hatte.",
 "s": "p",
 "r": 2
-},
-{
-"id": "5422268a-7f29-3d01-8a65-0af62f744c96",
-"t": "The Zacks Analyst Blog Highlights Okta, CrowdStrike, SentinelOne and Zscaler",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-okta-083100958.html",
-"ts": 1797928260,
-"de": "Zacks-Analystenblog hebt Okta, CrowdStrike, SentinelOne und Zscaler hervor.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T11:03+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4200,13 +4200,13 @@
 "oi": 0.27,
 "pv": 3875,
 "cv": 10082,
-"po": 27629,
-"co": 101554,
+"po": 27670,
+"co": 101656,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 79.3647,
+"pf": 75.6817,
 "pe": null,
 "mc": 12690209792.0,
 "nm": -27.766,
@@ -4222,7 +4222,7 @@
 "mean": 2.0588,
 "n": 30
 },
-"at": "2026-12-30T11:03+00:00"
+"at": "2026-12-30T13:33+00:00"
 },
 "AFRM": {
 "rd": {
@@ -13857,7 +13857,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T10:33+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 20,
@@ -13941,11 +13941,11 @@
 },
 "pc": {
 "vol": 0.63,
-"oi": 0.86,
+"oi": 0.87,
 "pv": 2711,
 "cv": 4281,
-"po": 56009,
-"co": 64950,
+"po": 56041,
+"co": 64689,
 "exp": 4,
 "asOf": "2026-12-30"
 },
@@ -13966,7 +13966,7 @@
 "mean": 1.52,
 "n": 24
 },
-"at": "2026-12-30T10:33+00:00"
+"at": "2026-12-30T13:33+00:00"
 },
 "OKE": {
 "rd": {
@@ -14028,7 +14028,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T10:33+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 8,
@@ -14080,7 +14080,7 @@
 "pv": 325,
 "cv": 1277,
 "po": 8225,
-"co": 37353,
+"co": 37322,
 "exp": 1,
 "asOf": "2026-12-30"
 },
@@ -14101,7 +14101,7 @@
 "mean": 2.3478,
 "n": 21
 },
-"at": "2026-12-30T10:33+00:00"
+"at": "2026-12-30T13:33+00:00"
 },
 "TKO": {
 "rd": {
@@ -14384,7 +14384,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-30T10:33+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -14436,7 +14436,7 @@
 "pv": 150,
 "cv": 182,
 "po": 1732,
-"co": 4542,
+"co": 4548,
 "exp": 1,
 "asOf": "2026-12-30"
 },
@@ -14457,7 +14457,7 @@
 "mean": 1.2632,
 "n": 18
 },
-"at": "2026-12-30T10:33+00:00"
+"at": "2026-12-30T13:33+00:00"
 },
 "COR": {
 "rd": {
@@ -14549,7 +14549,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-30T10:33+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 10,
@@ -14619,10 +14619,10 @@
 },
 "pc": {
 "vol": 0.82,
-"oi": 0.39,
+"oi": 0.41,
 "pv": 351,
 "cv": 430,
-"po": 1523,
+"po": 1612,
 "co": 3920,
 "exp": 1,
 "asOf": "2026-12-30"
@@ -14644,7 +14644,7 @@
 "mean": 1.7857,
 "n": 12
 },
-"at": "2026-12-30T10:33+00:00"
+"at": "2026-12-30T13:33+00:00"
 },
 "CDW": {
 "rd": {
@@ -14854,7 +14854,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T10:33+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -14941,7 +14941,7 @@
 "oi": 0.66,
 "pv": 722,
 "cv": 2528,
-"po": 9522,
+"po": 9518,
 "co": 14416,
 "exp": 1,
 "asOf": "2026-12-30"
@@ -14963,7 +14963,7 @@
 "mean": 2.1818,
 "n": 10
 },
-"at": "2026-12-30T10:33+00:00"
+"at": "2026-12-30T13:33+00:00"
 },
 "RSG": {
 "rd": {
@@ -15055,7 +15055,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T10:33+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 12,
@@ -15115,7 +15115,7 @@
 "pv": 46,
 "cv": 651,
 "po": 1204,
-"co": 1878,
+"co": 1881,
 "exp": 1,
 "asOf": "2026-12-30"
 },
@@ -15136,7 +15136,7 @@
 "mean": 1.9286,
 "n": 25
 },
-"at": "2026-12-30T10:33+00:00"
+"at": "2026-12-30T13:33+00:00"
 },
 "META": {
 "rd": {
@@ -15479,7 +15479,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T10:33+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 15,
@@ -15570,11 +15570,11 @@
 },
 "pc": {
 "vol": 1.5,
-"oi": 0.84,
+"oi": 0.85,
 "pv": 1507,
 "cv": 1004,
-"po": 19379,
-"co": 23033,
+"po": 19399,
+"co": 22913,
 "exp": 4,
 "asOf": "2026-12-30"
 },
@@ -15595,7 +15595,7 @@
 "mean": 1.4231,
 "n": 23
 },
-"at": "2026-12-30T10:33+00:00"
+"at": "2026-12-30T13:33+00:00"
 },
 "CON.DE": {
 "rd": {
@@ -15666,6 +15666,16 @@
 "tk": "GE",
 "news": [
 {
+"id": "b6e4cbe3-8fdf-3f3d-8583-643e694b14ed",
+"t": "A $50 Billion Hedge Fund Has 30% of Its Stock Portfolio in GE Aerospace. It’s Climbed 14% Since Sept. 30",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/50-billion-hedge-fund-30-110633533.html",
+"ts": 1798628793,
+"de": "Ein Hedgefonds mit 50 Milliarden Dollar hält 30% seines Aktienportfolios in GE Aerospace; seit 30. September 14% gestiegen",
+"s": "p",
+"r": 2
+},
+{
 "id": "7b3272fa-451b-3849-bbd7-415a547b2141",
 "t": "Here's Why GE Aerospace (GE) Fell More Than Broader Market",
 "src": "Zacks",
@@ -15716,12 +15726,12 @@
 "r": 2
 },
 {
-"id": "7218cc24-962b-3634-bdd7-82f9333b8a41",
+"id": "fh144928029",
 "t": "Veteran Bank Warns GE Aerospace Stock Could Fall 18% With Rare 'Sell' Rating",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/veteran-bank-warns-ge-aerospace-165828473.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=f26cd683be406b70d9d37d2826339b6021e167f84d3518cb43ff8333fa989ad7",
 "ts": 1798477108,
-"de": "Vorsichtige Bank warnt: GE Aerospace könnte mit seltenem Verkaufsrating um 18 % fallen.",
+"de": "Erfahrene Bank warnt: GE-Aerospace-Aktie könnte mit seltenem 'Sell'-Rating um 18 % fallen.",
 "s": "n",
 "r": 5
 },
@@ -15754,19 +15764,9 @@
 "de": "Zacks-Branchenausblick hebt GE Aerospace, RTX und Lockheed hervor",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144926000",
-"t": "Boeing Stock Drops 30% in 2026: What Next in 2027?",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=5be0db265aa3e7d050d69e4ea7d85619aba0b94a2e12a91a4e916601b0706bc1",
-"ts": 1798395538,
-"de": "GE Aerospace (GE): Boeing-Aktie fällt 2026 um 30 %: Was kommt 2027?",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T10:33+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 18,
@@ -15860,8 +15860,8 @@
 "oi": 0.76,
 "pv": 2084,
 "cv": 15728,
-"po": 52570,
-"co": 68722,
+"po": 53171,
+"co": 70055,
 "exp": 4,
 "asOf": "2026-12-30"
 },
@@ -15882,7 +15882,7 @@
 "mean": 1.5,
 "n": 22
 },
-"at": "2026-12-30T10:33+00:00"
+"at": "2026-12-30T13:33+00:00"
 },
 "WELL": {
 "rd": {
@@ -15974,7 +15974,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T10:33+00:00",
+"newsAsOf": "2026-12-30T13:33+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 19,
@@ -16034,7 +16034,7 @@
 "pv": 338,
 "cv": 349,
 "po": 10443,
-"co": 11343,
+"co": 11342,
 "exp": 1,
 "asOf": "2026-12-30"
 },
@@ -16055,7 +16055,7 @@
 "mean": 1.5909,
 "n": 22
 },
-"at": "2026-12-30T10:33+00:00"
+"at": "2026-12-30T13:33+00:00"
 }
 }
 }
