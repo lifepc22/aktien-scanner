@@ -1,28 +1,28 @@
 {
  "AAPL": {
-  "asOf": "2026-12-30T19:06+00:00",
+  "asOf": "2026-12-30T20:06+00:00",
   "basis": "2026-12-30",
   "bilanz": "Netto-Cash, sehr profitabel",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Free-Cashflow-Marge von 28,4 % laut SEC",
+    "text": "Free-Cashflow-Marge 28,4 %, Nettomarge 27,6 %",
     "typ": "ok"
    },
    {
-    "text": "Bewertung nach Regel als überbewertet",
-    "typ": "bad"
+    "text": "Bewertung teuer: PEG 3,1",
+    "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 169 Mio. USD, keine Käufe",
-    "typ": "warn"
+    "text": "Kursziel nur 3,4 % über Kurs",
+    "typ": "bad"
    }
   ],
-  "fazit": "Apple notiert bei 338,67 USD, rund 5,5 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist laut Scanner intakt und der RSI liegt bei 45,5. Die Aktie gilt nach Regel als teuer, da das KGV von 37,8 deutlich über dem erwarteten Gewinnwachstum liegt. Das Analysten-Kursziel von 350,33 USD liegt nur 3,4 % über dem Kurs, bei einer Empfehlungsmehrheit für Kauf. Aktuelles Thema sind steigende Speicherkosten und höhere Preise für Mobile-DRAM von Samsung, die als Warnsignal gelten.",
-  "lvl": "hold",
+  "fazit": "Apple notiert bei 338,78 USD und liegt 5,5 % unter dem 52-Wochen-Hoch. Der Trend ist intakt, der Kurs setzt aktuell an der 50-Tage-Linie zurück, das Signal lautet Beobachten. Die Bewertung gilt als teuer (KGV 37,8, PEG 3,1), die Analysten sehen im Schnitt nur 3,4 % Potenzial zum Kursziel von 350,33 USD. Im Vordergrund stehen steigende Speicherkosten und höhere Preise bei Samsung-DRAM-Zulieferungen.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Bewertung ist mit einem PEG von 3,1 hoch, und steigende Speicherkosten könnten die Margen belasten. Zudem liegt der Put/Call-Verhältnis bei 1,08, was eher vorsichtige Anleger zeigt."
+  "risiken": "Die Bewertung ist hoch, das Gewinnwachstum von rund 20 % rechtfertigt das KGV kaum. Steigende Speicherkosten könnten die Margen belasten, und das Put/Call-Verhältnis von 1,08 zeigt eine vorsichtige Stimmung."
  },
  "ABNB": {
   "asOf": "2026-12-21T08:05+00:00",
@@ -225,29 +225,29 @@
   "risiken": "Der Kurs ist im Abwärtstrend und die Schlagzeilen zu China und Exportregeln bleiben ein konkretes Risiko. Das Beta von 1,68 bedeutet starke Schwankungen bei Marktbewegungen."
  },
  "AMD": {
-  "asOf": "2026-12-30T15:06+00:00",
+  "asOf": "2026-12-30T20:06+00:00",
   "basis": "2026-12-30",
-  "bilanz": "Netto-Cash, solide Liquidität",
+  "bilanz": "Netto-Cash, solide Marge",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatz im Quartal plus 44,7 % zum Vorjahr",
+    "text": "Gewinn je Aktie 6,1 % über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Bewertung ambitioniert, KGV erwartet 27,0",
+    "text": "Bewertung ambitioniert, PEG 2,0",
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 78,8 Mio. USD",
+    "text": "Hohe Schwankung, Beta 2,62",
     "typ": "bad"
    }
   ],
-  "fazit": "AMD notiert bei 485,74 USD und liegt 25,2 % unter dem 52-Wochen-Hoch, der Trend ist aufwärts, der Kurs testet aber den SMA 50 als Unterstützung. Die Bewertung gilt als ambitioniert (PEG 2,0, KGV erwartet 27,0). Analysten sehen im Schnitt 643 USD Kursziel, rund 32 % über dem Kurs, und das Quartal wurde über den Erwartungen abgeschlossen. Thematisch dominieren KI-bezogene Berichte und der Vergleich mit Nvidia.",
-  "lvl": "watch",
+  "fazit": "AMD notiert bei 471,57 USD, rund 27 % unter dem 52-Wochen-Hoch, der Aufwärtstrend gilt laut Scanner weiter als intakt. Die Aktie ist mit einem KGV von 26,8 auf Basis der Erwartungen und einem PEG von 2,0 ambitioniert bewertet. Die letzten vier Quartale wurden übertroffen, das Analystenkursziel von im Schnitt 643 USD liegt rund 36 % über dem Kurs. Aktuelles Thema aus den News ist die wachsende Konkurrenz im KI-Chipmarkt durch Googles eigene Chipproduktion.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Die Aktie ist hoch bewertet und mit Beta 2,62 stark schwankungsanfällig. Das Rekordtief bei den Handelsumsätzen und das Umfeld mit steigenden US-Zinsen können den Kurs zusätzlich belasten."
+  "risiken": "Die Bewertung ist hoch, das KGV auf Basis der letzten zwölf Monate liegt bei 104. Mit einem Beta von 2,6 reagiert die Aktie stark auf Marktschwankungen, und der Markt zeigt sich insgesamt gemischt."
  },
  "AMGN": {
   "asOf": "2026-12-17T22:35+00:00",
@@ -625,29 +625,29 @@
   "risiken": "Die Nettomarge liegt bei 4,5 Prozent und die Verschuldung im Verhältnis zum Eigenkapital bei 2,7. Der Kurs ist nach dem starken Anstieg auf dem Hoch, das Handelsvolumen liegt zuletzt deutlich unter dem Schnitt."
  },
  "CLSK": {
-  "asOf": "2026-12-30T19:06+00:00",
+  "asOf": "2026-12-30T20:06+00:00",
   "basis": "2026-12-30",
   "bilanz": "hohe Verschuldung, Verluste",
   "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Trend unter der 50-Tage-Linie",
+    "text": "Umsatz im Quartal etwa minus 46 Prozent",
     "typ": "bad"
    },
    {
-    "text": "Umsatz im Jahresvergleich stark gesunken",
-    "typ": "bad"
-   },
-   {
-    "text": "Leerverkaufsquote über 40 Prozent",
+    "text": "Leerverkaufsquote über 40 Prozent des Streubesitzes",
     "typ": "warn"
+   },
+   {
+    "text": "Analysten mehrheitlich mit Kaufempfehlung",
+    "typ": "ok"
    }
   ],
-  "fazit": "CleanSpark notiert bei 4,72 USD und liegt 7,5 % unter der 50-Tage-Linie, das Trend-Signal steht auf Verkauf beziehungsweise Stop prüfen, der RSI liegt bei 42. Das Unternehmen macht Verluste, das KGV ist nicht aussagekräftig, das Kurs-Umsatz-Verhältnis liegt bei 2,4. Analysten sehen ein Kursziel von im Schnitt 17,23 USD, was rund 265 % Potenzial bedeutet. Das wichtigste Thema sind die Schlagzeilen zu Texas-Base-Load-Status und Risiken bei Applied Digital. Die Leerverkaufsquote von 43,8 % des Streubesitzes fällt stark auf.",
-  "lvl": "danger",
+  "fazit": "CleanSpark notiert mit 4,74 USD im Abwärtstrend, rund 75 % unter dem 52-Wochen-Hoch, und das Trend-Signal steht auf Warnung. Die Aktie ist mangels Gewinn nicht sinnvoll über das KGV bewertbar, das Kurs-Umsatz-Verhältnis liegt bei 2,4. Analysten sehen ein Kursziel von im Schnitt 17,23 USD, was rund 263 % Potenzial bedeutet, bei überwiegend Kaufempfehlungen. Das wichtigste Thema aus den News ist der Texas-Base-Load-Status, während die Umsatz- und Gewinnentwicklung stark rückläufig ist.",
+  "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Umsatz ist im letzten Jahr um 100 % gesunken und der Gewinn stark negativ. Die Verschuldung ist hoch, das Verhältnis Schulden zu Eigenkapital liegt bei 5,19, und die Leerverkaufsquote ist sehr hoch."
+  "risiken": "Der Umsatz ist laut SEC-Zahlen stark gesunken und der Verlust hat sich deutlich ausgeweitet. Die Leerverkaufsquote von 43,8 % des Streubesitzes und ein Beta von 3,88 deuten auf hohe Kursschwankungen hin."
  },
  "COIN": {
   "asOf": "2026-12-30T18:35+00:00",
@@ -800,29 +800,29 @@
   "risiken": "Die Verschuldung ist hoch (Schulden/Eigenkapital 11,81) und der Free-Cashflow stark negativ (-206,6 %). Die Leerverkaufsquote von 31,18 % des Streubesitzes und ein Beta von 3,67 deuten auf starke Kursschwankungen hin."
  },
  "CSCO": {
-  "asOf": "2026-12-30T15:06+00:00",
+  "asOf": "2026-12-30T20:06+00:00",
   "basis": "2026-12-30",
-  "bilanz": "Netto-Cash, sehr profitabel",
+  "bilanz": "Netto-Cash, profitabel, knappe Liquidität",
   "bilanzKlasse": "g",
   "chips": [
-   {
-    "text": "RSI 78, stark überkauft",
-    "typ": "warn"
-   },
    {
     "text": "Gewinn je Aktie 59,75 % über Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "Kurs 6,6 % über Analysten-Kursziel",
+    "text": "Bewertung ambitioniert, PEG 2,8",
+    "typ": "warn"
+   },
+   {
+    "text": "Kurs über Analystenkursziel von 129 USD",
     "typ": "warn"
    }
   ],
-  "fazit": "Cisco schließt mit 138,16 USD auf einem neuen 52-Wochen-Hoch, nach 2,38 % Tagesgewinn. Der Trend ist stark, der RSI mit 78 aber deutlich überkauft, das Signal lautet entsprechend Absicherung. Bewertet ist die Aktie ambitioniert (KGV 34,8, PEG 2,8), die Analysten-Ø-Kursziel von 129 USD liegt 6,6 % unter dem Kurs. Das wichtigste Thema sind die KI-Umsätze von rund 9 Mrd. USD, die die Rekordjagd antreiben.",
-  "lvl": "warn",
+  "fazit": "Cisco notiert am 52-Wochen-Hoch mit einem Ausbruchssignal und RSI 77,6, das Handelsvolumen liegt aber nur bei 0,54-fachem Schnitt. Die Bewertung gilt als ambitioniert (PEG 2,8, KGV ttm 34,8), und das Analystenkursziel von 129 USD liegt 5,7 % unter dem Kurs. Die letzten Zahlen übertrafen die Erwartungen leicht, Umsatz und Gewinn je Aktie wuchsen im Quartal deutlich zweistellig. Das wichtigste Thema in den News sind Rekordhoch-Meldungen und ein Vergleich mit dem Dotcom-Höchststand.",
+  "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Aktie ist kurzfristig überhitzt und das Kursziel der Analysten liegt unter dem aktuellen Kurs. Die hohe Bewertung setzt weiteres Wachstum voraus, zudem ist die Verschuldung im Verhältnis zum Eigenkapital mit 0,58 spürbar."
+  "risiken": "Die Bewertung ist hoch, das Kursziel liegt unter dem aktuellen Kurs. Die Liquidität ist mit einem Liquiditätsgrad von 0,96 knapp, und die Verschuldung (Schulden/Eigenkapital 0,58) ist spürbar."
  },
  "CSX": {
   "asOf": "2026-12-08T22:35+00:00",
@@ -1625,29 +1625,29 @@
   "risiken": "Die Free-Cashflow-Marge liegt bei -181 %, und die Aktienanzahl ist im Jahresvergleich um 22 % gestiegen, was Verwässerung bedeutet. Die Leerverkaufsquote von 11,9 % des Streubesitzes und ein Beta von 3,54 deuten auf hohe Schwankungsanfälligkeit hin."
  },
  "IREN": {
-  "asOf": "2026-12-30T09:34+00:00",
-  "basis": "2026-12-29",
+  "asOf": "2026-12-30T20:06+00:00",
+  "basis": "2026-12-30",
   "bilanz": "hohe Verschuldung, Verluste",
   "bilanzKlasse": "r",
   "chips": [
    {
-    "text": "Nettomarge -194 %, Umsatz rückläufig",
+    "text": "Kurs 7,1 % unter SMA 50",
     "typ": "bad"
    },
    {
-    "text": "Leerverkaufsquote 32 % des Streubesitzes",
+    "text": "Leerverkaufsquote über 10 %",
     "typ": "warn"
    },
    {
-    "text": "Analysten mehrheitlich mit Kaufempfehlung",
+    "text": "Bruttomarge 73 %, Netto-Cash",
     "typ": "ok"
    }
   ],
-  "fazit": "IREN notiert bei 14,12 USD und liegt rund 79 % unter dem 52-Wochen-Hoch; das Trend-Signal ist eine Warnung im Abwärtstrend. Die Aktie gilt als ambitioniert bewertet (KUV 8,5), und Analysten sehen mit einem Ø-Kursziel von 48,15 USD deutlich Potenzial, bei 21 Analysten überwiegend mit Kaufempfehlungen. Das wichtigste Thema sind die Pläne für einen 1,2-GW-KI-Campus in Texas, während die letzten Quartalszahlen die Erwartungen knapp verfehlten.",
-  "lvl": "warn",
+  "fazit": "IREN steht mit 13,11 USD klar unter der 50-Tage-Linie, der Trend ist laut Scanner gebrochen, der RSI liegt bei 42,8. Das KUV von 8,5 gilt als ambitioniert, und das KGV liegt bei rund 49. Die 21 Analysten sehen ein Ø-Kursziel von 48,15 USD, die Empfehlungen sind überwiegend positiv. Das wichtigste Thema der News ist der geplante 1,2-GW-KI-Campus in Texas, daneben belastet die Stimmung rund um Neocloud-Übernahmen und SpaceX-Kapazitäten.",
+  "lvl": "danger",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Umsatz im Quartal sank um 5,1 % zum Vorjahr, und die Nettomarge liegt bei -194 %. Die Leerverkaufsquote von 32,4 % des Streubesitzes und ein Beta von 4,55 deuten auf hohe Schwankungsrisiken hin."
+  "risiken": "Die Leerverkaufsquote liegt bei 32,4 % des Streubesitzes, und die Umsätze im letzten Quartal sind um 5 % gesunken. Die Nettomarge liegt bei minus 194 %, bei einem Beta von 4,55 schwanken Kurse stark."
  },
  "KEYS": {
   "asOf": "2026-12-21T22:36+00:00",
@@ -2675,29 +2675,29 @@
   "risiken": "Die Verschuldung ist hoch (Schulden/Eigenkapital 5,2) und die Liquidität knapp (current ratio 0,74). Die Bewertung nach dem starken Anstieg lässt wenig Puffer, falls Zahlen oder Zinsen enttäuschen."
  },
  "TSLA": {
-  "asOf": "2026-12-30T18:04+00:00",
+  "asOf": "2026-12-30T20:06+00:00",
   "basis": "2026-12-30",
   "bilanz": "Netto-Cash, solide Liquidität",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Netto-Cash von 36,2 Mrd. USD",
-    "typ": "ok"
-   },
-   {
-    "text": "Gewinn im Quartal um 42,7 % gesunken",
+    "text": "KGV 483 bei schrumpfendem Gewinn",
     "typ": "bad"
    },
    {
-    "text": "KGV 483 bei schwachem Wachstum",
+    "text": "Netto-Cash 36,2 Mrd. USD",
+    "typ": "ok"
+   },
+   {
+    "text": "Aktienanzahl 18,9 % gestiegen",
     "typ": "warn"
    }
   ],
-  "fazit": "Tesla notiert bei 384,02 USD und liegt 15,5 % unter dem 52-Wochen-Hoch. Der kurzfristige Trend ist gebrochen, da der Schlusskurs unter der SMA 50 liegt, der Gesamttrend bleibt aber aufwärts. Die Bewertung ist mit einem KGV von 483 hoch, die Analysten sehen im Schnitt ein Kursziel von 407 USD, rund 6 % über dem Kurs. Im Mittelpunkt der Schlagzeilen stehen der Kursrückgang unter 384 USD und ein drohender größter Jahresverlust seit 2022.",
-  "lvl": "warn",
+  "fazit": "Tesla notiert bei 384,69 USD und damit 15,3 % unter dem 52-Wochen-Hoch. Der Trend ist aufwärts, der Kurs setzt aktuell an der 50-Tage-Linie zurück, das Signal lautet Beobachten. Die Bewertung gilt als teuer (KGV 483), die 43 Analysten sehen im Schnitt ein Kursziel von 407 USD, rund 6 % über dem Kurs. Wichtigstes Thema in den Schlagzeilen sind die schwachen Gewinne und die Sorge vor einem großen Jahresverlust.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Gewinn je Aktie ist im Quartalsvergleich um 42,9 % gesunken und die Aktienanzahl ist um 18,9 % gestiegen. Die Nettomarge liegt nur bei 3,1 %, während die Bewertung trotz schrumpfenden Gewinns sehr hoch bleibt."
+  "risiken": "Der Gewinn je Aktie ist im letzten Quartal um 42,9 % gefallen, und die Nettomarge liegt nur bei 3,1 %. Die Bewertung bleibt bei schrumpfendem Gewinn sehr hoch, und die Aktienanzahl ist zum Vorjahr um 18,9 % gestiegen."
  },
  "TSM": {
   "asOf": "2026-12-28T18:35+00:00",
