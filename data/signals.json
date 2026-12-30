@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T10:00:32+00:00",
- "count": 12,
+ "updated": "2026-12-30T12:01:49+00:00",
+ "count": 15,
  "signals": [
   {
    "tk": "AMD",
@@ -73,6 +73,24 @@
    "name": "IonQ",
    "type": "volumen",
    "text": "Handelsvolumen 2,6× über dem Schnitt bei Kursplus – starkes Kaufinteresse"
+  },
+  {
+   "tk": "APLD",
+   "name": "Applied Digital",
+   "type": "earnings",
+   "text": "Earnings am 05.01.2027 (in 6 Tagen)"
+  },
+  {
+   "tk": "HIVE",
+   "name": "HIVE Digital Technologies",
+   "type": "trendbruch",
+   "text": "Trendbruch: Schluss unter SMA 50 (1.59)"
+  },
+  {
+   "tk": "EZJ",
+   "name": "easyJet plc",
+   "type": "setup",
+   "text": "Setup: -0.5 % zum 52W-Hoch, über SMA 50/200"
   }
  ],
  "actions": [
@@ -243,7 +261,7 @@
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.12
+   "rvol": 0.18
   },
   {
    "tk": "SNDK",
@@ -667,13 +685,13 @@
    "lvl": "warn",
    "label": "⚠️ Warnung: absichern",
    "why": [
-    "Abwärtstrend, 62 % unter 52W-Hoch"
+    "Abwärtstrend, 61 % unter 52W-Hoch"
    ],
    "idea": "Nicht nachkaufen, Erholung bis SMA 200 abwarten",
    "stop": null,
    "new": false,
    "val": null,
-   "rvol": 0.3
+   "rvol": 0.51
   },
   {
    "tk": "LNVGY",
@@ -755,11 +773,11 @@
    "why": [
     "Neues 52W-Hoch – Ausbruch"
    ],
-   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 458,33 (-6,0 %)",
-   "stop": 458.328,
+   "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 458,30 (-5,7 %)",
+   "stop": 458.298,
    "new": false,
    "val": "fair",
-   "rvol": 0.08
+   "rvol": 0.13
   },
   {
    "tk": "FROG",
@@ -842,14 +860,14 @@
    "lvl": "buy",
    "label": "🚀 Chance: Einstieg prüfen",
    "why": [
-    "Aufwärtstrend, 0,6 % unter 52W-Hoch",
+    "Aufwärtstrend, 0,5 % unter 52W-Hoch",
     "Rücksetzer an SMA 50 im Aufwärtstrend"
    ],
    "idea": "Einstieg/Aufstocken prüfen, Stop-Idee 6,89 (-1,0 %)",
-   "stop": 6.8918,
+   "stop": 6.8943,
    "new": false,
    "val": null,
-   "rvol": 0.37
+   "rvol": 0.09
   },
   {
    "tk": "AAPL",
@@ -881,24 +899,5 @@
   }
  ],
  "note": "Regelbasierte Signale aus Kursdaten, keine Anlageberatung.",
- "failed": [
-  "GLXY",
-  "DOCN",
-  "RKLB",
-  "CRWV",
-  "APLD",
-  "AMAT",
-  "ULTA",
-  "MARA",
-  "CLSK",
-  "RIOT",
-  "HIVE",
-  "CORZ",
-  "ECHO",
-  "BABA",
-  "HYNIX",
-  "LNVGY",
-  "EZJ",
-  "KTOS"
- ]
+ "failed": []
 }
