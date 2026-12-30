@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T07:03:45+00:00",
+"updated": "2026-12-30T07:33:03+00:00",
 "av": {
 "date": "2026-12-30",
 "used": 2,
@@ -238,20 +238,20 @@
 ]
 },
 "batch": [
-"AIR.DE",
-"ALV",
-"CON.DE",
-"DIS",
-"GD",
-"HPQ",
-"KTOS",
-"NBIS",
-"NFLX",
-"ORCL",
-"P911.DE",
-"RHM",
-"TKO",
-"VRSK"
+"AMZN",
+"COR",
+"CSCO",
+"DHR",
+"FROG",
+"GE",
+"GEN",
+"GM",
+"GOOGL",
+"OKE",
+"RSG",
+"SNDK",
+"TRGP",
+"WELL"
 ],
 "stocks": {
 "MU": {
@@ -1610,6 +1610,26 @@
 "tk": "AMZN",
 "news": [
 {
+"id": "9aead264-edb5-356f-9a04-7435112ac944",
+"t": "AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/amzn-vz-t-lead-us-070229700.html",
+"ts": 1798614149,
+"de": "AMZN, VZ und T führen US-Firmen-Schuldenranking an; KI-Ausgaben bringen Amazon vor Telekomriesen",
+"s": "o",
+"r": 2
+},
+{
+"id": "e585ee3e-f0b3-3337-b2d6-ff35732fcfa7",
+"t": "Amazon sends a surprising signal to SpaceX stock investors",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/technology/articles/amazon-sends-surprising-signal-spacex-050300383.html",
+"ts": 1798606980,
+"de": "Amazon sendet überraschendes Signal an SpaceX-Aktionäre",
+"s": "o",
+"r": 2
+},
+{
 "id": "0f107ac2-d7eb-30bb-b325-69a7278ddf70",
 "t": "Amazon’s low-price promise is about to go on trial",
 "src": "Investing.com",
@@ -1688,29 +1708,9 @@
 "de": "Meinung: Mit Investitionsausgaben von rund 1,5 Billionen im nächsten Jahr; Nvidia-Bären kämpfen gegen das Budget.",
 "s": "p",
 "r": 2
-},
-{
-"id": "fh144943211",
-"t": "Amazon.com (AMZN): Top Holding Status Supported by Enterprise Cloud and Logistics Dominance",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=58f76937335d2fa2e197c1147bf75b0d3377d8ffb1aaab38bfb9e73d02e24b66",
-"ts": 1798562133,
-"de": "Amazon.com: Top-Holding-Status durch Unternehmenscloud und Logistikdominanz gestützt",
-"s": "p",
-"r": 2
-},
-{
-"id": "51a88653-853c-343c-8f5e-ad055077c79c",
-"t": "Amazon Is the ‘Best Robotics Play in the Market’ — ‘Even Better Than Tesla,’ Says Joseph Carlson",
-"src": "Benzinga Prediction Markets",
-"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-best-robotics-play-market-161656380.html",
-"ts": 1798561016,
-"de": "Amazon ist laut Joseph Carlson das „beste Robotik-Investment am Markt“, „sogar besser als Tesla“.",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T05:03+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1826,7 +1826,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-30T05:03+00:00"
+"at": "2026-12-30T07:33+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1840,6 +1840,36 @@
 },
 "tk": "GOOGL",
 "news": [
+{
+"id": "5a29b238-f24f-3232-9607-83d0f5e10b12",
+"t": "Will Alphabet Reach a $5 Trillion Valuation in 2027?",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-reach-5-trillion-valuation-065002066.html",
+"ts": 1798613402,
+"de": "Erreicht Alphabet 2027 eine Bewertung von 5 Billionen USD?",
+"s": "o",
+"r": 2
+},
+{
+"id": "c7cf6450-04d4-3d96-aa96-3870f6324e57",
+"t": "Bill Ackman Flags ‘Massive Global Cyber Security Problem’ As Palantir Security Chief Posts Tips After Google Gemini AI Hack — CRWD, PANW, OKTA Inch Higher",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/technology/ai/articles/bill-ackman-flags-massive-global-064426487.html",
+"ts": 1798613066,
+"de": "Bill Ackman warnt vor globalem Cybersicherheitsproblem nach Google-Gemini-KI-Hack",
+"s": "n",
+"r": 2
+},
+{
+"id": "fh144952236",
+"t": "Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold)",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=e5520ac22ae1d4834116a879c0b2382506ec6ed79869596e60889676931c6831",
+"ts": 1798592293,
+"de": "Alphabet: Dezember-Rally behebt Gewinn-je-Aktie-Rechnung nicht, Abstufung auf Hold",
+"s": "n",
+"r": 5
+},
 {
 "id": "fh144945736",
 "t": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
@@ -1909,39 +1939,9 @@
 "de": "S&P 500 sendet Death-Cross-Signal inmitten des KI-Ausverkaufs",
 "s": "n",
 "r": 3
-},
-{
-"id": "fh144944918",
-"t": "What the cyberattack on Google's Gemini 4 code means for frontier AI models",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=1b2a6cede30665d3aaf838f3a9225bff9b751aee70254eaa9ea31474e8f7875b",
-"ts": 1798578788,
-"de": "Was der Cyberangriff auf Googles Gemini-4-Code für Frontier-KI-Modelle bedeutet.",
-"s": "n",
-"r": 3
-},
-{
-"id": "fh144944919",
-"t": "Tech Names Are Dragging Markets in the Last Week of the Year. Stocks Fell.",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=ca721321e0575ff9828734df9768f472184133f35901b7f5e12778f08535ab71",
-"ts": 1798578777,
-"de": "Techwerte belasten die Märkte in der letzten Woche des Jahres; Aktien fielen.",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144944893",
-"t": "Google’s reported hack raises risk in the AI race",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=81ada8b4c282c91e45da9f4850e21f590684106ff2cde339d1235b5c02aace81",
-"ts": 1798578767,
-"de": "Googles gemeldeter Hack erhöht das Risiko im KI-Wettrennen.",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-30T05:03+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -2036,7 +2036,7 @@
 "mean": 1.4098,
 "n": 56
 },
-"at": "2026-12-30T05:03+00:00"
+"at": "2026-12-30T07:33+00:00"
 },
 "TSLA": {
 "rd": {
@@ -2780,7 +2780,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T05:03+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -2896,7 +2896,7 @@
 "mean": 1.8214,
 "n": 24
 },
-"at": "2026-12-30T05:03+00:00"
+"at": "2026-12-30T07:33+00:00"
 },
 "INTC": {
 "rd": {
@@ -3581,7 +3581,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T04:32+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3673,16 +3673,16 @@
 "pc": {
 "vol": 0.77,
 "oi": 0.92,
-"pv": 85713,
+"pv": 85711,
 "cv": 111166,
-"po": 1083975,
+"po": 1083978,
 "co": 1172854,
 "exp": 4,
 "asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 2.4498,
-"pe": 5.7873,
+"pe": 5.532,
 "mc": 98487001088.0,
 "nm": 67.039,
 "gm": 79.952,
@@ -3697,7 +3697,7 @@
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-30T04:32+00:00"
+"at": "2026-12-30T07:33+00:00"
 },
 "FROG": {
 "rd": {
@@ -3769,7 +3769,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-30T05:03+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3885,7 +3885,7 @@
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-30T05:03+00:00"
+"at": "2026-12-30T07:33+00:00"
 },
 "TTD": {
 "rd": {
@@ -13896,6 +13896,16 @@
 "tk": "GM",
 "news": [
 {
+"id": "c1ab5715-1c91-3f32-98ba-358f391c7ed2",
+"t": "General Motors (GM) Joins The NASDAQ 100 In A Fresh Investor Milestone",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-joins-nasdaq-070735298.html",
+"ts": 1798614455,
+"de": "General Motors (GM) steigt in den NASDAQ 100 auf",
+"s": "p",
+"r": 4
+},
+{
 "id": "af5123a8-14b5-3305-93fc-c4eae51f1f1c",
 "t": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
 "src": "Stocktwits",
@@ -13916,6 +13926,16 @@
 "r": 2
 },
 {
+"id": "4bf29927-6bb2-3fa8-b14b-13a3a5727a68",
+"t": "Stock Market Today, Dec. 28: Stellantis Slides as Italy Asks for Updated National Investment Plan",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-28-224002584.html",
+"ts": 1798497602,
+"de": "Stellantis verliert, da Italien einen aktualisierten nationalen Investitionsplan fordert",
+"s": "n",
+"r": 2
+},
+{
 "id": "e40fed80-1d20-3126-beb8-e395947e128e",
 "t": "Wolfe Research Highlights 10 Companies With Strong Buyback Potential – GM, CROX, DIS Find Place In The List",
 "src": "Stocktwits",
@@ -13932,16 +13952,6 @@
 "url": "https://finance.yahoo.com/markets/stocks/articles/why-fords-expected-4b-ev-155316809.html",
 "ts": 1798473196,
 "de": "Warum Fords erwarteter EV-Verlust von 4 Mrd. $ jetzt besonders wichtig ist.",
-"s": "o",
-"r": 2
-},
-{
-"id": "e71a2e04-a4e8-3090-a9f1-59e282555914",
-"t": "BYD Fires Back at Ford CEO Over Major EV Warning",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/economy/policy/articles/byd-fires-back-ford-ceo-155254444.html",
-"ts": 1798473174,
-"de": "General Motors: BYD kontert Ford-Chef nach dessen Warnung vor Elektroautos.",
 "s": "o",
 "r": 2
 },
@@ -13984,19 +13994,9 @@
 "de": "BYDs Stella Li widerspricht Trump zu chinesischen E-Autos und sagt, US-Hersteller können global nicht konkurrieren.",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144889646",
-"t": "Ford: Cutting Costs With Earnings Stuck In Neutral",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=952fed5c68ec68328e36d15ef55c3ea02d9ffdce2961aff75485812d9d9f69f3",
-"ts": 1798301775,
-"de": "Ford: Kostensenkung, doch der Gewinn steckt im Leerlauf fest.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T04:32+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 20,
@@ -14089,7 +14089,7 @@
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 6.1331,
+"pf": 6.0872,
 "pe": 19.8293,
 "mc": 76442451968.0,
 "nm": 2.117,
@@ -14105,7 +14105,7 @@
 "mean": 1.52,
 "n": 24
 },
-"at": "2026-12-30T04:32+00:00"
+"at": "2026-12-30T07:33+00:00"
 },
 "OKE": {
 "rd": {
@@ -14167,7 +14167,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T04:32+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 8,
@@ -14219,13 +14219,13 @@
 "pv": 325,
 "cv": 1277,
 "po": 8225,
-"co": 37347,
+"co": 37353,
 "exp": 1,
 "asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 15.5858,
-"pe": 14.8137,
+"pe": 14.5649,
 "mc": 60144971776.0,
 "nm": 9.417,
 "gm": 25.202,
@@ -14240,7 +14240,7 @@
 "mean": 2.3478,
 "n": 21
 },
-"at": "2026-12-30T04:32+00:00"
+"at": "2026-12-30T07:33+00:00"
 },
 "TKO": {
 "rd": {
@@ -14523,7 +14523,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-30T04:32+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -14580,7 +14580,7 @@
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 25.9374,
+"pf": 26.8383,
 "pe": 28.331,
 "mc": 68658642944.0,
 "nm": 13.455,
@@ -14596,7 +14596,7 @@
 "mean": 1.2632,
 "n": 18
 },
-"at": "2026-12-30T04:32+00:00"
+"at": "2026-12-30T07:33+00:00"
 },
 "COR": {
 "rd": {
@@ -14688,7 +14688,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-30T04:32+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 10,
@@ -14761,14 +14761,14 @@
 "oi": 0.39,
 "pv": 351,
 "cv": 430,
-"po": 1522,
-"co": 3918,
+"po": 1523,
+"co": 3920,
 "exp": 1,
 "asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 16.9078,
-"pe": 20.3529,
+"pe": 20.4323,
 "mc": 69823684608.0,
 "nm": 1.033,
 "gm": 4.089,
@@ -14783,7 +14783,7 @@
 "mean": 1.7857,
 "n": 12
 },
-"at": "2026-12-30T04:32+00:00"
+"at": "2026-12-30T07:33+00:00"
 },
 "CDW": {
 "rd": {
@@ -14993,7 +14993,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T04:32+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -15081,13 +15081,13 @@
 "pv": 722,
 "cv": 2528,
 "po": 9522,
-"co": 14414,
+"co": 14416,
 "exp": 1,
 "asOf": "2026-12-30"
 },
 "yfund": {
 "pf": 10.0006,
-"pe": 16.5,
+"pe": 16.9188,
 "mc": 19773892608.0,
 "nm": 23.068,
 "gm": 77.41,
@@ -15102,7 +15102,7 @@
 "mean": 2.1818,
 "n": 10
 },
-"at": "2026-12-30T04:32+00:00"
+"at": "2026-12-30T07:33+00:00"
 },
 "RSG": {
 "rd": {
@@ -15194,7 +15194,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-30T04:32+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 12,
@@ -15259,7 +15259,7 @@
 "asOf": "2026-12-30"
 },
 "yfund": {
-"pf": 31.4785,
+"pf": 31.469,
 "pe": 34.8809,
 "mc": 76720447488.0,
 "nm": 12.919,
@@ -15275,7 +15275,7 @@
 "mean": 1.9286,
 "n": 25
 },
-"at": "2026-12-30T04:32+00:00"
+"at": "2026-12-30T07:33+00:00"
 },
 "META": {
 "rd": {
@@ -15568,7 +15568,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T04:32+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 15,
@@ -15663,7 +15663,7 @@
 "pv": 1507,
 "cv": 1004,
 "po": 19379,
-"co": 23032,
+"co": 23033,
 "exp": 4,
 "asOf": "2026-12-30"
 },
@@ -15684,7 +15684,7 @@
 "mean": 1.4231,
 "n": 23
 },
-"at": "2026-12-30T04:32+00:00"
+"at": "2026-12-30T07:33+00:00"
 },
 "CON.DE": {
 "rd": {
@@ -15855,7 +15855,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T04:32+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 18,
@@ -15956,7 +15956,7 @@
 },
 "yfund": {
 "pf": 37.9342,
-"pe": 41.0742,
+"pe": 40.5109,
 "mc": 366292271104.0,
 "nm": 17.314,
 "gm": 30.065,
@@ -15971,7 +15971,7 @@
 "mean": 1.5,
 "n": 22
 },
-"at": "2026-12-30T04:32+00:00"
+"at": "2026-12-30T07:33+00:00"
 },
 "WELL": {
 "rd": {
@@ -16066,7 +16066,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T04:32+00:00",
+"newsAsOf": "2026-12-30T07:33+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 19,
@@ -16122,10 +16122,10 @@
 },
 "pc": {
 "vol": 0.97,
-"oi": 0.91,
+"oi": 0.92,
 "pv": 338,
 "cv": 349,
-"po": 10317,
+"po": 10443,
 "co": 11343,
 "exp": 1,
 "asOf": "2026-12-30"
@@ -16147,7 +16147,7 @@
 "mean": 1.5909,
 "n": 22
 },
-"at": "2026-12-30T04:32+00:00"
+"at": "2026-12-30T07:33+00:00"
 }
 }
 }
