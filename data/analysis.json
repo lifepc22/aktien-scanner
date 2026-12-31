@@ -499,6 +499,31 @@
   "period": "2026-09-30",
   "risiken": "Der Gewinn je Aktie hat das Quartal deutlich verfehlt und es gab keine Übertreffung in den letzten vier Quartalen. Der Abwärtstrend und die Chip-Politik der USA belasten die Aussichten zusätzlich."
  },
+ "BAYN.DE": {
+  "asOf": "2026-12-31T22:13+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "keine Bilanzdaten",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Kurs nahe 52-Wochen-Hoch",
+    "typ": "ok"
+   },
+   {
+    "text": "Handelsvolumen deutlich unter Schnitt",
+    "typ": "warn"
+   },
+   {
+    "text": "Marktumfeld gemischt, Indizes unter 200-Tage-Linie",
+    "typ": "warn"
+   }
+  ],
+  "fazit": "Bayer notiert bei 55,74 EUR, nur 2,3 % unter dem 52-Wochen-Hoch von 57,08 EUR, und der Scanner sieht einen Aufwärtstrend mit dem Signal Einstieg prüfen. Der Gesamtscore liegt bei 76 von 100 (stark), getrieben von der technischen Komponente. Bewertung, Analystenmeinungen und Kursziel liegen in den vorliegenden Daten nicht vor. Das Handelsvolumen liegt aktuell bei 0,52-fachem des 50-Tage-Schnitts, und das Marktumfeld ist insgesamt gemischt.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": null,
+  "risiken": "Das Marktumfeld ist gemischt: S&P 500 und Nasdaq 100 liegen unter ihrer 200-Tage-Linie, und die Rendite der 10-jährigen US-Anleihe ist auf 5,20 % gestiegen."
+ },
  "BE": {
   "asOf": "2026-12-30T18:35+00:00",
   "basis": "2026-12-30",
@@ -675,9 +700,9 @@
   "risiken": "Der Umsatz fiel im letzten Quartal um 35 % zum Vorjahr, und die Leerverkaufsquote liegt bei 12,5 % des Streubesitzes. Hinzu kommen Sicherheitsvorfälle und ein hohes Beta von 3,5."
  },
  "CON.DE": {
-  "asOf": "2026-12-27T23:05+00:00",
-  "basis": "2026-12-23",
-  "bilanz": "hohe Verschuldung, geringe Nettomarge",
+  "asOf": "2026-12-31T22:13+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "keine Bilanzdaten",
   "bilanzKlasse": "a",
   "chips": [
    {
@@ -685,19 +710,19 @@
     "typ": "ok"
    },
    {
-    "text": "Quartalsumsatz minus 11,4 Prozent zum Vorjahr",
+    "text": "Volumen nur 0,48x des 50-Tage-Schnitts",
     "typ": "warn"
    },
    {
-    "text": "Kursziel nur 3,7 Prozent über dem Kurs",
+    "text": "Gesamtmarkt gemischt, Zinsen gestiegen",
     "typ": "warn"
    }
   ],
-  "fazit": "Continental notiert auf einem neuen 52-Wochen-Hoch bei 78,72 EUR, das Signal sieht nach Ausbruch aus und der Kurs liegt über SMA 50 und SMA 200. Das Kurspotenzial laut Analysten-Durchschnitt ist mit 3,7 Prozent gering, der Konsens lautet Buy bei 12 Analysten. Das KGV liegt trailing bei 20,1 und erwartet bei 11,6. Das wichtigste Thema aus den Schlagzeilen ist eine rein formale Verwaltungsratsänderung bei einem anderen Unternehmen, für Continental ist das nicht aussagekräftig.",
+  "fazit": "Continental notiert am 30.12.2026 bei 78,90 EUR auf einem neuen 52-Wochen-Hoch, der Kurs liegt über SMA 50 und SMA 200. Der Scanner wertet das als Ausbruch mit Chance-Signal, allerdings bei unterdurchschnittlichem Handelsvolumen (0,48x des 50-Tage-Schnitts). Zu Bewertung, Analystenmeinungen und aktuellen Nachrichten liegen keine Angaben vor. Das Marktumfeld ist gemischt: S&P 500 und Nasdaq 100 liegen unter ihrer 200-Tage-Linie.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": null,
-  "risiken": "Der Quartalsumsatz liegt 11,4 Prozent unter dem Vorjahr, und die Verschuldung ist mit einem Schulden/Eigenkapital-Wert von 1,42 hoch. Die Nettomarge liegt bei nur 4,6 Prozent."
+  "risiken": "Das Handelsvolumen unter dem Schnitt deutet auf eine schwache Bestätigung des Ausbruchs hin. Der schwache Gesamtmarkt mit steigender Zinsbelastung (10-Jahres-Rendite 5,20 %) kann die Aktie zusätzlich belasten."
  },
  "COR": {
   "asOf": "2026-12-28T22:35+00:00",
@@ -974,6 +999,31 @@
   "period": "2026-12-31",
   "risiken": "Die Nettomarge liegt bei rund 4 % und die Verschuldung (Schulden/Eigenkapital 0,5) ist spürbar. Insider haben in den letzten 90 Tagen nur verkauft, und das Put/Call-Verhältnis von 1,0 zeigt neutrale bis vorsichtige Optionspositionierung."
  },
+ "DGX": {
+  "asOf": "2026-12-31T22:13+00:00",
+  "basis": "2026-12-31",
+  "bilanz": "moderate Verschuldung, solide Liquidität",
+  "bilanzKlasse": "g",
+  "chips": [
+   {
+    "text": "Vier von vier Quartalen übertroffen",
+    "typ": "ok"
+   },
+   {
+    "text": "Bewertung ambitioniert, PEG 2,6",
+    "typ": "warn"
+   },
+   {
+    "text": "Handelsvolumen nur 0,53-fach",
+    "typ": "warn"
+   }
+  ],
+  "fazit": "Quest Diagnostics notiert bei 273,58 USD und damit auf einem neuen 52-Wochen-Hoch nach Ausbruch; Kurs liegt über SMA 50 und SMA 200. Die Bewertung gilt als ambitioniert mit einem PEG von 2,6, das KGV liegt bei 26,6. Die letzten Quartalszahlen übertrafen die Erwartungen um 3,7 Prozent, vier von vier Quartalen wurden übertroffen. Analysten-Kursziele liegen nicht vor. Das Handelsvolumen ist mit 0,53-fachem Schnitt schwach.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": "2026-09-30",
+  "risiken": "Die Bewertung ist hoch, Wachstum ist bereits eingepreist, und das Handelsvolumen liegt unter dem Durchschnitt. Das gemischte Marktumfeld mit steigender 10-Jahres-Rendite von 5,20 Prozent kann Bewertungen zusätzlich belasten."
+ },
  "DHL.DE": {
   "asOf": "2026-12-30T22:35+00:00",
   "basis": "2026-12-30",
@@ -1175,29 +1225,29 @@
   "risiken": "Die Bewertung ist hoch, während das erwartete Gewinnwachstum nur bei rund 6 % liegt, was Rückschlagrisiken erhöht. Zudem belastet der große Roku-Zukauf die Stimmung rund um die Aktie."
  },
  "FROG": {
-  "asOf": "2026-12-31T19:16+00:00",
+  "asOf": "2026-12-31T22:13+00:00",
   "basis": "2026-12-31",
-  "bilanz": "Netto-Cash, keine Schulden, Free-Cashflow-Marge 32,3 %",
+  "bilanz": "Netto-Cash, hohe Bruttomarge",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatz im Quartal plus 30,9 % zum Vorjahr",
+    "text": "Umsatz wächst 30,9 % zum Vorjahr",
     "typ": "ok"
    },
    {
-    "text": "Kurs-Umsatz-Verhältnis 23,4, sehr hoch bewertet",
+    "text": "Kurs-Umsatz-Verhältnis 23,4, teuer",
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 53,24 Mio. USD, keine Käufe",
+    "text": "61 Insider-Verkäufe über 53 Mio. USD",
     "typ": "bad"
    }
   ],
-  "fazit": "JFrog notiert mit 122,79 USD nahe dem 52-Wochen-Hoch von 124,63 USD in einem Aufwärtstrend, der Trend-Signal warnt aber vor Rückschlagrisiko wegen hoher Bewertung. Mit einem Kurs-Umsatz-Verhältnis von 23,4 gilt die Aktie nach Regel als teuer. Die Analysten sehen im Schnitt ein Kursziel von 119,76 USD, also knapp 2,5 % unter dem Kurs, bei überwiegend Kaufempfehlungen. Das wichtigste Thema aus den News ist das starke Cloud-Umsatzwachstum, das Analysten und Kommentatoren unterschiedlich bewerten.",
+  "fazit": "JFrog notiert mit 124,71 USD auf einem neuen 52-Wochen-Hoch nach einem Ausbruch, der Trend ist aufwärts bei RSI 61,7, das Volumen liegt aber nur bei 0,43-fachem Schnitt. Bewertet ist die Aktie als teuer, das Kurs-Umsatz-Verhältnis liegt bei 23,4. Die 21 Analysten haben im Schnitt ein Kursziel von 119,76 USD, das 4,0 % unter dem Kurs liegt, 28 von 31 Empfehlungen lauten auf Kauf. Das wichtigste Thema in den News ist das starke Cloud-Umsatzwachstum, das zugleich Überbewertungsdebatten auslöst.",
   "lvl": "buy",
   "model": "claude-haiku-5-5",
-  "period": "2026-09-30",
-  "risiken": "Die Bewertung ist sehr hoch, bei einem KGV erwartet von 92,2 und einem Kurs-Umsatz-Verhältnis von 23,4. Die Nettomarge ist negativ mit -3,28 %, und Insider haben in den letzten 90 Tagen Aktien für 53,24 Mio. USD verkauft, ohne Käufe."
+  "period": null,
+  "risiken": "Die Bewertung ist sehr hoch, bei einem Kurs über dem Analysten-Durchschnitt droht Rückschlagrisiko. Die Nettomarge ist mit -3,28 % negativ und die Aktienanzahl ist um 5,33 % gestiegen."
  },
  "FTNT": {
   "asOf": "2026-12-30T19:06+00:00",
@@ -1899,6 +1949,31 @@
   "period": "2026-09-30",
   "risiken": "Die Bewertung ist hoch, und der Gewinn je Aktie ist laut Fakten gegenüber dem Vorjahr rückläufig. Die Aktie hat ein Beta von 1,67, reagiert also deutlich stärker auf Marktschwankungen."
  },
+ "MRK.DE": {
+  "asOf": "2026-12-31T22:13+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "keine Bilanzdaten",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Aufwärtstrend, Rücksetzer an SMA 50",
+    "typ": "ok"
+   },
+   {
+    "text": "Handelsvolumen nur 0,53x des Schnitts",
+    "typ": "warn"
+   },
+   {
+    "text": "Marktumfeld gemischt, Zinsen gestiegen",
+    "typ": "warn"
+   }
+  ],
+  "fazit": "Merck KGaA notiert bei 154,95 EUR und liegt 2,5 % unter dem 52-Wochen-Hoch von 159,0 EUR. Der Trend ist laut Scanner aufwärts, das Signal lautet Einstieg prüfen mit Rücksetzer an der SMA 50. Der Gesamtscore von 73 von 100 ist stark, die technische Komponente liegt bei 76, die Marktkomponente bei 60. Das Handelsvolumen liegt aktuell deutlich unter dem 50-Tage-Schnitt. Analysteneinschätzungen und Kursziele liegen nicht vor, ebenso keine aktuellen News.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": null,
+  "risiken": "Das Marktumfeld ist gemischt, der S&P 500 und der Nasdaq 100 liegen unter ihrer 200-Tage-Linie. Die Rendite zehnjähriger US-Staatsanleihen liegt bei 5,20 % und ist im letzten Monat deutlich gestiegen."
+ },
  "MRNA": {
   "asOf": "2026-12-17T22:35+00:00",
   "basis": "2026-12-17",
@@ -2299,6 +2374,31 @@
   "period": "2026-09-30",
   "risiken": "Der Umsatz ist im letzten Quartal stark gesunken und der Gewinn ist um rund 55 % eingebrochen. Die Bewertung lässt wenig Spielraum, falls die Zahlen zum nächsten Termin am 3. Februar 2027 enttäuschen."
  },
+ "QIA.DE": {
+  "asOf": "2026-12-31T22:13+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "keine Bilanzdaten",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Kurs nur 1,8 % unter 52-Wochen-Hoch",
+    "typ": "ok"
+   },
+   {
+    "text": "Gesamtscore 76 von 100, stark",
+    "typ": "ok"
+   },
+   {
+    "text": "Handelsvolumen nur 0,4-fach des Schnitts",
+    "typ": "warn"
+   }
+  ],
+  "fazit": "Qiagen notiert bei 45,60 EUR und liegt nur 1,8 % unter dem 52-Wochen-Hoch, der Trend ist laut Scanner aufwärts, die Aktie steht im Signal als Chance mit Einstieg-Prüfung nahe der 50-Tage-Linie. Der Gesamtscore liegt bei 76 von 100 mit starkem technischem Bild, das Marktumfeld ist gemischt. Bewertung, Analystenstimmen und aktuelle Nachrichten liegen in den vorliegenden Fakten nicht vor. Das Handelsvolumen ist zuletzt deutlich unter dem Durchschnitt.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": null,
+  "risiken": "Das Handelsvolumen liegt aktuell bei 0,4-fachen des 50-Tage-Schnitts, was die Verlässlichkeit der Kursbewegung schwächt. Das gemischte Marktumfeld mit Nasdaq 100 knapp 4 % unter seiner 200-Tage-Linie und steigenden US-Zinsen auf 5,20 % kann auf die Bewertung drücken."
+ },
  "RDDT": {
   "asOf": "2026-12-30T18:35+00:00",
   "basis": "2026-12-30",
@@ -2524,6 +2624,31 @@
   "period": "2026-09-30",
   "risiken": "Die Netto-Marge liegt stark im Minus und der Free-Cashflow ist deutlich negativ. Die Aktie ist mit einem Beta von 13,8 sehr schwankungsanfällig, und SpaceX will Starlink zu einem wichtigen Mobilfunkanbieter ausbauen."
  },
+ "SHL.DE": {
+  "asOf": "2026-12-31T22:13+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "keine Bilanzdaten",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Kurs nur 1,6 % unter 52-Wochen-Hoch",
+    "typ": "ok"
+   },
+   {
+    "text": "Scanner-Gesamtscore 78 von 100",
+    "typ": "ok"
+   },
+   {
+    "text": "Marktumfeld gemischt, US-Zins steigt",
+    "typ": "warn"
+   }
+  ],
+  "fazit": "Die Aktie notiert bei 46,31 EUR und damit nur 1,6 % unter ihrem 52-Wochen-Hoch von 47,05 EUR, im Aufwärtstrend; der Scanner sieht eine Einstiegschance zu prüfen. Der Gesamtscore liegt bei 78 von 100 (stark), getragen vor allem vom technischen Baustein mit 81 Punkten, der Marktbaustein liegt bei 60. Zur Bewertung, Analystenmeinung und zu News liegen keine Angaben vor. Das Handelsvolumen liegt aktuell beim 0,73-fachen des 50-Tage-Schnitts. Das Marktumfeld ist gemischt, der S&P 500 und der Nasdaq 100 liegen unter ihrer 200-Tage-Linie.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": null,
+  "risiken": "Der Markt zeigt gemischte Signale: S&P 500 und Nasdaq 100 liegen unter ihrer 200-Tage-Linie, und die Rendite zehnjähriger US-Staatsanleihen ist auf 5,20 % gestiegen. Der Kurs steht nahe am Jahreshoch, was das Rückschlagrisiko erhöhen kann."
+ },
  "SHOP": {
   "asOf": "2026-12-15T17:00+00:00",
   "basis": "2026-12-15",
@@ -2624,6 +2749,31 @@
   "period": "2026-09-30",
   "risiken": "Die Nettomarge ist mit -19,8 % negativ, der Free-Cashflow ist stark negativ und der Netto-Cash liegt bei -2,7 Mrd. USD. Hinzu kommt eine hohe Leerverkaufsquote von 17 % des Streubesitzes bei einem Beta von 2,3."
  },
+ "SRT3.DE": {
+  "asOf": "2026-12-31T22:13+00:00",
+  "basis": "2026-12-30",
+  "bilanz": "keine Bilanzdaten",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Gesamtscore 78/100, stark",
+    "typ": "ok"
+   },
+   {
+    "text": "Handelsvolumen nur 0,4x des Schnitts",
+    "typ": "warn"
+   },
+   {
+    "text": "Marktumfeld gemischt, Nasdaq unter 200-Tage-Linie",
+    "typ": "warn"
+   }
+  ],
+  "fazit": "Sartorius notiert nahe dem 52-Wochen-Hoch (0,6 % darunter) im Aufwärtstrend, der Scanner sieht ein Einstiegssignal zur Prüfung. Der Gesamtscore liegt bei 78 von 100 (stark), das Technik-Teilmodell bei 82, das Marktumfeld bei 60. Das Handelsvolumen ist mit 0,4x des 50-Tage-Schnitts auffallend niedrig. Analystenmeinungen, Kursziel und aktuelle News liegen mir für diese Einschätzung nicht vor. Das makroökonomische Umfeld ist gemischt, der S&P 500 und der Nasdaq 100 liegen unter ihrer 200-Tage-Linie.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": null,
+  "risiken": "Die Aktie steht nahe am Jahreshoch, bei schwachem Handelsvolumen. Das Marktumfeld ist gemischt, der Nasdaq 100 liegt 3,9 % unter seiner 200-Tage-Linie und die 10-jährige US-Rendite steigt auf 5,20 %."
+ },
  "STRL": {
   "asOf": "2026-12-29T17:35+00:00",
   "basis": "2026-12-29",
@@ -2673,6 +2823,31 @@
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
   "risiken": "Die Bewertung ist mit KGV 148 und Verschuldung (Schulden/Eigenkapital 1,45) hoch, Rückschlagrisiken sind laut Scanner größer. Zudem sind 11,22 % des Streubesitzes leerverkauft, und Insider haben in 90 Tagen Aktien für 5,64 Mio. verkauft."
+ },
+ "TMO": {
+  "asOf": "2026-12-31T22:13+00:00",
+  "basis": "2026-12-31",
+  "bilanz": "keine Bilanzdaten",
+  "bilanzKlasse": "a",
+  "chips": [
+   {
+    "text": "Nur 1,3 % unter 52-Wochen-Hoch",
+    "typ": "ok"
+   },
+   {
+    "text": "Handelsvolumen unter 50-Tage-Schnitt",
+    "typ": "warn"
+   },
+   {
+    "text": "Ein US-Abgeordneter meldete Verkauf",
+    "typ": "bad"
+   }
+  ],
+  "fazit": "Thermo Fisher notiert bei 720,36 USD und liegt nur 1,3 % unter dem 52-Wochen-Hoch von 729,65 USD; der Scanner sieht einen Aufwärtstrend und ein Chance-Signal mit Einstiegsprüfung. Das Handelsvolumen liegt mit dem 0,54-Fachen des 50-Tage-Schnitts deutlich unter dem Durchschnitt. Analysten-, Bewertungs- und Nachrichtendaten fehlen in den vorliegenden Fakten. Der Gesamtscore liegt bei 66 von 100 (positiv), wobei der Technik-Baustein mit 75 am stärksten ist und der Insider-Babaustein mit 46 am schwächsten.",
+  "lvl": "buy",
+  "model": "claude-haiku-5-5",
+  "period": null,
+  "risiken": "Das Marktumfeld ist gemischt: Der S&P 500 liegt 1,9 % und der Nasdaq 100 3,9 % unter ihrer 200-Tage-Linie. Die US-Zehnjahresrendite steigt auf 5,20 %, was Bewertungen unter Druck setzen kann."
  },
  "TRGP": {
   "asOf": "2026-12-29T22:35+00:00",
@@ -2850,13 +3025,13 @@
   "risiken": "Die hohe Bewertung lässt wenig Spielraum, falls Wachstum oder Gewinne enttäuschen. Zudem belasten ein Schuldenstand von 0,9 zum Eigenkapital und ein erhöhtes US-Zinsniveau von 5,04 % das Umfeld."
  },
  "VRSK": {
-  "asOf": "2026-12-30T22:35+00:00",
-  "basis": "2026-12-30",
-  "bilanz": "Hohe Verschuldung, sehr profitabel",
+  "asOf": "2026-12-31T22:13+00:00",
+  "basis": "2026-12-31",
+  "bilanz": "Hohe Margen, aber Verschuldung",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Nettomarge 27,7 %, Bruttomarge 70 %",
+    "text": "Nettomarge von 27,7 Prozent",
     "typ": "ok"
    },
    {
@@ -2864,15 +3039,15 @@
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften 4,73 Mio. USD, keine Käufe",
+    "text": "Insider verkauften für 4,1 Mio. USD",
     "typ": "bad"
    }
   ],
-  "fazit": "Die Aktie notiert bei 214,30 USD und damit 4,7 % unter dem 52-Wochen-Hoch, der Trend ist laut Scanner aufwärts, das Signal lautet Einstieg prüfen. Bewertet wird sie als ambitioniert (PEG 2,7, KGV ttm 33,4). Analysten sehen im Schnitt ein Kursziel von 235,64 USD, rund 10 % Potenzial, bei 7 starken Kaufempfehlungen, 8 Käufen und 11 Halteempfehlungen. Das wichtigste Thema ist die Verfehlung der Quartalszahlen um 0,2 % beim Gewinn je Aktie, bei weiterhin leicht steigendem Umsatz.",
-  "lvl": "buy",
+  "fazit": "Verisk notiert bei 213,49 USD, rund 5 % unter dem 52-Wochen-Hoch, und liegt über SMA 50 und SMA 200, der Trend ist also aufwärts gerichtet. Die Bewertung gilt als ambitioniert: KGV ttm 33,5, PEG 2,7 und KUV 9,3. Analysten sehen im Schnitt ein Kursziel von 235,6 USD, etwa 10 % über dem Kurs, bei überwiegend Kauf- bis Haltebewertungen. Das wichtigste Thema aus den News ist der KI-gestützte Datenzugang und die Stärkung der Abo-Preise.",
+  "lvl": "watch",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Quartalsgewinn lag knapp unter den Erwartungen, und die Bewertung lässt wenig Spielraum für Enttäuschungen. Zudem sind 5,37 % des Streubesitzes leerverkauft und die Verschuldung liegt bei einem Verhältnis von 15,3 zu Eigenkapital."
+  "risiken": "Die letzten Quartalszahlen lagen minimal unter den Erwartungen, und die Bewertung lässt wenig Spielraum für Enttäuschungen. Das Umsatzwachstum von 4,9 % über zwölf Monate ist moderat."
  },
  "WELL": {
   "asOf": "2026-12-29T22:35+00:00",
