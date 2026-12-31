@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T01:03:10+00:00",
+"updated": "2026-12-31T01:32:55+00:00",
 "av": {
 "date": "2026-12-31",
 "used": 2,
@@ -238,20 +238,20 @@
 ]
 },
 "batch": [
-"AFRM",
-"AIR.DE",
-"AMZN",
-"DIS",
-"GD",
-"GOOGL",
-"HPQ",
-"KTOS",
-"NBIS",
-"OKE",
-"P911.DE",
-"RHM",
-"TKO",
-"VRSK"
+"COR",
+"CSCO",
+"DHL.DE",
+"DHR",
+"G1A.DE",
+"GE",
+"GEN",
+"GM",
+"MU",
+"NVDA",
+"RSG",
+"SNDK",
+"TRGP",
+"WELL"
 ],
 "stocks": {
 "MU": {
@@ -337,6 +337,16 @@
 "r": 4
 },
 {
+"id": "8edae846-0420-4911-b697-880b400a99d4",
+"t": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html",
+"ts": 1798654313,
+"de": "Marktfaktoren laufen 2027 auf ein unordentlicheres Durcheinander zu, warnt ein Stratege",
+"s": "n",
+"r": 2
+},
+{
 "id": "e510e7f7-d1a0-3456-b234-a76f9d56a739",
 "t": "Opinion: The Chip Slice of S&P Earnings “Is Overstated” as AI Data Centers Get Pushed Out. Nvidia Holders Should Brace",
 "src": "TIKR",
@@ -355,19 +365,9 @@
 "de": "Apples Speicherkosten steigen stark, was ein Warnsignal für Micron und Samsung ist.",
 "s": "n",
 "r": 3
-},
-{
-"id": "fh144957212",
-"t": "Sell Micron Above $850: Howard Marks’ Cycle Rule Reveals the One Clue Telling Income-Minded Readers to Lock In Partial Gains",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=df33308c40fdf596147f594b315685fabb5454dbd6e9545cc9f89641c9e35396",
-"ts": 1798652748,
-"de": "Micron über 850 Dollar verkaufen: Howard Marks' Zykluslehre legt nahe, Teilgewinne zu sichern.",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-30T23:03+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -382,7 +382,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 1287.3696,
@@ -391,7 +391,7 @@
 "l": 361.0,
 "n": 46,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -445,7 +445,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 2.32,
@@ -454,17 +454,17 @@
 "prev": 23925635,
 "ins": 0.268,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.97,
-"oi": 0.72,
-"pv": 565058,
-"cv": 581968,
-"po": 135545,
-"co": 188248,
+"vol": 0.92,
+"oi": 0.88,
+"pv": 178636,
+"cv": 194925,
+"po": 133322,
+"co": 151163,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 3.3637,
@@ -476,14 +476,14 @@
 "beta": 2.46,
 "de": 2.576,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4286,
 "n": 46
 },
-"at": "2026-12-30T23:03+00:00"
+"at": "2026-12-31T01:32+00:00"
 },
 "NVDA": {
 "rd": {
@@ -497,6 +497,76 @@
 },
 "tk": "NVDA",
 "news": [
+{
+"id": "9bed433c-c5fe-323e-9d30-6fcccfa9d68a",
+"t": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html",
+"ts": 1798679364,
+"de": "Was wird Nvidia-CEO Jensen Huang dem Kongress zu KI sagen?",
+"s": "o",
+"r": 2
+},
+{
+"id": "f36fc75d-f1e1-3206-a7f4-2f83cd3e2a74",
+"t": "Elon Musk’s Nvidia post misses a big 2027 stock warning",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-nvidia-post-misses-003700652.html",
+"ts": 1798677420,
+"de": "Elon Musks Nvidia-Beitrag verpasst eine große Warnung für 2027",
+"s": "o",
+"r": 2
+},
+{
+"id": "e9a8efb9-9afe-3f0f-b5fe-643e84bfb8df",
+"t": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-third-235120943.html",
+"ts": 1798674680,
+"de": "S&P 500 und Nasdaq fallen am dritten Tag wegen Tech-Schwäche; Fed-Protokoll zeigt Inflation",
+"s": "n",
+"r": 2
+},
+{
+"id": "e9f607de-ee45-33ad-a839-0a093f8fce3c",
+"t": "Google Could Match Nvidia's AI Chip Production in 2027",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/google-could-match-nvidias-ai-231510180.html",
+"ts": 1798672510,
+"de": "Google könnte 2027 Nvidias KI-Chipproduktion erreichen",
+"s": "n",
+"r": 3
+},
+{
+"id": "f839a6a6-9259-3896-a748-262f3cb9d3f4",
+"t": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html",
+"ts": 1798672405,
+"de": "Nvidia, Microsoft und Alphabet erhalten großes Vertrauensvotum von Optionshändlern",
+"s": "p",
+"r": 2
+},
+{
+"id": "79aea620-66d5-3a5d-8827-5272fa875107",
+"t": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html",
+"ts": 1798672216,
+"de": "Googles stiller KI-Chip-Boom setzt Nvidia-Aktie unter Beobachtung",
+"s": "n",
+"r": 3
+},
+{
+"id": "5d8c46dd-8291-3ac1-ab2d-28e8d72416fe",
+"t": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-weighs-full-vertical-230928350.html",
+"ts": 1798672168,
+"de": "OpenAI erwägt laut Berichten volle vertikale Integration bei KI-Chips und Rechenzentren",
+"s": "n",
+"r": 3
+},
 {
 "id": "a786fb06-ebf0-3cd1-809e-278ef37438b0",
 "t": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day",
@@ -526,79 +596,9 @@
 "de": "US-Aktien fallen den dritten Tag in Folge, da Technologiewerte wegen wachsender KI-Sorgen nachgeben.",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144959051",
-"t": "The AI race is becoming a custom chip race",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=08dacbc9234a93d277def6181a5bc25ffe0dc415f3911a732e708a0c72310ac3",
-"ts": 1798665352,
-"de": "Das KI-Rennen wird zu einem Wettlauf um maßgeschneiderte Chips.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144959052",
-"t": "Super Micro's Backlog Waits on Customer Build-Outs",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=6378dd31cf3bcf68e30d2327373b9d060457f14be537e9ca2db4f9b7703febbc",
-"ts": 1798664664,
-"de": "Super Micros Auftragsbestand wartet auf den Ausbau bei Kunden.",
-"s": "n",
-"r": 2
-},
-{
-"id": "73454e5b-337c-316d-b3c6-1cb015e47341",
-"t": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-ai-chip-dominance-faces-201532121.html",
-"ts": 1798661732,
-"de": "Nvidias KI-Chip-Dominanz steht 2027 vor einem Inferenz-Test.",
-"s": "n",
-"r": 3
-},
-{
-"id": "896ea9b6-1bee-33a2-b97d-fd63ce0b62ba",
-"t": "Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Falling 3% Today",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-swapped-nvidia-calls-195632474.html",
-"ts": 1798660592,
-"de": "Michael Burry tauschte Nvidia-Calls gegen Broadcom; Broadcom stieg im Monat 26%, Nvidia fällt heute 3%.",
-"s": "n",
-"r": 3
-},
-{
-"id": "65472d10-b4de-3d8d-8910-bbafad729de4",
-"t": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-beaten-nvidia-stock-194200084.html",
-"ts": 1798659720,
-"de": "AMD hat Nvidia dieses Jahr geschlagen; kann es 2027 erneut übertreffen?",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144958136",
-"t": "Nvidia (NVDA) Rose $39.52 a Share When Jensen Huang Returned as CEO, Then Gave Back $30.12",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=e1914fb66aef09961889f5067d5ae4bcb4c4f9230547af213c1fe38a22f944f4",
-"ts": 1798657236,
-"de": "Nvidia stieg um 39,52 Dollar je Aktie, als Jensen Huang als CEO zurückkehrte, und gab dann 30,12 Dollar ab.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144958137",
-"t": "Nvidia Just Hit a Reality Check: Backlog vs. Circular AI Funding in 2027",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=73214509e8edbafc30569344c43f30f364b939e387c6c9c5b5d72c75b9015443",
-"ts": 1798655137,
-"de": "Nvidia vor einem Realitätscheck: Auftragsbestand gegen zirkuläre KI-Finanzierung im Jahr 2027.",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-30T23:03+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "rec": {
 "strongBuy": 21,
 "buy": 37,
@@ -613,7 +613,7 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 231.9024,
@@ -622,7 +622,7 @@
 "l": 135.0,
 "n": 59,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -676,7 +676,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 1.6,
@@ -685,17 +685,17 @@
 "prev": 305326286,
 "ins": 4.055,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.71,
-"oi": 0.52,
-"pv": 1296013,
-"cv": 1828276,
-"po": 490262,
-"co": 941520,
+"vol": 0.51,
+"oi": 0.54,
+"pv": 410033,
+"cv": 802525,
+"po": 499317,
+"co": 928700,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 8.213,
@@ -707,14 +707,14 @@
 "beta": 2.318,
 "de": 14.517,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.6615,
 "n": 59
 },
-"at": "2026-12-30T23:03+00:00"
+"at": "2026-12-31T01:32+00:00"
 },
 "AMD": {
 "rd": {
@@ -2680,6 +2680,26 @@
 "tk": "CSCO",
 "news": [
 {
+"id": "0b8f855f-64d8-3d6e-a8cd-fa9216083305",
+"t": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html",
+"ts": 1798675771,
+"de": "Cisco sieht frische Cybersecurity-Nachfrage durch KI-Sicherheitsbedenken",
+"s": "p",
+"r": 3
+},
+{
+"id": "137e5828-b971-37b8-84da-ec77cf408a6b",
+"t": "Why Cisco Stock Bumped Higher Today",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-cisco-stock-bumped-higher-000630131.html",
+"ts": 1798675590,
+"de": "Warum die Cisco-Aktie heute zulegte",
+"s": "o",
+"r": 3
+},
+{
 "id": "5169de89-65e0-33d7-87a9-e4afe945564b",
 "t": "You Haven't Missed Cisco, But The Bar Is High",
 "src": "Trefis",
@@ -2758,29 +2778,9 @@
 "de": "Cisco-Aktie hat ihren Dotcom-Höchststand endlich übertroffen, wenn auch nur bedingt.",
 "s": "p",
 "r": 2
-},
-{
-"id": "14923be5-a674-337c-926e-ab62bc1bc1b7",
-"t": "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html",
-"ts": 1798643264,
-"de": "Cybersicherheitsaktien steigen, nachdem Alphabet einen Datenleck-Vorfall bei Google Gemini offengelegt hat.",
-"s": "p",
-"r": 2
-},
-{
-"id": "6525dc60-99b5-3fb6-86d2-a9a217610130",
-"t": "Musk: SpaceX Has “Plenty of Excess Compute”; the Bottleneck Is NVLink and Ethernet. That’s Where Nvidia’s Next Edge Is",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/musk-spacex-plenty-excess-compute-130632432.html",
-"ts": 1798635992,
-"de": "Musk: SpaceX hat reichlich ungenutzte Rechenkapazität; Engpass sind NVLink und Ethernet, wo Nvidias nächster Vorteil liegt.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T23:03+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -2795,7 +2795,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 129.0417,
@@ -2804,7 +2804,7 @@
 "l": 109.0,
 "n": 24,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -2858,7 +2858,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 1.71,
@@ -2867,7 +2867,7 @@
 "prev": 66198979,
 "ins": 0.079,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 0.58,
@@ -2877,7 +2877,7 @@
 "po": 155215,
 "co": 200507,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 22.7099,
@@ -2889,14 +2889,14 @@
 "beta": 1.014,
 "de": 60.965,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": 24
 },
-"at": "2026-12-30T23:03+00:00"
+"at": "2026-12-31T01:32+00:00"
 },
 "INTC": {
 "rd": {
@@ -3461,6 +3461,16 @@
 "tk": "SNDK",
 "news": [
 {
+"id": "831274cb-fabd-3dfe-80c5-b3c53be27f9d",
+"t": "Micron Is Up 150% in 2026, and Its CEO Doesn’t “See When Supply Catches Up.” Take Profits, or Buy More?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/micron-150-2026-ceo-doesn-213643237.html",
+"ts": 1798666603,
+"de": "Micron 2026 um 150% gestiegen; Gewinne mitnehmen oder nachkaufen?",
+"s": "o",
+"r": 2
+},
+{
 "id": "abb42777-e203-362d-a2c8-4a038319d1d8",
 "t": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
 "src": "24/7 Wall St.",
@@ -3469,6 +3479,16 @@
 "de": "Goldman senkt Speicherwerte, stuft Micron aber gleichzeitig als Kauf ein.",
 "s": "n",
 "r": 3
+},
+{
+"id": "a7f50b25-d2ef-3bea-900d-ccac995d0104",
+"t": "Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer",
+"src": "Insider Monkey",
+"url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-gained-11-hedge-194236036.html",
+"ts": 1798659756,
+"de": "Lumentum gewann in Q3 elf Hedgefonds-Halter vor Marvells Übernahmeangebot",
+"s": "o",
+"r": 2
 },
 {
 "id": "a557396f-91aa-3020-8dc8-2ff697859433",
@@ -3539,29 +3559,9 @@
 "de": "Micron-Direktorin MaryAnn Wright verkaufte letzte Woche Aktien für knapp 4 Mio. Dollar; Speicherriese fällt 7% in einer Woche vor China-Chip-Frist",
 "s": "n",
 "r": 2
-},
-{
-"id": "952dd1a2-c6d6-32c6-b39b-0673416d69c1",
-"t": "Sandisk Stock Is Down 70% As Flash Prices Could Drop 8% Next Quarter",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-down-70-flash-143713897.html",
-"ts": 1798641433,
-"de": "Sandisk-Aktie ist 70 % gefallen, da Flash-Preise nächstes Quartal um 8 % sinken könnten.",
-"s": "n",
-"r": 4
-},
-{
-"id": "d0b4173f-846f-336e-95c0-1784936ad27f",
-"t": "Sandisk Stock Carries More Memory-Price Risk Than Micron",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-carries-more-memory-142018599.html",
-"ts": 1798640418,
-"de": "Sandisk-Aktie trägt mehr Speicherpreisrisiko als Micron.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T23:03+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3576,7 +3576,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 220.4479,
@@ -3585,15 +3585,15 @@
 "l": 85.0,
 "n": 24,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 12,
+"sN": 11,
 "sP": 3,
-"sV": 4515521,
+"sV": 3474557,
 "last": [
 {
 "n": "Ilkbahar Alper",
@@ -3639,7 +3639,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 5.08,
@@ -3648,7 +3648,7 @@
 "prev": 42612792,
 "ins": 1.083,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 1.31,
@@ -3658,7 +3658,7 @@
 "po": 1088703,
 "co": 1195776,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 2.4223,
@@ -3670,14 +3670,14 @@
 "beta": null,
 "de": 1.108,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-30T23:03+00:00"
+"at": "2026-12-31T01:32+00:00"
 },
 "FROG": {
 "rd": {
@@ -13851,6 +13851,36 @@
 "tk": "COR",
 "news": [
 {
+"id": "60c984da-7c8f-33f5-be5b-06ead9fd10c6",
+"t": "Grab Holdings (GRAB): Significant Insider Buys and $900M Capital Return Plan Support Bullish Thesis",
+"src": "Insider Monkey",
+"url": "https://finance.yahoo.com/markets/stocks/articles/grab-holdings-grab-significant-insider-160700710.html",
+"ts": 1798646820,
+"de": "Grab: Insiderkäufe und 900-Mio.-Dollar-Kapitalrückführung stützen bullische These",
+"s": "p",
+"r": 2
+},
+{
+"id": "d02c3b7f-6f8c-3fbd-bf7a-0932a04d3c5c",
+"t": "Rockwell Automation (ROK) Positioned at the Intersection of U.S. Reshoring and AI Automation",
+"src": "Insider Monkey",
+"url": "https://finance.yahoo.com/markets/stocks/articles/rockwell-automation-rok-positioned-intersection-155900652.html",
+"ts": 1798646340,
+"de": "Rockwell Automation im Schnittpunkt von US-Reshoring und KI-Automatisierung",
+"s": "p",
+"r": 2
+},
+{
+"id": "bfb4ed83-8b6f-3fe4-add5-d5c1abb1db54",
+"t": "Matador Resources (MTDR) Upgraded Full-Year Production and CapEx Guidance Following Record Quarter",
+"src": "Insider Monkey",
+"url": "https://finance.yahoo.com/energy/articles/matador-resources-mtdr-upgraded-full-154741748.html",
+"ts": 1798645661,
+"de": "Matador Resources hebt Produktions- und Investitionsprognose nach Rekordquartal an",
+"s": "p",
+"r": 4
+},
+{
 "id": "fh144954740",
 "t": "Cencora (NYSE:COR) Passes Quality Investing Tests, but Thin Margins and Valuation Demand Discipline",
 "src": "ChartMill",
@@ -13919,19 +13949,9 @@
 "de": "Cencora: S&P-500-Top-Bewegungen: Energie- und Gesundheitswerte steigen, Halbleiter und Optikwerte fallen.",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144816288",
-"t": "Cencora: Beyond Drug Distribution, But Risks Remain",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=b0e3eb45c58c1dc27ec876b96b4eaae856d104ea852ed047d516f7df934fc044",
-"ts": 1797934282,
-"de": "Cencora (COR): Cencora: Mehr als Arzneimittelgroßhandel, aber Risiken bleiben",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T22:33+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 10,
@@ -13946,7 +13966,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 392.0833,
@@ -13955,15 +13975,15 @@
 "l": 330.0,
 "n": 12,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 3,
+"sN": 2,
 "sP": 2,
-"sV": 1156262,
+"sV": 857327,
 "last": [
 {
 "n": "Mauch Robert P.",
@@ -13978,17 +13998,10 @@
 "c": "S",
 "sh": -986,
 "p": 330.96
-},
-{
-"n": "Krikorian Lazarus",
-"d": "2026-10-01",
-"c": "S",
-"sh": -986,
-"p": 303.18
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 2.38,
@@ -13997,7 +14010,7 @@
 "prev": 3625255,
 "ins": 4.371,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 0.85,
@@ -14007,7 +14020,7 @@
 "po": 1611,
 "co": 3918,
 "exp": 1,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 16.8612,
@@ -14019,14 +14032,14 @@
 "beta": 0.552,
 "de": 365.664,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.7857,
 "n": 12
 },
-"at": "2026-12-30T22:33+00:00"
+"at": "2026-12-31T01:32+00:00"
 },
 "TRGP": {
 "rd": {
@@ -14089,9 +14102,19 @@
 "de": "Targa erhöht Kreditrahmen auf 4 Milliarden Dollar und schließt neues 7-Milliarden-Darlehen ab.",
 "s": "o",
 "r": 3
+},
+{
+"id": "27437e8f-6ad4-3e0f-ab09-b9f8d173dd18",
+"t": "ONEOK Is Down 11% From Its High. Is Its Dividend Yield a Bargain Now?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/oneok-down-11-high-dividend-145911912.html",
+"ts": 1797605951,
+"de": "ONEOK 11% unter seinem Hoch: Ist die Dividendenrendite jetzt ein Schnäppchen?",
+"s": "o",
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T22:33+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -14106,7 +14129,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 341.4444,
@@ -14115,7 +14138,7 @@
 "l": 320.0,
 "n": 18,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -14126,7 +14149,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 3.14,
@@ -14135,7 +14158,7 @@
 "prev": 5962390,
 "ins": 1.381,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 0.4,
@@ -14145,7 +14168,7 @@
 "po": 1732,
 "co": 4548,
 "exp": 1,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 25.8191,
@@ -14157,14 +14180,14 @@
 "beta": 0.773,
 "de": 501.048,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.2632,
 "n": 18
 },
-"at": "2026-12-30T22:33+00:00"
+"at": "2026-12-31T01:32+00:00"
 },
 "CDW": {
 "rd": {
@@ -14394,7 +14417,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T22:33+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -14409,7 +14432,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 33.808,
@@ -14418,7 +14441,7 @@
 "l": 25.0,
 "n": 10,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -14465,7 +14488,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 5.66,
@@ -14474,7 +14497,7 @@
 "prev": 35697263,
 "ins": 9.753,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 0.78,
@@ -14484,7 +14507,7 @@
 "po": 9518,
 "co": 14414,
 "exp": 1,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 10.4596,
@@ -14496,14 +14519,14 @@
 "beta": 1.213,
 "de": 296.096,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.1818,
 "n": 10
 },
-"at": "2026-12-30T22:33+00:00"
+"at": "2026-12-31T01:32+00:00"
 },
 "GM": {
 "rd": {
@@ -14517,6 +14540,16 @@
 },
 "tk": "GM",
 "news": [
+{
+"id": "3c3bc168-62ea-3f2b-b99f-955f3375ff17",
+"t": "Detroit's Big Three Just Hit an Unfortunate Milestone",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/detroits-big-three-just-hit-152002503.html",
+"ts": 1798644002,
+"de": "Detroits Big Three erreichen einen unglücklichen Meilenstein",
+"s": "n",
+"r": 2
+},
 {
 "id": "fh144957551",
 "t": "General Motors: Higher-Margin Pickups And Buybacks Could Drive EPS Growth",
@@ -14606,19 +14639,9 @@
 "de": "Warum Fords erwarteter EV-Verlust von 4 Mrd. $ jetzt besonders wichtig ist.",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144925913",
-"t": "Ford Stopped Chasing EVs to Make Money. A Ban on Chinese Cars Could Reward That Decision.",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=a9dfb9cd2cddc1887c7a465f4938a4a99506865fbbfe37c153c07473fad90142",
-"ts": 1798463899,
-"de": "General Motors: Ford hat die Jagd nach E-Autos aufgegeben; ein Verbot chinesischer Autos könnte dies belohnen.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T22:33+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 20,
@@ -14633,7 +14656,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 103.3333,
@@ -14642,7 +14665,7 @@
 "l": 76.0,
 "n": 24,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -14689,7 +14712,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 1.9,
@@ -14698,7 +14721,7 @@
 "prev": 17352848,
 "ins": 0.192,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 0.89,
@@ -14708,7 +14731,7 @@
 "po": 56041,
 "co": 64689,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 6.1338,
@@ -14720,14 +14743,14 @@
 "beta": 1.415,
 "de": 202.592,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.52,
 "n": 24
 },
-"at": "2026-12-30T22:33+00:00"
+"at": "2026-12-31T01:32+00:00"
 },
 "DIS": {
 "rd": {
@@ -15050,7 +15073,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T22:33+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 12,
@@ -15065,7 +15088,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 260.76,
@@ -15074,7 +15097,7 @@
 "l": 215.0,
 "n": 25,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -15093,7 +15116,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 2.43,
@@ -15102,7 +15125,7 @@
 "prev": 4735707,
 "ins": 0.189,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 0.14,
@@ -15112,7 +15135,7 @@
 "po": 1204,
 "co": 1881,
 "exp": 1,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 31.3935,
@@ -15124,14 +15147,14 @@
 "beta": 0.313,
 "de": 116.609,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.9286,
 "n": 25
 },
-"at": "2026-12-30T22:33+00:00"
+"at": "2026-12-31T01:32+00:00"
 },
 "DHR": {
 "rd": {
@@ -15243,7 +15266,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T22:33+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 15,
@@ -15258,7 +15281,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 263.5652,
@@ -15267,7 +15290,7 @@
 "l": 220.0,
 "n": 23,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -15321,7 +15344,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 1.32,
@@ -15330,7 +15353,7 @@
 "prev": 7158481,
 "ins": 10.833,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 4.54,
@@ -15340,7 +15363,7 @@
 "po": 19399,
 "co": 22912,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 25.4645,
@@ -15352,14 +15375,14 @@
 "beta": 0.796,
 "de": 51.8,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4231,
 "n": 23
 },
-"at": "2026-12-30T22:33+00:00"
+"at": "2026-12-31T01:32+00:00"
 },
 "GE": {
 "rd": {
@@ -15370,6 +15393,16 @@
 },
 "tk": "GE",
 "news": [
+{
+"id": "6d5c442d-ed3f-3691-911d-349e1dd1e068",
+"t": "General Electric Awarded $169.9 Million Army Contract Modification",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/general-electric-awarded-169-9-224713688.html",
+"ts": 1798670833,
+"de": "General Electric erhält Vertragsänderung der US-Armee im Wert von 169,9 Millionen US-Dollar",
+"s": "p",
+"r": 4
+},
 {
 "id": "b97bc173-42d9-3302-b090-4a125afb1acc",
 "t": "General Electric (GE) Is Back In Focus, But What Is Driving The Attention?",
@@ -15459,19 +15492,9 @@
 "de": "GE Aerospace (GE): Vergiss Nvidia: Boeing hat mehr zu verlieren durch Chinas Antwort auf das Chipgesetz.",
 "s": "n",
 "r": 2
-},
-{
-"id": "e8bab12e-8c10-3b6b-a3ca-ea72a0f4c609",
-"t": "A $14.46 Million Reason Why GE Aerospace Stock In Focus Tuesday",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/14-46-million-reason-why-182400857.html",
-"ts": 1798568640,
-"de": "GE Aerospace (GE): Ein Grund von 14,46 Mio. $: GE-Aerospace-Aktie am Dienstag im Fokus.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T22:33+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 18,
@@ -15486,7 +15509,7 @@
 "sell": 1,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 379.2727,
@@ -15495,7 +15518,7 @@
 "l": 245.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -15549,7 +15572,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 1.37,
@@ -15558,7 +15581,7 @@
 "prev": 12314281,
 "ins": 0.321,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 0.78,
@@ -15568,7 +15591,7 @@
 "po": 53171,
 "co": 70055,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 37.6089,
@@ -15580,14 +15603,14 @@
 "beta": 1.365,
 "de": 115.989,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.5,
 "n": 22
 },
-"at": "2026-12-30T22:33+00:00"
+"at": "2026-12-31T01:32+00:00"
 },
 "WELL": {
 "rd": {
@@ -15702,7 +15725,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T22:33+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 19,
@@ -15717,7 +15740,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 270.1818,
@@ -15726,7 +15749,7 @@
 "l": 230.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -15745,7 +15768,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 2.42,
@@ -15754,7 +15777,7 @@
 "prev": 17302508,
 "ins": 0.076,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 1.11,
@@ -15764,7 +15787,7 @@
 "po": 10317,
 "co": 11342,
 "exp": 1,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 87.9731,
@@ -15776,19 +15799,25 @@
 "beta": 0.769,
 "de": 42.494,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.5909,
 "n": 22
 },
-"at": "2026-12-30T22:33+00:00"
+"at": "2026-12-31T01:32+00:00"
 },
 "DHL.DE": {
+"rd": {
+"m": 0,
+"m24": 0,
+"rank": null,
+"asOf": "2026-12-31T01:03+00:00"
+},
 "tk": "DHL.DE",
 "news": [],
-"newsAsOf": "2026-12-30T22:33+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "tgt": {
 "a": 60.4,
 "md": 62.5,
@@ -15796,12 +15825,7 @@
 "l": 45.0,
 "n": 19,
 "src": "Yahoo",
-"asOf": "2026-12-30"
-},
-"yrec": {
-"key": "hold",
-"mean": 2.7143,
-"n": 19
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 14.9209,
@@ -15813,20 +15837,25 @@
 "beta": 1.103,
 "de": 118.045,
 "cur": "EUR",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
-"at": "2026-12-30T22:33+00:00",
+"yrec": {
+"key": "hold",
+"mean": 2.7143,
+"n": 19
+},
+"at": "2026-12-31T01:32+00:00"
+},
+"G1A.DE": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
 "asOf": "2026-12-31T01:03+00:00"
-}
 },
-"G1A.DE": {
 "tk": "G1A.DE",
 "news": [],
-"newsAsOf": "2026-12-30T22:33+00:00",
+"newsAsOf": "2026-12-31T01:32+00:00",
 "tgt": {
 "a": 74.5882,
 "md": 74.0,
@@ -15834,12 +15863,7 @@
 "l": 60.0,
 "n": 17,
 "src": "Yahoo",
-"asOf": "2026-12-30"
-},
-"yrec": {
-"key": "none",
-"mean": null,
-"n": 17
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 18.7839,
@@ -15851,15 +15875,14 @@
 "beta": 0.769,
 "de": 10.692,
 "cur": "EUR",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
-"at": "2026-12-30T22:33+00:00",
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-31T01:03+00:00"
-}
+"yrec": {
+"key": "none",
+"mean": null,
+"n": 17
+},
+"at": "2026-12-31T01:32+00:00"
 }
 }
 }
