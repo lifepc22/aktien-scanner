@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T03:02:59+00:00",
+"updated": "2026-12-31T03:33:02+00:00",
 "av": {
 "date": "2026-12-31",
 "used": 2,
@@ -238,20 +238,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"ALV",
-"AMAT",
-"APLD",
-"CLSK",
-"COIN",
-"CRWV",
-"DOCN",
-"GLXY",
-"MARA",
-"NFLX",
-"ORCL",
-"RKLB",
-"ULTA"
+"AMZN",
+"ANET",
+"BABA",
+"CDW",
+"CORZ",
+"ECHO",
+"EZJ",
+"GOOGL",
+"HIVE",
+"HYNIX",
+"LNVGY",
+"RHM",
+"RIOT",
+"S"
 ],
 "stocks": {
 "MU": {
@@ -1610,6 +1610,16 @@
 "tk": "AMZN",
 "news": [
 {
+"id": "f8684c77-a2d3-3f49-a9fe-9f4cedf9c4fe",
+"t": "Why AI hardware wins or loses before customers ever use it",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/technology/ai/articles/why-ai-hardware-wins-loses-020300830.html",
+"ts": 1798682580,
+"de": "Warum KI-Hardware gewinnt oder verliert, bevor Kunden sie nutzen",
+"s": "o",
+"r": 2
+},
+{
 "id": "c0c52826-d57f-3aa7-9c99-fe04546bda3b",
 "t": "Goldman Sees Amazon’s AI Business at About $137 Billion in 2028, More Than All of AWS in 2025",
 "src": "TIKR",
@@ -1698,19 +1708,9 @@
 "de": "Apple und Amazon sind in den \"Magnificent Seven\" vom Schlusslicht zum Spitzenreiter aufgestiegen.",
 "s": "p",
 "r": 2
-},
-{
-"id": "0aa91c33-3b0b-3c0e-a3d6-a4326462e30e",
-"t": "Voters Sided Against Data Centers in 40 of 41 Ballot Measures. That’s a Risk to Nvidia’s Buyers",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/articles/voters-sided-against-data-centers-161143462.html",
-"ts": 1798647103,
-"de": "Wähler stimmten in 40 von 41 Volksabstimmungen gegen Rechenzentren, ein Risiko für Nvidia-Kunden.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T01:03+00:00",
+"newsAsOf": "2026-12-31T03:33+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1826,7 +1826,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2026-12-31T01:03+00:00"
+"at": "2026-12-31T03:33+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1840,6 +1840,16 @@
 },
 "tk": "GOOGL",
 "news": [
+{
+"id": "f8684c77-a2d3-3f49-a9fe-9f4cedf9c4fe",
+"t": "Why AI hardware wins or loses before customers ever use it",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/technology/ai/articles/why-ai-hardware-wins-loses-020300830.html",
+"ts": 1798682580,
+"de": "Warum KI-Hardware gewinnt oder verliert, bevor Kunden sie nutzen",
+"s": "o",
+"r": 2
+},
 {
 "id": "fh144959826",
 "t": "Google Could Match Nvidia's AI Chip Production in 2027",
@@ -1929,19 +1939,9 @@
 "de": "Marktgerücht: Anthropic vereitelt Hackerangriffe ähnlich dem Google-KI-Vorfall",
 "s": "o",
 "r": 2
-},
-{
-"id": "b94b8ef3-ce97-38bc-9ebc-f2f2a963e9c0",
-"t": "YouTube TV delivers bad news to sports fans ahead of March Madness",
-"src": "TheStreet",
-"url": "https://finance.yahoo.com/media-advertising/articles/youtube-tv-delivers-bad-news-194844624.html",
-"ts": 1798660124,
-"de": "YouTube TV bringt Sportfans vor dem March Madness schlechte Nachrichten",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T01:03+00:00",
+"newsAsOf": "2026-12-31T03:33+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -2036,7 +2036,7 @@
 "mean": 1.4098,
 "n": 56
 },
-"at": "2026-12-31T01:03+00:00"
+"at": "2026-12-31T03:33+00:00"
 },
 "TSLA": {
 "rd": {
@@ -3419,7 +3419,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T01:03+00:00",
+"newsAsOf": "2026-12-31T03:33+00:00",
 "tgt": {
 "a": 1146.909,
 "md": 1091.5,
@@ -3446,7 +3446,7 @@
 "mean": 1.8182,
 "n": 22
 },
-"at": "2026-12-31T01:03+00:00"
+"at": "2026-12-31T03:33+00:00"
 },
 "SNDK": {
 "rd": {
@@ -4070,6 +4070,26 @@
 "tk": "S",
 "news": [
 {
+"id": "6d0d90b7-928f-3876-aa0b-98e5c07f4128",
+"t": "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/technology/ai/articles/bank-america-sees-412-billion-021700128.html",
+"ts": 1798683420,
+"de": "Bank of America sieht 412-Mrd.-Dollar-Cybersecurity-Markt, SentinelOne legt zu",
+"s": "p",
+"r": 3
+},
+{
+"id": "6fef60a2-bd25-3c6b-b3bc-0bea13f9f970",
+"t": "What Moved SentinelOne Stock On Tuesday?",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/moved-sentinelone-stock-tuesday-223714712.html",
+"ts": 1798670234,
+"de": "Was bewegte die SentinelOne-Aktie am Dienstag?",
+"s": "o",
+"r": 2
+},
+{
 "id": "1715c17c-d35f-31e0-bcb8-f21e586eac39",
 "t": "SentinelOne Stock Jumps 11.7% to a One-Year High as Its Losses Shrink",
 "src": "GuruFocus.com",
@@ -4110,6 +4130,16 @@
 "r": 2
 },
 {
+"id": "3d8f0d8f-2367-3360-a1e2-7716a7a3f2a1",
+"t": "Alphabet Stock Slips as FBI Probes Theft of Gemini 4 Code",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-slips-fbi-probes-114534201.html",
+"ts": 1798631134,
+"de": "Alphabet-Aktie gibt nach, FBI ermittelt wegen Diebstahls des Gemini-4-Codes",
+"s": "n",
+"r": 2
+},
+{
 "id": "c2d0b6cb-15ff-3dd9-87fc-a39cbf36b0b2",
 "t": "Cybersecurity Stocks Rise Pre-Bell After Google Gemini Breach",
 "src": "MT Newswires",
@@ -4120,12 +4150,12 @@
 "r": 2
 },
 {
-"id": "84a6028b-408a-3334-9527-e327b6d41ac7",
+"id": "fh144952802",
 "t": "3 Cybersecurity Stocks Gaining Attention as AI Security Spending Comes Into Focus",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-gaining-attention-070836647.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=b5dd0d2d0710a643fc7e1f9208ad97d933cc997417d0475a0a98e50dfb839bf6",
 "ts": 1798614516,
-"de": "3 Cybersicherheitsaktien im Fokus, da KI-Sicherheitsausgaben in den Blick rücken",
+"de": "3 Cybersecurity-Aktien im Fokus, da KI-Sicherheitsausgaben in den Blick rücken",
 "s": "p",
 "r": 2
 },
@@ -4138,39 +4168,9 @@
 "de": "SentinelOne ist 2026 um 130% gestiegen, liegt aber noch unter seinem IPO-Preis von 2021.",
 "s": "p",
 "r": 2
-},
-{
-"id": "9dfd1f75-fd80-3a47-b3c4-98a2f36087f4",
-"t": "UiPath vs. SentinelOne: Here's What Revenue Trends Over the Last Eight Quarters Reveal for Investors",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/uipath-vs-sentinelone-heres-revenue-083036100.html",
-"ts": 1798360236,
-"de": "UiPath vs. SentinelOne: Umsatztrends der letzten acht Quartale im Überblick.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144883804",
-"t": "SentinelOne: Margin Expansion And Agentic AI Could Fuel A 2027 Re-Rating",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=bf8477959ec627d1ee0694ea6e85e76927448f0b39e64b35e1d2b199655cb67e",
-"ts": 1798240863,
-"de": "SentinelOne: Margenausweitung und agentische KI könnten 2027 eine Neubewertung auslösen.",
-"s": "p",
-"r": 2
-},
-{
-"id": "fh144876194",
-"t": "SentinelOne (NYSE:S) Passes Minervini Trend Template and High Growth Momentum Screen, Though Stretched Setup Favors Patience",
-"src": "ChartMill",
-"url": "https://finnhub.io/api/news?id=ef65528b6687355a71423a18afc8c234c368baa81214bcc95013fa89bad08676",
-"ts": 1798198244,
-"de": "SentinelOne besteht Minervini-Trendvorlage und Wachstumsmomentum-Screen, doch Geduld wird empfohlen.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T00:33+00:00",
+"newsAsOf": "2026-12-31T03:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 14,
@@ -4270,7 +4270,7 @@
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 81.5368,
+"pf": 85.5048,
 "pe": null,
 "mc": 13671983104.0,
 "nm": -27.766,
@@ -4286,7 +4286,7 @@
 "mean": 2.0588,
 "n": 30
 },
-"at": "2026-12-31T00:33+00:00"
+"at": "2026-12-31T03:33+00:00"
 },
 "AFRM": {
 "rd": {
@@ -10776,7 +10776,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-31T00:33+00:00",
+"newsAsOf": "2026-12-31T03:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -10835,7 +10835,7 @@
 "oi": 0.47,
 "pv": 23307,
 "cv": 330474,
-"po": 239952,
+"po": 239906,
 "co": 506805,
 "exp": 4,
 "asOf": "2026-12-31"
@@ -10857,7 +10857,7 @@
 "mean": 1.3478,
 "n": 23
 },
-"at": "2026-12-31T00:33+00:00"
+"at": "2026-12-31T03:33+00:00"
 },
 "HIVE": {
 "rd": {
@@ -10969,7 +10969,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-31T00:33+00:00",
+"newsAsOf": "2026-12-31T03:33+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -11050,7 +11050,7 @@
 "mean": 1.2222,
 "n": 9
 },
-"at": "2026-12-31T00:33+00:00"
+"at": "2026-12-31T03:33+00:00"
 },
 "CORZ": {
 "rd": {
@@ -11142,7 +11142,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-31T00:33+00:00",
+"newsAsOf": "2026-12-31T03:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -11236,13 +11236,13 @@
 "oi": 0.5,
 "pv": 3056,
 "cv": 24719,
-"po": 236731,
+"po": 236727,
 "co": 477365,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 60.0211,
+"pf": 61.9143,
 "pe": null,
 "mc": 3491429120.0,
 "nm": -18.31,
@@ -11258,7 +11258,7 @@
 "mean": 1.3043,
 "n": 22
 },
-"at": "2026-12-31T00:33+00:00"
+"at": "2026-12-31T03:33+00:00"
 },
 "ECHO": {
 "rd": {
@@ -11278,6 +11278,16 @@
 "de": "Milliardär Carl Icahn reduziert Beteiligung um 64% an Firma mit 20-Mrd.-$-SpaceX-Deal",
 "s": "n",
 "r": 4
+},
+{
+"id": "25f41174-f959-3295-8b68-0551899e5ee9",
+"t": "3 Space Supplier Stocks to Watch in 2027 as AI Data Centers Start Moving Into Orbit",
+"src": "MarketBeat",
+"url": "https://finance.yahoo.com/markets/stocks/articles/3-space-supplier-stocks-watch-143000937.html",
+"ts": 1798295400,
+"de": "3 Weltraumzulieferer 2027 im Blick, da KI-Rechenzentren ins All wandern",
+"s": "o",
+"r": 2
 },
 {
 "id": "f03c4fb4-e533-322b-93c2-abb8a568f9b9",
@@ -11350,7 +11360,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T00:33+00:00",
+"newsAsOf": "2026-12-31T03:33+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 9,
@@ -11436,9 +11446,9 @@
 "vol": 1.62,
 "oi": 0.3,
 "pv": 5494,
-"cv": 3390,
-"po": 46574,
-"co": 154660,
+"cv": 3395,
+"po": 46490,
+"co": 154580,
 "exp": 4,
 "asOf": "2026-12-31"
 },
@@ -11459,7 +11469,7 @@
 "mean": 1.4,
 "n": 11
 },
-"at": "2026-12-31T00:33+00:00"
+"at": "2026-12-31T03:33+00:00"
 },
 "BABA": {
 "rd": {
@@ -11561,7 +11571,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T00:33+00:00",
+"newsAsOf": "2026-12-31T03:33+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11579,10 +11589,10 @@
 "asOf": "2026-12-31"
 },
 "tgt": {
-"a": 154.7959,
-"md": 157.0011,
-"h": 205.6564,
-"l": 78.1513,
+"a": 154.5497,
+"md": 156.7513,
+"h": 205.3292,
+"l": 78.0269,
 "n": 40,
 "src": "Yahoo",
 "asOf": "2026-12-31"
@@ -11610,7 +11620,7 @@
 "pc": {
 "vol": 2.9,
 "oi": 0.38,
-"pv": 53729,
+"pv": 53723,
 "cv": 18509,
 "po": 161939,
 "co": 429453,
@@ -11618,7 +11628,7 @@
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 8.988,
+"pf": 8.9915,
 "pe": 12.1218,
 "mc": 203095064576.0,
 "nm": 10.959,
@@ -11634,11 +11644,21 @@
 "mean": 1.4,
 "n": 40
 },
-"at": "2026-12-31T00:33+00:00"
+"at": "2026-12-31T03:33+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
 "news": [
+{
+"id": "6eef6cc9-7c5c-38b3-98ea-b31c7411ddf9",
+"t": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/chamath-palihapitiya-crowns-micron-samsung-022512905.html",
+"ts": 1798683912,
+"de": "Chamath Palihapitiya kürt Micron, Samsung und SK Hynix zu Gewinnern 2026",
+"s": "p",
+"r": 2
+},
 {
 "id": "7b926acd-6e4d-3010-a4ac-de7aa56bf1b1",
 "t": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
@@ -11725,19 +11745,9 @@
 "de": "SK hynix übernimmt DUV-Scanner von ASML für 6,99 Milliarden Dollar.",
 "s": "o",
 "r": 5
-},
-{
-"id": "28e0ecef-5944-39c2-9ee1-a44c4f8f235a",
-"t": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html",
-"ts": 1798622672,
-"de": "Apple soll Samsung laut Bericht rund 30 Prozent mehr für mobiles DRAM zahlen, da das Angebot knapper wird.",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-31T00:33+00:00",
+"newsAsOf": "2026-12-31T03:33+00:00",
 "tgt": {
 "a": 2691639.5,
 "md": 2600000.0,
@@ -11764,7 +11774,7 @@
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-31T00:33+00:00"
+"at": "2026-12-31T03:33+00:00"
 },
 "LNVGY": {
 "rd": {
@@ -11856,7 +11866,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T00:33+00:00",
+"newsAsOf": "2026-12-31T03:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -11910,7 +11920,7 @@
 "mean": null,
 "n": 1
 },
-"at": "2026-12-31T00:33+00:00"
+"at": "2026-12-31T03:33+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -12016,7 +12026,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T00:33+00:00",
+"newsAsOf": "2026-12-31T03:33+00:00",
 "tgt": {
 "a": 6.9308,
 "md": 7.15,
@@ -12043,7 +12053,7 @@
 "mean": 3.0,
 "n": 13
 },
-"at": "2026-12-31T00:33+00:00"
+"at": "2026-12-31T03:33+00:00"
 },
 "KTOS": {
 "rd": {
@@ -14279,7 +14289,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-31T00:33+00:00",
+"newsAsOf": "2026-12-31T03:33+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 7,
@@ -14337,7 +14347,7 @@
 },
 "yfund": {
 "pf": 15.2353,
-"pe": 22.1249,
+"pe": 22.2026,
 "mc": 23665094656.0,
 "nm": 4.483,
 "gm": 21.003,
@@ -14352,7 +14362,7 @@
 "mean": null,
 "n": 9
 },
-"at": "2026-12-31T00:33+00:00"
+"at": "2026-12-31T03:33+00:00"
 },
 "GEN": {
 "rd": {
@@ -15818,44 +15828,6 @@
 },
 "at": "2026-12-31T01:32+00:00"
 },
-"DHL.DE": {
-"rd": {
-"m": 0,
-"m24": 0,
-"rank": null,
-"asOf": "2026-12-31T03:02+00:00"
-},
-"tk": "DHL.DE",
-"news": [],
-"newsAsOf": "2026-12-31T01:32+00:00",
-"tgt": {
-"a": 60.4,
-"md": 62.5,
-"h": 73.5,
-"l": 45.0,
-"n": 19,
-"src": "Yahoo",
-"asOf": "2026-12-31"
-},
-"yfund": {
-"pf": 14.9209,
-"pe": 17.8795,
-"mc": 65889599488.0,
-"nm": 4.296,
-"gm": 17.971,
-"rg": 12.6,
-"beta": 1.103,
-"de": 118.045,
-"cur": "EUR",
-"asOf": "2026-12-31"
-},
-"yrec": {
-"key": "hold",
-"mean": 2.7143,
-"n": 19
-},
-"at": "2026-12-31T01:32+00:00"
-},
 "G1A.DE": {
 "rd": {
 "m": 0,
@@ -15893,6 +15865,208 @@
 "n": 17
 },
 "at": "2026-12-31T01:32+00:00"
+},
+"ANET": {
+"tk": "ANET",
+"news": [
+{
+"id": "f257b707-10df-336a-8f41-c9bbe8628755",
+"t": "Arista Stock Prices In Growth Management Expects To Slow",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/arista-stock-prices-growth-management-164008061.html",
+"ts": 1798648808,
+"de": "Arista-Management erwartet langsameres Wachstum",
+"s": "n",
+"r": 4
+},
+{
+"id": "dc299a86-ef29-33fc-ba4f-9aecfebe9054",
+"t": "Your Arista Gain Now Depends On Beating Forecasts",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/arista-gain-now-depends-beating-162502404.html",
+"ts": 1798647902,
+"de": "Ihr Arista-Gewinn hängt nun davon ab, ob Prognosen übertroffen werden",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144957765",
+"t": "IDE: Weakening Of The Data Center Thesis Could Weigh On Fund",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=857e4ad7a54ce070348c6157908aeab80100e203df23ed9bbea6bd1ec68e9694",
+"ts": 1798639056,
+"de": "IDE: Schwächung der Rechenzentrums-These könnte den Fonds belasten",
+"s": "n",
+"r": 2
+},
+{
+"id": "88eb9945-30d4-34d8-8d16-5e439cae0564",
+"t": "Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/scott-bessent-america-investment-supercycle-234847300.html",
+"ts": 1798588127,
+"de": "Scott Bessent: Amerikas „Investitions-Superzyklus ist in vollem Gange“. Dell und Nvidia kassieren",
+"s": "p",
+"r": 2
+},
+{
+"id": "a8ed5f49-a065-394b-8d76-0db15ece396a",
+"t": "Cloud AI Today - Oman Boosts AI Adoption With Omantel-Dyna Partnership",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-oman-boosts-123724458.html",
+"ts": 1798547844,
+"de": "Cloud-KI heute: Oman treibt KI-Einsatz mit Omantel-Dyna-Partnerschaft voran",
+"s": "p",
+"r": 2
+},
+{
+"id": "bcd37dd0-1342-346a-af74-37947134a74f",
+"t": "Analysts Can’t Get Enough of Arista Networks. It’s Wall Street’s Favorite S&P 500 Stock for 2027.",
+"src": "Barchart",
+"url": "https://finance.yahoo.com/markets/stocks/articles/analysts-t-enough-arista-networks-123003095.html",
+"ts": 1798547403,
+"de": "Analysten können nicht genug von Arista Networks bekommen: Favorit der Wall Street unter den S&P-500-Aktien für 2027",
+"s": "p",
+"r": 3
+},
+{
+"id": "f74a9824-db92-37ca-a1de-64e3adf99547",
+"t": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/ai-agents-generate-450-more-101648743.html",
+"ts": 1798539408,
+"de": "KI-Agenten erzeugen laut Cisco Research „bis zu 450 % mehr Datenverkehr“ als Menschen – gute Nachrichten für Cisco und Arista",
+"s": "p",
+"r": 2
+},
+{
+"id": "05508b21-7eb7-3584-bbde-a6237e25d7f6",
+"t": "Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/technology/ai/articles/ciscos-networking-growth-accelerates-beat-164000510.html",
+"ts": 1798476000,
+"de": "Ciscos Netzwerkwachstum beschleunigt sich: Kann es ANET und NVDA schlagen?",
+"s": "o",
+"r": 2
+}
+],
+"newsAsOf": "2026-12-31T03:33+00:00",
+"rec": {
+"strongBuy": 10,
+"buy": 25,
+"hold": 1,
+"sell": 0,
+"strongSell": 0,
+"period": "2026-12-01",
+"prev": {
+"strongBuy": 9,
+"buy": 25,
+"hold": 1,
+"sell": 0,
+"strongSell": 0
+},
+"asOf": "2026-12-31"
+},
+"ins": {
+"bN": 0,
+"bP": 0,
+"bV": 0,
+"sN": 213,
+"sP": 9,
+"sV": 748151152,
+"last": [
+{
+"n": "Nightingale Todd",
+"d": "2026-12-21",
+"c": "S",
+"sh": -1250,
+"p": 230
+},
+{
+"n": "Duda Kenneth",
+"d": "2026-12-21",
+"c": "S",
+"sh": -632,
+"p": 231.4303
+},
+{
+"n": "Duda Kenneth",
+"d": "2026-12-21",
+"c": "S",
+"sh": -3900,
+"p": 230.8836
+},
+{
+"n": "Duda Kenneth",
+"d": "2026-12-21",
+"c": "S",
+"sh": -1420,
+"p": 229.8591
+},
+{
+"n": "Duda Kenneth",
+"d": "2026-12-21",
+"c": "S",
+"sh": -2802,
+"p": 228.7905
+},
+{
+"n": "Duda Kenneth",
+"d": "2026-12-21",
+"c": "S",
+"sh": -1246,
+"p": 227.8974
+}
+],
+"days": 90,
+"asOf": "2026-12-31"
+},
+"tgt": {
+"a": 249.6466,
+"md": 245.0,
+"h": 305.0,
+"l": 201.73,
+"n": 29,
+"src": "Yahoo",
+"asOf": "2026-12-31"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.3,
+"n": 29
+},
+"yfund": {
+"pf": 38.4521,
+"pe": 62.5308,
+"mc": 294675972096.0,
+"nm": 39.966,
+"gm": 62.881,
+"rg": 58.5,
+"beta": 1.601,
+"de": null,
+"cur": "USD",
+"asOf": "2026-12-31"
+},
+"short": {
+"pf": 1.37,
+"ratio": 1.85,
+"sh": 14328547,
+"prev": 16479037,
+"ins": 17.226,
+"date": "2026-12-15",
+"asOf": "2026-12-31"
+},
+"pc": {
+"vol": 0.63,
+"oi": 1.03,
+"pv": 3700,
+"cv": 5918,
+"po": 79482,
+"co": 76936,
+"exp": 4,
+"asOf": "2026-12-31"
+},
+"at": "2026-12-31T03:33+00:00"
 }
 }
 }
