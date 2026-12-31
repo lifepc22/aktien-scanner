@@ -1,155 +1,154 @@
 {
-"updated": "2026-12-30T23:32:48+00:00",
+"updated": "2026-12-31T00:02:32+00:00",
 "av": {
-"date": "2026-12-30",
-"used": 2,
+"date": "2026-12-31",
+"used": 1,
 "ok": [],
 "key": true,
-"last": "2026-12-30T01:05+00:00",
+"last": "2026-12-31T00:03+00:00",
 "premium": [
-"NEWS_SENTIMENT",
-"OVERVIEW"
+"NEWS_SENTIMENT"
 ],
-"msg": "OVERVIEW: nur mit Bezahl-Zugang"
+"msg": "NEWS_SENTIMENT: nur mit Bezahl-Zugang"
 },
 "reddit": {
-"asOf": "2026-12-30T23:03+00:00",
+"asOf": "2026-12-31T00:02+00:00",
 "src": "ApeWisdom (Reddit)",
-"n": 706,
+"n": 708,
 "top": [
 {
 "tk": "SPY",
 "rank": 1,
-"m": 284,
-"m24": 293,
+"m": 281,
+"m24": 288,
 "up": 700,
 "r24": 1,
 "name": "SPDR S&amp;P 500 ETF Trust"
 },
 {
-"tk": "MU",
+"tk": "NVDA",
 "rank": 2,
 "m": 160,
-"m24": 193,
-"up": 328,
-"r24": 3,
-"name": "Micron Technology"
-},
-{
-"tk": "NVDA",
-"rank": 3,
-"m": 153,
-"m24": 130,
-"up": 306,
+"m24": 132,
+"up": 333,
 "r24": 2,
 "name": "NVIDIA"
 },
 {
+"tk": "MU",
+"rank": 3,
+"m": 154,
+"m24": 202,
+"up": 309,
+"r24": 3,
+"name": "Micron Technology"
+},
+{
 "tk": "QQQ",
 "rank": 4,
-"m": 100,
+"m": 103,
 "m24": 65,
-"up": 204,
-"r24": 5,
+"up": 228,
+"r24": 6,
 "name": "Invesco QQQ ETF"
 },
 {
 "tk": "SPCX",
 "rank": 5,
-"m": 52,
-"m24": 37,
-"up": 311,
-"r24": 9,
+"m": 53,
+"m24": 38,
+"up": 316,
+"r24": 8,
 "name": "SpaceX"
 },
 {
 "tk": "PLTR",
 "rank": 6,
-"m": 47,
+"m": 48,
 "m24": 24,
-"up": 175,
-"r24": 17,
+"up": 178,
+"r24": 13,
 "name": "Palantir"
 },
 {
 "tk": "DTE",
 "rank": 7,
-"m": 43,
-"m24": 31,
-"up": 373,
-"r24": 8,
+"m": 44,
+"m24": 32,
+"up": 392,
+"r24": 9,
 "name": "DTE Energy"
 },
 {
 "tk": "PANW",
 "rank": 8,
-"m": 43,
-"m24": 7,
-"up": 128,
+"m": 42,
+"m24": 9,
+"up": 136,
 "r24": 56,
 "name": "Palo Alto Networks"
 },
 {
 "tk": "CD",
 "rank": 9,
-"m": 35,
-"m24": 30,
+"m": 36,
+"m24": 31,
 "up": 364,
-"r24": 12,
+"r24": 11,
 "name": "Chindata"
 },
 {
-"tk": "GOOGL",
+"tk": "GOOG",
 "rank": 10,
 "m": 33,
-"m24": 64,
-"up": 88,
-"r24": 6,
+"m24": 54,
+"up": 68,
+"r24": 7,
 "name": "Alphabet (Google)"
 },
 {
-"tk": "GOOG",
+"tk": "GOOGL",
 "rank": 11,
-"m": 30,
-"m24": 52,
-"up": 62,
-"r24": 7,
+"m": 32,
+"m24": 66,
+"up": 87,
+"r24": 5,
 "name": "Alphabet (Google)"
 },
 {
 "tk": "AMD",
 "rank": 12,
-"m": 26,
-"m24": 23,
-"up": 66,
-"r24": 10,
+"m": 25,
+"m24": 24,
+"up": 64,
+"r24": 12,
 "name": "AMD"
 },
 {
-"tk": "META",
+"tk": "NYT",
 "rank": 13,
 "m": 25,
-"m24": 9,
-"up": 55,
-"r24": 38,
-"name": "Meta Platforms (Facebook)"
+"m24": 1,
+"up": 184,
+"r24": 274,
+"name": "New York Times"
 },
 {
-"tk": "NYT",
+"tk": "TSLA",
 "rank": 14,
 "m": 23,
-"m24": 1,
-"up": 152,
-"r24": 267,
-"name": "New York Times"
+"m24": 9,
+"up": 143,
+"r24": 37,
+"name": "Tesla"
 },
 {
 "tk": "CRWD",
 "rank": 15,
 "m": 23,
-"m24": 5,
-"up": 58,
-"r24": 66,
+"m24": 6,
+"up": 63,
+"r24": 65,
 "name": "CrowdStrike"
 }
 ],
@@ -157,9 +156,9 @@
 {
 "tk": "PANW",
 "rank": 8,
-"m": 43,
-"m24": 7,
-"up": 128,
+"m": 42,
+"m24": 9,
+"up": 136,
 "r24": 56,
 "name": "Palo Alto Networks"
 },
@@ -167,36 +166,45 @@
 "tk": "CRWD",
 "rank": 15,
 "m": 23,
-"m24": 5,
-"up": 58,
-"r24": 66,
+"m24": 6,
+"up": 63,
+"r24": 65,
 "name": "CrowdStrike"
 },
 {
 "tk": "CVNA",
-"rank": 25,
+"rank": 26,
 "m": 15,
 "m24": 1,
-"up": 321,
-"r24": 323,
+"up": 336,
+"r24": 333,
 "name": "Carvana"
 },
 {
 "tk": "AMZN",
-"rank": 26,
+"rank": 28,
 "m": 14,
 "m24": 5,
 "up": 29,
-"r24": 46,
+"r24": 51,
 "name": "Amazon"
 },
 {
-"tk": "META",
-"rank": 13,
-"m": 25,
+"tk": "TSLA",
+"rank": 14,
+"m": 23,
 "m24": 9,
-"up": 55,
-"r24": 38,
+"up": 143,
+"r24": 37,
+"name": "Tesla"
+},
+{
+"tk": "META",
+"rank": 16,
+"m": 23,
+"m24": 9,
+"up": 58,
+"r24": 50,
 "name": "Meta Platforms (Facebook)"
 },
 {
@@ -205,17 +213,8 @@
 "m": 12,
 "m24": 2,
 "up": 12,
-"r24": 79,
+"r24": 80,
 "name": "Vertiv Holdings"
-},
-{
-"tk": "TSLA",
-"rank": 16,
-"m": 22,
-"m24": 10,
-"up": 142,
-"r24": 34,
-"name": "Tesla"
 },
 {
 "tk": "MRNA",
@@ -223,46 +222,46 @@
 "m": 11,
 "m24": 5,
 "up": 16,
-"r24": 64,
+"r24": 54,
 "name": "Moderna"
 },
 {
-"tk": "IP",
-"rank": 37,
-"m": 10,
-"m24": 4,
-"up": 23,
-"r24": 101,
-"name": "International Paper"
+"tk": "PLTR",
+"rank": 6,
+"m": 48,
+"m24": 24,
+"up": 178,
+"r24": 13,
+"name": "Palantir"
 }
 ]
 },
 "batch": [
-"AKAM",
-"ALAB",
-"AMD",
-"BE",
-"DELL",
-"IBM",
-"INTC",
-"IONQ",
-"IREN",
-"MRVL",
-"SNOW",
-"STRL",
-"TSLA",
-"UNH"
+"AMAT",
+"APLD",
+"ASML",
+"CLSK",
+"COIN",
+"CRWV",
+"DOCN",
+"FROG",
+"GLXY",
+"MARA",
+"RKLB",
+"TSM",
+"TTD",
+"ULTA"
 ],
 "stocks": {
 "MU": {
 "rd": {
-"rank": 2,
-"m": 160,
-"m24": 193,
-"up": 328,
+"rank": 3,
+"m": 154,
+"m24": 202,
+"up": 309,
 "r24": 3,
 "name": "Micron Technology",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "MU",
 "news": [
@@ -487,13 +486,13 @@
 },
 "NVDA": {
 "rd": {
-"rank": 3,
-"m": 153,
-"m24": 130,
-"up": 306,
+"rank": 2,
+"m": 160,
+"m24": 132,
+"up": 333,
 "r24": 2,
 "name": "NVIDIA",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "NVDA",
 "news": [
@@ -719,12 +718,12 @@
 "AMD": {
 "rd": {
 "rank": 12,
-"m": 26,
-"m24": 23,
-"up": 66,
-"r24": 10,
+"m": 25,
+"m24": 24,
+"up": 64,
+"r24": 12,
 "name": "AMD",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "AMD",
 "news": [
@@ -949,16 +948,36 @@
 },
 "TSM": {
 "rd": {
-"rank": 149,
-"m": 1,
+"rank": 104,
+"m": 2,
 "m24": 1,
-"up": 3,
-"r24": 138,
+"up": 6,
+"r24": 139,
 "name": "TSMC",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "TSM",
 "news": [
+{
+"id": "79aea620-66d5-3a5d-8827-5272fa875107",
+"t": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html",
+"ts": 1798672216,
+"de": "Googles stiller KI-Chip-Boom setzt die Nvidia-Aktie unter Beobachtung",
+"s": "p",
+"r": 3
+},
+{
+"id": "061b1f75-528e-33c2-a7cc-68c9c00d4a21",
+"t": "Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-raises-tsmc-215902193.html",
+"ts": 1798667942,
+"de": "Cathie Woods ARK erhöht TSMC-Anteil um 29 % und halbiert zugleich Nvidia",
+"s": "p",
+"r": 3
+},
 {
 "id": "ce3c7081-6e4d-3b01-aa5a-95594b89551c",
 "t": "What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices?",
@@ -1038,29 +1057,9 @@
 "de": "Google erwartet, 2027 so viele KI-Chips wie Nvidia zu bauen",
 "s": "p",
 "r": 4
-},
-{
-"id": "18c35b53-73bd-3a6c-94fd-926a43be6d35",
-"t": "Nvidia “Has Been Losing Market Share,” per Dan Niles. Evercore Sees Its Share Above 65% in 2028. Who’s Right?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-losing-market-share-per-143749925.html",
-"ts": 1798641469,
-"de": "Nvidia verliert laut Dan Niles Marktanteile; Evercore sieht 2028 über 65 % Anteil",
-"s": "o",
-"r": 2
-},
-{
-"id": "33c390d1-2aeb-370f-83ce-ba3095f764db",
-"t": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
-"src": "Proactive",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-boosts-tsmc-142500547.html",
-"ts": 1798640700,
-"de": "Cathie Woods ARK erhöht TSMC-Anteil und halbiert die Nvidia-Position",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-30T21:33+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -1075,7 +1074,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 592.093,
@@ -1084,7 +1083,7 @@
 "l": 440.0,
 "n": 20,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 101,
@@ -1138,7 +1137,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 0.67,
@@ -1147,7 +1146,7 @@
 "prev": 33382777,
 "ins": 0.022,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 1.1,
@@ -1157,7 +1156,7 @@
 "po": 254498,
 "co": 422967,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 14.5736,
@@ -1169,14 +1168,14 @@
 "beta": 1.236,
 "de": 15.188,
 "cur": "TWD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "none",
 "mean": null,
 "n": 20
 },
-"at": "2026-12-30T21:33+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "ASML": {
 "rd": {
@@ -1184,12 +1183,32 @@
 "m": 4,
 "m24": 1,
 "up": 9,
-"r24": 107,
+"r24": 109,
 "name": "ASML",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "ASML",
 "news": [
+{
+"id": "d321f9ff-3dd8-38c4-8613-292f96a408cb",
+"t": "ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/articles/asml-wins-6-9-billion-215821683.html",
+"ts": 1798667901,
+"de": "ASML gewinnt SK-hynix-Auftrag über 6,9 Mrd. $ mit Auslieferungen bis 2028",
+"s": "p",
+"r": 5
+},
+{
+"id": "da4a64aa-ab7d-3149-8cb0-d44df0b4884e",
+"t": "SK hynix Will Spend $6.9 Billion on ASML Machines. Can It Afford That?",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/articles/sk-hynix-spend-6-9-215710054.html",
+"ts": 1798667830,
+"de": "SK hynix gibt 6,9 Mrd. $ für ASML-Maschinen aus. Kann es sich das leisten?",
+"s": "o",
+"r": 4
+},
 {
 "id": "30b43275-27ea-3ec9-bf80-33d585ae5dd8",
 "t": "SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies",
@@ -1241,24 +1260,14 @@
 "r": 5
 },
 {
-"id": "40710fb5-601e-4ef3-8be6-7483a76cfe96",
+"id": "fh144956027",
 "t": "SK Hynix to buy $7 billion of ASML lithography machines to boost AI chip output",
-"src": "Yahoo Finance",
-"url": "https://finance.yahoo.com/markets/stocks/article/sk-hynix-to-buy-7-billion-of-asml-lithography-machines-to-boost-ai-chip-output-152120310.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=d67da8cc2f9c5e7018c4c3de1dda77fbc717dfa910c6b7058cf31dff59dbd251",
 "ts": 1798644080,
-"de": "SK Hynix kauft ASML-Lithografiemaschinen für 7 Mrd. $ zur Steigerung der KI-Chipproduktion",
+"de": "SK Hynix kauft ASML-Lithografiemaschinen für 7 Mrd. $, um die KI-Chip-Produktion zu steigern",
 "s": "p",
 "r": 5
-},
-{
-"id": "a1888e0b-f9f6-3901-b57c-0b05daea5086",
-"t": "TSMC Is Up 13% in 2026 Despite a Late-Year Slide. The Chip Stock Correction “Now Looks Complete,” per Mike Wilson",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-13-2026-despite-slide-135103190.html",
-"ts": 1798638663,
-"de": "TSMC 2026 trotz Jahresend-Schwäche 13 % im Plus; Korrektur laut Mike Wilson abgeschlossen",
-"s": "p",
-"r": 2
 },
 {
 "id": "fh144955082",
@@ -1279,19 +1288,9 @@
 "de": "Alle investieren in Nvidia; Washington rückt das 3,3-Milliarden-Euro-Servicegeschäft eines anderen KI-Riesen ins Visier.",
 "s": "n",
 "r": 2
-},
-{
-"id": "97869bbe-7509-3010-b949-db05c48dd2e6",
-"t": "SK Hynix Stock Gains After $7 Billion ASML Equipment Deal",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-gains-7-120942934.html",
-"ts": 1798632582,
-"de": "SK-Hynix-Aktie steigt nach 7-Milliarden-Dollar-ASML-Anlagenvertrag.",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-30T21:33+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 28,
@@ -1306,16 +1305,16 @@
 "sell": 2,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
-"a": 1948.3799,
-"md": 2001.6006,
-"h": 2786.563,
-"l": 820.142,
+"a": 1948.1735,
+"md": 2001.3885,
+"h": 2786.2678,
+"l": 820.0551,
 "n": 17,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -1326,7 +1325,7 @@
 "sV": 0,
 "last": [],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 0.76,
@@ -1335,17 +1334,17 @@
 "prev": 1528745,
 "ins": 0.009,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
-"vol": 1.43,
+"vol": 1.44,
 "oi": 0.87,
-"pv": 9735,
-"cv": 6787,
-"po": 32033,
-"co": 36968,
+"pv": 9732,
+"cv": 6780,
+"po": 32031,
+"co": 36966,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 21.3482,
@@ -1357,24 +1356,24 @@
 "beta": 1.367,
 "de": 8.897,
 "cur": "EUR",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3659,
 "n": 17
 },
-"at": "2026-12-30T21:33+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "AAPL": {
 "rd": {
-"rank": 27,
-"m": 13,
+"rank": 25,
+"m": 15,
 "m24": 8,
-"up": 18,
-"r24": 29,
+"up": 24,
+"r24": 44,
 "name": "Apple",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "AAPL",
 "news": [
@@ -1599,13 +1598,13 @@
 },
 "AMZN": {
 "rd": {
-"rank": 26,
+"rank": 28,
 "m": 14,
 "m24": 5,
 "up": 29,
-"r24": 46,
+"r24": 51,
 "name": "Amazon",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "AMZN",
 "news": [
@@ -1830,13 +1829,13 @@
 },
 "GOOGL": {
 "rd": {
-"rank": 10,
-"m": 33,
-"m24": 64,
-"up": 88,
-"r24": 6,
+"rank": 11,
+"m": 32,
+"m24": 66,
+"up": 87,
+"r24": 5,
 "name": "Alphabet (Google)",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "GOOGL",
 "news": [
@@ -2040,13 +2039,13 @@
 },
 "TSLA": {
 "rd": {
-"rank": 16,
-"m": 22,
-"m24": 10,
-"up": 142,
-"r24": 34,
+"rank": 14,
+"m": 23,
+"m24": 9,
+"up": 143,
+"r24": 37,
 "name": "Tesla",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "TSLA",
 "news": [
@@ -2250,13 +2249,13 @@
 },
 "NFLX": {
 "rd": {
-"rank": 160,
+"rank": 152,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 145,
+"r24": 146,
 "name": "Netflix",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "NFLX",
 "news": [
@@ -2471,13 +2470,13 @@
 },
 "ORCL": {
 "rd": {
-"rank": 159,
+"rank": 151,
 "m": 1,
-"m24": 3,
+"m24": 2,
 "up": 6,
-"r24": 144,
+"r24": 75,
 "name": "Oracle",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "ORCL",
 "news": [
@@ -2659,13 +2658,13 @@
 },
 "CSCO": {
 "rd": {
-"rank": 155,
+"rank": 147,
 "m": 1,
 "m24": 1,
-"up": 1,
-"r24": 141,
+"up": 4,
+"r24": 143,
 "name": "Cisco",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "CSCO",
 "news": [
@@ -2890,13 +2889,13 @@
 },
 "INTC": {
 "rd": {
-"rank": 60,
+"rank": 59,
 "m": 5,
 "m24": 5,
 "up": 7,
-"r24": 39,
+"r24": 46,
 "name": "Intel",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "INTC",
 "news": [
@@ -3086,13 +3085,13 @@
 },
 "UNH": {
 "rd": {
-"rank": 220,
+"rank": 213,
 "m": 1,
 "m24": 1,
 "up": 26,
-"r24": 195,
+"r24": 200,
 "name": "UnitedHealth",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "UNH",
 "news": [
@@ -3440,13 +3439,13 @@
 },
 "SNDK": {
 "rd": {
-"rank": 22,
-"m": 18,
+"rank": 19,
+"m": 21,
 "m24": 17,
-"up": 138,
-"r24": 18,
+"up": 144,
+"r24": 20,
 "name": "Sandisk",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "SNDK",
 "news": [
@@ -3674,7 +3673,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "FROG",
 "news": [
@@ -3739,7 +3738,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-30T21:03+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 18,
@@ -3754,7 +3753,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 119.7619,
@@ -3763,15 +3762,15 @@
 "l": 95.0,
 "n": 21,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 66,
+"sN": 61,
 "sP": 9,
-"sV": 64905699,
+"sV": 53236796,
 "last": [
 {
 "n": "Wassenaar Yvonne",
@@ -3817,7 +3816,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 3.4,
@@ -3826,17 +3825,17 @@
 "prev": 7069571,
 "ins": 9.468,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 0.37,
 "oi": 0.59,
 "pv": 455,
-"cv": 1219,
+"cv": 1222,
 "po": 4288,
 "co": 7220,
 "exp": 1,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 93.4111,
@@ -3848,21 +3847,21 @@
 "beta": 1.219,
 "de": 11.09,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3913,
 "n": 21
 },
-"at": "2026-12-30T21:03+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "TTD": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "TTD",
 "news": [
@@ -3945,9 +3944,19 @@
 "de": "The Trade Desk verlor 2026 59 %, Amazon gewann 20,5 %: Verkaufen oder aufstocken?",
 "s": "n",
 "r": 2
+},
+{
+"id": "397c3329-9644-369f-ab6d-15e382c4444c",
+"t": "AppLovin Just Gained 15% in a Week After Its Criteo Bid: Take Profits, or Buy More?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/applovin-just-gained-15-week-034145892.html",
+"ts": 1797997305,
+"de": "AppLovin legte nach seinem Criteo-Gebot in einer Woche 15 % zu: Gewinne mitnehmen oder nachkaufen?",
+"s": "o",
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T21:03+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -3962,7 +3971,7 @@
 "sell": 10,
 "strongSell": 2
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 14.8548,
@@ -3971,7 +3980,7 @@
 "l": 8.0,
 "n": 31,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -3997,7 +4006,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 17.66,
@@ -4006,17 +4015,17 @@
 "prev": 79713458,
 "ins": 2.568,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.6,
+"vol": 0.59,
 "oi": 0.16,
-"pv": 4305,
-"cv": 7147,
+"pv": 4315,
+"cv": 7313,
 "po": 41691,
 "co": 264631,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 11.9639,
@@ -4028,24 +4037,24 @@
 "beta": 0.951,
 "de": 21.509,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "hold",
 "mean": 3.1389,
 "n": 31
 },
-"at": "2026-12-30T21:03+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "S": {
 "rd": {
-"rank": 93,
+"rank": 95,
 "m": 3,
 "m24": 1,
 "up": 7,
-"r24": 461,
+"r24": 475,
 "name": "SentinelOne",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "S",
 "news": [
@@ -4273,7 +4282,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "AFRM",
 "news": [
@@ -4491,13 +4500,13 @@
 },
 "NET": {
 "rd": {
-"rank": 42,
+"rank": 43,
 "m": 8,
 "m24": 4,
-"up": 15,
-"r24": 81,
+"up": 18,
+"r24": 84,
 "name": "Cloudflare",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "NET",
 "news": [
@@ -4716,9 +4725,9 @@
 "m": 2,
 "m24": 1,
 "up": 4,
-"r24": 247,
+"r24": 254,
 "name": "Datadog",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "DDOG",
 "news": [
@@ -4937,9 +4946,9 @@
 "m": 1,
 "m24": 4,
 "up": 3,
-"r24": 73,
+"r24": 71,
 "name": "Robinhood",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "HOOD",
 "news": [
@@ -5167,7 +5176,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "PTC",
 "news": [
@@ -5328,13 +5337,13 @@
 },
 "LRCX": {
 "rd": {
-"rank": 108,
+"rank": 110,
 "m": 2,
 "m24": 1,
 "up": 3,
-"r24": 179,
+"r24": 180,
 "name": "Lam Research",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "LRCX",
 "news": [
@@ -5509,9 +5518,9 @@
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 451,
+"r24": 465,
 "name": "Coinbase",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "COIN",
 "news": [
@@ -5596,13 +5605,13 @@
 "r": 4
 },
 {
-"id": "86cd66aa-c6b0-3d89-9870-24c5fae2b986",
+"id": "fh144956331",
 "t": "Could Coinbase Actually Climb 76%? Or Is BTIG Totally Wrong?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/could-coinbase-actually-climb-76-140658150.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=10fdb3250518ef6f0cc2e138b7b211d81bcaab30d6dabdd17e734302d620fd15",
 "ts": 1798639618,
 "de": "Könnte Coinbase um 76 % steigen? Oder liegt BTIG völlig falsch?",
-"s": "p",
+"s": "o",
 "r": 3
 },
 {
@@ -5616,7 +5625,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T21:03+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -5631,7 +5640,7 @@
 "sell": 1,
 "strongSell": 1
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 167.0189,
@@ -5640,15 +5649,15 @@
 "l": 85.0,
 "n": 35,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 3,
+"sN": 2,
 "sP": 2,
-"sV": 4123489,
+"sV": 1577292,
 "last": [
 {
 "n": "Jones Jennifer N.",
@@ -5663,17 +5672,10 @@
 "c": "S",
 "sh": -6838,
 "p": 198
-},
-{
-"n": "Andreessen Marc L",
-"d": "2026-10-01",
-"c": "S",
-"sh": -13676,
-"p": 186.18
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 12.54,
@@ -5682,17 +5684,17 @@
 "prev": 24531708,
 "ins": 1.334,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.49,
+"vol": 0.5,
 "oi": 0.49,
-"pv": 43636,
-"cv": 88204,
+"pv": 44597,
+"cv": 88789,
 "po": 127135,
 "co": 259582,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 41.668,
@@ -5704,24 +5706,24 @@
 "beta": 3.407,
 "de": 49.395,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.8461,
 "n": 35
 },
-"at": "2026-12-30T21:03+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "RDDT": {
 "rd": {
-"rank": 79,
-"m": 4,
+"rank": 68,
+"m": 5,
 "m24": 16,
-"up": 14,
-"r24": 20,
+"up": 17,
+"r24": 19,
 "name": "Reddit",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "RDDT",
 "news": [
@@ -5906,13 +5908,13 @@
 },
 "FTNT": {
 "rd": {
-"rank": 186,
+"rank": 178,
 "m": 1,
 "m24": 1,
 "up": 2,
-"r24": 166,
+"r24": 167,
 "name": "Fortinet",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "FTNT",
 "news": [
@@ -6143,7 +6145,7 @@
 "up": 2,
 "r24": 126,
 "name": "SoFi",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "SOFI",
 "news": [
@@ -6340,7 +6342,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "AXON",
 "news": [
@@ -6541,9 +6543,9 @@
 "m": 8,
 "m24": 6,
 "up": 96,
-"r24": 50,
+"r24": 59,
 "name": "Iris Energy",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "IREN",
 "news": [
@@ -6727,11 +6729,11 @@
 "rd": {
 "rank": 113,
 "m": 2,
-"m24": 2,
+"m24": 3,
 "up": 4,
-"r24": 236,
+"r24": 243,
 "name": "Marvell Technology Group",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "MRVL",
 "news": [
@@ -6956,13 +6958,13 @@
 },
 "DELL": {
 "rd": {
-"rank": 295,
+"rank": 288,
 "m": 1,
 "m24": 1,
 "up": 3,
-"r24": 258,
+"r24": 265,
 "name": "Dell",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "DELL",
 "news": [
@@ -7187,13 +7189,13 @@
 },
 "AKAM": {
 "rd": {
-"rank": 167,
+"rank": 159,
 "m": 1,
 "m24": 1,
 "up": 1,
 "r24": 157,
 "name": "Akamai",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "AKAM",
 "news": [
@@ -7397,13 +7399,13 @@
 },
 "SNOW": {
 "rd": {
-"rank": 393,
+"rank": 389,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 338,
+"r24": 348,
 "name": "Snowflake",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "SNOW",
 "news": [
@@ -7628,13 +7630,13 @@
 },
 "ALAB": {
 "rd": {
-"rank": 659,
+"rank": 661,
 "m": 1,
 "m24": 0,
 "up": 0,
 "r24": 0,
 "name": "Astera Labs",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "ALAB",
 "news": [
@@ -7862,7 +7864,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "STRL",
 "news": [
@@ -8044,13 +8046,13 @@
 },
 "IBM": {
 "rd": {
-"rank": 164,
+"rank": 156,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 150,
+"r24": 151,
 "name": "IBM",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "IBM",
 "news": [
@@ -8236,9 +8238,9 @@
 "m": 4,
 "m24": 3,
 "up": 14,
-"r24": 67,
+"r24": 85,
 "name": "Bloom Energy",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "BE",
 "news": [
@@ -8463,13 +8465,13 @@
 },
 "IONQ": {
 "rd": {
-"rank": 140,
+"rank": 133,
 "m": 2,
 "m24": 10,
 "up": 9,
-"r24": 28,
+"r24": 31,
 "name": "IonQ",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "IONQ",
 "news": [
@@ -8662,7 +8664,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "GLXY",
 "news": [
@@ -8767,7 +8769,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T21:03+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 13,
@@ -8782,7 +8784,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 32.9375,
@@ -8791,7 +8793,7 @@
 "l": 16.0,
 "n": 16,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 12,
@@ -8845,7 +8847,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 25.5,
@@ -8854,20 +8856,20 @@
 "prev": 32643168,
 "ins": 2.468,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
-"vol": 2.74,
+"vol": 2.78,
 "oi": 0.34,
-"pv": 10165,
-"cv": 3705,
+"pv": 10374,
+"cv": 3735,
 "po": 29111,
 "co": 85916,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 227.6029,
+"pf": 199.9149,
 "pe": null,
 "mc": 3625927168.0,
 "nm": -1.217,
@@ -8876,21 +8878,21 @@
 "beta": 3.625,
 "de": 311.642,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4375,
 "n": 16
 },
-"at": "2026-12-30T21:03+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "DOCN": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "DOCN",
 "news": [
@@ -8995,7 +8997,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-30T21:03+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -9010,7 +9012,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 154.2667,
@@ -9019,7 +9021,7 @@
 "l": 100.0,
 "n": 15,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 1,
@@ -9066,7 +9068,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 11.51,
@@ -9075,7 +9077,7 @@
 "prev": 8966702,
 "ins": 16.414,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 0.53,
@@ -9085,39 +9087,59 @@
 "po": 18279,
 "co": 25336,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 40.3466,
-"pe": 274.0172,
-"mc": 9376616448.0,
+"pf": 40.3643,
+"pe": 274.1379,
+"mc": 9380747264.0,
 "nm": 3.107,
 "gm": 54.659,
 "rg": 39.9,
 "beta": 1.724,
 "de": 144.857,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4706,
 "n": 15
 },
-"at": "2026-12-30T21:03+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "RKLB": {
 "rd": {
 "rank": 576,
 "m": 1,
-"m24": 3,
+"m24": 4,
 "up": 6,
-"r24": 93,
+"r24": 94,
 "name": "Rocket Lab USA",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "RKLB",
 "news": [
+{
+"id": "b2361071-7796-381a-9589-feee96ff8a48",
+"t": "The Final Frontier: Bank of America Says Buy These 2 Space Stocks",
+"src": "TipRanks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/final-frontier-bank-america-says-191527360.html",
+"ts": 1798658127,
+"de": "Die letzte Grenze: Bank of America sagt, diese 2 Raumfahrtaktien kaufen",
+"s": "p",
+"r": 3
+},
+{
+"id": "dff45aa6-5e6f-3393-bade-14776d5c66ff",
+"t": "Not Good: UBS’s Bullish SpaceX Model Shows “Only a 14% Pre-Tax” Return on Capital in 2030, per Jim Chanos",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/not-good-ubs-bullish-spacex-191233631.html",
+"ts": 1798657953,
+"de": "Nicht gut: UBS' optimistisches SpaceX-Modell zeigt laut Jim Chanos nur 14 % Vorsteuerrendite 2030",
+"s": "n",
+"r": 2
+},
 {
 "id": "0f96694c-b5e2-3472-bea6-09ae25ad128e",
 "t": "Rocket Lab Is Down 65% From Its May High. What Will It Take to Get Back to $150?",
@@ -9135,6 +9157,16 @@
 "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-flew-26-flawless-153850711.html",
 "ts": 1798645130,
 "de": "Rocket Lab flog 26 fehlerfreie Missionen und fiel trotzdem; der Autor kauft weiterhin.",
+"s": "o",
+"r": 2
+},
+{
+"id": "ceb25a23-aa34-3677-86c1-573b91a613fc",
+"t": "Rocket Lab Stock Could Be Headed for a Breakout. Here’s My 2027 Price Prediction",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-stock-could-headed-121753924.html",
+"ts": 1798633073,
+"de": "Rocket-Lab-Aktie könnte vor einem Ausbruch stehen: Meine Kursprognose für 2027",
 "s": "o",
 "r": 2
 },
@@ -9159,6 +9191,16 @@
 "r": 3
 },
 {
+"id": "fh144945204",
+"t": "Rocket Lab Fell Nearly Two-Thirds And Still Isn't Cheap",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=e913eb5a8bfc8196fddc7568c9fc4d4edf3a7d0d2c6f5903085205ba6972bb40",
+"ts": 1798580690,
+"de": "Rocket Lab fiel fast um zwei Drittel und ist immer noch nicht günstig",
+"s": "o",
+"r": 2
+},
+{
 "id": "03287e32-662c-38bf-9163-2dc8ba392315",
 "t": "Rocket Lab Stock Jumps Nearly 4% After $8 Billion Iridium Deal Closes",
 "src": "GuruFocus.com",
@@ -9177,39 +9219,9 @@
 "de": "Rocket Labs echtes Risiko ist der Preis, den man dafür zahlt.",
 "s": "o",
 "r": 2
-},
-{
-"id": "0fcdefbf-3c30-38e3-bbd1-16b4632dd8fe",
-"t": "Jim Cramer’s Trust Bought SpaceX This Week, Calling It ‘Small but to Build.’ The Stock Has Gained 15% in a Month After Starship’s First Full Catch",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-trust-bought-spacex-145136478.html",
-"ts": 1798555896,
-"de": "Cramers Trust kauft SpaceX-Anteile; Aktie legte nach Starship-Fang 15% zu",
-"s": "p",
-"r": 2
-},
-{
-"id": "8d2ebf12-d9d0-380a-af5a-d967d1477429",
-"t": "If Wall Street Is Right, This Is Where Rocket Lab Stock Will Be at the End of 2027",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-where-rocket-lab-123101289.html",
-"ts": 1798547461,
-"de": "Wo steht die Rocket-Lab-Aktie Ende 2027, wenn Wall Street recht hat?",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144940244",
-"t": "Can RKLB's Iridium Acquisition Transform Its Satellite Services?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=08b4a88ae2db040faba3c26c7e9cd08de27d82f5082119e3c52b9d0ac9aa2f0e",
-"ts": 1798545300,
-"de": "Kann die Iridium-Übernahme Rocket Labs Satellitendienste transformieren?",
-"s": "o",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-30T21:03+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -9224,7 +9236,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 89.7727,
@@ -9233,15 +9245,15 @@
 "l": 40.0,
 "n": 22,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 50,
+"sN": 47,
 "sP": 6,
-"sV": 31817162,
+"sV": 21891713,
 "last": [
 {
 "n": "Ricupati Agostino",
@@ -9287,7 +9299,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 7.46,
@@ -9296,17 +9308,17 @@
 "prev": 45460649,
 "ins": 0.688,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
-"vol": 1.33,
+"vol": 1.28,
 "oi": 0.75,
-"pv": 27880,
-"cv": 21017,
+"pv": 28293,
+"cv": 22123,
 "po": 190733,
 "co": 253275,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 746.8566,
@@ -9318,27 +9330,47 @@
 "beta": 3.157,
 "de": 2.073,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.7727,
 "n": 22
 },
-"at": "2026-12-30T21:03+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "CRWV": {
 "rd": {
-"rank": 676,
+"rank": 678,
 "m": 1,
-"m24": 4,
+"m24": 5,
 "up": 5,
-"r24": 51,
+"r24": 61,
 "name": "CoreWeave",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "CRWV",
 "news": [
+{
+"id": "4c5dc9b1-304d-3343-8991-74ac4bb58cee",
+"t": "Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-real-winner-coreweave-212038974.html",
+"ts": 1798665638,
+"de": "Applied Digital ist der echte Gewinner bei CoreWeaves Übernahmegesprächen: Der 11-Mrd.-$-Grund",
+"s": "p",
+"r": 3
+},
+{
+"id": "7fa28639-6ded-35de-b3d2-b59263dde4ea",
+"t": "AI’s Build-Out Is “a Credit Problem, Not the Underlying Rate Problem.” Oracle and Meta Holders Should Watch Spreads",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ai-build-credit-problem-not-185443874.html",
+"ts": 1798656883,
+"de": "KI-Ausbau ist 'ein Kreditproblem, nicht ein Zinsproblem'. Oracle- und Meta-Anleger sollten Spreads beobachten",
+"s": "n",
+"r": 2
+},
 {
 "id": "fd69b9e1-ea26-34c5-872d-09db15e41ed1",
 "t": "Oracle Is Down 39.9% in 2026 After a $24.4 Billion Cash Burn: Buy the Dip, or Wait?",
@@ -9418,29 +9450,9 @@
 "de": "CoreWeave ist 2026 um 21 % gefallen: Was braucht es für 70 $?",
 "s": "n",
 "r": 2
-},
-{
-"id": "fe59e204-fb9e-3605-9204-1f949e0d07cd",
-"t": "Opinion: Renting Chips Is “Actually Positive for the Nvidia Model,” per Dan Ives. CoreWeave Holders Should Hope He’s Wrong",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/opinion-renting-chips-actually-positive-215411573.html",
-"ts": 1798581251,
-"de": "Meinung: Chipvermietung sei „eigentlich positiv für das Nvidia-Modell“, laut Dan Ives; CoreWeave-Aktionäre sollten hoffen, dass er falsch liegt.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144944029",
-"t": "Can Oracle survive its massive AI bet?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=7fa5a03b326ea829ee6d80f94fd940bc51e79bc084f3e1280891597698d99aa9",
-"ts": 1798569789,
-"de": "Kann Oracle seine massive KI-Wette überleben?",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T21:03+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -9455,7 +9467,7 @@
 "sell": 1,
 "strongSell": 1
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 105.6829,
@@ -9464,7 +9476,7 @@
 "l": 39.0,
 "n": 41,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -9518,7 +9530,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 31.18,
@@ -9527,17 +9539,17 @@
 "prev": 87470233,
 "ins": 18.195,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
-"vol": 1.15,
+"vol": 1.18,
 "oi": 1.01,
-"pv": 66502,
-"cv": 57657,
+"pv": 71033,
+"cv": 60092,
 "po": 576963,
 "co": 568637,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": -33.1551,
@@ -9549,27 +9561,57 @@
 "beta": null,
 "de": 1645.242,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.8409,
 "n": 41
 },
-"at": "2026-12-30T21:03+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "APLD": {
 "rd": {
-"rank": 98,
+"rank": 99,
 "m": 3,
 "m24": 2,
-"up": 6,
-"r24": 513,
+"up": 4,
+"r24": 529,
 "name": "Applied Blockchain",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "APLD",
 "news": [
+{
+"id": "c9c98d75-0f99-3613-b6cf-edda054c510f",
+"t": "Cipher Digital Has $16.6 Billion Of Rent Already Signed",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cipher-digital-16-6-billion-230510847.html",
+"ts": 1798671910,
+"de": "Cipher Digital hat bereits 16,6 Mrd. $ an Mieten unterzeichnet",
+"s": "p",
+"r": 4
+},
+{
+"id": "4c5dc9b1-304d-3343-8991-74ac4bb58cee",
+"t": "Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-real-winner-coreweave-212038974.html",
+"ts": 1798665638,
+"de": "Applied Digital ist der echte Gewinner bei CoreWeaves Übernahmegesprächen: Der 11-Mrd.-$-Grund",
+"s": "p",
+"r": 3
+},
+{
+"id": "7fa28639-6ded-35de-b3d2-b59263dde4ea",
+"t": "AI’s Build-Out Is “a Credit Problem, Not the Underlying Rate Problem.” Oracle and Meta Holders Should Watch Spreads",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ai-build-credit-problem-not-185443874.html",
+"ts": 1798656883,
+"de": "KI-Ausbau ist 'ein Kreditproblem, nicht ein Zinsproblem'. Oracle- und Meta-Anleger sollten Spreads beobachten",
+"s": "n",
+"r": 2
+},
 {
 "id": "8e577076-19ec-3e7c-be94-86e74d1e5328",
 "t": "Cipher Digital COO Patrick Kelly Sold About $750,000 of Stock Last Week. Today Cipher Is Falling 5% as Its Anthropic Rally Fades",
@@ -9621,26 +9663,6 @@
 "r": 3
 },
 {
-"id": "0da32656-bc14-325f-bd6f-bb73b4958f7e",
-"t": "Applied Digital Is Down 77% From Its May High. What Will It Take to Get Back to $50?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-down-77-may-152157358.html",
-"ts": 1798557717,
-"de": "Applied Digital ist seit seinem Mai-Hoch um 77 % gefallen: Was braucht es, um wieder auf 50 $ zu steigen?",
-"s": "n",
-"r": 2
-},
-{
-"id": "f6351da4-549a-3e1e-a5c8-00d778a7f847",
-"t": "Applied Digital (APLD) Just Gave Investors Something To Think About",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-apld-just-gave-150929063.html",
-"ts": 1798556969,
-"de": "Applied Digital (APLD) gibt Anlegern neuen Denkanstoß.",
-"s": "o",
-"r": 2
-},
-{
 "id": "f7b450c5-d05d-3952-8c22-14f75f3de845",
 "t": "80% Upside for CoreWeave? Cantor Fitzgerald Thinks So, and Here’s How",
 "src": "TIKR",
@@ -9659,19 +9681,9 @@
 "de": "APLD erweitert Stromzugang: Kann es einen dauerhaften Wettbewerbsvorteil erlangen?",
 "s": "p",
 "r": 3
-},
-{
-"id": "fh144941099",
-"t": "Applied Digital Stock Drops Amid Broader Risk Off Tone",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=fe6665acf594b82788d8305d44b30297b7cba44a539231e45239702ad7b65579",
-"ts": 1798467137,
-"de": "Applied-Digital-Aktie fällt im breiten Risk-off-Umfeld",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T21:03+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 17,
@@ -9686,7 +9698,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 49.1176,
@@ -9695,7 +9707,7 @@
 "l": 17.0,
 "n": 17,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 4,
@@ -9749,7 +9761,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 26.02,
@@ -9758,17 +9770,17 @@
 "prev": 66522836,
 "ins": 7.964,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.43,
+"vol": 0.41,
 "oi": 0.38,
-"pv": 13459,
-"cv": 31079,
+"pv": 13704,
+"cv": 33208,
 "po": 122355,
 "co": 324545,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": -12.0821,
@@ -9780,27 +9792,47 @@
 "beta": 5.569,
 "de": 170.601,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.3529,
 "n": 17
 },
-"at": "2026-12-30T21:03+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "AMAT": {
 "rd": {
-"rank": 170,
+"rank": 162,
 "m": 1,
 "m24": 1,
 "up": 0,
-"r24": 154,
+"r24": 155,
 "name": "Applied Materials",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "AMAT",
 "news": [
+{
+"id": "f83182b6-34eb-3d3c-aedc-35a7289569be",
+"t": "Wedbush Flags 2 Stocks as Long-Term Winners in the Memory Boom",
+"src": "GuruFocus.com",
+"url": "https://finance.yahoo.com/technology/articles/wedbush-flags-2-stocks-long-230855790.html",
+"ts": 1798672135,
+"de": "Wedbush nennt 2 Aktien als langfristige Gewinner des Speicherbooms",
+"s": "p",
+"r": 2
+},
+{
+"id": "3169c496-7b16-340a-8aff-e7042a508f1e",
+"t": "KLA Is Down 54% From Its June High. What Will It Take to Get Back to $300?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/kla-down-54-june-high-185040430.html",
+"ts": 1798656640,
+"de": "KLA ist 54 % unter seinem Juni-Hoch: Was braucht es, damit die Aktie wieder 300 $ erreicht?",
+"s": "o",
+"r": 2
+},
 {
 "id": "b7908b2c-8e44-3bb1-b552-9f51eb396daf",
 "t": "Trump Refused to Sign the Chip Bill—Why That Quiet Move Has Me Buying ASML Now",
@@ -9880,29 +9912,9 @@
 "de": "Applied Materials (AMAT) für weiteres Wachstum bis 2027 gut positioniert",
 "s": "p",
 "r": 2
-},
-{
-"id": "6363a0f2-598c-38cd-9d7a-d78f16c3a75c",
-"t": "Is Applied Materials (AMAT) a Buy as Wall Street Analysts Look Optimistic?",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-amat-buy-wall-133004548.html",
-"ts": 1798551004,
-"de": "Ist Applied Materials eine Kaufempfehlung, da Analysten optimistisch sind?",
-"s": "o",
-"r": 2
-},
-{
-"id": "62ef6d92-c250-356c-98bd-e0afbc131b4e",
-"t": "What Could Go Wrong For KLA Stock From Here?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/could-wrong-kla-stock-131518214.html",
-"ts": 1798550118,
-"de": "Was könnte für die KLA-Aktie von hier aus schiefgehen?",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T21:03+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -9917,7 +9929,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 539.6857,
@@ -9926,7 +9938,7 @@
 "l": 370.0,
 "n": 35,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -9945,7 +9957,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 3.1,
@@ -9954,17 +9966,17 @@
 "prev": 16762244,
 "ins": 0.368,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
-"vol": 2.59,
+"vol": 1.65,
 "oi": 0.89,
-"pv": 27114,
-"cv": 10475,
+"pv": 17742,
+"cv": 10748,
 "po": 71909,
 "co": 81037,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 11.7413,
@@ -9976,21 +9988,21 @@
 "beta": 1.711,
 "de": 27.99,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.45,
 "n": 35
 },
-"at": "2026-12-30T21:03+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "ULTA": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "ULTA",
 "news": [
@@ -10095,7 +10107,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-30T21:03+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 16,
@@ -10110,7 +10122,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 699.6,
@@ -10119,7 +10131,7 @@
 "l": 520.0,
 "n": 25,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
@@ -10173,7 +10185,7 @@
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 4.67,
@@ -10182,17 +10194,17 @@
 "prev": 1977792,
 "ins": 0.245,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
-"vol": 1.5,
+"vol": 1.84,
 "oi": 1.1,
-"pv": 1968,
-"cv": 1313,
+"pv": 1982,
+"cv": 1076,
 "po": 11015,
 "co": 10043,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": 18.3686,
@@ -10204,14 +10216,14 @@
 "beta": 0.826,
 "de": 116.988,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "buy",
 "mean": 1.75,
 "n": 25
 },
-"at": "2026-12-30T21:03+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "MARA": {
 "rd": {
@@ -10221,10 +10233,30 @@
 "up": -1,
 "r24": 0,
 "name": "Marathon Digital Holdings",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "MARA",
 "news": [
+{
+"id": "1cb2c381-8cdc-39be-aa16-c7b9076e6528",
+"t": "Riot Platforms Falls 4% as Bitcoin Miners Slide, Pushes $573 Million Bridge Loan to February",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-falls-4-bitcoin-204230056.html",
+"ts": 1798663350,
+"de": "Riot Platforms fällt um 4 %, da Bitcoin-Miner nachgeben; Brückenkredit über 573 Mio. $ auf Februar verschoben.",
+"s": "n",
+"r": 3
+},
+{
+"id": "2a9697e9-f93f-3402-bbdc-602113aed1c9",
+"t": "CleanSpark Is Down 75% From Its June High. What Will It Take to Get Back to $19?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-down-75-june-high-180906441.html",
+"ts": 1798654146,
+"de": "CleanSpark ist 75 % unter seinem Juni-Hoch: Was braucht es, damit die Aktie wieder 19 $ erreicht?",
+"s": "o",
+"r": 2
+},
 {
 "id": "1d9144d1-6b7c-3be0-9672-cc883a4cabb9",
 "t": "Is MARA Holdings (MARA) Undervalued As Long Ridge Pushes It Further Into AI Power?",
@@ -10304,19 +10336,9 @@
 "de": "MARA Holdings (MARA): Krypto-Aktien geben vorbörslich nach, da Bitcoin wegen Sorgen über Chip-Beschränkungen fällt",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144865809",
-"t": "Michael Saylor’s Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=35120c962bd1c4109ba39fcf1d4db6a5b208000c8d33fe40726e4ca1b1d3f1f2",
-"ts": 1798131026,
-"de": "Michael Saylors Strategy kaufte diese Woche weiter Bitcoin; Aktie steigt heute 7 % und liegt eine Woche 23 % im Plus",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-30T21:03+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 10,
@@ -10331,7 +10353,7 @@
 "sell": 2,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 14.4615,
@@ -10340,15 +10362,15 @@
 "l": 3.0,
 "n": 13,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 4,
+"sN": 3,
 "sP": 2,
-"sV": 786475,
+"sV": 477869,
 "last": [
 {
 "n": "Thiel Frederick G",
@@ -10370,17 +10392,10 @@
 "c": "S",
 "sh": -16000,
 "p": 7.88
-},
-{
-"n": "Thiel Frederick G",
-"d": "2026-10-01",
-"c": "S",
-"sh": -27505,
-"p": 11.22
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 43.65,
@@ -10389,17 +10404,17 @@
 "prev": 105845183,
 "ins": 0.715,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.83,
+"vol": 0.64,
 "oi": 0.54,
-"pv": 23505,
-"cv": 28412,
+"pv": 24583,
+"cv": 38537,
 "po": 260057,
 "co": 481702,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": -4.8587,
@@ -10411,27 +10426,47 @@
 "beta": 5.241,
 "de": 125.679,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "buy",
 "mean": 2.4,
 "n": 13
 },
-"at": "2026-12-30T21:03+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "CLSK": {
 "rd": {
-"rank": 324,
+"rank": 318,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 281,
+"r24": 289,
 "name": "CleanSpark",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "CLSK",
 "news": [
+{
+"id": "1cb2c381-8cdc-39be-aa16-c7b9076e6528",
+"t": "Riot Platforms Falls 4% as Bitcoin Miners Slide, Pushes $573 Million Bridge Loan to February",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-falls-4-bitcoin-204230056.html",
+"ts": 1798663350,
+"de": "Riot Platforms fällt um 4 %, da Bitcoin-Miner nachgeben; Brückenkredit über 573 Mio. $ auf Februar verschoben.",
+"s": "n",
+"r": 2
+},
+{
+"id": "2a9697e9-f93f-3402-bbdc-602113aed1c9",
+"t": "CleanSpark Is Down 75% From Its June High. What Will It Take to Get Back to $19?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-down-75-june-high-180906441.html",
+"ts": 1798654146,
+"de": "CleanSpark ist 75 % unter seinem Juni-Hoch: Was braucht es, damit die Aktie wieder 19 $ erreicht?",
+"s": "o",
+"r": 2
+},
 {
 "id": "ea87548b-73d3-38b6-8ded-300cf0b76cd1",
 "t": "Towns, Not Tenants, Are Applied Digital's Big Risk",
@@ -10511,29 +10546,9 @@
 "de": "Die Quanten-Erholung bei Bitcoin ist für CleanSpark eine größere Sache als für Coinbase.",
 "s": "p",
 "r": 2
-},
-{
-"id": "fh144877179",
-"t": "China, Russia Target Bitcoin Mining: Is 30% Of Global Hashrate at Risk?",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=ec655331515e51eaae74ddb0aaf37f6a5b660d0547e99cfe4cce9a2099b6ddcd",
-"ts": 1798114668,
-"de": "China und Russland nehmen Bitcoin-Mining ins Visier: Sind 30 % der globalen Hashrate gefährdet?",
-"s": "n",
-"r": 2
-},
-{
-"id": "ad24a7c0-48f7-3d8a-a723-674d0a30039f",
-"t": "CleanSpark Is Up 11% in a Week. Is Its Texas Power Milestone Really That Good?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-11-week-texas-power-033101063.html",
-"ts": 1798083061,
-"de": "CleanSpark seit einer Woche +11%: Ist der Texas-Strom-Meilenstein wirklich so gut?",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-30T21:03+00:00",
+"newsAsOf": "2026-12-31T00:02+00:00",
 "rec": {
 "strongBuy": 5,
 "buy": 15,
@@ -10548,7 +10563,7 @@
 "sell": 0,
 "strongSell": 0
 },
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "tgt": {
 "a": 17.2333,
@@ -10557,15 +10572,15 @@
 "l": 7.5,
 "n": 15,
 "src": "Yahoo",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "ins": {
 "bN": 0,
 "bP": 0,
 "bV": 0,
-"sN": 4,
+"sN": 3,
 "sP": 3,
-"sV": 51692,
+"sV": 10570,
 "last": [
 {
 "n": "Garrison Scott Eugene",
@@ -10587,17 +10602,10 @@
 "c": "S",
 "sh": -632,
 "p": 5.06
-},
-{
-"n": "Monnig Taylor",
-"d": "2026-10-01",
-"c": "S",
-"sh": -3335,
-"p": 12.3303
 }
 ],
 "days": 90,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "short": {
 "pf": 43.84,
@@ -10606,17 +10614,17 @@
 "prev": 80799509,
 "ins": 4.156,
 "date": "2026-12-15",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "pc": {
 "vol": 0.1,
 "oi": 0.24,
-"pv": 2432,
-"cv": 24822,
+"pv": 2459,
+"cv": 24899,
 "po": 80433,
 "co": 334051,
 "exp": 4,
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yfund": {
 "pf": -2.7399,
@@ -10628,21 +10636,21 @@
 "beta": 3.723,
 "de": 519.954,
 "cur": "USD",
-"asOf": "2026-12-30"
+"asOf": "2026-12-31"
 },
 "yrec": {
 "key": "strong_buy",
 "mean": 1.4375,
 "n": 15
 },
-"at": "2026-12-30T21:03+00:00"
+"at": "2026-12-31T00:02+00:00"
 },
 "RIOT": {
 "rd": {
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "RIOT",
 "news": [
@@ -10825,7 +10833,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "HIVE",
 "news": [
@@ -11018,7 +11026,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "CORZ",
 "news": [
@@ -11226,7 +11234,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "ECHO",
 "news": [
@@ -11427,7 +11435,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "BABA",
 "news": [
@@ -11722,7 +11730,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "LNVGY",
 "news": [
@@ -11998,13 +12006,13 @@
 },
 "KTOS": {
 "rd": {
-"rank": 275,
+"rank": 268,
 "m": 1,
 "m24": 1,
 "up": 3,
-"r24": 54,
+"r24": 110,
 "name": "Kratos Defense &amp; Security Solutions",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "KTOS",
 "news": [
@@ -12222,10 +12230,10 @@
 "rank": 49,
 "m": 8,
 "m24": 10,
-"up": 23,
-"r24": 25,
+"up": 24,
+"r24": 26,
 "name": "Nebius Group",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "NBIS",
 "news": [
@@ -12453,7 +12461,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "AIR.DE",
 "news": [
@@ -12583,7 +12591,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "VRSK",
 "news": [
@@ -12768,13 +12776,13 @@
 },
 "HPQ": {
 "rd": {
-"rank": 194,
+"rank": 186,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 176,
+"r24": 177,
 "name": "HP",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "HPQ",
 "news": [
@@ -12981,7 +12989,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "P911.DE",
 "news": [],
@@ -13019,7 +13027,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "GD",
 "news": [
@@ -13247,7 +13255,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "OKE",
 "news": [
@@ -13382,7 +13390,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "TKO",
 "news": [
@@ -13610,7 +13618,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "BR",
 "news": [
@@ -13817,7 +13825,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "COR",
 "news": [
@@ -14001,13 +14009,13 @@
 },
 "TRGP": {
 "rd": {
-"rank": 339,
+"rank": 333,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 289,
+"r24": 298,
 "name": "Targa Resources",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "TRGP",
 "news": [
@@ -14142,7 +14150,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "CDW",
 "news": [
@@ -14284,13 +14292,13 @@
 },
 "GEN": {
 "rd": {
-"rank": 364,
+"rank": 359,
 "m": 1,
 "m24": 1,
 "up": 13,
-"r24": 311,
+"r24": 321,
 "name": "Genesis HealthCare",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "GEN",
 "news": [
@@ -14468,13 +14476,13 @@
 },
 "GM": {
 "rd": {
-"rank": 189,
+"rank": 181,
 "m": 1,
 "m24": 1,
-"up": 14,
-"r24": 170,
+"up": 12,
+"r24": 171,
 "name": "General Motors",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "GM",
 "news": [
@@ -14692,13 +14700,13 @@
 },
 "DIS": {
 "rd": {
-"rank": 152,
+"rank": 144,
 "m": 1,
 "m24": 1,
 "up": 1,
-"r24": 140,
+"r24": 141,
 "name": "Walt Disney",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "DIS",
 "news": [
@@ -14926,7 +14934,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "RSG",
 "news": [
@@ -15099,7 +15107,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "DHR",
 "news": [
@@ -15327,7 +15335,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "GE",
 "news": [
@@ -15552,13 +15560,13 @@
 },
 "WELL": {
 "rd": {
-"rank": 247,
+"rank": 240,
 "m": 1,
 "m24": 0,
-"up": 18,
-"r24": 215,
+"up": 23,
+"r24": 220,
 "name": "Welltower",
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 },
 "tk": "WELL",
 "news": [
@@ -15781,7 +15789,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 }
 },
 "G1A.DE": {
@@ -15819,7 +15827,7 @@
 "m": 0,
 "m24": 0,
 "rank": null,
-"asOf": "2026-12-30T23:03+00:00"
+"asOf": "2026-12-31T00:02+00:00"
 }
 }
 }
