@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:03:37+00:00",
+"updated": "2026-12-31T12:33:22+00:00",
 "av": {
 "date": "2026-12-31",
 "used": 2,
@@ -220,20 +220,20 @@
 ]
 },
 "batch": [
-"AFRM",
-"AMAT",
-"AMD",
-"APLD",
-"CLSK",
-"COIN",
-"CRWV",
-"DOCN",
-"GLXY",
-"INTC",
-"MARA",
-"RKLB",
-"TSLA",
-"ULTA"
+"ASML",
+"BABA",
+"CDW",
+"CORZ",
+"ECHO",
+"EZJ",
+"HIVE",
+"HYNIX",
+"KTOS",
+"LNVGY",
+"RIOT",
+"SNDK",
+"TSM",
+"UNH"
 ],
 "stocks": {
 "MU": {
@@ -942,6 +942,16 @@
 "tk": "TSM",
 "news": [
 {
+"id": "33b278dd-4eed-3e3f-9cfd-16489222adeb",
+"t": "China’s Yttrium Could “Grind Much of the Semiconductor Supply Chain Down to a Halt.” Lam Research and TSMC Are Exposed",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/articles/china-yttrium-could-grind-much-080337331.html",
+"ts": 1798704217,
+"de": "China-Yttrium könnte große Teile der Halbleiter-Lieferkette lahmlegen; Lam Research und TSMC sind betroffen.",
+"s": "n",
+"r": 4
+},
+{
 "id": "79aea620-66d5-3a5d-8827-5272fa875107",
 "t": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
 "src": "GuruFocus.com",
@@ -1012,12 +1022,12 @@
 "r": 2
 },
 {
-"id": "6446f745-a0fb-38ec-8e4b-b2340c0c60ea",
+"id": "fh144957228",
 "t": "Opinion: With Nvidia, “You Already Know a Guide Down Is Coming,” per Dan Niles. Is the Dip a Trap?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-already-know-guide-153748410.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=d83926419b1d2e054f9408ba712c180f5fe0f984784e68ec6fef2563bc3750e4",
 "ts": 1798645068,
-"de": "Meinung: Bei Nvidia kommt laut Dan Niles eine Prognosesenkung. Ist der Kursrückgang eine Falle?",
+"de": "Meinung: Bei Nvidia gilt laut Dan Niles „Man weiß, dass eine Prognosesenkung kommt“. Ist der Rücksetzer eine Falle?",
 "s": "n",
 "r": 2
 },
@@ -1030,19 +1040,9 @@
 "de": "Googles KI-Chipproduktion könnte Nvidias nächstes Jahr übertreffen",
 "s": "o",
 "r": 3
-},
-{
-"id": "fh144955912",
-"t": "Wedbush Has a bullish Message For TSMC Stock Investors",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=07848258a24619ad67e201d4dd6c519c8550f0ccb531f867c0e5f73d458b2662",
-"ts": 1798644235,
-"de": "Wedbush hat eine bullische Botschaft für TSMC-Aktionäre",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-31T10:03+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 28,
@@ -1133,11 +1133,11 @@
 },
 "pc": {
 "vol": 1.1,
-"oi": 0.6,
+"oi": 0.59,
 "pv": 29971,
 "cv": 27126,
-"po": 254498,
-"co": 422967,
+"po": 251182,
+"co": 423693,
 "exp": 4,
 "asOf": "2026-12-31"
 },
@@ -1158,7 +1158,7 @@
 "mean": null,
 "n": 20
 },
-"at": "2026-12-31T10:03+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "ASML": {
 "rd": {
@@ -1253,14 +1253,14 @@
 "r": 2
 },
 {
-"id": "87bceb43-81c0-38e2-933b-cc68d9419f99",
+"id": "fh144955924",
 "t": "SK Hynix Sends a $7 Billion Signal to ASML Stock Investors",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-sends-7-billion-152739241.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=c7d25cdab78fe4563b6b7fa45b24e83b168ea03239e491a5f1c707c0c50ae816",
 "ts": 1798644459,
-"de": "SK Hynix sendet mit 7 Mrd. $ ein Signal an ASML-Aktionäre",
+"de": "SK Hynix sendet mit 7 Milliarden Dollar ein Signal an ASML-Aktionäre.",
 "s": "p",
-"r": 4
+"r": 3
 },
 {
 "id": "fh144956096",
@@ -1273,7 +1273,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T10:03+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 28,
@@ -1291,10 +1291,10 @@
 "asOf": "2026-12-31"
 },
 "tgt": {
-"a": 1949.4133,
-"md": 2002.6624,
-"h": 2788.041,
-"l": 820.577,
+"a": 1945.9045,
+"md": 1999.0576,
+"h": 2783.0227,
+"l": 819.1,
 "n": 17,
 "src": "Yahoo",
 "asOf": "2026-12-31"
@@ -1324,8 +1324,8 @@
 "oi": 0.87,
 "pv": 9732,
 "cv": 6780,
-"po": 32031,
-"co": 36966,
+"po": 32197,
+"co": 37083,
 "exp": 4,
 "asOf": "2026-12-31"
 },
@@ -1346,7 +1346,7 @@
 "mean": 1.3659,
 "n": 17
 },
-"at": "2026-12-31T10:03+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "AAPL": {
 "rd": {
@@ -3189,7 +3189,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T09:32+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 20,
@@ -3240,8 +3240,8 @@
 "oi": 0.88,
 "pv": 7652,
 "cv": 12619,
-"po": 181999,
-"co": 207788,
+"po": 183027,
+"co": 208618,
 "exp": 4,
 "asOf": "2026-12-31"
 },
@@ -3262,7 +3262,7 @@
 "mean": 1.5185,
 "n": 26
 },
-"at": "2026-12-31T09:32+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "ALV": {
 "tk": "ALV",
@@ -3543,7 +3543,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T10:03+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 17,
@@ -3634,11 +3634,11 @@
 },
 "pc": {
 "vol": 1.31,
-"oi": 0.91,
+"oi": 0.9,
 "pv": 153506,
 "cv": 117535,
-"po": 1088703,
-"co": 1195776,
+"po": 1085605,
+"co": 1199666,
 "exp": 4,
 "asOf": "2026-12-31"
 },
@@ -3659,7 +3659,7 @@
 "mean": 1.48,
 "n": 24
 },
-"at": "2026-12-31T10:03+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "FROG": {
 "rd": {
@@ -10751,6 +10751,36 @@
 "tk": "RIOT",
 "news": [
 {
+"id": "2571f2d6-8604-3f72-a72c-4ef7287bc8da",
+"t": "Could Extended Credit Alter The Investment Case For Riot Platforms (RIOT)?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/could-extended-credit-alter-investment-121028018.html",
+"ts": 1798719028,
+"de": "Könnte erweiterter Kredit die Investmentthese für Riot Platforms (RIOT) verändern?",
+"s": "o",
+"r": 2
+},
+{
+"id": "b05a1994-9d55-3123-ad41-61dbdf9411ac",
+"t": "Riot Extends $573M Financing to Advance Rockdale AI Data Center",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/technology/ai/articles/riot-extends-573m-financing-advance-111000244.html",
+"ts": 1798715400,
+"de": "Riot erweitert Finanzierung über 573 Mio. Dollar für den KI-Rechenzentrumsausbau in Rockdale.",
+"s": "p",
+"r": 4
+},
+{
+"id": "a7141e5a-d368-3354-b748-80a48b3c64e3",
+"t": "Riot Platforms Amends $573 Million Credit Facility, Extends Maturity",
+"src": "MT Newswires",
+"url": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-amends-573-million-104905595.html",
+"ts": 1798714145,
+"de": "Riot Platforms ändert 573-Mio.-Dollar-Kreditfazilität und verlängert die Laufzeit.",
+"s": "o",
+"r": 4
+},
+{
 "id": "0bbdc3c5-07a2-3e9e-a7b3-5e157099aa59",
 "t": "Riot Platforms (RIOT) Stock Looks Overvalued On Extended Credit Line News",
 "src": "Simply Wall St.",
@@ -10819,39 +10849,9 @@
 "de": "Riot Platforms (RIOT): Wie geht es mit der Cipher-Digital-Aktie nach dem Kurssprung weiter?",
 "s": "o",
 "r": 2
-},
-{
-"id": "0b39160e-fbfa-3066-9941-5e5b1d98d816",
-"t": "Bitcoin Mining Difficulty Drops 5.9%, Set for First Annual Decline Since 2009",
-"src": "CryptoProwl",
-"url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-mining-difficulty-drops-5-201600942.html",
-"ts": 1798488960,
-"de": "Bitcoin-Mining-Schwierigkeit sinkt um 5,9 Prozent, erster Jahresrückgang seit 2009",
-"s": "o",
-"r": 2
-},
-{
-"id": "60f1b2f0-2863-3fce-add1-d7a5f7cc80f0",
-"t": "Crypto stocks slide premarket as Bitcoin drops on chip-curb jitters",
-"src": "Investing.com",
-"url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-slide-premarket-bitcoin-131200744.html",
-"ts": 1798463520,
-"de": "Krypto-Aktien fallen vorbörslich, da Bitcoin wegen Chip-Beschränkungssorgen sinkt.",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144925970",
-"t": "Crypto stocks slide premarket as Bitcoin drops on chip-curb jitters",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=fcf841600ef766146ed31d53fa40a296084bf6cd60188a8f4aae9a888d7e6779",
-"ts": 1798463520,
-"de": "Krypto-Aktien fallen vorbörslich, da Bitcoin wegen Sorgen über Chip-Beschränkungen nachgibt.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T09:32+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -10910,8 +10910,8 @@
 "oi": 0.47,
 "pv": 23307,
 "cv": 330474,
-"po": 239906,
-"co": 506805,
+"po": 240492,
+"co": 507166,
 "exp": 4,
 "asOf": "2026-12-31"
 },
@@ -10932,7 +10932,7 @@
 "mean": 1.3478,
 "n": 23
 },
-"at": "2026-12-31T09:32+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "HIVE": {
 "rd": {
@@ -11044,7 +11044,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-31T09:32+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -11104,7 +11104,7 @@
 "pv": 143,
 "cv": 1535,
 "po": 14255,
-"co": 106281,
+"co": 106255,
 "exp": 4,
 "asOf": "2026-12-31"
 },
@@ -11125,7 +11125,7 @@
 "mean": 1.2222,
 "n": 9
 },
-"at": "2026-12-31T09:32+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "CORZ": {
 "rd": {
@@ -11136,6 +11136,16 @@
 },
 "tk": "CORZ",
 "news": [
+{
+"id": "6f29aa36-9dd4-3068-a91b-096cb73eef4e",
+"t": "Core Scientific (CORZ) Is Part Of A $23 Billion Data Center Debt Need",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/core-scientific-corz-part-23-120947182.html",
+"ts": 1798718987,
+"de": "Core Scientific (CORZ) ist Teil eines Finanzierungsbedarfs von 23 Milliarden Dollar für Rechenzentren.",
+"s": "o",
+"r": 2
+},
 {
 "id": "e7836ad6-7dc4-3a47-8631-3c785b0a4792",
 "t": "Core Scientific (CORZ) Stock Looks Above Fair Value Following Its 32% Slump",
@@ -11217,27 +11227,17 @@
 "r": 2
 },
 {
-"id": "190952cd-d4b1-34cb-85b3-df6071e00d2e",
-"t": "David Tepper and Other Big Funds Piled Into Software Stocks. Core Scientific Is Down 32% Since. Time to Buy?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/david-tepper-other-big-funds-173720942.html",
-"ts": 1798047440,
-"de": "David Tepper und andere große Fonds kauften Softwareaktien; Core Scientific ist seitdem 32 % im Minus. Zeit zum Kauf?",
+"id": "fh144866457",
+"t": "S&P’s Cut Dents Nvidia’s Role as “AI’s Central Bank.” CoreWeave Is the Real Loser",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=068074af289f3ef702af568e52060bc02f6e07251e4737ae65c7b71817872b60",
+"ts": 1798132986,
+"de": "Herabstufung durch S&P schwächt Nvidias Rolle als „KI-Zentralbank“; CoreWeave ist der wahre Verlierer.",
 "s": "n",
 "r": 2
-},
-{
-"id": "96e2a88e-5ea4-3c19-a56c-9531d74ea4e7",
-"t": "KEEL, CIFR, CORZ, GEMI, CLSK, RIOT — Keefe Bruyette Turns Cautious On Crypto Stocks, Slashes Price Targets As Quantum Fears Cloud 2027 Outlook",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/crypto/articles/keel-cifr-corz-gemi-clsk-085825663.html",
-"ts": 1797929905,
-"de": "Keefe Bruyette wird vorsichtig bei Krypto-Aktien und senkt Kursziele, da Quantenrisiken den Ausblick 2027 belasten.",
-"s": "n",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-31T09:32+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -11328,11 +11328,11 @@
 },
 "pc": {
 "vol": 0.12,
-"oi": 0.5,
+"oi": 0.49,
 "pv": 3056,
 "cv": 24719,
-"po": 236727,
-"co": 477365,
+"po": 237291,
+"co": 481220,
 "exp": 4,
 "asOf": "2026-12-31"
 },
@@ -11353,7 +11353,7 @@
 "mean": 1.3043,
 "n": 22
 },
-"at": "2026-12-31T09:32+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "ECHO": {
 "rd": {
@@ -11465,7 +11465,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T09:32+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 9,
@@ -11552,8 +11552,8 @@
 "oi": 0.3,
 "pv": 5494,
 "cv": 3395,
-"po": 46490,
-"co": 154580,
+"po": 46547,
+"co": 154679,
 "exp": 4,
 "asOf": "2026-12-31"
 },
@@ -11574,7 +11574,7 @@
 "mean": 1.4,
 "n": 11
 },
-"at": "2026-12-31T09:32+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "BABA": {
 "rd": {
@@ -11646,12 +11646,12 @@
 "r": 2
 },
 {
-"id": "a161f4aa-ed08-3c0a-b603-6fda1431f954",
+"id": "fh144952171",
 "t": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-flags-black-cloud-042243068.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=5f8866a70cfb8d1ded4cd664f8cc7a85943b27c57b2a3ce3a4e870a86770827e",
 "ts": 1798604563,
-"de": "Dan Ives sieht „schwarze Wolke“ über NVDA vor CES 2027 und weitere Untersuchungen zu Blackwells Weg nach China.",
+"de": "Dan Ives sieht eine „schwarze Wolke“ über der NVDA-Aktie vor der CES 2027 und erwartet weitere Prüfungen des Blackwell-Chinageschäfts.",
 "s": "n",
 "r": 3
 },
@@ -11686,7 +11686,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T09:32+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11704,10 +11704,10 @@
 "asOf": "2026-12-31"
 },
 "tgt": {
-"a": 154.494,
-"md": 156.6949,
-"h": 205.2553,
-"l": 77.9989,
+"a": 154.8075,
+"md": 157.0129,
+"h": 205.6718,
+"l": 78.1571,
 "n": 40,
 "src": "Yahoo",
 "asOf": "2026-12-31"
@@ -11737,8 +11737,8 @@
 "oi": 0.38,
 "pv": 53723,
 "cv": 18509,
-"po": 161939,
-"co": 429453,
+"po": 164422,
+"co": 437846,
 "exp": 4,
 "asOf": "2026-12-31"
 },
@@ -11759,11 +11759,21 @@
 "mean": 1.4,
 "n": 40
 },
-"at": "2026-12-31T09:32+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
 "news": [
+{
+"id": "c3988b6c-1f4c-3d36-bb0f-d744196d18d2",
+"t": "Omdia Forecasts Memory Chip Prices to Fall From 2028 as Production Growth Outpaces Demand",
+"src": "InvestorsHub",
+"url": "https://finance.yahoo.com/technology/ai/articles/omdia-forecasts-memory-chip-prices-112600274.html",
+"ts": 1798716360,
+"de": "Omdia prognostiziert sinkende Speicherchippreise ab 2028, da das Produktionswachstum die Nachfrage übersteigt.",
+"s": "n",
+"r": 4
+},
 {
 "id": "d4daf54f-37dc-36dc-8ebc-51b0d7d3410e",
 "t": "SK Hynix to spend nearly $7bn on ASML DUV scanners",
@@ -11850,19 +11860,9 @@
 "de": "SK Hynix kauft ASML-Lithografiemaschinen für 7 Milliarden Dollar, um die KI-Chipproduktion zu steigern.",
 "s": "p",
 "r": 4
-},
-{
-"id": "7aa78d94-7bd0-3d0a-b36b-59cf15bc8839",
-"t": "Micron Director MaryAnn Wright Sold Nearly $4 Million of Stock Last Week. Now the Memory Giant Has Fallen 7% in a Week as a China Chip Deadline Looms",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/micron-director-maryann-wright-sold-150220649.html",
-"ts": 1798642940,
-"de": "Micron-Direktorin verkaufte Aktien für rund 4 Millionen Dollar; Speicherriese seit Wochen 7 % im Minus.",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T09:32+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "tgt": {
 "a": 2678819.0,
 "md": 2500000.0,
@@ -11889,7 +11889,7 @@
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-31T09:32+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "LNVGY": {
 "rd": {
@@ -11969,19 +11969,9 @@
 "de": "Vectara bringt On-Prem-KI auf Lenovo ThinkAgile, während KI-Agenten Sicherheitsfragen aufwerfen",
 "s": "p",
 "r": 2
-},
-{
-"id": "16b51612-f486-3a73-b7ac-77bb31eadc84",
-"t": "Asian Exchanges Mixed at Thursday's Close as Investors Weigh Recent Tech Deals",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/world-indices/articles/asian-exchanges-mixed-thursday-apos-114302180.html",
-"ts": 1797507782,
-"de": "Asiatische Börsen am Donnerstag uneinheitlich, Anleger prüfen jüngste Tech-Deals",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T09:32+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -12035,7 +12025,7 @@
 "mean": null,
 "n": 1
 },
-"at": "2026-12-31T09:32+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -12141,7 +12131,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T09:32+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "tgt": {
 "a": 6.9308,
 "md": 7.15,
@@ -12152,9 +12142,9 @@
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 12.3871,
-"pe": 231.7333,
-"mc": 5136210432.0,
+"pf": 12.3775,
+"pe": 231.5533,
+"mc": 5132220416.0,
 "nm": 0.186,
 "gm": 32.039,
 "rg": 3.2,
@@ -12168,7 +12158,7 @@
 "mean": 3.0,
 "n": 13
 },
-"at": "2026-12-31T09:32+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "KTOS": {
 "rd": {
@@ -12283,7 +12273,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T10:03+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12377,8 +12367,8 @@
 "oi": 0.23,
 "pv": 1201,
 "cv": 1085,
-"po": 9097,
-"co": 39908,
+"po": 9110,
+"co": 39975,
 "exp": 4,
 "asOf": "2026-12-31"
 },
@@ -12399,7 +12389,7 @@
 "mean": 1.3333,
 "n": 24
 },
-"at": "2026-12-31T10:03+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "NBIS": {
 "rd": {
@@ -14414,7 +14404,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-31T09:32+00:00",
+"newsAsOf": "2026-12-31T12:33+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 7,
@@ -14466,7 +14456,7 @@
 "pv": 158,
 "cv": 210,
 "po": 627,
-"co": 1373,
+"co": 1374,
 "exp": 1,
 "asOf": "2026-12-31"
 },
@@ -14487,7 +14477,7 @@
 "mean": null,
 "n": 9
 },
-"at": "2026-12-31T09:32+00:00"
+"at": "2026-12-31T12:33+00:00"
 },
 "GEN": {
 "rd": {
