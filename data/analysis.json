@@ -225,29 +225,29 @@
   "risiken": "Der Kurs ist im Abwärtstrend und die Schlagzeilen zu China und Exportregeln bleiben ein konkretes Risiko. Das Beta von 1,68 bedeutet starke Schwankungen bei Marktbewegungen."
  },
  "AMD": {
-  "asOf": "2026-12-31T16:36+00:00",
+  "asOf": "2026-12-31T20:06+00:00",
   "basis": "2026-12-31",
-  "bilanz": "Netto-Cash, solide Marge",
+  "bilanz": "Netto-Cash, solide Marge, geringe Verschuldung",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Umsatz im Quartal plus 44,7 % zum Vorjahr",
+    "text": "Umsatz im Quartal um 44,7 % gewachsen",
     "typ": "ok"
    },
    {
-    "text": "Kurs unter der 200-Tage-Linie",
-    "typ": "bad"
+    "text": "Bewertung ambitioniert, KGV ttm 102,7",
+    "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 78,8 Mio. USD",
-    "typ": "warn"
+    "text": "Insider verkauften 78,8 Mio. USD ohne Käufe",
+    "typ": "bad"
    }
   ],
-  "fazit": "AMD notiert bei 462,67 USD, rund 29 % unter dem 52-Wochen-Hoch, und der Schlusskurs liegt unter der 200-Tage-Linie, was der Scanner als gebrochenen langfristigen Trend wertet; der Trend ist seitwärts. Bewertet wird die Aktie als ambitioniert (KGV erwartet 26,7, PEG 2,0). Die Analysten sind mehrheitlich positiv, das Durchschnittskursziel von 643 USD liegt rund 39 % über dem Kurs. Das wichtigste Thema sind die KI-Chancen, die durch neue Exportkontrollen gebremst werden.",
-  "lvl": "danger",
+  "fazit": "AMD notiert bei 463,96 USD und liegt 28,6 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist laut Signal intakt bei RSI 48,5. Die Bewertung gilt als ambitioniert (PEG 2,0, KGV erwartet 26,2), die Analysten sehen mit einem Ø-Kursziel von 643 USD rund 38,7 % Potenzial. Das wichtigste Thema sind KI-Chancen, die durch neue Exportkontrollen gebremst werden könnten. Die letzten vier Quartale wurden übertroffen, der nächste Zahlentermin ist der 1. Februar 2027.",
+  "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Kurs liegt unter der 200-Tage-Linie und die Aktie ist mit Beta 2,61 sehr schwankungsanfällig. Die Bewertung ist anspruchsvoll, und neue Exportkontrollen bremsen laut Schlagzeilen die KI-Chancen."
+  "risiken": "Neue Exportkontrollen könnten die KI-Chancen bremsen. Der hohe Beta von 2,61 bedeutet starke Kursschwankungen bei Marktschwäche, zudem liegt der Nasdaq 100 4,3 % unter seiner 200-Tage-Linie."
  },
  "AMGN": {
   "asOf": "2026-12-17T22:35+00:00",
@@ -300,29 +300,29 @@
   "risiken": "Das letzte Quartal verfehlte die Gewinnerwartung leicht (-1,1 %), der Gewinn je Aktie sank gegenüber dem Vorjahr um 9,6 %. Die Verschuldung ist mit einem Verhältnis von Schulden zu Eigenkapital von 10,69 hoch."
  },
  "AMZN": {
-  "asOf": "2026-12-31T15:36+00:00",
+  "asOf": "2026-12-31T20:06+00:00",
   "basis": "2026-12-31",
-  "bilanz": "Netto-Cash, Nettomarge 16,9 %",
+  "bilanz": "Netto-Cash, solide Marge",
   "bilanzKlasse": "g",
   "chips": [
    {
-    "text": "Analysten: 66 von 70 kaufen",
+    "text": "Free-Cashflow-Marge 21,1 % im Quartal",
     "typ": "ok"
    },
    {
-    "text": "Letzte Zahlen unter Erwartung",
+    "text": "Gewinn je Aktie unter Erwartung (-5,6 %)",
     "typ": "warn"
    },
    {
-    "text": "Leerverkaufsquote niedrig (1,08 %)",
-    "typ": "ok"
+    "text": "Insider verkauften 18,3 Mio. USD, keine Käufe",
+    "typ": "bad"
    }
   ],
-  "fazit": "Amazon notiert bei 269,74 USD, rund 5 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist intakt (RSI 57,6). Die Bewertung gilt als fair (KGV 22, PEG 0,77). Analysten sehen mit einem Ø-Kursziel von 327 USD rund 21 % Potenzial, 66 von 70 Bewertungen lauten auf kaufen. Das wichtigste Thema sind die Anthropic-Beteiligung und deren Wert, die Quartalszahlen lagen jedoch unter den Erwartungen.",
-  "lvl": "hold",
+  "fazit": "Amazon notiert bei 270,1 USD, 4,9 % unter dem 52-Wochen-Hoch, im Aufwärtstrend mit RSI 58; das Signal lautet Einstieg prüfen. Die Bewertung gilt als fair (KGV 22, PEG 0,77). Analysten sehen ein Kursziel von im Schnitt 327 USD, rund 21 % über dem Kurs, bei 61 Analysten fast ausschließlich mit Kauf-Votum. Das wichtigste Thema aus den News ist die starke KI- und AWS-Dynamik, während das letzte Quartal beim Gewinn je Aktie unter den Erwartungen blieb.",
+  "lvl": "buy",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Das letzte Quartal verfehlte die EPS-Erwartung um 5,6 %, der Gewinn je Aktie sank zum Vorjahr um 3,1 %. Die Verschuldung (Schulden/Eigenkapital 0,28) und ein Liquiditätsgrad von 0,99 sowie ein Beta von 1,49 deuten auf erhöhte Schwankungen hin."
+  "risiken": "Das letzte Quartal verfehlte die Gewinnschätzung um 5,6 %, und der Gewinn je Aktie sank zum Vorjahr um 3,1 %. Die Liquiditätsquote von 0,99 sowie das hohe Beta von 1,49 bei zugleich schwachem Marktumfeld mit steigenden Zinsen sind zusätzliche Belastungen."
  },
  "ANET": {
   "asOf": "2026-12-31T03:34+00:00",
