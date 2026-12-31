@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T14:03:17+00:00",
+"updated": "2026-12-31T14:34:28+00:00",
 "av": {
 "date": "2026-12-31",
 "used": 2,
@@ -193,20 +193,20 @@
 ]
 },
 "batch": [
-"AXON",
-"BR",
-"CSCO",
-"DDOG",
-"FTNT",
-"HOOD",
-"LRCX",
-"MU",
-"NET",
-"NVDA",
-"PTC",
-"RDDT",
-"S",
-"SOFI"
+"AFRM",
+"AKAM",
+"ALAB",
+"AMD",
+"BE",
+"DELL",
+"IBM",
+"INTC",
+"IONQ",
+"IREN",
+"MRVL",
+"SNOW",
+"STRL",
+"TSLA"
 ],
 "stocks": {
 "MU": {
@@ -684,6 +684,26 @@
 "tk": "AMD",
 "news": [
 {
+"id": "7bcd25bd-a7f4-34cb-81e7-479bfaae289a",
+"t": "‘AMD Venice Will Blow the Rest of the Market Out of the Water,’ Says SemiAnalysis’ Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/technology/articles/amd-venice-blow-rest-market-140546074.html",
+"ts": 1798725946,
+"de": "SemiAnalysis-Analyst Sagar Kumathe: AMD Venice wird den Markt weit überflügeln; AMD seit Jahresbeginn +118%.",
+"s": "p",
+"r": 4
+},
+{
+"id": "576ddf71-c5c3-398b-88d4-1c54ad1ecbd0",
+"t": "Analyst data reveals Wall Street’s top consensus chip stock buys for 2027",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/analyst-data-reveals-wall-street-121839344.html",
+"ts": 1798719519,
+"de": "Analystendaten zeigen die bei Wall Street beliebtesten Chipaktien zum Kauf für 2027.",
+"s": "o",
+"r": 2
+},
+{
 "id": "a432d944-dbc3-356b-aef3-7373e114f4ea",
 "t": "AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",
 "src": "GuruFocus.com",
@@ -704,13 +724,23 @@
 "r": 2
 },
 {
-"id": "4ed87938-b2e8-3d97-ad5f-8d1d5d43359e",
+"id": "fh144966977",
 "t": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/technology/ai/articles/amd-could-steal-spotlight-nvidia-044331662.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=81cc969f75e9de766e1567c91baea2b5bcb5e2a2c22a345c9b99f940bb970b05",
 "ts": 1798692211,
-"de": "AMD könnte laut SemiAnalysis 2027 Nvidia und Intel die Schlagzeilen stehlen",
+"de": "SemiAnalysis: AMD könnte 2027 Nvidia und Intel die Aufmerksamkeit stehlen, KI-Trade als unterschätzt.",
 "s": "p",
+"r": 3
+},
+{
+"id": "fh144969801",
+"t": "US markets point to more losses with the S&P 500 on track for its longest losing streak since 2011",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=4ba1e3e1e1dc9c66de8d56ed20708808067f83b9033e85d0aa9b3b604d17c35d",
+"ts": 1798683045,
+"de": "US-Märkte deuten auf weitere Verluste hin: S&P 500 auf dem Weg zur längsten Verlustserie seit 2011.",
+"s": "n",
 "r": 2
 },
 {
@@ -752,39 +782,9 @@
 "de": "OpenAIs Chip-Wette könnte seine Börsengang-Story verändern.",
 "s": "o",
 "r": 2
-},
-{
-"id": "162b566f-8bfd-3bc5-97ac-7d6c6f3104bd",
-"t": "Oracle Is “Done With the Capital Raising” for Four Years, per Jim Lebenthal. That Takes Away the Bears’ Favorite Argument",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/oracle-done-capital-raising-four-215036789.html",
-"ts": 1798667436,
-"de": "Oracle sei laut Jim Lebenthal mit der Kapitalbeschaffung für vier Jahre fertig, was ein Bärenargument entfällt.",
-"s": "o",
-"r": 2
-},
-{
-"id": "d0f2c761-804d-31dd-bfb7-6248daefa32b",
-"t": "Super Micro's Backlog Waits on Customer Build-Outs",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/super-micros-backlog-waits-customer-210424923.html",
-"ts": 1798664664,
-"de": "Super Micros Auftragsbestand hängt von Kundenaufbauten ab",
-"s": "o",
-"r": 2
-},
-{
-"id": "73454e5b-337c-316d-b3c6-1cb015e47341",
-"t": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-ai-chip-dominance-faces-201532121.html",
-"ts": 1798661732,
-"de": "Nvidias KI-Chip-Dominanz steht 2027 vor einem Inferenz-Test.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T12:03+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 17,
 "buy": 34,
@@ -874,19 +874,19 @@
 "asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.64,
+"vol": 0.62,
 "oi": 0.77,
-"pv": 40451,
-"cv": 63437,
+"pv": 13082,
+"cv": 20946,
 "po": 85609,
 "co": 111875,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 26.8159,
-"pe": 101.0791,
-"mc": 782928773120.0,
+"pf": 26.7282,
+"pe": 100.8184,
+"mc": 780909608960.0,
 "nm": 16.769,
 "gm": 56.0,
 "rg": 44.7,
@@ -900,7 +900,7 @@
 "mean": 1.3518,
 "n": 49
 },
-"at": "2026-12-31T12:03+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "TSM": {
 "rd": {
@@ -2006,6 +2006,26 @@
 "tk": "TSLA",
 "news": [
 {
+"id": "d9c4628b-c854-33a1-8d7c-c6301365ed78",
+"t": "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-2027-valuation-stress-test-133223944.html",
+"ts": 1798723943,
+"de": "Tesla-Bewertung 2027: Dynamik baut sich wieder auf, die Prämie bleibt hoch.",
+"s": "o",
+"r": 3
+},
+{
+"id": "d6552c21-4998-371c-b7b8-748ef65e90e5",
+"t": "Elon Musk’s Optimus has a customer problem Tesla can’t fix yet",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-optimus-customer-problem-120300237.html",
+"ts": 1798718580,
+"de": "Elon Musks Optimus hat ein Kundenproblem, das Tesla noch nicht lösen kann.",
+"s": "n",
+"r": 3
+},
+{
 "id": "097a3cf7-5280-38e4-9359-24268ab0fd86",
 "t": "Latest News In Energy Transition - Powering The Future: $566M Cormorant Energy Storage Project",
 "src": "Simply Wall St.",
@@ -2084,29 +2104,9 @@
 "de": "Cathie Woods Tesla-Verkauf über 3,3 Mio. Dollar birgt laut Bericht eine große Wendung.",
 "s": "o",
 "r": 3
-},
-{
-"id": "fh144959889",
-"t": "What Tesla (TSLA)'s Door Handle Safety Probe Means For Shareholders",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=eb0c8ad8da30e35f987775f1b0e4a5087aba933d6e92716cb194650be66c1d38",
-"ts": 1798672336,
-"de": "Was Teslas Untersuchung zu Türgriffen für Aktionäre bedeutet",
-"s": "n",
-"r": 4
-},
-{
-"id": "fh144959890",
-"t": "Roundhill CEO Delivers Blunt Warning to Tesla Stock Investors",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=134201087249aae6de3f3d6b99c53f6184f1ddf88bb661b2552c774ff18d85c1",
-"ts": 1798672039,
-"de": "Roundhill-CEO warnt Tesla-Aktionäre deutlich",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T12:03+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 9,
 "buy": 21,
@@ -2175,19 +2175,19 @@
 "asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.56,
+"vol": 1.17,
 "oi": 0.98,
-"pv": 134018,
-"cv": 237946,
+"pv": 27696,
+"cv": 23728,
 "po": 279838,
 "co": 284629,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 179.0031,
-"pe": 430.6,
-"mc": 1531851833344.0,
+"pf": 180.3491,
+"pe": 428.1428,
+"mc": 1540034002944.0,
 "nm": 3.107,
 "gm": 19.286,
 "rg": -0.2,
@@ -2201,7 +2201,7 @@
 "mean": 2.3192,
 "n": 43
 },
-"at": "2026-12-31T12:03+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "NFLX": {
 "rd": {
@@ -2866,6 +2866,26 @@
 "tk": "INTC",
 "news": [
 {
+"id": "085c3855-1dd9-373a-97af-04ce3370fc88",
+"t": "Server Supply, Not PCs, Could Lift Intel Stock",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/server-supply-not-pcs-could-140031632.html",
+"ts": 1798725631,
+"de": "Serverbestand, nicht PCs, könnte die Intel-Aktie antreiben.",
+"s": "p",
+"r": 3
+},
+{
+"id": "5535e7ce-8fa9-3294-8bdb-9445c0aad422",
+"t": "Intel Faces PC Market Weakness: Can AI PCs Drive a Recovery?",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/technology/articles/intel-faces-pc-market-weakness-121300618.html",
+"ts": 1798719180,
+"de": "Intel vor schwachem PC-Markt: Können KI-PCs eine Erholung bringen?",
+"s": "o",
+"r": 3
+},
+{
 "id": "4ed87938-b2e8-3d97-ad5f-8d1d5d43359e",
 "t": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
 "src": "Stocktwits",
@@ -2944,29 +2964,9 @@
 "de": "Intel bei 57 Dollar halten: Selbst Buffett würde ein bestimmtes Cashflow-Signal verlangen.",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144957118",
-"t": "Intel Is Trapped at $57 With China Orders Piling Up—Why 2027 Breaks the Lock",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=d750777ab3bb7a7b36df13c1914c51f3428ea5a41b04719c64d620dc9770bd36",
-"ts": 1798645640,
-"de": "Intel bei 57 $ festgefahren, China-Aufträge häufen sich: Warum 2027 den Knoten löst",
-"s": "p",
-"r": 2
-},
-{
-"id": "c61894ba-7db0-31fd-9a61-00a4463f4ae0",
-"t": "Market Chatter: Intel CEO Hints at Acquisition of Startup Chip Firm",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/articles/market-chatter-intel-ceo-hints-150914520.html",
-"ts": 1798643354,
-"de": "Marktgerücht: Intel-CEO deutet Übernahme eines Chip-Startups an.",
-"s": "p",
-"r": 4
 }
 ],
-"newsAsOf": "2026-12-31T12:03+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 13,
@@ -3021,19 +3021,19 @@
 "asOf": "2026-12-31"
 },
 "pc": {
-"vol": 2.02,
+"vol": 3.47,
 "oi": 0.65,
-"pv": 203247,
-"cv": 100449,
+"pv": 177069,
+"cv": 50996,
 "po": 795125,
 "co": 1225307,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 31.5327,
+"pf": 31.3318,
 "pe": null,
-"mc": 300669534208.0,
+"mc": 298753490944.0,
 "nm": -20.089,
 "gm": 40.152,
 "rg": 20.9,
@@ -3047,7 +3047,7 @@
 "mean": 2.5,
 "n": 42
 },
-"at": "2026-12-31T12:03+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "UNH": {
 "rd": {
@@ -4353,7 +4353,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T12:03+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4438,7 +4438,7 @@
 "pc": {
 "vol": 0.91,
 "oi": 1.07,
-"pv": 3097,
+"pv": 3092,
 "cv": 3386,
 "po": 45220,
 "co": 42213,
@@ -4446,9 +4446,9 @@
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 13.5328,
-"pe": 11.4523,
-"mc": 22402041856.0,
+"pf": 13.2953,
+"pe": 11.2513,
+"mc": 22008784896.0,
 "nm": 43.862,
 "gm": 48.952,
 "rg": 35.2,
@@ -4462,7 +4462,7 @@
 "mean": 1.4286,
 "n": 33
 },
-"at": "2026-12-31T12:03+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "NET": {
 "rd": {
@@ -6589,6 +6589,16 @@
 "tk": "IREN",
 "news": [
 {
+"id": "e001d9dc-6a71-3b90-9e6a-b570f3616c4b",
+"t": "IREN Is Down 12% in a Month. What Will It Take to Get IREN Stock Back to $14?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/iren-down-12-month-iren-112111339.html",
+"ts": 1798716071,
+"de": "IREN ist im Monat 12% gefallen: Was braucht es, damit die Aktie wieder 14 Dollar erreicht?",
+"s": "o",
+"r": 2
+},
+{
 "id": "76a48f8d-2829-3d37-bb39-65999656988f",
 "t": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
 "src": "Stocktwits",
@@ -6677,19 +6687,9 @@
 "de": "Jefferies: SpaceX macht 37% der neuen US-Rechenzentrumskapazität aus; der KI-Trend hängt davon ab.",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144939686",
-"t": "Will Iren Ever Return to Its All-Time High?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=efa8578c4c7c601df0cbf6c1371910ffab3ffdfe8888fde33dade895ad9f4a1e",
-"ts": 1798512602,
-"de": "Wird Iren jemals zu seinem Allzeithoch zurückkehren?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T11:33+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 15,
@@ -6740,15 +6740,15 @@
 "oi": 0.46,
 "pv": 44007,
 "cv": 97252,
-"po": 418471,
-"co": 912757,
+"po": 423761,
+"co": 922690,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 28.9778,
+"pf": 29.1889,
 "pe": null,
-"mc": 5533620224.0,
+"mc": 5573934080.0,
 "nm": -194.332,
 "gm": 73.424,
 "rg": -5.0,
@@ -6762,7 +6762,7 @@
 "mean": 1.5454,
 "n": 21
 },
-"at": "2026-12-31T11:33+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "MRVL": {
 "rd": {
@@ -6776,6 +6776,16 @@
 },
 "tk": "MRVL",
 "news": [
+{
+"id": "451cd2ae-f127-3c08-87f9-83fe5f42f4c4",
+"t": "Marvell Is Down 52% From Its June High. What Will It Take to Get Back to $320?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/marvell-down-52-june-high-110311404.html",
+"ts": 1798714991,
+"de": "Marvell ist 52% vom Juni-Hoch gefallen: Was braucht es für 320 Dollar?",
+"s": "o",
+"r": 2
+},
 {
 "id": "46e5cc05-a2c7-3d8b-aac2-6b5e500c0498",
 "t": "A “Shortage of DSP Chips” Is Credo’s Opening Against Marvell’s Estimated 60% to 70% Share",
@@ -6847,14 +6857,14 @@
 "r": 3
 },
 {
-"id": "d1f0417c-a87f-3f3b-8db3-8514b3f3dac6",
+"id": "fh144956156",
 "t": "Optical Module Makers Reportedly Raise 1.6T Prices 25% to 30% on a DSP Shortage. That’s Great News for Marvell",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/optical-module-makers-reportedly-raise-152606526.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=febc67f906f87d8ed538d413ce7f7f4664c55d75d845437acb57472d32124b1f",
 "ts": 1798644366,
-"de": "Optikmodul-Hersteller sollen 1.6T-Preise wegen DSP-Engpass um 25 bis 30 % erhöhen, gute Nachricht für Marvell",
+"de": "Optikmodul-Hersteller erhöhen 1.6T-Preise um 25–30% wegen DSP-Knappheit. Gute Nachricht für Marvell.",
 "s": "p",
-"r": 3
+"r": 4
 },
 {
 "id": "89ce2fe1-7626-315d-89cb-eb0001c89951",
@@ -6865,19 +6875,9 @@
 "de": "ALAB profitiert von starker Scorpio-Nachfrage: Kann es MRVL und CRDO übertreffen?",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144955123",
-"t": "Why Marvell Technology (MRVL) Doubters Were Wrong Before A 84% Gain",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=0ef12cda203444640f277124c6bac167726c931df7f6c943c7d50cb7d2a0fc4b",
-"ts": 1798632513,
-"de": "Warum Zweifler an Marvell Technology vor einem Kursgewinn von 84% falsch lagen.",
-"s": "p",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-31T11:33+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 33,
@@ -6967,19 +6967,19 @@
 "asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.88,
-"oi": 0.99,
-"pv": 21923,
-"cv": 25028,
-"po": 239969,
-"co": 243544,
+"vol": 1.32,
+"oi": 0.98,
+"pv": 18488,
+"cv": 13968,
+"po": 240198,
+"co": 244550,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 18.2542,
-"pe": 98.725,
-"mc": 142051655680.0,
+"pf": 18.1514,
+"pe": 98.1688,
+"mc": 141251297280.0,
 "nm": 13.595,
 "gm": 52.532,
 "rg": 52.1,
@@ -6993,7 +6993,7 @@
 "mean": null,
 "n": 38
 },
-"at": "2026-12-31T11:33+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "DELL": {
 "rd": {
@@ -7007,6 +7007,26 @@
 },
 "tk": "DELL",
 "news": [
+{
+"id": "544560f3-530a-316f-881b-dac196f107c8",
+"t": "Dell Is Down 40% From Its September High. What Will It Take to Get Back to $590?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/dell-down-40-september-high-140941952.html",
+"ts": 1798726181,
+"de": "Dell ist 40% vom September-Hoch gefallen: Was braucht es für 590 Dollar?",
+"s": "o",
+"r": 2
+},
+{
+"id": "8264f104-3d4f-31bf-9bea-0202d3390261",
+"t": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-dell-technologies-ai-012003225.html",
+"ts": 1798680003,
+"de": "Broadcom vs. Dell: Welche KI-Aktie ist 2027 der bessere Kauf?",
+"s": "o",
+"r": 2
+},
 {
 "id": "fh144959827",
 "t": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
@@ -7038,14 +7058,14 @@
 "r": 4
 },
 {
-"id": "fa5e482d-f85e-304d-9bfd-0ade2d0a84c6",
+"id": "fh144959190",
 "t": "Is Dell Technologies (DELL) Fully Valued Following Strong Results And AI Backlog Growth?",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-fully-valued-200727158.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=b348e7a2c1a3574576f328e7fca9af2388c6b0d64d5b71b762c5930b8e720ea2",
 "ts": 1798661247,
-"de": "Ist Dell nach starken Ergebnissen und wachsendem KI-Auftragsbestand voll bewertet?",
+"de": "Ist Dell nach starken Ergebnissen und AI-Auftragswachstum voll bewertet?",
 "s": "o",
-"r": 2
+"r": 3
 },
 {
 "id": "ede7e71c-b052-3467-9a13-d448d1eb9dc7",
@@ -7086,29 +7106,9 @@
 "de": "Wie das Hyperscaler-Geschäft von Everpure langfristiges Umsatzwachstum antreibt",
 "s": "p",
 "r": 2
-},
-{
-"id": "fh144954030",
-"t": "Nvidia’s $549 RTX 5070 Now Sells for $919 as AI “Servers Reportedly Come First.” Memory Pricing Has Reached Gamers",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=1e1b9957ccf24e50a5c88b769f362b80eef41a45c6a6b8d4157ffc186be7d69e",
-"ts": 1798609383,
-"de": "Nvidias RTX 5070 kostet jetzt 919 $ statt 549 $, da Server laut Berichten zuerst beliefert werden",
-"s": "n",
-"r": 2
-},
-{
-"id": "fh144945944",
-"t": "Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=335e6819599df5b9cb7a8944de3fd7c205e7248ff4e959a5c8dcfa499513e3e7",
-"ts": 1798588127,
-"de": "Scott Bessent: Amerikas Investitionszyklus ist in vollem Gang, Dell und Nvidia profitieren",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T11:33+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 17,
@@ -7202,15 +7202,15 @@
 "oi": 1.31,
 "pv": 14534,
 "cv": 13793,
-"po": 151871,
-"co": 115792,
+"po": 152657,
+"co": 116870,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 10.288,
-"pe": 15.1501,
-"mc": 224072515584.0,
+"pf": 10.3312,
+"pe": 15.2137,
+"mc": 225014054912.0,
 "nm": 8.655,
 "gm": 20.131,
 "rg": 103.4,
@@ -7224,7 +7224,7 @@
 "mean": 1.8333,
 "n": 26
 },
-"at": "2026-12-31T11:33+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "AKAM": {
 "rd": {
@@ -7269,6 +7269,36 @@
 "r": 3
 },
 {
+"id": "fh144968137",
+"t": "S&P 500 Top Movers for December 30, 2026",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=845711db506e86127032d8372df6eec08fc8a01ac402d043b7d9f09f5f1154a9",
+"ts": 1798652149,
+"de": "Akamai (AKAM): S&P-500-Top-Bewegungen für den 30. Dezember 2026",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144954772",
+"t": "S&P 500 Premarket Gainers on Dec. 30",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=dc3c56323b21f072c22762dd498f215f9f8ee0b8f353f89cc88ece18a9bf16ae",
+"ts": 1798637736,
+"de": "Akamai (AKAM): S&P-500-Gewinner im vorbörslichen Handel am 30. Dezember",
+"s": "p",
+"r": 3
+},
+{
+"id": "fh144953388",
+"t": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=d00bf93e304b6a73ff3f8b9b42661ccd0905a1cd34f6956ae3bdb64b3521a6e7",
+"ts": 1798574734,
+"de": "Akamai (AKAM): S&P-500-Top-Bewegungen: heutige US-Gewinner und Verlierer",
+"s": "o",
+"r": 2
+},
+{
 "id": "99e60c27-aa71-3523-91e4-eb6bf94eff5c",
 "t": "Cloudflare's Speedup Is Real, The Price Is The Risk",
 "src": "Trefis",
@@ -7307,39 +7337,9 @@
 "de": "Akamai Technologies: Heico soll über 24% steigen? Hier sind 10 Top-Analystenprognosen für Donnerstag",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144863608",
-"t": "DA Davidson Maintains Buy on Akamai Technologies, Raises Price Target to $150",
-"src": "Benzinga",
-"url": "https://finnhub.io/api/news?id=cee6854ff6022189fe33b0bc996309176e3384b1a182e81ceb196349f52dea23",
-"ts": 1798105148,
-"de": "DA Davidson bestätigt Kaufempfehlung für Akamai und hebt Kursziel auf 150 Dollar an.",
-"s": "p",
-"r": 5
-},
-{
-"id": "76d744b0-a719-32a8-a0e4-e7f896da1411",
-"t": "DA Davidson Adjusts Akamai Technologies Price Target to $150 From $125",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/markets/stocks/articles/da-davidson-adjusts-akamai-technologies-155905249.html",
-"ts": 1798041545,
-"de": "DA Davidson erhöht Kursziel für Akamai Technologies auf 150 $ von 125 $.",
-"s": "p",
-"r": 5
-},
-{
-"id": "1c82b4fb-8700-3d75-b78f-7d48eb2dacb8",
-"t": "7 Big Funds Bought Akamai. It’s 28% Below Its High. Bargain or Trap?",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/7-big-funds-bought-akamai-115123416.html",
-"ts": 1797940283,
-"de": "Sieben große Fonds kauften Akamai; die Aktie liegt 28 % unter ihrem Hoch. Schnäppchen oder Falle?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T11:33+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 12,
@@ -7412,15 +7412,15 @@
 "oi": 0.75,
 "pv": 1346,
 "cv": 4369,
-"po": 31281,
-"co": 41493,
+"po": 31436,
+"co": 41880,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 18.1505,
-"pe": 48.7626,
-"mc": 18074800128.0,
+"pf": 17.845,
+"pe": 47.9417,
+"mc": 17770489856.0,
 "nm": 8.836,
 "gm": 56.393,
 "rg": 6.4,
@@ -7434,7 +7434,7 @@
 "mean": 2.16,
 "n": 22
 },
-"at": "2026-12-31T11:33+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "SNOW": {
 "rd": {
@@ -7469,14 +7469,14 @@
 "r": 2
 },
 {
-"id": "f6a57901-830e-3549-aef1-a8c8a6f1905b",
+"id": "fh144961125",
 "t": "Snowflake Is Up 40% in 2026. Its February Report Has to Show AI Isn’t Eating Its Margins",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-40-2026-february-report-064841979.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=2bc50a49cb079ae9e8582e928aa368cf401edce4a75a216e18db48d68ceb8355",
 "ts": 1798613321,
-"de": "Snowflake 2026 um 40 % im Plus: Der Februar-Bericht muss zeigen, dass KI die Margen nicht frisst",
+"de": "Snowflake (SNOW): Snowflake 2026 plus 40%; Februar-Bericht muss zeigen, dass KI die Margen nicht frisst",
 "s": "o",
-"r": 2
+"r": 3
 },
 {
 "id": "fh144949117",
@@ -7549,7 +7549,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T11:33+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 35,
@@ -7643,15 +7643,15 @@
 "oi": 1.02,
 "pv": 9653,
 "cv": 18827,
-"po": 103573,
-"co": 101561,
+"po": 104065,
+"co": 102009,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 97.3522,
+"pf": 98.1864,
 "pe": null,
-"mc": 109314220032.0,
+"mc": 110251016192.0,
 "nm": -17.217,
 "gm": 66.551,
 "rg": 43.1,
@@ -7665,7 +7665,7 @@
 "mean": 1.38,
 "n": 47
 },
-"at": "2026-12-31T11:33+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "ALAB": {
 "rd": {
@@ -7780,7 +7780,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T11:33+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 15,
@@ -7874,15 +7874,15 @@
 "oi": 0.9,
 "pv": 8525,
 "cv": 9918,
-"po": 43438,
-"co": 48400,
+"po": 43461,
+"co": 48033,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 26.86,
-"pe": 77.087,
-"mc": 34087749632.0,
+"pf": 26.7519,
+"pe": 76.7767,
+"mc": 33950543872.0,
 "nm": 29.643,
 "gm": 73.892,
 "rg": 153.7,
@@ -7896,7 +7896,7 @@
 "mean": 1.75,
 "n": 24
 },
-"at": "2026-12-31T11:33+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "STRL": {
 "rd": {
@@ -8008,7 +8008,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-31T11:33+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 9,
@@ -8056,18 +8056,18 @@
 },
 "pc": {
 "vol": 0.83,
-"oi": 0.7,
+"oi": 0.71,
 "pv": 310,
 "cv": 375,
-"po": 2219,
-"co": 3162,
+"po": 2243,
+"co": 3169,
 "exp": 1,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 10.2363,
-"pe": 16.0191,
-"mc": 8712134656.0,
+"pf": 10.1317,
+"pe": 15.8553,
+"mc": 8623067136.0,
 "nm": 12.851,
 "gm": 23.778,
 "rg": 127.0,
@@ -8081,7 +8081,7 @@
 "mean": 1.1111,
 "n": 8
 },
-"at": "2026-12-31T11:33+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "IBM": {
 "rd": {
@@ -8196,7 +8196,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-31T11:33+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 8,
@@ -8247,15 +8247,15 @@
 "oi": 0.6,
 "pv": 4721,
 "cv": 24914,
-"po": 71209,
-"co": 117956,
+"po": 73813,
+"co": 122320,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 21.5396,
-"pe": 24.3677,
-"mc": 269917061120.0,
+"pf": 21.3669,
+"pe": 24.1724,
+"mc": 267752718336.0,
 "nm": 15.989,
 "gm": 57.965,
 "rg": 4.7,
@@ -8269,7 +8269,7 @@
 "mean": 2.2308,
 "n": 24
 },
-"at": "2026-12-31T11:33+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "BE": {
 "rd": {
@@ -8283,6 +8283,26 @@
 },
 "tk": "BE",
 "news": [
+{
+"id": "fh144969586",
+"t": "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline",
+"src": "ChartMill",
+"url": "https://finnhub.io/api/news?id=c96eff675b6b45ede369fe37193a7d8f174cea1ccbb40dc5046687836e79c5e3",
+"ts": 1798724142,
+"de": "Bloom Energy (BE): S&P-500-Vorbörsen-Bewegungen am 31. Dezember: Energiewerte steigen, Airlines fallen",
+"s": "o",
+"r": 2
+},
+{
+"id": "da4101af-fde7-30f5-a31b-1bdba2ba31e0",
+"t": "“If Things Are So Tight,” Why Write Down $3.7 Billion of Power Equipment? SoftBank’s Move Questioned",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/energy/articles/things-tight-why-write-down-021252288.html",
+"ts": 1798683172,
+"de": "Bloom Energy (BE): Warum 3,7 Mrd. USD Stromausrüstung abschreiben, wenn es so knapp ist? SoftBank-Schritt infrage gestellt",
+"s": "n",
+"r": 2
+},
 {
 "id": "bc45a70b-2a95-30a8-b212-0ef92b12d093",
 "t": "3 AI Infrastructure Stocks for Rising Data Center Power Demand",
@@ -8362,29 +8382,9 @@
 "de": "Prognose: Diese Börsenblase platzt 2027, und eine beliebte Aktie könnte mitfallen",
 "s": "n",
 "r": 2
-},
-{
-"id": "07938dc0-c10a-341b-9566-dd49ec2d85d6",
-"t": "Bloom Energy, GE Vernova Could Be Big AI Winners In 2027 As Data Centers Race To Secure Their Own Power, Says Baird’s Ross Mayfield",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/technology/ai/articles/bloom-energy-ge-vernova-could-162855142.html",
-"ts": 1798561735,
-"de": "Bloom Energy und GE Vernova könnten 2027 große KI-Gewinner sein, sagt Baird-Analyst Ross Mayfield",
-"s": "p",
-"r": 4
-},
-{
-"id": "fh144942375",
-"t": "BE vs. BLDP: Which Stock is Better Positioned for Rising Power Demand?",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=c38f45bcc4bc73d376b3de183e86fbc645c4a4b29de043e15fc7ddced9373e79",
-"ts": 1798555020,
-"de": "BE vs. BLDP: Welche Aktie ist besser für die steigende Stromnachfrage positioniert?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T11:33+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -8478,15 +8478,15 @@
 "oi": 0.96,
 "pv": 18702,
 "cv": 29602,
-"po": 205684,
-"co": 213362,
+"po": 208101,
+"co": 215698,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 39.0653,
-"pe": 129.8519,
-"mc": 62194343936.0,
+"pf": 38.6326,
+"pe": 128.4136,
+"mc": 61505462272.0,
 "nm": 13.533,
 "gm": 31.768,
 "rg": 138.1,
@@ -8500,7 +8500,7 @@
 "mean": 2.1786,
 "n": 25
 },
-"at": "2026-12-31T11:33+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "IONQ": {
 "rd": {
@@ -8542,6 +8542,16 @@
 "ts": 1798682580,
 "de": "Neue Nasdaq-Quantenaktie übertrifft 2 Milliarden Dollar, obwohl sie keinen Umsatz erzielt",
 "s": "o",
+"r": 2
+},
+{
+"id": "03b2cc55-2540-39ff-85aa-d92246e16df0",
+"t": "IonQ Has Fallen 27% This Year. What Will It Take to Get Back to $44?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/ionq-fallen-27-back-44-005020056.html",
+"ts": 1798678220,
+"de": "IonQ (IONQ): IonQ dieses Jahr 27% gefallen: Was braucht es, um wieder 44 USD zu erreichen?",
+"s": "n",
 "r": 2
 },
 {
@@ -8595,27 +8605,17 @@
 "r": 2
 },
 {
-"id": "2cc6f2cf-cbc4-3cf6-a157-7807637721a4",
-"t": "‘An Important Operational Milestone,’ Says Rigetti CEO Subodh Kulkarni. The Quantum Stock Has Lost 53% This Year Despite Delivering India’s Largest Quantum Computer",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/important-operational-milestone-says-rigetti-150431676.html",
-"ts": 1798643071,
-"de": "Rigetti-CEO: wichtiger operativer Meilenstein; IonQ-Aktie 2026 um 53 % gefallen trotz größtem Quantencomputer Indiens",
-"s": "n",
-"r": 2
-},
-{
-"id": "d1115314-e3ac-39e8-9472-0b835502b275",
+"id": "fh144961498",
 "t": "Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/why-ionq-looks-quantum-stock-142002373.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=0b1e6b4ddfa6b74d0b31bccd3bd6bf4793d8eae4f59e2472c264ea5467b0134c",
 "ts": 1798640402,
-"de": "Warum IonQ die Quantenaktie zum Halten ist, da sie in den S&P MidCap 400 aufrückt",
+"de": "IonQ (IONQ): Warum IonQ als Quantenaktie zum Behalten gilt, da sie in den S&P MidCap 400 aufrückt",
 "s": "p",
-"r": 4
+"r": 3
 }
 ],
-"newsAsOf": "2026-12-31T11:33+00:00",
+"newsAsOf": "2026-12-31T14:34+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 12,
@@ -8671,18 +8671,18 @@
 },
 "pc": {
 "vol": 0.41,
-"oi": 0.99,
+"oi": 1.0,
 "pv": 26413,
 "cv": 64409,
-"po": 132937,
-"co": 134223,
+"po": 134562,
+"co": 134644,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": -23.5433,
-"pe": 19.6069,
-"mc": 15700953088.0,
+"pf": -23.9108,
+"pe": 19.913,
+"mc": 15946050560.0,
 "nm": 67.091,
 "gm": 25.29,
 "rg": 336.0,
@@ -8696,7 +8696,7 @@
 "mean": 1.3333,
 "n": 15
 },
-"at": "2026-12-31T11:33+00:00"
+"at": "2026-12-31T14:34+00:00"
 },
 "GLXY": {
 "rd": {
