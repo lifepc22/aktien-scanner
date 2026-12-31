@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T22:32:43+00:00",
+"updated": "2026-12-31T23:02:43+00:00",
 "av": {
 "date": "2026-12-31",
 "used": 2,
@@ -202,20 +202,20 @@
 ]
 },
 "batch": [
-"BABA",
-"BAYN.DE",
-"CON.DE",
-"CORZ",
-"DGX",
-"ECHO",
-"HIVE",
-"HYNIX",
-"MRK.DE",
-"QIA.DE",
-"RIOT",
-"SHL.DE",
-"SRT3.DE",
-"TMO"
+"AIR.DE",
+"CSCO",
+"DIS",
+"EZJ",
+"GD",
+"HPQ",
+"KTOS",
+"LNVGY",
+"MU",
+"NBIS",
+"NVDA",
+"P911.DE",
+"TTD",
+"VRSK"
 ],
 "stocks": {
 "MU": {
@@ -271,6 +271,16 @@
 "r": 3
 },
 {
+"id": "d1b4d470-3833-45b5-8dd1-f87f6dc34daf",
+"t": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html",
+"ts": 1798732536,
+"de": "KI sollte Cybersicherheitsaktien schwächen, nun gilt Micron als KI-Top-Trade 2026.",
+"s": "p",
+"r": 2
+},
+{
 "id": "0baad28a-fb4b-3c2f-bce7-7ca924bdad6c",
 "t": "Chip Stocks Trade as if Earnings Will “Actually Go Negative,” per Cameron Dawson. Nvidia’s Estimates Say They’ll More Than Double",
 "src": "TIKR",
@@ -319,19 +329,9 @@
 "de": "Micron-Aktie könnte 16% unterbewertet sein, da die Ausgaben für Packaging steigen.",
 "s": "p",
 "r": 2
-},
-{
-"id": "ec174323-bb53-3bfa-8b20-d568bc6998e2",
-"t": "Chip Stocks vs. Washington: Why the Worst May Already Be Priced In",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-vs-washington-why-135900314.html",
-"ts": 1798725540,
-"de": "Chipaktien gegen Washington: Könnte das Schlimmste bereits eingepreist sein?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T20:03+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -421,19 +421,19 @@
 "asOf": "2026-12-31"
 },
 "pc": {
-"vol": 1.08,
+"vol": 1.06,
 "oi": 0.82,
-"pv": 357276,
-"cv": 330408,
+"pv": 431588,
+"cv": 408419,
 "po": 152153,
 "co": 185340,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 3.2767,
-"pe": 6.1353,
-"mc": 769026359296.0,
+"pf": 3.276,
+"pe": 6.1341,
+"mc": 768879427584.0,
 "nm": 69.306,
 "gm": 84.639,
 "rg": 366.3,
@@ -447,7 +447,7 @@
 "mean": 1.4286,
 "n": 46
 },
-"at": "2026-12-31T20:03+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "NVDA": {
 "rd": {
@@ -461,6 +461,66 @@
 },
 "tk": "NVDA",
 "news": [
+{
+"id": "240813e9-8bc6-3ebc-9713-b408722736a6",
+"t": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+"src": "Motley Fool",
+"url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-223921054.html",
+"ts": 1798756761,
+"de": "Nvidia beendet 2026 im Minus wegen Folgen der Untersuchung zu KI-Chips.",
+"s": "n",
+"r": 4
+},
+{
+"id": "f4367803-3c3d-3307-a88e-a810ee56b66c",
+"t": "Musk: “Dynamic Looping Is Next” for Grok. That’s Good News for SpaceX’s Serving Bill",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/musk-dynamic-looping-next-grok-215023268.html",
+"ts": 1798753823,
+"de": "Musk: Dynamic Looping kommt als Nächstes für Grok, gut für SpaceX-Kosten.",
+"s": "o",
+"r": 2
+},
+{
+"id": "f575a27f-00d5-3f9e-abcb-047f45c6d094",
+"t": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-registers-bigger-fall-214503628.html",
+"ts": 1798753503,
+"de": "Nvidia fällt stärker als der Markt: wichtige Fakten im Überblick.",
+"s": "n",
+"r": 2
+},
+{
+"id": "20e8c684-1571-3d94-8e3a-994b0d0bf440",
+"t": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-closes-2026-down-28-213814032.html",
+"ts": 1798753094,
+"de": "Nvidia schließt 2026 mit 28% Minus und verliert 1,3 Billionen Dollar Wert.",
+"s": "n",
+"r": 4
+},
+{
+"id": "18271714-23bd-36ba-9f29-53e7b18babd7",
+"t": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/broadcom-reportedly-agrees-lend-oracle-212025271.html",
+"ts": 1798752025,
+"de": "Broadcom soll Oracle bis zu 15,7 Mrd. Dollar für OpenAI-Chips leihen; Nvidia wehrt sich.",
+"s": "n",
+"r": 2
+},
+{
+"id": "37b954fe-84de-3764-853f-88725f51d48e",
+"t": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
+"src": "BeInCrypto",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-ends-worst-since-210040918.html",
+"ts": 1798750840,
+"de": "Nvidia beendet schlechtestes Jahr seit 2022 mit einer Warnung bei 95 Dollar.",
+"s": "n",
+"r": 3
+},
 {
 "id": "48c11ddc-c738-3d68-b53d-bd07315a959e",
 "t": "Wall Street veteran warns Anthropic stock investors about Nvidia",
@@ -500,69 +560,9 @@
 "de": "Die Fed nennt einen KI-Ausgabenrückgang als Konjunkturrisiko, Nvidia-Aktie liegt 27% im Minus.",
 "s": "n",
 "r": 3
-},
-{
-"id": "fe79be28-3972-3584-baa3-9da108761d27",
-"t": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/openai-getting-own-chips-coreweave-161230807.html",
-"ts": 1798733550,
-"de": "OpenAI bekommt eigene Chips; CoreWeave hält Verträge im Umfang von bis zu 22,4 Mrd. Dollar.",
-"s": "o",
-"r": 2
-},
-{
-"id": "f5fb784f-0cab-332c-ba9d-2d64c0bfaf18",
-"t": "Is Nvidia Stock a Buy Below $145?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-buy-below-145-155002328.html",
-"ts": 1798732202,
-"de": "Ist die Nvidia-Aktie unter 145 Dollar ein Kauf?",
-"s": "o",
-"r": 2
-},
-{
-"id": "0baad28a-fb4b-3c2f-bce7-7ca924bdad6c",
-"t": "Chip Stocks Trade as if Earnings Will “Actually Go Negative,” per Cameron Dawson. Nvidia’s Estimates Say They’ll More Than Double",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-trade-earnings-actually-153649580.html",
-"ts": 1798731409,
-"de": "Chipaktien handeln, als würden die Gewinne laut Cameron Dawson tatsächlich sinken; Nvidia-Schätzungen sehen mehr als Verdopplung.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144970653",
-"t": "Samsung Made Almost as Much as Nvidia Last Quarter",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=612c88ff5d1106db934bc3b204f67e6bcff039a781423558c9a88b788aad3738",
-"ts": 1798730594,
-"de": "Samsung verdiente im letzten Quartal fast so viel wie Nvidia.",
-"s": "o",
-"r": 2
-},
-{
-"id": "fh144970654",
-"t": "Google’s TPU Ramp Is Good News for Lumentum, Where Google Is an Estimated 15% to 20% of Revenue",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=7a769a9ba50567176146ad428ec898546ea4c5bcda51e58b52a1133256ef8e05",
-"ts": 1798730453,
-"de": "Googles TPU-Ausbau ist gut für Lumentum, bei dem Google schätzungsweise 15% bis 20% des Umsatzes ausmacht.",
-"s": "p",
-"r": 2
-},
-{
-"id": "b1e90c15-1500-3a43-8e02-bbc21be2bed2",
-"t": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-lawsuit-claims-nvidia-132221962.html",
-"ts": 1798723341,
-"de": "Klage gegen Super Micro behauptet, ein Nvidia-Prüfer sei bestochen worden, damit Rechenzentren bestehen",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-31T20:03+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "rec": {
 "strongBuy": 21,
 "buy": 37,
@@ -652,19 +652,19 @@
 "asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.74,
+"vol": 0.7,
 "oi": 0.56,
-"pv": 885001,
-"cv": 1199852,
+"pv": 1079407,
+"cv": 1536388,
 "po": 548727,
 "co": 979204,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 8.0862,
-"pe": 14.4533,
-"mc": 3229440016384.0,
+"pf": 8.1037,
+"pe": 14.4844,
+"mc": 3236400201728.0,
 "nm": 62.535,
 "gm": 74.921,
 "rg": 103.2,
@@ -678,7 +678,7 @@
 "mean": 1.6615,
 "n": 59
 },
-"at": "2026-12-31T20:03+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "AMD": {
 "rd": {
@@ -2644,6 +2644,16 @@
 "tk": "CSCO",
 "news": [
 {
+"id": "2e223e9c-1d03-3f54-a30b-210c1e09a825",
+"t": "Brokers Suggest Investing in Cisco (CSCO): Read This Before Placing a Bet",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-cisco-csco-133003205.html",
+"ts": 1798723803,
+"de": "Broker raten zu Cisco-Investments: Vor einer Wette lesen.",
+"s": "p",
+"r": 2
+},
+{
 "id": "2d99a7c2-42aa-3119-befc-e1e08ce000b3",
 "t": "Is Cisco Stock Priced Right Against Its Peers?",
 "src": "Trefis",
@@ -2732,19 +2742,9 @@
 "de": "Arista-Aktien: Das Wachstumsmanagement erwartet eine Verlangsamung.",
 "s": "n",
 "r": 2
-},
-{
-"id": "c8be7528-1ce4-3b07-ac6a-5fb8bf893022",
-"t": "Cisco Stock Leads a Surprising Wall Street Shift for 2027",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-leads-surprising-wall-153232546.html",
-"ts": 1798644752,
-"de": "Cisco-Aktie führt einen überraschenden Wall-Street-Wechsel für 2027 an.",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T20:03+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -2834,19 +2834,19 @@
 "asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.57,
+"vol": 0.08,
 "oi": 0.79,
-"pv": 14300,
-"cv": 24929,
+"pv": 19110,
+"cv": 246460,
 "po": 157373,
 "co": 199314,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 22.2437,
-"pe": 35.7873,
-"mc": 530496585728.0,
+"pf": 22.2024,
+"pe": 35.7207,
+"mc": 529510203392.0,
 "nm": 22.341,
 "gm": 64.074,
 "rg": 24.4,
@@ -2860,7 +2860,7 @@
 "mean": null,
 "n": 24
 },
-"at": "2026-12-31T20:03+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "INTC": {
 "rd": {
@@ -3921,7 +3921,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T20:03+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -3983,19 +3983,19 @@
 "asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.39,
+"vol": 0.36,
 "oi": 0.16,
-"pv": 3324,
-"cv": 8423,
+"pv": 3519,
+"cv": 9795,
 "po": 41654,
 "co": 266079,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 12.111,
-"pe": 21.1838,
-"mc": 6811948544.0,
+"pf": 12.2161,
+"pe": 21.3676,
+"mc": 6871059968.0,
 "nm": 11.029,
 "gm": 75.7,
 "rg": -0.5,
@@ -4009,7 +4009,7 @@
 "mean": 3.1389,
 "n": 31
 },
-"at": "2026-12-31T20:03+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "S": {
 "rd": {
@@ -11843,7 +11843,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T15:34+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -11881,9 +11881,9 @@
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 6.9476,
+"pf": 6.9392,
 "pe": null,
-"mc": 31808587776.0,
+"mc": 31770112000.0,
 "nm": -0.18,
 "gm": 16.025,
 "rg": 47.8,
@@ -11897,11 +11897,31 @@
 "mean": null,
 "n": 1
 },
-"at": "2026-12-31T19:12+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
 "news": [
+{
+"id": "b823e8da-f24c-3136-8082-4ab59c390206",
+"t": "Form 8.3",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/options/articles/form-8-3-130200454.html",
+"ts": 1798722120,
+"de": "Offenlegungsformular 8.3 zu Wertpapiergeschäften im Übernahmeverfahren.",
+"s": "o",
+"r": 2
+},
+{
+"id": "ef2d780d-bb78-3c79-8959-f835c7a65d38",
+"t": "Form 8.3 easyJet Plc",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/stocks/articles/form-8-3-easyjet-plc-091700736.html",
+"ts": 1798708620,
+"de": "Offenlegungsformular 8.3 zur easyJet plc im Übernahmeverfahren.",
+"s": "o",
+"r": 2
+},
 {
 "id": "04813ffe-61f6-3cbc-80f1-1e38fc305a83",
 "t": "Form 8.3",
@@ -11931,9 +11951,59 @@
 "de": "Londoner Börse erlebt gemeinsam das schwächste Jahr bei Börsengängen seit drei Jahrzehnten.",
 "s": "n",
 "r": 2
+},
+{
+"id": "dd80f171-f302-3257-97d8-96a7bc307b03",
+"t": "Form 8.3",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/options/articles/form-8-3-070000451.html",
+"ts": 1798527600,
+"de": "Offenlegungsformular 8.3 zu Wertpapiergeschäften im Übernahmeverfahren.",
+"s": "o",
+"r": 2
+},
+{
+"id": "802ba60b-b54a-39c8-94ab-269fbf09e064",
+"t": "Form 8.3",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/options/articles/form-8-3-123500020.html",
+"ts": 1798115700,
+"de": "Offenlegungsformular 8.3 zu Wertpapiergeschäften im Übernahmeverfahren.",
+"s": "o",
+"r": 2
+},
+{
+"id": "6d30f04d-bdea-3a5c-a196-024823e6619f",
+"t": "Form 8.3 EasyJet Plc",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/stocks/articles/form-8-3-easyjet-plc-093300703.html",
+"ts": 1798104780,
+"de": "Offenlegungsformular 8.3 zur easyJet plc im Übernahmeverfahren.",
+"s": "o",
+"r": 2
+},
+{
+"id": "205da5bb-f645-3456-8678-3dfcec882c6d",
+"t": "Form 8.3",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/options/articles/form-8-3-152500236.html",
+"ts": 1798039500,
+"de": "Offenlegungsformular 8.3 zu Wertpapiergeschäften im Übernahmeverfahren.",
+"s": "o",
+"r": 2
+},
+{
+"id": "561482f4-a57e-3bcd-88ae-67ab1f036920",
+"t": "Form 8.3",
+"src": "Business Wire",
+"url": "https://finance.yahoo.com/markets/options/articles/form-8-3-152500603.html",
+"ts": 1797953100,
+"de": "Offenlegungsformular 8.3 zu Wertpapiergeschäften im Übernahmeverfahren.",
+"s": "o",
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T15:34+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "tgt": {
 "a": 6.9308,
 "md": 7.15,
@@ -11960,7 +12030,7 @@
 "mean": 3.0,
 "n": 13
 },
-"at": "2026-12-31T19:12+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "KTOS": {
 "rd": {
@@ -12075,7 +12145,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-31T15:34+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "rec": {
 "strongBuy": 12,
 "buy": 21,
@@ -12165,19 +12235,19 @@
 "asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.84,
+"vol": 2.21,
 "oi": 0.23,
-"pv": 917,
-"cv": 1089,
-"po": 9110,
+"pv": 3304,
+"cv": 1495,
+"po": 9129,
 "co": 39975,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 28.2343,
-"pe": 262.25,
-"mc": 5924966912.0,
+"pf": 28.5304,
+"pe": 265.0,
+"mc": 5987097088.0,
 "nm": 1.336,
 "gm": 23.022,
 "rg": 35.7,
@@ -12191,7 +12261,7 @@
 "mean": 1.3333,
 "n": 24
 },
-"at": "2026-12-31T19:12+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "NBIS": {
 "rd": {
@@ -12306,7 +12376,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T20:03+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 13,
@@ -12396,19 +12466,19 @@
 "asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.96,
+"vol": 1.07,
 "oi": 0.79,
-"pv": 36346,
-"cv": 37842,
+"pv": 46828,
+"cv": 43824,
 "po": 282438,
 "co": 356719,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": -29.4494,
+"pf": -29.4502,
 "pe": null,
-"mc": 25069514752.0,
+"mc": 25172033536.0,
 "nm": 5.685,
 "gm": 75.998,
 "rg": 571.3,
@@ -12422,7 +12492,7 @@
 "mean": 1.9167,
 "n": 22
 },
-"at": "2026-12-31T20:03+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "AIR.DE": {
 "rd": {
@@ -12534,7 +12604,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T20:03+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "yfund": {
 "pf": 43.4238,
 "pe": 26.8041,
@@ -12552,7 +12622,7 @@
 "mean": null,
 "n": null
 },
-"at": "2026-12-31T20:03+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "VRSK": {
 "rd": {
@@ -12642,19 +12712,9 @@
 "de": "PAYX vor den Q2-Zahlen: Das sollten Anleger wissen",
 "s": "o",
 "r": 2
-},
-{
-"id": "9eec8403-f0b7-341b-a17f-3a5cfa2d1267",
-"t": "Verisk Names Ron Arigo Chief Human Resources Officer",
-"src": "GlobeNewswire",
-"url": "https://finance.yahoo.com/technology/articles/verisk-names-ron-arigo-chief-211500335.html",
-"ts": 1797542100,
-"de": "Verisk ernennt Ron Arigo zum Chief Human Resources Officer.",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T20:03+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 8,
@@ -12746,7 +12806,7 @@
 "pc": {
 "vol": null,
 "oi": 1.12,
-"pv": 87,
+"pv": 88,
 "cv": 40,
 "po": 675,
 "co": 602,
@@ -12754,9 +12814,9 @@
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 24.4815,
-"pe": 32.2765,
-"mc": 27328212992.0,
+"pf": 24.5349,
+"pe": 32.347,
+"mc": 27387867136.0,
 "nm": 27.677,
 "gm": 70.167,
 "rg": 5.3,
@@ -12770,7 +12830,7 @@
 "mean": null,
 "n": 18
 },
-"at": "2026-12-31T20:03+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "P911.DE": {
 "rd": {
@@ -12781,7 +12841,7 @@
 },
 "tk": "P911.DE",
 "news": [],
-"newsAsOf": "2026-12-31T20:03+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "tgt": {
 "a": 48.4056,
 "md": 46.5,
@@ -12808,7 +12868,7 @@
 "mean": null,
 "n": 18
 },
-"at": "2026-12-31T20:03+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "COR": {
 "rd": {
@@ -13120,7 +13180,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T20:03+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 0,
@@ -13189,19 +13249,19 @@
 "asOf": "2026-12-31"
 },
 "pc": {
-"vol": 1.51,
+"vol": 3.17,
 "oi": 0.97,
-"pv": 14208,
-"cv": 9430,
+"pv": 31203,
+"cv": 9841,
 "po": 71453,
 "co": 73727,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 8.9641,
-"pe": 12.0592,
-"mc": 27987279872.0,
+"pf": 9.0308,
+"pe": 12.1489,
+"mc": 28195446784.0,
 "nm": 4.006,
 "gm": 18.663,
 "rg": 9.3,
@@ -13215,7 +13275,7 @@
 "mean": null,
 "n": 17
 },
-"at": "2026-12-31T20:03+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "DHR": {
 "rd": {
@@ -13538,6 +13598,16 @@
 "r": 2
 },
 {
+"id": "fh144886466",
+"t": "Best Dividend Aristocrats For 2027",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=d414119b5721e468179dcdcfbe1a5234bbf314ac02881e3d4dda794871689193",
+"ts": 1798269849,
+"de": "General Dynamics: Die besten Dividenden-Aristokraten für 2027",
+"s": "o",
+"r": 2
+},
+{
 "id": "3ff927b3-1992-322a-ac63-73ac22cb2701",
 "t": "Why Boeing's $7.7 Billion Profit Isn't Turning Into Cash",
 "src": "Trefis",
@@ -13546,19 +13616,9 @@
 "de": "Warum Boeings 7,7-Milliarden-Gewinn nicht in Cash umgewandelt wird.",
 "s": "n",
 "r": 2
-},
-{
-"id": "fh144866107",
-"t": "Industrial's AI Drag",
-"src": "SeekingAlpha",
-"url": "https://finnhub.io/api/news?id=0521f7e440e0f41bd0242b12806b3558ed0a6008db646b6531b41923bd587727",
-"ts": 1798119900,
-"de": "General Dynamics (GD): Die KI-Belastung der Industrie",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T20:03+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 15,
@@ -13648,19 +13708,19 @@
 "asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.42,
+"vol": 0.39,
 "oi": 0.78,
 "pv": 229,
-"cv": 549,
+"cv": 593,
 "po": 4253,
 "co": 5477,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 19.995,
-"pe": 22.3361,
-"mc": 102547193856.0,
+"pf": 20.0588,
+"pe": 21.9234,
+"mc": 102903889920.0,
 "nm": 8.24,
 "gm": 15.421,
 "rg": 12.9,
@@ -13674,7 +13734,7 @@
 "mean": 2.24,
 "n": 22
 },
-"at": "2026-12-31T20:03+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "DIS": {
 "rd": {
@@ -13688,6 +13748,16 @@
 },
 "tk": "DIS",
 "news": [
+{
+"id": "6dcbdcab-e4fd-32db-92f6-cbb66858c62e",
+"t": "Walt Disney (DIS) Falls More Steeply Than Broader Market: What Investors Need to Know",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-falls-more-214505046.html",
+"ts": 1798753505,
+"de": "Walt Disney (DIS) fällt stärker als der breite Markt: Was Anleger wissen sollten",
+"s": "n",
+"r": 3
+},
 {
 "id": "bc6dda5c-5f42-3897-9b13-a2d46cc6cf03",
 "t": "Walt Disney Has Modest Upside Left After Its Run",
@@ -13777,19 +13847,9 @@
 "de": "Netflix und Disney haben nahezu identische Forward-KGVs nach Rollentausch 2026.",
 "s": "o",
 "r": 2
-},
-{
-"id": "24536b62-1139-3d84-923b-64a8f4adb7e2",
-"t": "Disney's Avengers Blockbuster Comes With a Surprising Catch",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/media-advertising/articles/disneys-avengers-blockbuster-comes-surprising-095425290.html",
-"ts": 1798624465,
-"de": "Disney: Der Avengers-Blockbuster hat einen überraschenden Haken",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T20:03+00:00",
+"newsAsOf": "2026-12-31T23:02+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 23,
@@ -13879,19 +13939,19 @@
 "asOf": "2026-12-31"
 },
 "pc": {
-"vol": 0.66,
+"vol": 0.64,
 "oi": 0.8,
-"pv": 7461,
-"cv": 11367,
+"pv": 8016,
+"cv": 12519,
 "po": 80219,
 "co": 99903,
 "exp": 4,
 "asOf": "2026-12-31"
 },
 "yfund": {
-"pf": 15.4264,
-"pe": 23.5595,
-"mc": 226553053184.0,
+"pf": 15.4822,
+"pe": 23.6448,
+"mc": 227372908544.0,
 "nm": 9.672,
 "gm": 38.023,
 "rg": 15.5,
@@ -13905,7 +13965,7 @@
 "mean": 1.5758,
 "n": 33
 },
-"at": "2026-12-31T20:03+00:00"
+"at": "2026-12-31T23:02+00:00"
 },
 "GM": {
 "rd": {
