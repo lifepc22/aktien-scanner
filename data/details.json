@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T06:02:56+00:00",
+"updated": "2026-12-31T06:32:59+00:00",
 "av": {
 "date": "2026-12-31",
 "used": 2,
@@ -220,20 +220,20 @@
 ]
 },
 "batch": [
-"AMAT",
-"AMZN",
-"APLD",
-"CLSK",
-"COIN",
-"CRWV",
-"DOCN",
-"GLXY",
-"GOOGL",
-"MARA",
-"RHM",
-"RKLB",
-"S",
-"ULTA"
+"AFRM",
+"ANET",
+"BABA",
+"CDW",
+"CORZ",
+"CSCO",
+"ECHO",
+"EZJ",
+"HIVE",
+"HYNIX",
+"LNVGY",
+"MU",
+"NVDA",
+"RIOT"
 ],
 "stocks": {
 "MU": {
@@ -349,7 +349,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-31T04:03+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "rec": {
 "strongBuy": 18,
 "buy": 34,
@@ -441,7 +441,7 @@
 "pc": {
 "vol": 0.92,
 "oi": 0.88,
-"pv": 178636,
+"pv": 178637,
 "cv": 194925,
 "po": 133322,
 "co": 151163,
@@ -450,7 +450,7 @@
 },
 "yfund": {
 "pf": 3.3637,
-"pe": 6.4257,
+"pe": 6.2982,
 "mc": 789446000640.0,
 "nm": 69.306,
 "gm": 84.639,
@@ -465,7 +465,7 @@
 "mean": 1.4286,
 "n": 46
 },
-"at": "2026-12-31T04:03+00:00"
+"at": "2026-12-31T06:32+00:00"
 },
 "NVDA": {
 "rd": {
@@ -480,6 +480,36 @@
 "tk": "NVDA",
 "news": [
 {
+"id": "1284eec2-a082-366e-a6e9-40f38f6bb349",
+"t": "Michael Burry sends a strong signal to Nvidia stock investors",
+"src": "TheStreet",
+"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-strong-signal-060700169.html",
+"ts": 1798697220,
+"de": "Michael Burry sendet ein starkes Signal an Nvidia-Aktionäre",
+"s": "o",
+"r": 3
+},
+{
+"id": "76a48f8d-2829-3d37-bb39-65999656988f",
+"t": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/iren-co-ceo-touts-microsoft-052948807.html",
+"ts": 1798694988,
+"de": "IREN-Co-CEO sieht Gewinne bei Microsoft und Nvidia, während das Bitcoin-Mining ausläuft; Anleger bleiben besorgt",
+"s": "o",
+"r": 2
+},
+{
+"id": "4ed87938-b2e8-3d97-ad5f-8d1d5d43359e",
+"t": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/technology/ai/articles/amd-could-steal-spotlight-nvidia-044331662.html",
+"ts": 1798692211,
+"de": "AMD könnte 2027 Nvidia und Intel die Aufmerksamkeit stehlen, laut SemiAnalysis",
+"s": "n",
+"r": 2
+},
+{
 "id": "56b8ff37-e3c1-323e-9ddc-7024f5de3e7d",
 "t": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
 "src": "Motley Fool",
@@ -490,24 +520,24 @@
 "r": 2
 },
 {
-"id": "eba85a11-05fc-341a-9d50-282d8884ba87",
+"id": "fh144963768",
 "t": "Nvidia-linked stock hits 52-week high despite declining revenue",
-"src": "TheStreet",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-linked-stock-hits-52-013700151.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=7a6e31575d27b2d6681cc37190fe4c336f4ed22c17bda87c1018000b2d59a7de",
 "ts": 1798681020,
-"de": "Nvidia-nahe Aktie erreicht 52-Wochen-Hoch trotz rückläufigen Umsatzes.",
+"de": "Nvidia-nahe Aktie erreicht 52-Wochen-Hoch trotz sinkenden Umsatzes",
 "s": "o",
 "r": 2
 },
 {
-"id": "9bed433c-c5fe-323e-9d30-6fcccfa9d68a",
+"id": "fh144964290",
 "t": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
-"src": "Simply Wall St.",
-"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=228c35944d9fcf22dad109b02b536442768a99832b2a93067b63a6dd86f9fca6",
 "ts": 1798679364,
-"de": "Was wird Nvidia-CEO Jensen Huang dem Kongress zu KI sagen?",
+"de": "Was Nvidia-CEO Jensen Huang dem Kongress zur KI sagen will",
 "s": "o",
-"r": 2
+"r": 3
 },
 {
 "id": "f36fc75d-f1e1-3206-a7f4-2f83cd3e2a74",
@@ -548,39 +578,9 @@
 "de": "Nvidia, Microsoft und Alphabet erhalten großes Vertrauensvotum von Optionshändlern",
 "s": "p",
 "r": 2
-},
-{
-"id": "79aea620-66d5-3a5d-8827-5272fa875107",
-"t": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html",
-"ts": 1798672216,
-"de": "Googles stiller KI-Chip-Boom setzt Nvidia-Aktie unter Beobachtung",
-"s": "n",
-"r": 3
-},
-{
-"id": "5d8c46dd-8291-3ac1-ab2d-28e8d72416fe",
-"t": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-weighs-full-vertical-230928350.html",
-"ts": 1798672168,
-"de": "OpenAI erwägt laut Berichten volle vertikale Integration bei KI-Chips und Rechenzentren",
-"s": "n",
-"r": 3
-},
-{
-"id": "a786fb06-ebf0-3cd1-809e-278ef37438b0",
-"t": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day",
-"src": "GuruFocus.com",
-"url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-gives-away-126-221032920.html",
-"ts": 1798668632,
-"de": "Jensen Huang verschenkt an einem einzigen Tag Nvidia-Aktien im Wert von 126 Millionen Dollar.",
-"s": "o",
-"r": 3
 }
 ],
-"newsAsOf": "2026-12-31T04:03+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "rec": {
 "strongBuy": 21,
 "buy": 37,
@@ -681,7 +681,7 @@
 },
 "yfund": {
 "pf": 8.213,
-"pe": 15.0518,
+"pe": 14.6799,
 "mc": 3280079945728.0,
 "nm": 62.535,
 "gm": 74.921,
@@ -696,7 +696,7 @@
 "mean": 1.6615,
 "n": 59
 },
-"at": "2026-12-31T04:03+00:00"
+"at": "2026-12-31T06:32+00:00"
 },
 "AMD": {
 "rd": {
@@ -2762,7 +2762,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T04:03+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "rec": {
 "strongBuy": 8,
 "buy": 17,
@@ -2878,7 +2878,7 @@
 "mean": null,
 "n": 24
 },
-"at": "2026-12-31T04:03+00:00"
+"at": "2026-12-31T06:32+00:00"
 },
 "INTC": {
 "rd": {
@@ -4280,6 +4280,16 @@
 "tk": "AFRM",
 "news": [
 {
+"id": "2a51326c-df57-35d2-94ce-24377c8a6f32",
+"t": "Affirm (AFRM) Stock Looks Fully Priced On Its 52% Run",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/affirm-afrm-stock-looks-fully-041946202.html",
+"ts": 1798690786,
+"de": "Affirm-Aktie wirkt nach 52 % Kursanstieg voll bewertet",
+"s": "o",
+"r": 2
+},
+{
 "id": "7c918cc4-c9af-386a-8e1f-c1af6ffdb2ff",
 "t": "AFRM Card Gains Momentum: Can Growth Translate Into Higher Engagement?",
 "src": "Zacks",
@@ -4368,19 +4378,9 @@
 "de": "Affirm legte in einem Monat 23% zu; CEO: 'Wir sehen keine Schwäche'. Gewinne mitnehmen?",
 "s": "p",
 "r": 2
-},
-{
-"id": "5c7a05df-314e-326b-80f1-f36dec6c92d0",
-"t": "Why Affirm Holdings (AFRM) Dipped More Than Broader Market Today",
-"src": "Zacks",
-"url": "https://finance.yahoo.com/markets/stocks/articles/why-affirm-holdings-afrm-dipped-215002080.html",
-"ts": 1797976202,
-"de": "Warum Affirm Holdings (AFRM) heute stärker fiel als der Gesamtmarkt",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T04:03+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 26,
@@ -4489,7 +4489,7 @@
 "mean": 1.4286,
 "n": 33
 },
-"at": "2026-12-31T04:03+00:00"
+"at": "2026-12-31T06:32+00:00"
 },
 "NET": {
 "rd": {
@@ -10786,9 +10786,19 @@
 "de": "Drei wichtige Signale aus Riots jüngster Quartalskonferenz.",
 "s": "o",
 "r": 3
+},
+{
+"id": "247cdf78-f9dd-31e0-9971-2639600076cc",
+"t": "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/crypto/articles/strategy-soars-8-bitcoin-rebound-165114300.html",
+"ts": 1798131074,
+"de": "Strategy steigt 8 % durch Bitcoin-Erholung, Krypto-Aktien legen zu",
+"s": "p",
+"r": 2
 }
 ],
-"newsAsOf": "2026-12-31T03:33+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 19,
@@ -10869,7 +10879,7 @@
 "mean": 1.3478,
 "n": 23
 },
-"at": "2026-12-31T03:33+00:00"
+"at": "2026-12-31T06:32+00:00"
 },
 "HIVE": {
 "rd": {
@@ -10981,7 +10991,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2026-12-31T03:33+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "rec": {
 "strongBuy": 2,
 "buy": 7,
@@ -11062,7 +11072,7 @@
 "mean": 1.2222,
 "n": 9
 },
-"at": "2026-12-31T03:33+00:00"
+"at": "2026-12-31T06:32+00:00"
 },
 "CORZ": {
 "rd": {
@@ -11073,6 +11083,26 @@
 },
 "tk": "CORZ",
 "news": [
+{
+"id": "107127ff-8015-374d-bef8-f3640cfd4af7",
+"t": "Core Scientific (CORZ) Stock Dropped, So What Is Driving Attention Now?",
+"src": "Simply Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/core-scientific-corz-stock-dropped-060752031.html",
+"ts": 1798697272,
+"de": "Core-Scientific-Aktie fiel: Was treibt das Interesse jetzt?",
+"s": "n",
+"r": 2
+},
+{
+"id": "d190652c-274f-354e-9914-fb546d52879f",
+"t": "Cipher Digital Is No Longer Just A Bitcoin Miner",
+"src": "Trefis",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cipher-digital-no-longer-just-010446815.html",
+"ts": 1798679086,
+"de": "Cipher Digital ist nicht mehr nur ein Bitcoin-Miner",
+"s": "p",
+"r": 2
+},
 {
 "id": "8e577076-19ec-3e7c-be94-86e74d1e5328",
 "t": "Cipher Digital COO Patrick Kelly Sold About $750,000 of Stock Last Week. Today Cipher Is Falling 5% as Its Anthropic Rally Fades",
@@ -11154,7 +11184,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2026-12-31T03:33+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "rec": {
 "strongBuy": 7,
 "buy": 20,
@@ -11270,7 +11300,7 @@
 "mean": 1.3043,
 "n": 22
 },
-"at": "2026-12-31T03:33+00:00"
+"at": "2026-12-31T06:32+00:00"
 },
 "ECHO": {
 "rd": {
@@ -11281,6 +11311,16 @@
 },
 "tk": "ECHO",
 "news": [
+{
+"id": "efffa748-35c8-3f8f-a08f-f5d7dcd7188d",
+"t": "SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shoots-moon-2026-final-050922485.html",
+"ts": 1798693762,
+"de": "SpaceX zielt im letzten Weltraumrennen 2026 auf den Mond; SPCX verliert, schlägt aber ECHO",
+"s": "n",
+"r": 2
+},
 {
 "id": "61875804-a569-32ac-8c21-28c5f68c0a97",
 "t": "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%",
@@ -11372,7 +11412,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T03:33+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 9,
@@ -11481,7 +11521,7 @@
 "mean": 1.4,
 "n": 11
 },
-"at": "2026-12-31T03:33+00:00"
+"at": "2026-12-31T06:32+00:00"
 },
 "BABA": {
 "rd": {
@@ -11492,6 +11532,26 @@
 },
 "tk": "BABA",
 "news": [
+{
+"id": "118f1d7f-ba08-31a9-a2a5-a9809238c22c",
+"t": "'We Live in Nanjing' Premieres Dec. 31 on Youku and Netflix",
+"src": "CNW Group",
+"url": "https://finance.yahoo.com/media-advertising/articles/live-nanjing-premieres-dec-31-052900852.html",
+"ts": 1798694940,
+"de": "'We Live in Nanjing' startet am 31. Dezember auf Youku und Netflix",
+"s": "o",
+"r": 2
+},
+{
+"id": "34d39579-93ab-30bb-b425-1967cac41172",
+"t": "'We Live in Nanjing' Premieres Dec. 31 on Youku and Netflix",
+"src": "PR Newswire",
+"url": "https://finance.yahoo.com/media-advertising/articles/live-nanjing-premieres-dec-31-052900970.html",
+"ts": 1798694940,
+"de": "'We Live in Nanjing' startet am 31. Dezember auf Youku und Netflix",
+"s": "o",
+"r": 2
+},
 {
 "id": "69eb5705-4da3-3c74-9830-6ea511e53ff3",
 "t": "The China Bill “Stops Almost Any Export of Any Advanced Microchip.” Nvidia Holders Should Model China at Zero",
@@ -11543,23 +11603,13 @@
 "r": 3
 },
 {
-"id": "fee9274c-3d10-3a6e-bbf2-ae4b00721b4a",
+"id": "fh144944881",
 "t": "Baidu (BIDU) Stock Slides Nearly 4% as Trump’s Chip Decision Puts AI Growth at Risk",
-"src": "TipRanks",
-"url": "https://finance.yahoo.com/technology/ai/articles/baidu-bidu-stock-slides-nearly-214757290.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=b778fb8602556fb7a5f0b3c4f27ef77e38b916e0703baed8d74925543427d44a",
 "ts": 1798580877,
-"de": "Baidu-Aktie fällt fast 4%, da Trumps Chip-Entscheidung das KI-Wachstum gefährdet.",
+"de": "Baidu-Aktie verliert fast 4 %, da Trumps Chip-Entscheidung das KI-Wachstum gefährdet",
 "s": "n",
-"r": 2
-},
-{
-"id": "a3cbead2-19de-38ad-a505-cb358968ccd4",
-"t": "Prince Alwaleed's Firm Sold $2 Billion in Stocks, Including Meta and Citi. Should You Follow?",
-"src": "Motley Fool",
-"url": "https://finance.yahoo.com/markets/stocks/articles/prince-alwaleeds-firm-sold-2-195651404.html",
-"ts": 1798574211,
-"de": "Prinz Alwaleeds Firma verkaufte Aktien für 2 Milliarden Dollar, darunter Meta und Citi. Sollte man folgen?",
-"s": "o",
 "r": 2
 },
 {
@@ -11583,7 +11633,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T03:33+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11601,10 +11651,10 @@
 "asOf": "2026-12-31"
 },
 "tgt": {
-"a": 154.5497,
-"md": 156.7513,
-"h": 205.3292,
-"l": 78.0269,
+"a": 154.5334,
+"md": 156.7348,
+"h": 205.3077,
+"l": 78.0187,
 "n": 40,
 "src": "Yahoo",
 "asOf": "2026-12-31"
@@ -11656,11 +11706,21 @@
 "mean": 1.4,
 "n": 40
 },
-"at": "2026-12-31T03:33+00:00"
+"at": "2026-12-31T06:32+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
 "news": [
+{
+"id": "cb282038-4f85-3235-b46d-077d35adbf80",
+"t": "MU, SKHY, SNDK In Focus As TrendForce Says Soaring Memory Costs Dent Gadget Sales — Flags January 2027 Demand Risks",
+"src": "Stocktwits",
+"url": "https://finance.yahoo.com/markets/stocks/articles/mu-skhy-sndk-focus-trendforce-033932992.html",
+"ts": 1798688372,
+"de": "MU, SKHY und SNDK im Fokus: TrendForce sieht steigende Speicherkosten als Bremse für Gadget-Verkäufe",
+"s": "n",
+"r": 2
+},
 {
 "id": "6eef6cc9-7c5c-38b3-98ea-b31c7411ddf9",
 "t": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B",
@@ -11747,19 +11807,9 @@
 "de": "SK-hynix-Aktie steigt nach 7-Milliarden-Dollar-Auftrag für ASML-Anlagen.",
 "s": "p",
 "r": 5
-},
-{
-"id": "2f59add6-a53d-398d-a950-f4cb7e3ad42d",
-"t": "SK Hynix to Acquire Deep Ultraviolet Scanner from ASML for $6.99 Billion",
-"src": "MT Newswires",
-"url": "https://finance.yahoo.com/technology/articles/sk-hynix-acquire-deep-ultraviolet-100033509.html",
-"ts": 1798624833,
-"de": "SK hynix übernimmt DUV-Scanner von ASML für 6,99 Milliarden Dollar.",
-"s": "o",
-"r": 5
 }
 ],
-"newsAsOf": "2026-12-31T03:33+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "tgt": {
 "a": 2691639.5,
 "md": 2600000.0,
@@ -11786,7 +11836,7 @@
 "mean": 1.3415,
 "n": 39
 },
-"at": "2026-12-31T03:33+00:00"
+"at": "2026-12-31T06:32+00:00"
 },
 "LNVGY": {
 "rd": {
@@ -11878,7 +11928,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T03:33+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 13,
@@ -11932,7 +11982,7 @@
 "mean": null,
 "n": 1
 },
-"at": "2026-12-31T03:33+00:00"
+"at": "2026-12-31T06:32+00:00"
 },
 "EZJ": {
 "tk": "EZJ",
@@ -12038,7 +12088,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T03:33+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "tgt": {
 "a": 6.9308,
 "md": 7.15,
@@ -12065,7 +12115,7 @@
 "mean": 3.0,
 "n": 13
 },
-"at": "2026-12-31T03:33+00:00"
+"at": "2026-12-31T06:32+00:00"
 },
 "KTOS": {
 "rd": {
@@ -14311,7 +14361,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2026-12-31T03:33+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 7,
@@ -14384,7 +14434,7 @@
 "mean": null,
 "n": 9
 },
-"at": "2026-12-31T03:33+00:00"
+"at": "2026-12-31T06:32+00:00"
 },
 "GEN": {
 "rd": {
@@ -15902,6 +15952,15 @@
 "at": "2026-12-31T04:33+00:00"
 },
 "ANET": {
+"rd": {
+"rank": 169,
+"m": 1,
+"m24": 2,
+"up": 1,
+"r24": 108,
+"name": "Arista Networks",
+"asOf": "2026-12-31T06:02+00:00"
+},
 "tk": "ANET",
 "news": [
 {
@@ -15965,6 +16024,16 @@
 "r": 3
 },
 {
+"id": "dfab07a2-deed-3590-8390-b11dc6561141",
+"t": "Opinion: AI Guidance Gets “Reined In” When Earnings Season Starts, per Dan Niles. Nvidia Has the Most to Lose",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/opinion-ai-guidance-gets-reined-115028441.html",
+"ts": 1798545028,
+"de": "Meinung: KI-Prognosen werden zur Berichtssaison gezügelt, laut Dan Niles; Nvidia hat am meisten zu verlieren",
+"s": "n",
+"r": 2
+},
+{
 "id": "f74a9824-db92-37ca-a1de-64e3adf99547",
 "t": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
 "src": "TIKR",
@@ -15985,7 +16054,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2026-12-31T03:33+00:00",
+"newsAsOf": "2026-12-31T06:32+00:00",
 "rec": {
 "strongBuy": 10,
 "buy": 25,
@@ -16000,6 +16069,15 @@
 "sell": 0,
 "strongSell": 0
 },
+"asOf": "2026-12-31"
+},
+"tgt": {
+"a": 249.6466,
+"md": 245.0,
+"h": 305.0,
+"l": 201.73,
+"n": 29,
+"src": "Yahoo",
 "asOf": "2026-12-31"
 },
 "ins": {
@@ -16056,32 +16134,6 @@
 "days": 90,
 "asOf": "2026-12-31"
 },
-"tgt": {
-"a": 249.6466,
-"md": 245.0,
-"h": 305.0,
-"l": 201.73,
-"n": 29,
-"src": "Yahoo",
-"asOf": "2026-12-31"
-},
-"yrec": {
-"key": "strong_buy",
-"mean": 1.3,
-"n": 29
-},
-"yfund": {
-"pf": 38.4521,
-"pe": 62.5308,
-"mc": 294675972096.0,
-"nm": 39.966,
-"gm": 62.881,
-"rg": 58.5,
-"beta": 1.601,
-"de": null,
-"cur": "USD",
-"asOf": "2026-12-31"
-},
 "short": {
 "pf": 1.37,
 "ratio": 1.85,
@@ -16101,16 +16153,24 @@
 "exp": 4,
 "asOf": "2026-12-31"
 },
-"at": "2026-12-31T03:33+00:00",
-"rd": {
-"rank": 169,
-"m": 1,
-"m24": 2,
-"up": 1,
-"r24": 108,
-"name": "Arista Networks",
-"asOf": "2026-12-31T06:02+00:00"
-}
+"yfund": {
+"pf": 38.4521,
+"pe": 62.5308,
+"mc": 294675972096.0,
+"nm": 39.966,
+"gm": 62.881,
+"rg": 58.5,
+"beta": 1.601,
+"de": null,
+"cur": "USD",
+"asOf": "2026-12-31"
+},
+"yrec": {
+"key": "strong_buy",
+"mean": 1.3,
+"n": 29
+},
+"at": "2026-12-31T06:32+00:00"
 }
 }
 }
