@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T16:05+00:00",
+"updated": "2027-01-01T16:36+00:00",
 "weights": {
 "tech": 25,
 "fund": 20,
@@ -22,7 +22,6 @@
 },
 "market": "gemischt",
 "top": [
-"BAYN.DE",
 "SRT3.DE",
 "NET",
 "SHL.DE",
@@ -38,10 +37,11 @@
 "QIA.DE",
 "WAT",
 "AKAM",
+"BAYN.DE",
 "CSCO",
 "AMZN",
-"GEN",
 "S",
+"GEN",
 "P911.DE"
 ],
 "near": [
@@ -73,8 +73,8 @@
 ],
 "stocks": {
 "MU": {
-"t": 55,
-"lbl": "neutral",
+"t": 57,
+"lbl": "positiv",
 "parts": {
 "tech": 49,
 "fund": 70,
@@ -82,11 +82,11 @@
 "sect": 40,
 "ins": 50,
 "pos": 54,
-"sent": 40,
+"sent": 56,
 "mkt": 60
 },
 "cov": 100,
-"chg": -1,
+"chg": 1,
 "why": [
 "Branche Halbleiter: starker Abfluss, nimmt ab",
 "Technik: Minervini 4/8, rel. Stärke 81/99, RSI 42",
@@ -138,7 +138,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 51.2,
+"pts": 53.2,
 "tags": [
 [
 "r",
@@ -1484,7 +1484,7 @@
 }
 },
 "S": {
-"t": 62,
+"t": 63,
 "lbl": "positiv",
 "parts": {
 "tech": 86,
@@ -1493,11 +1493,11 @@
 "sect": 71,
 "ins": 50,
 "pos": 60,
-"sent": 67,
+"sent": 68,
 "mkt": 60
 },
 "cov": 100,
-"chg": -1,
+"chg": 0,
 "why": [
 "Branche Cybersecurity: starker Zufluss",
 "Technik: Minervini 8/8, rel. Stärke 99/99, nahe 52W-Hoch, RSI 82",
@@ -1549,7 +1549,7 @@
 },
 "hot": {
 "h": 1,
-"pts": 66,
+"pts": 67,
 "tags": [
 [
 "a",
@@ -1580,7 +1580,7 @@
 "sect": 51,
 "ins": 50,
 "pos": 52,
-"sent": 46,
+"sent": 47,
 "mkt": 60
 },
 "cov": 100,
@@ -4094,7 +4094,7 @@
 }
 },
 "BABA": {
-"t": 47,
+"t": 48,
 "lbl": "neutral",
 "parts": {
 "tech": 24,
@@ -4103,11 +4103,11 @@
 "sect": 52,
 "ins": 50,
 "pos": 38,
-"sent": 30,
+"sent": 36,
 "mkt": 60
 },
 "cov": 100,
-"chg": -1,
+"chg": 0,
 "why": [
 "Technik: Minervini 0/8, rel. Stärke 32/99, RSI 37",
 "Bewertung: guenstig",
@@ -4158,12 +4158,12 @@
 },
 "hot": {
 "h": 0,
-"pts": 47.6,
+"pts": 48.6,
 "tags": []
 }
 },
 "HYNIX": {
-"t": 51,
+"t": 52,
 "lbl": "neutral",
 "parts": {
 "tech": 38,
@@ -4172,15 +4172,16 @@
 "sect": 40,
 "ins": null,
 "pos": null,
-"sent": 58,
+"sent": 63,
 "mkt": 60
 },
 "cov": 65,
-"chg": -1,
+"chg": 0,
 "why": [
 "Branche Halbleiter: starker Abfluss, nimmt ab",
 "Technik: Minervini 3/8, rel. Stärke 54/99, RSI 42",
-"Kursziel +138 %"
+"Kursziel +138 %",
+"News überwiegend positiv"
 ],
 "risk": {
 "s": 77,
@@ -4222,7 +4223,7 @@
 },
 "hot": {
 "h": 0,
-"pts": 47.2,
+"pts": 48.2,
 "tags": [
 [
 "r",
@@ -5156,7 +5157,7 @@
 },
 "sec": null,
 "hot": {
-"h": 2,
+"h": 3,
 "pts": 76,
 "tags": [
 [
@@ -5425,8 +5426,8 @@
 }
 },
 "BAYN.DE": {
-"t": 70,
-"lbl": "stark",
+"t": 60,
+"lbl": "positiv",
 "parts": {
 "tech": 79,
 "fund": null,
@@ -5434,14 +5435,15 @@
 "sect": null,
 "ins": null,
 "pos": null,
-"sent": null,
+"sent": 15,
 "mkt": 60
 },
-"cov": 45,
-"chg": 0,
+"cov": 55,
+"chg": -10,
 "why": [
 "Technik: Minervini 8/8, nahe 52W-Hoch, RSI 57",
-"Kursziel +14 %"
+"Kursziel +14 %",
+"News überwiegend negativ"
 ],
 "risk": {
 "s": 30,
@@ -5472,8 +5474,8 @@
 },
 "sec": null,
 "hot": {
-"h": 3,
-"pts": 79,
+"h": 1,
+"pts": 69,
 "tags": [
 [
 "b",
@@ -5842,7 +5844,7 @@
 "2026-12-29": 58,
 "2026-12-30": 56,
 "2026-12-31": 56,
-"2027-01-01": 55
+"2027-01-01": 57
 },
 "NVDA": {
 "2026-12-07": 44,
@@ -6374,7 +6376,7 @@
 "2026-12-29": 64,
 "2026-12-30": 65,
 "2026-12-31": 63,
-"2027-01-01": 62
+"2027-01-01": 63
 },
 "AFRM": {
 "2026-12-07": 57,
@@ -7326,7 +7328,7 @@
 "2026-12-29": 50,
 "2026-12-30": 46,
 "2026-12-31": 48,
-"2027-01-01": 47
+"2027-01-01": 48
 },
 "HYNIX": {
 "2026-12-07": 39,
@@ -7354,7 +7356,7 @@
 "2026-12-29": 53,
 "2026-12-30": 54,
 "2026-12-31": 52,
-"2027-01-01": 51
+"2027-01-01": 52
 },
 "LNVGY": {
 "2026-12-07": 56,
@@ -7606,7 +7608,7 @@
 },
 "BAYN.DE": {
 "2026-12-31": 70,
-"2027-01-01": 70
+"2027-01-01": 60
 },
 "MRK.DE": {
 "2026-12-31": 65,
