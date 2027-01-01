@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T10:02:43+00:00",
+"updated": "2027-01-01T10:32:36+00:00",
 "av": {
 "date": "2027-01-01",
 "used": 2,
@@ -193,20 +193,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"AMAT",
-"APLD",
-"ASML",
-"CLSK",
-"CORZ",
-"CRWV",
-"ECHO",
-"HIVE",
-"MARA",
-"NFLX",
-"RIOT",
-"TSLA",
-"ULTA"
+"AMZN",
+"BABA",
+"BAYN.DE",
+"CON.DE",
+"DGX",
+"GOOGL",
+"HYNIX",
+"INTC",
+"MRK.DE",
+"ORCL",
+"QIA.DE",
+"SHL.DE",
+"SRT3.DE",
+"TTD"
 ],
 "stocks": {
 "MU": {
@@ -1605,22 +1605,32 @@
 "r": 2
 },
 {
-"id": "fh144972822",
+"id": "4c102f1e-482b-3ea6-b26b-94c22e8357fb",
+"t": "Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60%",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-chase-coleman-fund-cut-212429899.html",
+"ts": 1798752269,
+"de": "Milliardär Chase Coleman senkte seine Beteiligung an einem Amazon-Rivalen um 43 % und erhöhte einen anderen um fast 60 %",
+"s": "o",
+"r": 2
+},
+{
+"id": "21f6b7f8-a2c7-39dc-87ef-71d31e11e2b8",
 "t": "How the Mag 7 became the Lag 7 in 2026",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=5a4bf508c38f900476ee30effbd8a927a0c3754671f3a49fb72687d46959c9f0",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html",
 "ts": 1798747252,
 "de": "Wie die Mag 7 2026 zu den Lag 7 wurden",
 "s": "n",
 "r": 2
 },
 {
-"id": "fh144972577",
+"id": "6e8fe462-16ca-3d2c-b108-4ae92a4902c6",
 "t": "Amazon’s Starlink rival is running late. Its next ride is a SpaceX rocket.",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=2b50f0b563af1064184e71284c59b373e63b4da2f774d9f80acd312b708e7810",
+"src": "Investing.com",
+"url": "https://finance.yahoo.com/technology/articles/amazon-starlink-rival-running-next-194617230.html",
 "ts": 1798746377,
-"de": "Amazons Starlink-Rivale hinkt hinterher; der nächste Start erfolgt mit einer SpaceX-Rakete",
+"de": "Amazons Starlink-Rivale verspätet sich; der nächste Start erfolgt mit einer SpaceX-Rakete",
 "s": "n",
 "r": 3
 },
@@ -1655,7 +1665,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2027-01-01T08:02+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1771,7 +1781,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2027-01-01T08:02+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1796,14 +1806,24 @@
 "r": 2
 },
 {
-"id": "e14d66cb-cc7b-35e0-93b7-28f99bd1bbd3",
-"t": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/musk-google-gemini-probably-3-002024747.html",
-"ts": 1798762824,
-"de": "Musk zu Googles Gemini: „Wir brauchen wohl 3.6T, um Neon 2 zu erreichen.“ Das ist ein Erfolg für Alphabet.",
-"s": "p",
+"id": "b8c31cce-6e8e-3b50-9c9d-cff30ac381ed",
+"t": "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027.",
+"src": "Barchart",
+"url": "https://finance.yahoo.com/markets/stocks/articles/mag-7-dividend-stock-whipsawed-003003373.html",
+"ts": 1798763403,
+"de": "Diese Mag-7-Dividendenaktie schwankte 2026 stark. Wie man sie 2027 spielt",
+"s": "o",
 "r": 2
+},
+{
+"id": "fh144976490",
+"t": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=09099249a81ca6a5388624a398af8f1072138e955c2a12060c1662d88d48d6b0",
+"ts": 1798762824,
+"de": "Musk zu Googles Gemini: „Wir brauchen wahrscheinlich das 3.6T, um Neon 2 zu erreichen“. Ein Gewinn für Alphabet",
+"s": "p",
+"r": 3
 },
 {
 "id": "fh144974170",
@@ -1874,19 +1894,9 @@
 "de": "Sollten sich Anleger Sorgen um Alphabet machen?",
 "s": "o",
 "r": 2
-},
-{
-"id": "00a1322f-be87-3aa9-a831-2b50899e4267",
-"t": "Google’s TPU Ramp Is Good News for Lumentum, Where Google Is an Estimated 15% to 20% of Revenue",
-"src": "TIKR",
-"url": "https://finance.yahoo.com/technology/ai/articles/google-tpu-ramp-good-news-152053639.html",
-"ts": 1798730453,
-"de": "Googles TPU-Ausbau ist gut für Lumentum, wo Google schätzungsweise 15 bis 20% des Umsatzes stellt.",
-"s": "p",
-"r": 2
 }
 ],
-"newsAsOf": "2027-01-01T08:02+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1981,7 +1991,7 @@
 "mean": 1.4098,
 "n": 56
 },
-"at": "2027-01-01T08:02+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "TSLA": {
 "rd": {
@@ -2537,7 +2547,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2027-01-01T08:02+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 25,
@@ -2610,7 +2620,7 @@
 "mean": 1.4884,
 "n": 41
 },
-"at": "2027-01-01T08:02+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "CSCO": {
 "rd": {
@@ -2936,6 +2946,16 @@
 "r": 2
 },
 {
+"id": "4f1098a7-ec94-3677-8741-502b14d2d2aa",
+"t": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-27-2026-megaspeed-145556354.html",
+"ts": 1798728956,
+"de": "NVIDIA 2026 um 27 % gefallen, während die Megaspeed-Chip-Untersuchung auf der Aktie lastet. Was braucht es für 175 Dollar?",
+"s": "n",
+"r": 2
+},
+{
 "id": "8cfdce17-99a6-3a16-b7f7-414583b8c6d1",
 "t": "CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?",
 "src": "Zacks",
@@ -2944,19 +2964,9 @@
 "de": "CBRS-Hyperscaler-Deals verbessern Nachfrageperspektive: Kann es AMD und Intel schlagen?",
 "s": "o",
 "r": 2
-},
-{
-"id": "fh144970649",
-"t": "‘AMD Venice Will Blow the Rest of the Market Out of the Water,’ Says SemiAnalysis’ Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=3a390a96bdb213541a009ea3984c82a74c061db6ba493db25e6d2002ec4b0087",
-"ts": 1798725946,
-"de": "AMD Venice werde den Markt hinwegfegen, sagt SemiAnalysis; AMD 2026 um 118 % gestiegen",
-"s": "n",
-"r": 2
 }
 ],
-"newsAsOf": "2027-01-01T08:02+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "rec": {
 "strongBuy": 4,
 "buy": 13,
@@ -3037,7 +3047,7 @@
 "mean": 2.5,
 "n": 42
 },
-"at": "2027-01-01T08:02+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "UNH": {
 "rd": {
@@ -3812,6 +3822,16 @@
 "r": 3
 },
 {
+"id": "b5b39f4b-58f7-34ec-abea-18f755a4c914",
+"t": "The Trade Desk (TTD) Ascends While Market Falls: Some Facts to Note",
+"src": "Zacks",
+"url": "https://finance.yahoo.com/markets/stocks/articles/trade-desk-ttd-ascends-while-214504188.html",
+"ts": 1798753504,
+"de": "The Trade Desk (TTD) steigt, während der Markt fällt: Einige Fakten",
+"s": "p",
+"r": 2
+},
+{
 "id": "d657c633-5343-324d-8032-934c67639865",
 "t": "AppLovin Is Down 20% in 2026 Despite 55% Growth. Its $1.5 Billion Criteo Bid Targets Europe",
 "src": "TIKR",
@@ -3890,19 +3910,9 @@
 "de": "Trade Desk: Aktie etwa 60 Prozent verloren, doch das Barvermögen ist gewachsen.",
 "s": "o",
 "r": 2
-},
-{
-"id": "5f3b2ef4-16ad-3ca8-ac73-eb1ae1a5e848",
-"t": "Is Trade Desk's Cash Worth Buying While Sales Stall?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/trade-desks-cash-worth-buying-224628024.html",
-"ts": 1798497988,
-"de": "Ist das Barvermögen von Trade Desk kaufenswert, während die Umsätze stocken?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2027-01-01T07:32+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "rec": {
 "strongBuy": 1,
 "buy": 4,
@@ -3990,7 +4000,7 @@
 "mean": 3.1389,
 "n": 31
 },
-"at": "2027-01-01T07:32+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "S": {
 "rd": {
@@ -11566,7 +11576,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2027-01-01T07:32+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11615,15 +11625,15 @@
 "pc": {
 "vol": 1.82,
 "oi": 0.36,
-"pv": 49088,
-"cv": 26940,
+"pv": 49094,
+"cv": 26945,
 "po": 149562,
 "co": 414413,
 "exp": 4,
 "asOf": "2027-01-01"
 },
 "yfund": {
-"pf": 9.0587,
+"pf": 9.0552,
 "pe": 12.2125,
 "mc": 204613664768.0,
 "nm": 10.959,
@@ -11639,7 +11649,7 @@
 "mean": 1.4,
 "n": 40
 },
-"at": "2027-01-01T07:32+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
@@ -11745,7 +11755,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2027-01-01T07:32+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "tgt": {
 "a": 2678819.0,
 "md": 2500000.0,
@@ -11772,7 +11782,7 @@
 "mean": 1.3415,
 "n": 39
 },
-"at": "2027-01-01T07:32+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "LNVGY": {
 "rd": {
@@ -13928,7 +13938,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2027-01-01T07:32+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "tgt": {
 "a": 44.0,
 "md": 46.5,
@@ -13955,7 +13965,7 @@
 "mean": null,
 "n": 5
 },
-"at": "2027-01-01T07:32+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "SHL.DE": {
 "rd": {
@@ -13966,7 +13976,7 @@
 },
 "tk": "SHL.DE",
 "news": [],
-"newsAsOf": "2027-01-01T07:32+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "tgt": {
 "a": 47.6667,
 "md": 47.5,
@@ -13993,7 +14003,7 @@
 "mean": 2.0,
 "n": 18
 },
-"at": "2027-01-01T07:32+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "DGX": {
 "rd": {
@@ -14058,7 +14068,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2027-01-01T07:32+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 6,
@@ -14158,7 +14168,7 @@
 "asOf": "2027-01-01"
 },
 "yfund": {
-"pf": 22.8286,
+"pf": 22.8268,
 "pe": 27.249,
 "mc": 30099015680.0,
 "nm": 9.535,
@@ -14174,7 +14184,7 @@
 "mean": 2.1111,
 "n": 16
 },
-"at": "2027-01-01T07:32+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "TKO": {
 "rd": {
@@ -14413,7 +14423,7 @@
 },
 "tk": "CON.DE",
 "news": [],
-"newsAsOf": "2027-01-01T07:32+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "tgt": {
 "a": 81.6667,
 "md": 81.0,
@@ -14424,9 +14434,9 @@
 "asOf": "2027-01-01"
 },
 "yfund": {
-"pf": 11.7695,
-"pe": 19.9747,
-"mc": null,
+"pf": 11.6565,
+"pe": 20.179,
+"mc": 15780472832.0,
 "nm": 4.572,
 "gm": 28.327,
 "rg": -11.4,
@@ -14440,7 +14450,7 @@
 "mean": null,
 "n": 12
 },
-"at": "2027-01-01T07:32+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "AIR.DE": {
 "rd": {
@@ -14581,7 +14591,7 @@
 },
 "tk": "BAYN.DE",
 "news": [],
-"newsAsOf": "2027-01-01T07:32+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "tgt": {
 "a": 63.3056,
 "md": 65.0,
@@ -14608,7 +14618,7 @@
 "mean": 1.6471,
 "n": 18
 },
-"at": "2027-01-01T07:32+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "MRK.DE": {
 "rd": {
@@ -14619,7 +14629,7 @@
 },
 "tk": "MRK.DE",
 "news": [],
-"newsAsOf": "2027-01-01T07:32+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "tgt": {
 "a": 167.6,
 "md": 170.0,
@@ -14646,7 +14656,7 @@
 "mean": 2.2,
 "n": 15
 },
-"at": "2027-01-01T07:32+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "SRT3.DE": {
 "rd": {
@@ -14657,7 +14667,7 @@
 },
 "tk": "SRT3.DE",
 "news": [],
-"newsAsOf": "2027-01-01T07:32+00:00",
+"newsAsOf": "2027-01-01T10:32+00:00",
 "tgt": {
 "a": 315.05,
 "md": 320.0,
@@ -14684,7 +14694,7 @@
 "mean": 1.7,
 "n": 20
 },
-"at": "2027-01-01T07:32+00:00"
+"at": "2027-01-01T10:32+00:00"
 },
 "WAT": {
 "rd": {
