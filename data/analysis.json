@@ -2700,29 +2700,29 @@
   "risiken": "Der Kurs ist stark gefallen und der Abwärtstrend ist intakt; die Beta von 3,3 zeigt hohe Schwankungsbreite. Zudem werden NAND-Preisrückgänge erwartet und Chip-Beschränkungen belasten das Geschäft."
  },
  "SNOW": {
-  "asOf": "2026-12-29T15:05+00:00",
-  "basis": "2026-12-29",
-  "bilanz": "Netto-Cash, aber Verluste",
+  "asOf": "2027-01-01T15:05+00:00",
+  "basis": "2026-12-31",
+  "bilanz": "Netto-Cash 5,4 Mrd. USD, starkes Umsatzwachstum",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Umsatzwachstum im Quartal bei 43 %",
+    "text": "Umsatz im Quartal über 40 % gewachsen",
     "typ": "ok"
    },
    {
-    "text": "Bewertung teuer, KUV 17,8",
+    "text": "Bewertung teuer, Gewinn negativ",
     "typ": "warn"
    },
    {
-    "text": "Insider verkauften für 348 Mio. USD",
+    "text": "Insider verkauften für 335 Mio. USD",
     "typ": "bad"
    }
   ],
-  "fazit": "Snowflake notiert bei 303,23 USD, knapp 18 % unter dem 52-Wochen-Hoch, und der Aufwärtstrend ist laut Signal intakt (RSI 56,9). Bewertet wird die Aktie nach Regel als teuer, mit einem Kurs-Umsatz-Verhältnis von 17,8 und einem erwarteten KGV von rund 97. Analysten sehen im Schnitt 430 USD Kursziel (ca. 42 % Potenzial), bei 50 Empfehlungen überwiegend Kauf. Aktuelles Thema sind Insider-Verkäufe für rund 348 Mio. USD in 90 Tagen sowie starke agentische KI-Lösungen laut Nachrichten.",
+  "fazit": "Snowflake notiert bei 312,80 USD, rund 15 % unter dem 52-Wochen-Hoch, der Aufwärtstrend ist laut Scanner intakt (RSI 61,4). Die Bewertung gilt als teuer: Kurs-Umsatz-Verhältnis 18,4 und eine Nettomarge von -17,2 %. Analysten sehen im Schnitt ein Kursziel von 430 USD, rund 37,5 % über dem Kurs, bei 47 Analysten mit überwiegend Kauf-Empfehlungen. Im Fokus stehen die jüngsten Zahlen, die knapp unter den Erwartungen lagen, und Berichte über einen Zukauf durch Strategy.",
   "lvl": "hold",
   "model": "claude-haiku-5-5",
   "period": "2026-12-31",
-  "risiken": "Die Nettomarge ist negativ (-17,2 %) und die Verschuldung hoch (Schulden/Eigenkapital 4,51). Das letzte Quartal verfehlte die Gewinnerwartung um 6,4 %."
+  "risiken": "Die Nettomarge ist negativ und die Verschuldung hoch (Schulden/Eigenkapital 4,51). Das letzte Quartal verfehlte die Gewinnerwartung um 6,4 %, und Insider verkauften in den letzten 90 Tagen Aktien für rund 335 Mio. USD ohne Käufe."
  },
  "SOFI": {
   "asOf": "2026-12-30T18:35+00:00",
@@ -2975,17 +2975,17 @@
   "risiken": "Die Verschuldung je Eigenkapital liegt bei 0,28 und die Nettomarge bei 9,3 %, die Leerverkaufsquote ist mit 4,67 % unauffällig. Ein Put/Call-Verhältnis von 1,38 zeigt eher vorsichtige Optionspositionierung, und 6 Insider-Verkäufe über 7,99 Mio. USD stehen ohne Käufe."
  },
  "UNH": {
-  "asOf": "2026-12-29T15:05+00:00",
-  "basis": "2026-12-29",
-  "bilanz": "Hohe Verschuldung, knappe Liquidität",
+  "asOf": "2027-01-01T15:05+00:00",
+  "basis": "2026-12-31",
+  "bilanz": "Netto-Cash, aber knappe Marge",
   "bilanzKlasse": "a",
   "chips": [
    {
-    "text": "Gewinn je Aktie 12,2 % über Erwartung",
+    "text": "Letzter Gewinn je Aktie 12,2 % über Erwartung",
     "typ": "ok"
    },
    {
-    "text": "Kurs unter 200-Tage-Linie, Abwärtstrend",
+    "text": "Trend unter SMA 200, Abwärtstrend",
     "typ": "warn"
    },
    {
@@ -2993,11 +2993,11 @@
     "typ": "bad"
    }
   ],
-  "fazit": "UnitedHealth notiert bei 355,66 USD und liegt 18,5 % unter dem 52-Wochen-Hoch. Der Kurs steht unter der 200-Tage-Linie im Abwärtstrend, das Signal ist als Warnung eingestuft. Die Bewertung gilt als fair (KGV 19,8, PEG 1,5), das letzte Quartal übertraf die Erwartungen beim Gewinn je Aktie um 12,2 %. Die 26 Analysten sehen im Durchschnitt ein Kursziel von 464,69 USD, das wären gut 30 % Plus. Aktuelles Thema sind Übernahmeangebote für Surgery Partners und steigende Kosten durch KI.",
+  "fazit": "UnitedHealth notiert bei 350,10 USD, rund 19,8 % unter dem 52-Wochen-Hoch, und liegt unter der 200-Tage-Linie in einem Abwärtstrend mit RSI 45,9. Bewertet ist die Aktie als fair mit einem KGV von 19,7 (ttm) bzw. 14,8 (erwartet). Analysten sehen im Schnitt ein Kursziel von 464,69 USD, rund 33 % über dem Kurs, bei 28 Empfehlungen überwiegend Kauf. Das zentrale Thema in den News ist das neue Übernahmeangebot, das von Mark Cuban kritisch kommentiert wird.",
   "lvl": "warn",
   "model": "claude-haiku-5-5",
   "period": "2026-09-30",
-  "risiken": "Der Umsatz stagniert mit minus 0,4 % zum Vorjahr, und die Nettomarge liegt nur bei 3,5 %. Die Liquidität ist mit einer Current Ratio von 0,78 knapp, bei einer Verschuldung von 0,71 zum Eigenkapital."
+  "risiken": "Der Umsatz stagniert mit -0,4 % zum Vorjahr, die Nettomarge liegt bei nur 3,5 %. Die Liquidität ist mit einer Current Ratio von 0,78 angespannt, und der Verschuldungsgrad liegt bei 0,71."
  },
  "VLTO": {
   "asOf": "2026-12-29T03:05+00:00",
