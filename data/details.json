@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T16:02:29+00:00",
+"updated": "2027-01-02T16:32:43+00:00",
 "av": {
 "date": "2027-01-02",
 "used": 2,
@@ -175,20 +175,20 @@
 ]
 },
 "batch": [
-"AAPL",
-"AMAT",
-"APLD",
-"ASML",
-"CLSK",
-"CORZ",
-"CRWV",
-"ECHO",
-"HIVE",
-"MARA",
-"RIOT",
-"TSLA",
-"TSM",
-"ULTA"
+"AMZN",
+"BABA",
+"BAYN.DE",
+"CON.DE",
+"DGX",
+"GOOGL",
+"HYNIX",
+"MRK.DE",
+"NET",
+"NFLX",
+"ORCL",
+"QIA.DE",
+"SHL.DE",
+"SRT3.DE"
 ],
 "stocks": {
 "MU": {
@@ -1517,6 +1517,46 @@
 "tk": "AMZN",
 "news": [
 {
+"id": "a5e83fa9-5570-3cfa-b0bc-41f238da2cae",
+"t": "Goldman Sees Amazon’s AWS AI Sales Nearly Quintupling to $137 Billion by 2028",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/technology/ai/articles/goldman-sees-amazon-aws-ai-155737854.html",
+"ts": 1798905457,
+"de": "Goldman sieht Amazons KI-Umsatz bei AWS bis 2028 auf 137 Mrd. $ fast verfünffacht.",
+"s": "p",
+"r": 5
+},
+{
+"id": "34edb7a4-3f31-3f05-9f73-7898abe0d07e",
+"t": "Every Dollar of AI Capex Brings \"a Five, Six Dollar Multiply,\" per Dan Ives. Nvidia Isn't the Only Winner",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/every-dollar-ai-capex-brings-154245566.html",
+"ts": 1798904565,
+"de": "Dan Ives: Jeder Dollar KI-Investitionen bringt einen Multiplikator von fünf bis sechs Dollar; Nvidia nicht einziger Gewinner.",
+"s": "p",
+"r": 2
+},
+{
+"id": "fh144994079",
+"t": "Every Dollar of AI Capex Brings “a Five, Six Dollar Multiply,” per Dan Ives. Nvidia Isn’t the Only Winner",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=a6521f0aa5dfd3e509a50b5a5e5a52beb97eddbb60d8d60f0c1e2002362756d2",
+"ts": 1798904565,
+"de": "Dan Ives: Jeder Dollar KI-Investitionen bringt einen Multiplikator von fünf bis sechs Dollar; Nvidia nicht einziger Gewinner.",
+"s": "p",
+"r": 2
+},
+{
+"id": "ec32bf2a-8d70-3b02-a22f-5865a0444e91",
+"t": "Amazon “May Over Rotate a Little Bit” on AI, Admits Its CEO. Its Free Cash Flow Already Shows the Cost",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/technology/ai/articles/amazon-may-over-rotate-little-153758577.html",
+"ts": 1798904278,
+"de": "Amazon-CEO räumt ein, bei KI könnte man „etwas überrotieren“; der freie Cashflow zeigt bereits die Kosten.",
+"s": "n",
+"r": 3
+},
+{
 "id": "6d361f00-595a-3a3d-8e8f-c439c84d9a61",
 "t": "Anthropic Has $900 Billion of Bills on the Books",
 "src": "24/7 Wall St.",
@@ -1575,49 +1615,9 @@
 "de": "Ausblick 2027: Analysten wählen drei Top-Picks für das neue Jahr.",
 "s": "p",
 "r": 2
-},
-{
-"id": "b105172e-c240-3ef1-84a8-0814f9d7fdfd",
-"t": "How Much Risk is AI Market Concentration Posing?",
-"src": "Kiplinger",
-"url": "https://finance.yahoo.com/markets/stocks/articles/much-risk-ai-market-concentration-180000925.html",
-"ts": 1798826400,
-"de": "Wie groß ist das Risiko durch die Konzentration des KI-Marktes?",
-"s": "o",
-"r": 2
-},
-{
-"id": "d5629871-5b61-3b29-84ad-742bbf09f75e",
-"t": "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/delaware-decided-amazon-stock-abandoned-171112174.html",
-"ts": 1798823472,
-"de": "Delaware erklärte Amazon-Aktien eines Kontos für verlassen und übernahm das Konto; übrig blieben etwa 8.000 $ statt 100.000 $.",
-"s": "o",
-"r": 2
-},
-{
-"id": "b586a9d2-719c-3f08-9b1f-ccdac975b314",
-"t": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-only-hyperscaler-stock-beat-141237164.html",
-"ts": 1798812757,
-"de": "Amazon war 2026 die einzige Hyperscaler-Aktie, die den Nasdaq-100 schlug",
-"s": "p",
-"r": 2
-},
-{
-"id": "505b03af-df7e-3ab7-bbd1-bb6158ee2a65",
-"t": "Anthropic Shared Private Chat Titles. Should You Sell?",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shared-private-chat-titles-131055813.html",
-"ts": 1798809055,
-"de": "Anthropic teilte private Chat-Titel. Sollten Sie die Aktie verkaufen?",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2027-01-02T14:02+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "rec": {
 "strongBuy": 19,
 "buy": 47,
@@ -1733,7 +1733,7 @@
 "mean": 1.3175,
 "n": 61
 },
-"at": "2027-01-02T14:02+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "GOOGL": {
 "rd": {
@@ -1758,12 +1758,22 @@
 "r": 2
 },
 {
-"id": "6d361f00-595a-3a3d-8e8f-c439c84d9a61",
+"id": "fh144993517",
 "t": "Anthropic Has $900 Billion of Bills on the Books",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-900-billion-bills-books-135259913.html",
+"src": "Yahoo",
+"url": "https://finnhub.io/api/news?id=0f99e9ffcf12476c35fd625b6b7a9c0fec7825d17edaea83b071a90797fbcec5",
 "ts": 1798897979,
-"de": "Anthropic hat Verbindlichkeiten von 900 Milliarden Dollar in seinen Büchern.",
+"de": "Anthropic hat Rechnungen über 900 Mrd. $ in den Büchern.",
+"s": "o",
+"r": 2
+},
+{
+"id": "fh144993669",
+"t": "Anthropic Is Standing Precariously Close To The Cliff (Rating Downgrade)",
+"src": "SeekingAlpha",
+"url": "https://finnhub.io/api/news?id=20fec63e59e73bed4998171470f61485c0676e74a7bb30bbf40edac1e0fc3cbc",
+"ts": 1798880400,
+"de": "Anthropic steht nahe am Abgrund (Herabstufung).",
 "s": "n",
 "r": 2
 },
@@ -1836,19 +1846,9 @@
 "de": "Steht Alphabet nach seinem 1-Milliarden-Dollar-KI-Vergleich an einem Wendepunkt?",
 "s": "o",
 "r": 3
-},
-{
-"id": "fh144984305",
-"t": "Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
-"src": "Yahoo",
-"url": "https://finnhub.io/api/news?id=6faf628bffce9a71f1a1acd43c5eb2c178bbbff27fe851d8e4124a5c943b0760",
-"ts": 1798817804,
-"de": "Schumer nennt KI-Leitplanken eine „oberste Priorität“; ein großes Risiko für Alphabet und Meta.",
-"s": "n",
-"r": 3
 }
 ],
-"newsAsOf": "2027-01-02T14:02+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "rec": {
 "strongBuy": 20,
 "buy": 39,
@@ -1943,7 +1943,7 @@
 "mean": 1.4098,
 "n": 56
 },
-"at": "2027-01-02T14:02+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "TSLA": {
 "rd": {
@@ -2250,7 +2250,7 @@
 "r": 5
 }
 ],
-"newsAsOf": "2027-01-02T14:02+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "rec": {
 "strongBuy": 13,
 "buy": 26,
@@ -2366,7 +2366,7 @@
 "mean": 1.9615,
 "n": 44
 },
-"at": "2027-01-02T14:02+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "ORCL": {
 "rd": {
@@ -2380,6 +2380,26 @@
 },
 "tk": "ORCL",
 "news": [
+{
+"id": "fe87d714-13e4-316e-8268-53ff07c8f4bc",
+"t": "Oracle Is the Large Cap Dan Ives Is “More Cautious On” as Its Debt Climbs. Time to Sell?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/oracle-large-cap-dan-ives-152109636.html",
+"ts": 1798903269,
+"de": "Oracle ist eine Large-Cap, bei der Dan Ives wegen steigender Schulden vorsichtiger ist; Zeit zu verkaufen?",
+"s": "n",
+"r": 3
+},
+{
+"id": "68e4a030-df90-3ac3-9d76-7740fea1b8e6",
+"t": "Oracle Stock Is 66% Off Its Record at 12 Times Forward Earnings. Buy the Dip?",
+"src": "24/7 Wall St.",
+"url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-66-off-record-145247942.html",
+"ts": 1798901567,
+"de": "Oracle-Aktie 66% unter Rekordhoch bei 12-fachem Forward-KGV; Kauf des Rückgangs?",
+"s": "o",
+"r": 2
+},
 {
 "id": "a0e7673d-cccb-35b4-96bf-b5afc15f47f0",
 "t": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
@@ -2419,26 +2439,6 @@
 "de": "Oracle-Aktie könnte trotz neuer KI-Chipfinanzierung 41% unterbewertet sein",
 "s": "p",
 "r": 3
-},
-{
-"id": "a159d52b-d5c6-3c2e-b8f0-7e5993d6f801",
-"t": "Salesforce's Sales Sped Up While Its Stock Sank",
-"src": "Trefis",
-"url": "https://finance.yahoo.com/markets/stocks/articles/salesforces-sales-sped-while-stock-125532737.html",
-"ts": 1798808132,
-"de": "Salesforces Umsatz beschleunigte sich, während die Aktie fiel.",
-"s": "n",
-"r": 2
-},
-{
-"id": "b40bca36-db76-3958-b2ac-6a032c7f2edc",
-"t": "AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher",
-"src": "24/7 Wall St.",
-"url": "https://finance.yahoo.com/markets/stocks/articles/amd-2027-bull-case-starts-124912180.html",
-"ts": 1798807752,
-"de": "Das AMD-Bullenszenario für 2027 beginnt bei 466 $; das höchste Wall-Street-Kursziel liegt deutlich darüber.",
-"s": "p",
-"r": 2
 },
 {
 "id": "7451d9bb-cb01-3658-bb21-41f395fed86c",
@@ -2481,7 +2481,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2027-01-02T14:02+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "rec": {
 "strongBuy": 15,
 "buy": 25,
@@ -2554,7 +2554,7 @@
 "mean": 1.4884,
 "n": 41
 },
-"at": "2027-01-02T14:02+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "CSCO": {
 "rd": {
@@ -4478,7 +4478,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2027-01-02T13:32+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "rec": {
 "strongBuy": 11,
 "buy": 20,
@@ -4578,7 +4578,7 @@
 "asOf": "2027-01-02"
 },
 "yfund": {
-"pf": 219.581,
+"pf": 211.4208,
 "pe": null,
 "mc": 147087769600.0,
 "nm": -8.747,
@@ -4594,7 +4594,7 @@
 "mean": 1.8056,
 "n": 34
 },
-"at": "2027-01-02T13:32+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "DDOG": {
 "rd": {
@@ -11282,6 +11282,16 @@
 "tk": "BABA",
 "news": [
 {
+"id": "ea64d90c-2489-3ad7-98b5-386e52d3ecf0",
+"t": "Alibaba Lost 47% in 2026 While Its AI Cloud Grew 53%. Time to Sell, or Load Up?",
+"src": "TIKR",
+"url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-lost-47-2026-while-094410312.html",
+"ts": 1798883050,
+"de": "Alibaba verlor 2026 47%, während die KI-Cloud um 53% wuchs; Zeit zu verkaufen oder aufstocken?",
+"s": "o",
+"r": 3
+},
+{
 "id": "bc30e7e0-b5f2-36f4-8217-e2f4652e167a",
 "t": "This Week In E-Commerce - Alibaba Faces Legal Challenges Amid Alleged Business Ties",
 "src": "Simply Wall St.",
@@ -11370,19 +11380,9 @@
 "de": "Goldman und JPMorgan lagen bei China-Aktien falsch. Kann 2027 sie bestätigen?",
 "s": "o",
 "r": 2
-},
-{
-"id": "a161f4aa-ed08-3c0a-b603-6fda1431f954",
-"t": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China",
-"src": "Stocktwits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-flags-black-cloud-042243068.html",
-"ts": 1798604563,
-"de": "Dan Ives sieht schwarze Wolke über NVDA vor CES 2027 und erwartet weitere Prüfungen zu Blackwell in China",
-"s": "o",
-"r": 2
 }
 ],
-"newsAsOf": "2027-01-02T13:32+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "rec": {
 "strongBuy": 14,
 "buy": 30,
@@ -11400,10 +11400,10 @@
 "asOf": "2027-01-02"
 },
 "tgt": {
-"a": 154.4452,
-"md": 156.7231,
-"h": 205.2923,
-"l": 78.0129,
+"a": 154.6935,
+"md": 156.9751,
+"h": 205.6224,
+"l": 78.1383,
 "n": 40,
 "src": "Yahoo",
 "asOf": "2027-01-02"
@@ -11431,15 +11431,15 @@
 "pc": {
 "vol": 1.82,
 "oi": 0.36,
-"pv": 49088,
-"cv": 26940,
+"pv": 49094,
+"cv": 26945,
 "po": 149562,
 "co": 414413,
 "exp": 4,
 "asOf": "2027-01-02"
 },
 "yfund": {
-"pf": 9.0587,
+"pf": 9.0552,
 "pe": 12.2125,
 "mc": 204613664768.0,
 "nm": 10.959,
@@ -11455,7 +11455,7 @@
 "mean": 1.4,
 "n": 40
 },
-"at": "2027-01-02T13:32+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "HYNIX": {
 "tk": "HYNIX",
@@ -11561,7 +11561,7 @@
 "r": 4
 }
 ],
-"newsAsOf": "2027-01-02T13:32+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "tgt": {
 "a": 2678819.0,
 "md": 2500000.0,
@@ -11588,7 +11588,7 @@
 "mean": 1.3415,
 "n": 39
 },
-"at": "2027-01-02T13:32+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "LNVGY": {
 "rd": {
@@ -13647,7 +13647,7 @@
 },
 "tk": "QIA.DE",
 "news": [],
-"newsAsOf": "2027-01-02T13:32+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "tgt": {
 "a": 44.0,
 "md": 46.5,
@@ -13674,7 +13674,7 @@
 "mean": null,
 "n": 5
 },
-"at": "2027-01-02T13:32+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "SHL.DE": {
 "rd": {
@@ -13685,7 +13685,7 @@
 },
 "tk": "SHL.DE",
 "news": [],
-"newsAsOf": "2027-01-02T13:32+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "tgt": {
 "a": 47.6667,
 "md": 47.5,
@@ -13712,7 +13712,7 @@
 "mean": 2.0,
 "n": 18
 },
-"at": "2027-01-02T13:32+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "DGX": {
 "rd": {
@@ -13777,7 +13777,7 @@
 "r": 2
 }
 ],
-"newsAsOf": "2027-01-02T13:32+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "rec": {
 "strongBuy": 6,
 "buy": 6,
@@ -13877,7 +13877,7 @@
 "asOf": "2027-01-02"
 },
 "yfund": {
-"pf": 22.8286,
+"pf": 22.8268,
 "pe": 27.249,
 "mc": 30099015680.0,
 "nm": 9.535,
@@ -13893,7 +13893,7 @@
 "mean": 2.1111,
 "n": 16
 },
-"at": "2027-01-02T13:32+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "TKO": {
 "rd": {
@@ -14132,7 +14132,7 @@
 },
 "tk": "CON.DE",
 "news": [],
-"newsAsOf": "2027-01-02T13:32+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "tgt": {
 "a": 81.6667,
 "md": 81.0,
@@ -14143,9 +14143,9 @@
 "asOf": "2027-01-02"
 },
 "yfund": {
-"pf": 11.7695,
-"pe": 19.9747,
-"mc": null,
+"pf": 11.6565,
+"pe": 20.179,
+"mc": 15780472832.0,
 "nm": 4.572,
 "gm": 28.327,
 "rg": -11.4,
@@ -14159,7 +14159,7 @@
 "mean": null,
 "n": 12
 },
-"at": "2027-01-02T13:32+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "AIR.DE": {
 "rd": {
@@ -14321,7 +14321,7 @@
 "r": 3
 }
 ],
-"newsAsOf": "2027-01-02T13:32+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "tgt": {
 "a": 63.3056,
 "md": 65.0,
@@ -14348,7 +14348,7 @@
 "mean": null,
 "n": 18
 },
-"at": "2027-01-02T13:32+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "MRK.DE": {
 "rd": {
@@ -14359,7 +14359,7 @@
 },
 "tk": "MRK.DE",
 "news": [],
-"newsAsOf": "2027-01-02T13:32+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "tgt": {
 "a": 167.6,
 "md": 170.0,
@@ -14386,7 +14386,7 @@
 "mean": 2.2,
 "n": 15
 },
-"at": "2027-01-02T13:32+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "SRT3.DE": {
 "rd": {
@@ -14397,7 +14397,7 @@
 },
 "tk": "SRT3.DE",
 "news": [],
-"newsAsOf": "2027-01-02T13:32+00:00",
+"newsAsOf": "2027-01-02T16:32+00:00",
 "tgt": {
 "a": 315.2105,
 "md": 325.0,
@@ -14424,7 +14424,7 @@
 "mean": 1.7368,
 "n": 19
 },
-"at": "2027-01-02T13:32+00:00"
+"at": "2027-01-02T16:32+00:00"
 },
 "CDW": {
 "rd": {
